@@ -1,7 +1,7 @@
 name: MFit v194 Part C quality checks
 on:
   pull_request:
-    branches: [main]
+    branches: [cleanup/part-b-consolidation-v193]
   push:
     branches:
       - restructure/part-c-navigation-v194
