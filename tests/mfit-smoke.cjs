@@ -21,8 +21,9 @@ const server = http.createServer((req,res)=>{
  const errors=[];
  const log=s=>console.log('[smoke] '+s);
  page.setDefaultTimeout(12000);
- await page.route('https://cdn.jsdelivr.net/**',route=>route.fulfill({status:200,contentType:'application/javascript',body:'window.supabase=window.supabase||{createClient:function(){return {auth:{}}}};'}));
+ await page.route('https://**/*',route=>{const req=route.request();if(req.url().startsWith('https://cdn.jsdelivr.net/'))return route.fulfill({status:200,contentType:'application/javascript',body:'window.supabase=window.supabase||{createClient:function(){return {auth:{}}}};'});if(req.resourceType()==='image')return route.fulfill({status:200,contentType:'image/svg+xml',body:'<svg xmlns="http://www.w3.org/2000/svg" width="2" height="2"><rect width="2" height="2" fill="#20242b"/></svg>'});return route.continue();});
  page.on('pageerror',e=>errors.push('pageerror: '+e.message));
+ page.on('requestfailed',r=>errors.push('requestfailed: '+r.url()+' '+(r.failure()?.errorText||'')));
  page.on('console',m=>{if(m.type()==='error')errors.push('console: '+m.text())});
  await page.addInitScript(()=>{
   if(localStorage.getItem('mfit_smoke_seeded')==='1')return;
@@ -38,6 +39,42 @@ const server = http.createServer((req,res)=>{
  log('opening app');
  await page.goto('http://127.0.0.1:4173/',{waitUntil:'domcontentloaded',timeout:20000});
  log('app DOM ready');
+ const mainNav=page.locator('.mfit194-nav button');
+ if(await mainNav.count()!==5)throw new Error('Part C must expose exactly five main navigation items');
+ const mainLabels=await mainNav.allTextContents();
+ if(mainLabels.map(x=>x.trim()).join('|')!=='Heute|Ernährung|Training|Fortschritt|Profil')throw new Error('Unexpected Part C main navigation: '+JSON.stringify(mainLabels));
+ await page.locator('.mfit194-nav button[data-main="nutrition"]').click();
+ if(!(await page.locator('#track').isVisible())||await page.locator('.mfit194-subnav button').count()!==3)throw new Error('Nutrition tab or its three subpages did not open');
+ await page.locator('.mfit194-subnav button[data-sub="recipes"]').click();
+ if(!(await page.locator('#recipes').isVisible()))throw new Error('Recipes subpage did not open');
+ await page.locator('.mfit194-subnav button[data-sub="shopping"]').click();
+ if(!(await page.locator('#shop').isVisible()))throw new Error('Shopping subpage did not open');
+ await page.locator('.mfit194-nav button[data-main="training"]').click();
+ if(!(await page.locator('#fitness').isVisible())||await page.locator('.mfit194-subnav button').count()!==4)throw new Error('Training tab or its four subpages did not open');
+ await page.locator('.mfit194-subnav button[data-sub="plan"]').click();
+ if(!(await page.locator('#fitness').isVisible()))throw new Error('Training plan navigation failed');
+ await page.locator('.mfit194-nav button[data-main="progress"]').click();
+ if(!(await page.locator('#home').isVisible())||await page.locator('.mfit194-subnav button').count()!==6)throw new Error('Progress tab or its six subpages did not open');
+ await page.locator('.mfit194-subnav button[data-sub="body"]').click();
+ if(!(await page.locator('#profile').isVisible()))throw new Error('Body progress subpage did not open');
+ await page.locator('.mfit194-nav button[data-main="profile"]').click();
+ await page.locator('.mfit194-subnav button[data-sub="settings"]').click();
+ if(!(await page.locator('#settings').isVisible()))throw new Error('Settings subpage did not open');
+ await page.locator('.mfit194-nav button[data-main="today"]').click();
+ if(!(await page.locator('#home').isVisible()))throw new Error('Today tab did not return to dashboard');
+ log('five-area navigation and all subpages verified');
+ const homeCardCount=await page.locator('#home > .mfit193-merged-card, #home > .card').count();
+ if(homeCardCount>5)throw new Error('Today dashboard contains more than five cards: '+homeCardCount);
+ if(!(await page.locator('#dailyQuote').evaluate(el=>!!el.closest('.mfit193-merged-card'))))throw new Error('Daily mindset note is not inside the quick-access section');
+ for(const id of ['sugarTotal','todayList','sumVitC','customWaterAmount','mfit165Search']){
+  const el=page.locator('#'+id);if(await el.count()&&!(await el.evaluate(node=>!!node.closest('#mfit194NutritionDetails'))))throw new Error('Daily nutrition detail was not moved into the diary: '+id);
+ }
+ if(!(await page.locator('#mfit194ProfileTools').count()))throw new Error('Dashboard settings were not moved to the profile section');
+ log('Today dashboard limited to five cards; secondary details moved to matching sections');
+ await page.setViewportSize({width:390,height:900});
+ await page.evaluate(()=>window.scrollTo(0,0));
+ await page.screenshot({path:path.resolve(__dirname,'..','artifacts','part-c-navigation-390.png')});
+ await page.setViewportSize({width:360,height:800});
  await page.waitForSelector('#mfitTodayPanel',{state:'attached'});
  await page.waitForSelector('#mfit181Mobility',{state:'attached'});
  await page.waitForSelector('#mfit181Gpx',{state:'attached'});
@@ -150,6 +187,7 @@ const server = http.createServer((req,res)=>{
  const designGroup=page.locator('.mfit193-merged-card').filter({has:page.locator('#appAppearance')});if(await designGroup.locator('.mfit193-merged-toggle').getAttribute('aria-expanded')==='false')await designGroup.locator('.mfit193-merged-toggle').click();
  await page.locator('#appAppearance').scrollIntoViewIfNeeded();
  await page.screenshot({path:path.resolve(__dirname,'..','artifacts','part-a-settings-390.png')});
+
  if(errors.length)throw new Error('Browser console/page errors: '+errors.join(' | '));
  console.log('PASS: 320/390/1280px responsive layouts, meal plan, fitness calendar, settings, goals, accordions, existing data preservation, yesterday preview/copy, GPX import, share PNG, backup restore, offline reload; no console/page errors.');
  await browser.close();server.close();
