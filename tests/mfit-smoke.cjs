@@ -39,9 +39,34 @@ const server = http.createServer((req,res)=>{
  log('opening app');
  await page.goto('http://127.0.0.1:4173/',{waitUntil:'domcontentloaded',timeout:20000});
  log('app DOM ready');
+ const v195=await page.evaluate(()=>{
+  const controls=[...document.querySelectorAll('input:not([type=hidden]),select,textarea')];
+  const unlabeled=controls.filter(el=>!el.labels||!el.labels.length).map(el=>el.id||el.outerHTML.slice(0,90));
+  const tiny=[...document.querySelectorAll('button')].filter(el=>el.getClientRects().length&&el.getBoundingClientRect().height<43.5).map(el=>el.textContent.trim().slice(0,25));
+  const small=[...document.querySelectorAll('p,label,small,.muted,.settings-kicker,.pill')].filter(el=>el.getClientRects().length&&el.textContent.trim()&&parseFloat(getComputedStyle(el).fontSize)<11.9).map(el=>({text:el.textContent.trim().slice(0,24),size:getComputedStyle(el).fontSize}));
+  const emojiHeadings=[...document.querySelectorAll('h2,h3')].filter(el=>!el.querySelector('.mfit195-heading-icon')&&/^\s*[\p{Extended_Pictographic}\u24C2-\u3299]/u.test(el.textContent));
+  const multiPrimary=[...document.querySelectorAll('.card,.mfit193-merged-card')].filter(card=>[...card.querySelectorAll('button')].filter(btn=>btn.closest('.card,.mfit193-merged-card')===card&&!btn.matches('.mfit-card-collapse-toggle,.mfit193-merged-toggle,.theme-swatch,.mfit-collapse-menu-toggle,[data-action-role="toggle"],[data-action-role="icon"]')&&!btn.classList.contains('danger')&&!btn.classList.contains('secondary')&&!btn.classList.contains('mfit195-secondary-action')).length>1).map(card=>card.id||card.querySelector('h2,h3')?.textContent||'unnamed');
+
+  return {unlabeled,tiny:tiny.slice(0,12),small:small.slice(0,12),emojiHeadings:emojiHeadings.map(el=>el.textContent.trim()),multiPrimary,accent:getComputedStyle(document.documentElement).getPropertyValue('--accent').trim(),headerHeight:document.querySelector('.mfit-app-header')?.getBoundingClientRect().height,svgNav:[...document.querySelectorAll('.mfit194-nav button')].every(el=>!!el.querySelector('svg')),
+  navStacked:[...document.querySelectorAll('.mfit194-nav button')].every(el=>getComputedStyle(el).flexDirection==='column'),subnavHidden:document.querySelector('.mfit194-subnav')?.hidden&&getComputedStyle(document.querySelector('.mfit194-subnav')).display==='none'};
+ });
+ if(v195.unlabeled.length)throw new Error('Form fields without associated labels: '+v195.unlabeled.join(', '));
+ if(v195.tiny.length)throw new Error('Buttons below 44px touch height: '+v195.tiny.join(', '));
+ if(v195.small.length)throw new Error('Text below 12px: '+JSON.stringify(v195.small));
+ if(v195.emojiHeadings.length)throw new Error('Emoji remain in section headings: '+v195.emojiHeadings.join(' | '));
+ if(v195.multiPrimary.length)throw new Error('Cards have more than one primary action: '+v195.multiPrimary.join(' | '));
+ const accentChannels=(v195.accent.match(/[0-9a-f]{2}/gi)||[]).map(x=>parseInt(x,16));
+ if(accentChannels.length!==3||Math.max(...accentChannels)-Math.min(...accentChannels)>35)throw new Error('Accent color is not monochrome: '+v195.accent);
+ if(v195.headerHeight>76)throw new Error('Header is not compact: '+v195.headerHeight);
+ if(!v195.svgNav)throw new Error('Navigation contains a non-SVG icon');
+ if(!v195.navStacked)throw new Error('Navigation icons are not stacked above their labels');
+ if(!v195.subnavHidden)throw new Error('Empty Today subnavigation is still visible');
+ const linkedCss=await page.locator('link[rel="stylesheet"]').evaluateAll(els=>els.map(el=>el.getAttribute('href')));
+ if(linkedCss.length!==2||linkedCss.some(x=>/mfit-(monochrome|v165|v181|v191|v192|v193|v194)\.css/.test(x)))throw new Error('Legacy stylesheets are still loaded: '+linkedCss.join(', '));
+ log('v195 monochrome design, consolidated CSS, SVG headings, labels and accessible target sizes verified');
  const mainNav=page.locator('.mfit194-nav button');
  if(await mainNav.count()!==5)throw new Error('Part C must expose exactly five main navigation items');
- const mainLabels=await mainNav.allTextContents();
+ const mainLabels=await mainNav.evaluateAll(buttons=>buttons.map(button=>button.getAttribute('aria-label')));
  if(mainLabels.map(x=>x.trim()).join('|')!=='Heute|Ernährung|Training|Fortschritt|Profil')throw new Error('Unexpected Part C main navigation: '+JSON.stringify(mainLabels));
  await page.locator('.mfit194-nav button[data-main="nutrition"]').click();
  if(!(await page.locator('#track').isVisible())||await page.locator('.mfit194-subnav button').count()!==3)throw new Error('Nutrition tab or its three subpages did not open');
@@ -137,6 +162,13 @@ const server = http.createServer((req,res)=>{
  if(!download.suggestedFilename().endsWith('.png'))throw new Error('Share card did not produce PNG download');
  await page.evaluate(()=>window.showTab('settings'));
  await page.locator('#settings').waitFor({state:'visible'});
+ const settingsCategory=page.locator('.mfit-settings-category').first();
+ if(await settingsCategory.count()){
+  const icon=await settingsCategory.locator('svg').count();
+  const copy=await settingsCategory.locator('.mfit-category-copy').evaluate(el=>({display:getComputedStyle(el).display,direction:getComputedStyle(el).flexDirection,children:[...el.children].map(x=>x.tagName)}));
+  if(!icon||copy.display!=='flex'||copy.direction!=='column')throw new Error('Settings category icon or two-line label layout is incorrect: '+JSON.stringify({icon,copy}));
+ }
+
  const backupCard=page.locator('#mfit165Backup');
  const backupGroup=page.locator('.mfit193-merged-card').filter({has:backupCard});
  await backupGroup.locator('.mfit193-merged-toggle').click();
@@ -171,22 +203,31 @@ const server = http.createServer((req,res)=>{
   const check=await page.evaluate(()=>({width:document.documentElement.clientWidth,scrollWidth:document.documentElement.scrollWidth,offscreen:[...document.querySelectorAll('button')].filter(b=>b.getClientRects().length).map(b=>{const r=b.getBoundingClientRect();return {text:b.textContent.trim().slice(0,24),left:r.left,right:r.right}}).filter(x=>x.left < -1 || x.right > document.documentElement.clientWidth+1)}));
   if(check.scrollWidth>check.width+1)throw new Error('Horizontal overflow at '+width+'px: '+JSON.stringify(check));
   if(check.offscreen.length)throw new Error('Off-screen button at '+width+'px: '+JSON.stringify(check.offscreen.slice(0,5)));
-  await page.screenshot({path:path.resolve(__dirname,'..','artifacts','part-a-'+width+'.png'),fullPage:true});
+  if(width===320){
+   const compact=await page.evaluate(()=>{
+    const brand=document.querySelector('.brand-lockup')?.getBoundingClientRect(),actions=document.querySelector('.mfit-header-actions')?.getBoundingClientRect();
+    const nav=[...document.querySelectorAll('.mfit194-nav button')].map(b=>({label:b.innerText.trim(),button:b.getBoundingClientRect().width,labelWidth:b.querySelector('span')?.getBoundingClientRect().width}));
+    return {brandOverlap:!!brand&&!!actions&&brand.right>actions.left+1,nav};
+   });
+   if(compact.brandOverlap)throw new Error('Header brand overlaps its action buttons at 320px');
+   if(compact.nav.some(x=>x.labelWidth>x.button+1))throw new Error('Bottom navigation label overflows its 320px button: '+JSON.stringify(compact.nav));
+  }
+  await page.screenshot({path:path.resolve(__dirname,'..','artifacts','part-d-'+width+'.png'),fullPage:true});
   log('responsive screenshot saved: '+width+'px');
  }
  await page.setViewportSize({width:390,height:900});
  await page.evaluate(()=>window.showTab('shop'));
  await page.locator('#mealBudgetPeriod').scrollIntoViewIfNeeded();
  await page.locator('.meal-preferences summary').click();
- await page.screenshot({path:path.resolve(__dirname,'..','artifacts','part-a-shop-390.png')});
+ await page.screenshot({path:path.resolve(__dirname,'..','artifacts','part-d-shop-390.png')});
  await page.evaluate(()=>window.showTab('fitness'));
  const calendar=page.locator('#mfit191Calendar');
- if(await calendar.count()){const toggle=page.locator('.mfit193-merged-card').filter({has:calendar}).locator('.mfit193-merged-toggle');if(await toggle.count()&&await toggle.getAttribute('aria-expanded')==='false')await toggle.click();await calendar.scrollIntoViewIfNeeded();await page.screenshot({path:path.resolve(__dirname,'..','artifacts','part-a-fitness-390.png')});}
+ if(await calendar.count()){const toggle=page.locator('.mfit193-merged-card').filter({has:calendar}).locator('.mfit193-merged-toggle');if(await toggle.count()&&await toggle.getAttribute('aria-expanded')==='false')await toggle.click();await calendar.scrollIntoViewIfNeeded();const calendarLayout=await page.locator('#mfit191CalendarGrid').evaluate(el=>({display:getComputedStyle(el).display,columns:getComputedStyle(el).gridTemplateColumns.split(' ').length,legend:getComputedStyle(document.querySelector('.mfit191-calendar-legend')).display,legendItems:[...document.querySelectorAll('.mfit191-calendar-legend span')].map(x=>getComputedStyle(x).display)}));if(calendarLayout.display!=='grid'||calendarLayout.columns!==7||calendarLayout.legend!=='flex'||calendarLayout.legendItems.some(x=>!['inline-flex','flex'].includes(x)))throw new Error('Training calendar grid or legend layout is broken: '+JSON.stringify(calendarLayout));await page.screenshot({path:path.resolve(__dirname,'..','artifacts','part-d-fitness-390.png')});}
  await page.evaluate(()=>window.showTab('settings'));
  await page.locator('#settings').waitFor({state:'visible'});
  const designGroup=page.locator('.mfit193-merged-card').filter({has:page.locator('#appAppearance')});if(await designGroup.locator('.mfit193-merged-toggle').getAttribute('aria-expanded')==='false')await designGroup.locator('.mfit193-merged-toggle').click();
  await page.locator('#appAppearance').scrollIntoViewIfNeeded();
- await page.screenshot({path:path.resolve(__dirname,'..','artifacts','part-a-settings-390.png')});
+ await page.screenshot({path:path.resolve(__dirname,'..','artifacts','part-d-settings-390.png')});
 
  if(errors.length)throw new Error('Browser console/page errors: '+errors.join(' | '));
  console.log('PASS: 320/390/1280px responsive layouts, meal plan, fitness calendar, settings, goals, accordions, existing data preservation, yesterday preview/copy, GPX import, share PNG, backup restore, offline reload; no console/page errors.');
