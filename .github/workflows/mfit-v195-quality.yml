@@ -1,7 +1,7 @@
 name: MFit v195 Part D quality checks
 on:
   pull_request:
-    branches: [main]
+    branches: [restructure/part-c-navigation-v194]
   push:
     branches:
       - design/part-d-system-v195
