@@ -11,7 +11,7 @@ const pageDefs={
  },
  progress:{
   strength:{title:'Kraft',ids:['workoutHistoryCard','mfitPRCenter','mfitTrainingAnalytics','mfitMuscleBalance','mfitTrainingCommand','mfitWorkload','mfit181Gpx','mfit181Share']},
-  endurance:{title:'Ausdauer',ids:['mfitEnduranceAnalytics','mfitEnduranceTracker','mfitWorkload']},
+  endurance:{title:'Ausdauer',ids:['mfitEnduranceAnalytics','mfitEnduranceTracker']},
   body:{title:'Körper',ids:['weightHistory','bodyMeasurements','mfitBodyAnalytics','mfitBodyTrend']},
   recovery:{title:'Erholung',ids:['recoverySleep','mfitProRecovery','mfitRecoveryPro','mfit165Sleep','mfit165Goals','mfitRecoveryTrend']},
   goals:{title:'Ziele',ids:['profileGoals','mfitChallenges','mfit191Challenge','mfitAchievementCenter']},
@@ -20,7 +20,7 @@ const pageDefs={
 };
 const pageNodes={};
 function sourceNode(id){
- const el=$(id);if(!el)return null;
+ const el=$(id);if(!el||el.closest('.mfit197-page'))return null;
  return el.matches('.card,.mfit193-merged-section')?el:el.closest('.mfit193-merged-section,.card')||el;
 }
 function headingOf(node){
@@ -59,6 +59,7 @@ function buildPage(main,id,def){
  const title=document.createElement('h2');title.textContent=def.title;page.appendChild(title);
  const moved=new Set();
  (def.ids||[]).forEach(id=>{const node=sourceNode(id);if(node&&!moved.has(node)){moved.add(node);moveIntoPage(node,page);}});
+ if(main==='training'&&id==='workout'){const heading=[...document.querySelectorAll('#fitness h2')].find(h=>h.textContent.includes('Trainingsvorlagen'));const node=heading?.closest('.mfit193-merged-section,.card');if(node&&!node.closest('.mfit197-page'))moveIntoPage(node,page);}
  if(!page.querySelector('.mfit197-section')){
   const empty=document.createElement('p');empty.className='muted';empty.textContent=id==='endurance'?'Deine Ausdauer-Einheiten und Trainingsbelastung erscheinen hier, sobald du sie dokumentierst.':'Dieser Bereich wird mit deinen gespeicherten Daten gefüllt.';page.appendChild(empty);
  }
