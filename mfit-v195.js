@@ -32,7 +32,7 @@ function addHeadingIcon(el){
 }
 let generatedId=0;
 function ensureLabel(el){
- if(el.type==='hidden')return;
+ if(el.type==='hidden'||!el.isConnected)return;
  if(!el.id){do{el.id='mfit195-field-'+(++generatedId)}while(document.getElementById(el.id)!==el);}
  const id=el.id;
  const wrapping=el.closest('label');
