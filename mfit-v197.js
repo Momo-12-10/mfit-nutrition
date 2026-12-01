@@ -106,6 +106,7 @@ function showPage(main,sub){
  }else if(main==='training'||main==='progress'){
   const host=$(main==='training'?'fitness':'home');
   [...host.children].forEach(el=>{if(!el.classList.contains('mfit197-page'))el.hidden=true;});
+  host.querySelectorAll('.mfit193-merged-card,details.mfit-compact-accordion,.mfit-compact-accordion').forEach(el=>{if(!el.closest('.mfit197-page'))el.hidden=true;});
   Object.entries(pageNodes).forEach(([key,page])=>{if(page)page.hidden=key!==main+':'+sub;});
  }else if(main==='profile'){
   const profile=$('profile');if(profile){[...profile.children].forEach(el=>{el.hidden=true;});const target=sub==='account'?'mfitCloudAccount':'profileGoals';const node=sourceNode(target);if(node){node.hidden=false;node.classList.remove('mfit-card-collapsed');node.querySelectorAll('.mfit-card-collapse-body').forEach(x=>x.hidden=false);}}
