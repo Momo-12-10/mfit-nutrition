@@ -84,12 +84,13 @@ function makeToday(){
  home.prepend(panel);
  const sync=()=>{
   const text=(id,fallback)=>$(id)?.textContent?.trim()||fallback;
-  $('mfit197TodayKcal').textContent=text('kcalTotal','0 kcal');
-  $('mfit197TodayProtein').textContent=text('proteinTotal','0 g');
-  $('mfit197TodayWater').textContent=text('waterTotal',text('waterAmount','0 ml'));
-  $('mfit197TodayKcalHint').textContent=text('kcalLeft','');
-  $('mfit197TodayProteinHint').textContent=text('proteinLeft','');
-  const tip=$('tip');if(tip){const t=tip.textContent.trim();if(t)$('mfit197Tip').textContent=t;}
+  const set=(id,value)=>{const el=$(id);if(el&&el.textContent!==value)el.textContent=value;};
+  set('mfit197TodayKcal',text('kcalTotal','0 kcal'));
+  set('mfit197TodayProtein',text('proteinTotal','0 g'));
+  set('mfit197TodayWater',text('waterTotal',text('waterAmount','0 ml')));
+  set('mfit197TodayKcalHint',text('kcalLeft',''));
+  set('mfit197TodayProteinHint',text('proteinLeft',''));
+  const tip=$('tip');if(tip){const t=tip.textContent.trim();if(t)set('mfit197Tip',t);}
  };
  new MutationObserver(sync).observe(home,{subtree:true,childList:true,characterData:true});
  sync();
