@@ -70,7 +70,9 @@ const server = http.createServer((req,res)=>{
  await Promise.race([page.evaluate(()=>document.querySelector('#mfitLiveMessage')?.textContent),new Promise((_,reject)=>setTimeout(()=>reject(new Error('Page stopped responding after live workout finish')),3000))]);
  await page.setViewportSize({width:390,height:844});
  await page.screenshot({path:path.resolve(__dirname,'..','artifacts','mfit-v196-stage1-390.png'),fullPage:true});
- log('v196 emergency interactions passed; 390px screenshot saved');
+ await page.evaluate(()=>window.showTab('home'));
+ await page.setViewportSize({width:360,height:800});
+ log('v196 emergency interactions passed; 390px screenshot saved; restored home for legacy checks');
 
  const v195=await page.evaluate(()=>{
   const controls=[...document.querySelectorAll('input:not([type=hidden]),select,textarea')];
