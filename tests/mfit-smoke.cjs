@@ -70,7 +70,7 @@ const server = http.createServer((req,res)=>{
  await Promise.race([page.evaluate(()=>document.querySelector('#mfitLiveMessage')?.textContent),new Promise((_,reject)=>setTimeout(()=>reject(new Error('Page stopped responding after live workout finish')),3000))]);
  await page.setViewportSize({width:390,height:844});
  await page.screenshot({path:path.resolve(__dirname,'..','artifacts','mfit-v196-stage1-390.png'),fullPage:true});
- await page.evaluate(()=>window.showTab('home'));
+ await page.evaluate(()=>{document.querySelectorAll('#fitness details[open]').forEach(d=>d.open=false);document.querySelectorAll('#fitness .mfit193-merged-toggle[aria-expanded="true"]').forEach(t=>t.click());document.querySelectorAll('#fitness .mfit-card-collapse-toggle').forEach(t=>{const card=t.closest('.mfit-collapsible-card,.card');if(card&&!card.classList.contains('mfit-card-collapsed'))t.click()});window.showTab('home')});
  await page.setViewportSize({width:360,height:800});
  log('v196 emergency interactions passed; 390px screenshot saved; restored home for legacy checks');
 
