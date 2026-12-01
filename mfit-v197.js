@@ -113,6 +113,7 @@ function showPage(main,sub){
   const host=main==='nutrition'?$(sub==='recipes'?'recipes':sub==='shopping'?'shop':'track'):null;
   if(host){[...host.children].forEach(el=>{el.hidden=false;});}
  }
+ window.scrollTo(0,0);
 }
 function syncWeeklyGoal(){
  const select=$('mfitTrainingDays'),hidden=$('mfit191WorkoutGoal'),display=$('mfit191WorkoutGoalDisplay');
