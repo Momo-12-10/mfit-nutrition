@@ -123,6 +123,7 @@ function syncWeeklyGoal(){
   localStorage.setItem('mfit_weekly_training_goal_v192',String(saved));
  }
  select.value=String(saved);hidden.value=String(saved);if(display)display.textContent=String(saved);
+ try{const old=JSON.parse(localStorage.getItem('mfit191_challenge')||'null');if(old&&old.workouts!==saved){old.workouts=saved;localStorage.setItem('mfit191_challenge',JSON.stringify(old));}}catch(e){}
  if(!select.dataset.mfit197GoalBound){select.dataset.mfit197GoalBound='1';select.addEventListener('change',()=>{
   const n=Math.max(1,Math.min(7,Number(select.value)||3));localStorage.setItem('mfit_weekly_training_goal_v192',String(n));hidden.value=String(n);if(display)display.textContent=String(n);
   try{const old=JSON.parse(localStorage.getItem('mfit191_challenge')||'null');if(old){old.workouts=n;localStorage.setItem('mfit191_challenge',JSON.stringify(old));}}catch(e){}
