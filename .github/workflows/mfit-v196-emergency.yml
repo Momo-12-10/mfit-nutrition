@@ -1,0 +1,35 @@
+name: MFit v196 Stage 1 emergency checks
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches:
+      - fix/stage-1-emergency-v196
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check JavaScript and test syntax
+        run: |
+          set -e
+          for file in *.js tests/*.cjs; do node --check "$file"; done
+      - name: Install test dependencies
+        run: npm install --no-save playwright postcss
+      - name: Run static emergency tests
+        run: node tests/mfit-v196-emergency.cjs
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Run browser smoke tests
+        run: node tests/mfit-smoke.cjs
+      - name: Upload 390px screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mfit-v196-stage1-390px
+          path: artifacts/*.png
+          if-no-files-found: warn
