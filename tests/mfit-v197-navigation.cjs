@@ -14,7 +14,7 @@ const server=http.createServer((req,res)=>{let p=decodeURIComponent(new URL(req.
  if(!today.visible||!today.start||!today.tip||today.visibleLegacy)throw new Error('Today view is not focused: '+JSON.stringify(today));
  await page.locator('.mfit194-nav [data-main="training"]').click();await page.waitForSelector('#mfit197-training-workout:not([hidden])');
  const workout=await page.evaluate(()=>({live:!!document.querySelector('#mfit197-training-workout #mfitLiveWorkout'),tracker:!!document.querySelector('#mfit197-training-workout #workoutTrackerCard'),liveFirst:document.querySelector('#mfit197-training-workout .mfit197-section')?.textContent.includes('Live-Workout')}));
- if(!workout.live||!workout.tracker||!workout.liveFirst)throw new Error('Live workout is not at the top of Workout: '+JSON.stringify(workout));
+ if(!workout.live||!workout.tracker||!workout.liveFirst){const debug=await page.evaluate(()=>({page:document.querySelector('#mfit197-training-workout')?.innerHTML.slice(0,2500),fitness:[...document.querySelector('#fitness').querySelectorAll('[id]')].map(x=>x.id).slice(0,50),allLive:!!document.querySelector('#mfitLiveWorkout'),allTracker:!!document.querySelector('#workoutTrackerCard'),errors:window.__mfit197Errors||[]}));throw new Error('Live workout is not at the top of Workout: '+JSON.stringify({workout,debug}));}
  await page.locator('.mfit194-subnav [data-sub="exercises"]').click();await page.waitForSelector('#mfit197-training-exercises:not([hidden])');
  if(!(await page.locator('#mfit197-training-exercises #mfitExerciseCatalog').count()))throw new Error('Exercise catalog is not visible on Exercises page');
  await page.locator('.mfit194-subnav [data-sub="tools"]').click();await page.waitForSelector('#mfit197-training-tools:not([hidden])');
