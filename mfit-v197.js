@@ -29,9 +29,11 @@ function headingOf(node){
 }
 function moveIntoPage(node,page){
  if(!node||node===page||page.contains(node))return false;
- const fixedTitles={mfitLiveWorkout:'Live-Workout',workoutTrackerCard:'Training tracken',mfitExerciseLibrary:'Übungsbibliothek',mfitPRCenter:'Kraftverlauf & Bestleistungen',weightHistory:'Körpergewicht',bodyMeasurements:'Körpermaße',mfitRecoveryPro:'Erholung & Belastung',mfitProgressDashboard:'Fortschrittsübersicht',mfitMonthlyReport:'Monatsbericht'};const title=fixedTitles[node.id]||headingOf(node),section=document.createElement('section');
+ const fixedTitles={mfitLiveWorkout:'Live-Workout',workoutTrackerCard:'Training tracken',mfitExerciseLibrary:'Übungsbibliothek',mfitPRCenter:'Kraftverlauf & Bestleistungen',weightHistory:'Körpergewicht',bodyMeasurements:'Körpermaße',mfitRecoveryPro:'Erholung & Belastung',mfitProgressDashboard:'Fortschrittsübersicht',mfitMonthlyReport:'Monatsbericht'};const title=fixedTitles[node.id]||(node.dataset.mfit193Group||'')||headingOf(node),section=document.createElement('section');
  section.className='mfit197-section';if(node.id)section.id=node.id;
  const h=document.createElement('h3');h.textContent=title;section.appendChild(h);
+ const mergedToggle=node.querySelector(':scope > .mfit193-merged-toggle');if(mergedToggle)mergedToggle.remove();
+ const mergedContent=node.querySelector(':scope > .mfit193-merged-content');if(mergedContent){mergedContent.hidden=false;while(mergedContent.firstChild)node.insertBefore(mergedContent.firstChild,mergedContent);mergedContent.remove();}
  const children=[...node.childNodes];
  children.forEach(child=>{
   if(child.nodeType===1&&child.matches('h2'))return;
@@ -59,6 +61,7 @@ function buildPage(main,id,def){
  const title=document.createElement('h2');title.textContent=def.title;page.appendChild(title);
  const moved=new Set();
  (def.ids||[]).forEach(id=>{const node=sourceNode(id);if(node&&!moved.has(node)){moved.add(node);moveIntoPage(node,page);}});
+ if(main==='training'&&id==='plan'){const calendar=document.querySelector('.mfit193-merged-card[data-mfit193-group="Kalender & Trainingsplanung"]');if(calendar&&!calendar.closest('.mfit197-page'))moveIntoPage(calendar,page);}
  if(main==='training'&&id==='workout'){const heading=[...document.querySelectorAll('#fitness h2')].find(h=>h.textContent.includes('Trainingsvorlagen'));const node=heading?.closest('.mfit193-merged-section,.card');if(node&&!node.closest('.mfit197-page'))moveIntoPage(node,page);}
  if(!page.querySelector('.mfit197-section')){
   const empty=document.createElement('p');empty.className='muted';empty.textContent=id==='endurance'?'Deine Ausdauer-Einheiten und Trainingsbelastung erscheinen hier, sobald du sie dokumentierst.':'Dieser Bereich wird mit deinen gespeicherten Daten gefüllt.';page.appendChild(empty);
