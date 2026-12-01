@@ -18,11 +18,11 @@ function checkCssSyntax(source, name) {
   let quote = null, escaped = false, comment = false, line = 1;
   for (let i = 0; i < source.length; i++) {
     const ch = source[i], next = source[i + 1];
-    if (ch === '\\n') line++;
+    if (ch.charCodeAt(0) === 10) line++;
     if (comment) { if (ch === '*' && next === '/') comment = false; continue; }
     if (quote) {
       if (escaped) { escaped = false; continue; }
-      if (ch === '\\\\') { escaped = true; continue; }
+      if (ch.charCodeAt(0) === 92) { escaped = true; continue; }
       if (ch === quote) quote = null;
       continue;
     }
