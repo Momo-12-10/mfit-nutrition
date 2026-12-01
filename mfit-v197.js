@@ -30,7 +30,7 @@ function headingOf(node){
 function moveIntoPage(node,page){
  if(!node||node===page||page.contains(node))return false;
  const title=headingOf(node),section=document.createElement('section');
- section.className='mfit197-section';
+ section.className='mfit197-section';if(node.id)section.id=node.id;
  const h=document.createElement('h3');h.textContent=title;section.appendChild(h);
  const children=[...node.childNodes];
  children.forEach(child=>{
