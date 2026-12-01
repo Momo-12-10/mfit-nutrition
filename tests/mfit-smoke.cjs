@@ -46,6 +46,8 @@ const server = http.createServer((req,res)=>{
   new Promise((_,reject)=>setTimeout(()=>reject(new Error('Disconnected-node observer scan timed out')),3000))
  ]);
  await page.evaluate(()=>window.showTab('fitness'));
+ const revealFor=async selector=>page.locator(selector).evaluate(el=>{const group=el.closest('.mfit193-merged-card');const groupToggle=group?.querySelector(':scope > .mfit193-merged-toggle');if(groupToggle&&groupToggle.getAttribute('aria-expanded')!=='true')groupToggle.click();const card=el.closest('.mfit-collapsible-card');if(card?.classList.contains('mfit-card-collapsed'))card.querySelector('.mfit-card-collapse-toggle')?.click();});
+ await revealFor('#workoutExercise');
  await page.locator('#workoutExercise').fill('v196 Testeintrag');
  const beforeTraining=await page.evaluate(()=>JSON.parse(localStorage.getItem('mfit_workout_logs')||'[]').length);
  await page.getByRole('button',{name:'Trainingseintrag speichern'}).click();
@@ -54,6 +56,7 @@ const server = http.createServer((req,res)=>{
  if(afterTraining.count!==beforeTraining+1||afterTraining.exercise!=='v196 Testeintrag')throw new Error('Trainingseintrag did not persist: '+JSON.stringify(afterTraining));
  await Promise.race([page.evaluate(()=>document.querySelector('#workoutStatus')?.textContent),new Promise((_,reject)=>setTimeout(()=>reject(new Error('Page stopped responding after training save')),3000))]);
  await page.locator('#mfitLiveWorkout').waitFor({state:'attached'});
+ await revealFor('#mfitLiveWorkout');
  await page.locator('#mfitLiveWorkout button[onclick="mfitStartLiveWorkout()"]').click();
  await page.locator('#mfitLiveExercise').fill('v196 Live-Test');
  await page.locator('#mfitLiveWeight').fill('20');
