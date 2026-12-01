@@ -4,7 +4,7 @@
 const $=id=>document.getElementById(id);
 const pageDefs={
  training:{
-  workout:{title:'Workout',ids:['mfitLiveWorkout','workoutTrackerCard'],selectors:['#fitness > .card:not(.workout-planner-card):has(h2)']},
+  workout:{title:'Workout',ids:['mfitLiveWorkout','workoutTrackerCard'],selectors:[]},
   plan:{title:'Trainingsplan',ids:['mfitTrainingPlanControls']},
   exercises:{title:'Übungen',ids:['mfitExerciseLibrary']},
   tools:{title:'Werkzeuge',ids:['mfitIntervalTimer','mfitWarmup','mfit181Mobility','mfitPlateCalc']}
@@ -92,7 +92,7 @@ function makeToday(){
  };
  new MutationObserver(sync).observe(home,{subtree:true,childList:true,characterData:true});
  sync();
- $('mfit197StartWorkout').addEventListener('click',()=>window.mfit194Navigate?.('training','workout'));
+ $('mfit197StartWorkout').addEventListener('click',()=>{window.mfit194Navigate?.('training','workout');window.mfitStartLiveWorkout?.();});
 }
 function showPage(main,sub){
  ensurePages();makeToday();
@@ -112,10 +112,26 @@ function showPage(main,sub){
   if(host){[...host.children].forEach(el=>{el.hidden=false;});}
  }
 }
+function syncWeeklyGoal(){
+ const select=$('mfitTrainingDays'),hidden=$('mfit191WorkoutGoal'),display=$('mfit191WorkoutGoalDisplay');
+ if(!select||!hidden)return;
+ let saved=Number(localStorage.getItem('mfit_weekly_training_goal_v192'));
+ if(!Number.isInteger(saved)||saved<1||saved>7){
+  try{const old=JSON.parse(localStorage.getItem('mfit191_challenge')||'null');saved=Number(old?.workouts)||Number(select.value)||3;}catch(e){saved=Number(select.value)||3;}
+  localStorage.setItem('mfit_weekly_training_goal_v192',String(saved));
+ }
+ select.value=String(saved);hidden.value=String(saved);if(display)display.textContent=String(saved);
+ if(!select.dataset.mfit197GoalBound){select.dataset.mfit197GoalBound='1';select.addEventListener('change',()=>{
+  const n=Math.max(1,Math.min(7,Number(select.value)||3));localStorage.setItem('mfit_weekly_training_goal_v192',String(n));hidden.value=String(n);if(display)display.textContent=String(n);
+  try{const old=JSON.parse(localStorage.getItem('mfit191_challenge')||'null');if(old){old.workouts=n;localStorage.setItem('mfit191_challenge',JSON.stringify(old));}}catch(e){}
+ });}
+}
 window.mfit197ShowPage=showPage;
 window.mfit197Ready=()=>{ensurePages();makeToday();};
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',()=>{ensurePages();makeToday();showPage('today','');},{once:true});
 else{ensurePages();makeToday();showPage('today','');}
+const goalTimer=setInterval(()=>{if($('mfit191WorkoutGoal')&&$('mfitTrainingDays')){syncWeeklyGoal();clearInterval(goalTimer);}},250);
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',syncWeeklyGoal,{once:true});else syncWeeklyGoal();
 const css=document.createElement('style');css.textContent=`
 .mfit197-page{margin:12px 0 90px!important;padding:16px!important;display:block}
 .mfit197-page[hidden],#home>*[hidden]{display:none!important}
@@ -135,4 +151,8 @@ const css=document.createElement('style');css.textContent=`
 .mfit197-today-tip{border-top:1px solid var(--line);padding-top:12px}
 @media(max-width:390px){.mfit197-today-workout{align-items:stretch;flex-direction:column}.mfit197-today-workout button{width:100%}}
 `;document.head.appendChild(css);
+if(typeof dictionaries!=='undefined'){
+ Object.assign(dictionaries.en,{'Heute auf einen Blick':'Today at a glance','Heute':'Today','Kalorien':'Calories','Protein':'Protein','Wasser':'Water','Dein heutiges Training':'Your workout today','Heutiges Training':'Workout today','Starte deine Einheit direkt von hier.':'Start your session right here.','Workout starten':'Start workout','Tipp des Tages':'Tip of the day','Plane heute eine Einheit, die zu deiner Energie und Erholung passt.':'Plan a session that matches your energy and recovery today.','Trainingsplan':'Training plan','Kraft':'Strength','Ausdauer':'Endurance','Körper':'Body','Erholung':'Recovery','Berichte':'Reports','Trainingseinheiten pro Woche':'Workouts per week','Wird im Trainingsplan festgelegt':'Set in the training plan'});
+ Object.assign(dictionaries.ru,{'Heute auf einen Blick':'Сегодня вкратце','Kalorien':'Калории','Protein':'Белок','Wasser':'Вода','Heutiges Training':'Тренировка сегодня','Starte deine Einheit direkt von hier.':'Начните тренировку прямо здесь.','Workout starten':'Начать тренировку','Tipp des Tages':'Совет дня','Plane heute eine Einheit, die zu deiner Energie und Erholung passt.':'Запланируйте тренировку с учётом энергии и восстановления.','Trainingsplan':'План тренировок','Kraft':'Сила','Ausdauer':'Выносливость','Körper':'Тело','Erholung':'Восстановление','Berichte':'Отчёты','Trainingseinheiten pro Woche':'Тренировок в неделю','Wird im Trainingsplan festgelegt':'Настраивается в плане тренировок'});
+}
 })();
