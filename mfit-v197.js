@@ -128,8 +128,8 @@ function syncWeeklyGoal(){
 }
 window.mfit197ShowPage=showPage;
 window.mfit197Ready=()=>{ensurePages();makeToday();};
-if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',()=>{ensurePages();makeToday();showPage('today','');},{once:true});
-else{ensurePages();makeToday();showPage('today','');}
+const startViews=()=>setTimeout(()=>{ensurePages();makeToday();showPage('today','');syncWeeklyGoal();},350);
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',startViews,{once:true});else startViews();
 const goalTimer=setInterval(()=>{if($('mfit191WorkoutGoal')&&$('mfitTrainingDays')){syncWeeklyGoal();clearInterval(goalTimer);}},250);
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',syncWeeklyGoal,{once:true});else syncWeeklyGoal();
 const css=document.createElement('style');css.textContent=`
