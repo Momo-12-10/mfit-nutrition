@@ -29,7 +29,7 @@ function headingOf(node){
 }
 function moveIntoPage(node,page){
  if(!node||node===page||page.contains(node))return false;
- const title=headingOf(node),section=document.createElement('section');
+ const fixedTitles={mfitLiveWorkout:'Live-Workout',workoutTrackerCard:'Training tracken',mfitExerciseLibrary:'Übungsbibliothek',mfitPRCenter:'Kraftverlauf & Bestleistungen',weightHistory:'Körpergewicht',bodyMeasurements:'Körpermaße',mfitRecoveryPro:'Erholung & Belastung',mfitProgressDashboard:'Fortschrittsübersicht',mfitMonthlyReport:'Monatsbericht'};const title=fixedTitles[node.id]||headingOf(node),section=document.createElement('section');
  section.className='mfit197-section';if(node.id)section.id=node.id;
  const h=document.createElement('h3');h.textContent=title;section.appendChild(h);
  const children=[...node.childNodes];
