@@ -46,7 +46,7 @@ const server = http.createServer((req,res)=>{
   new Promise((_,reject)=>setTimeout(()=>reject(new Error('Disconnected-node observer scan timed out')),3000))
  ]);
  await page.evaluate(()=>window.showTab('fitness'));
- const revealFitness=async()=>page.evaluate(()=>{document.querySelectorAll('#fitness .mfit193-merged-toggle').forEach(t=>{if(t.getAttribute('aria-expanded')!=='true')t.click()});document.querySelectorAll('#fitness .mfit-card-collapse-toggle').forEach(t=>{const card=t.closest('.mfit-collapsible-card,.card');if(card?.classList.contains('mfit-card-collapsed'))t.click()})});
+ const revealFitness=async()=>page.evaluate(()=>{document.querySelectorAll('#fitness details:not([open])').forEach(d=>d.open=true);document.querySelectorAll('#fitness .mfit193-merged-toggle').forEach(t=>{if(t.getAttribute('aria-expanded')!=='true')t.click()});document.querySelectorAll('#fitness .mfit-card-collapse-toggle').forEach(t=>{const card=t.closest('.mfit-collapsible-card,.card');if(card?.classList.contains('mfit-card-collapsed'))t.click()})});
  await revealFitness();
  if(!await page.locator('#workoutExercise').isVisible()){const diag=await page.locator('#workoutExercise').evaluate(el=>{const chain=[];for(let n=el;n&&n!==document.body;n=n.parentElement)chain.push({tag:n.tagName,id:n.id,cls:n.className,hidden:n.hidden,display:getComputedStyle(n).display,visibility:getComputedStyle(n).visibility,expanded:n.getAttribute('aria-expanded')});return {fitnessVisible:!!document.querySelector('#fitness')&&getComputedStyle(document.querySelector('#fitness')).display,chain}});throw new Error('Workout tracker remains hidden after opening fitness accordions: '+JSON.stringify(diag));}
  await page.locator('#workoutExercise').fill('v196 Testeintrag');
