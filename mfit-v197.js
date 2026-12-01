@@ -10,9 +10,9 @@ const pageDefs={
   tools:{title:'Werkzeuge',ids:['mfitIntervalTimer','mfitWarmup','mfit181Mobility','mfitPlateCalc']}
  },
  progress:{
-  strength:{title:'Kraft',ids:['mfitPRCenter','mfitTrainingAnalytics','mfitMuscleBalance','mfitTrainingCommand','mfitWorkload','mfit181Gpx','mfit181Share']},
+  strength:{title:'Kraft',ids:['workoutHistoryCard','mfitPRCenter','mfitTrainingAnalytics','mfitMuscleBalance','mfitTrainingCommand','mfitWorkload','mfit181Gpx','mfit181Share']},
   endurance:{title:'Ausdauer',ids:['mfitEnduranceAnalytics','mfitEnduranceTracker']},
-  body:{title:'Körper',ids:['mfitBodyAnalytics','mfitBodyTrend']},
+  body:{title:'Körper',ids:['mfitBodyAnalytics','mfitBodyTrend','weightHistory','bodyMeasurements']},
   recovery:{title:'Erholung',ids:['recoverySleep','mfit165Sleep','mfit165Goals','mfitRecoveryTrend']},
   goals:{title:'Ziele',ids:['profileGoals','mfitChallenges','mfit191Challenge','mfitAchievementCenter']},
   reports:{title:'Berichte',ids:['mfitProgressDashboard','mfitProWeek','mfitNutritionAnalytics','mfit165Weekly','mfit165NutritionWeek','mfitMonthlyReport','mfit191CoachReport']}
