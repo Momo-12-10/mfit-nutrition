@@ -39,6 +39,35 @@ const server = http.createServer((req,res)=>{
  log('opening app');
  await page.goto('http://127.0.0.1:4173/',{waitUntil:'domcontentloaded',timeout:20000});
  log('app DOM ready');
+ const exerciseNesting=await page.locator('#mfitExerciseCatalog').evaluate(el=>!!el.closest('#mfitExerciseLibrary'));
+ if(!exerciseNesting)throw new Error('#mfitExerciseCatalog is outside #mfitExerciseLibrary');
+ await Promise.race([
+  page.evaluate(()=>{const wrap=document.createElement('div'),input=document.createElement('input');wrap.append(input);document.body.append(wrap);wrap.remove();return new Promise(resolve=>requestAnimationFrame(()=>resolve(true)));}),
+  new Promise((_,reject)=>setTimeout(()=>reject(new Error('Disconnected-node observer scan timed out')),3000))
+ ]);
+ await page.evaluate(()=>window.showTab('fitness'));
+ await page.locator('#workoutExercise').fill('v196 Testeintrag');
+ const beforeTraining=await page.evaluate(()=>JSON.parse(localStorage.getItem('mfit_workout_logs')||'[]').length);
+ await page.getByRole('button',{name:'Trainingseintrag speichern'}).click();
+ await page.waitForFunction(()=>document.querySelector('#workoutStatus')?.textContent.includes('gespeichert'));
+ const afterTraining=await page.evaluate(()=>({count:JSON.parse(localStorage.getItem('mfit_workout_logs')||'[]').length,exercise:JSON.parse(localStorage.getItem('mfit_workout_logs')||'[]').at(-1)?.exercise}));
+ if(afterTraining.count!==beforeTraining+1||afterTraining.exercise!=='v196 Testeintrag')throw new Error('Trainingseintrag did not persist: '+JSON.stringify(afterTraining));
+ await Promise.race([page.evaluate(()=>document.querySelector('#workoutStatus')?.textContent),new Promise((_,reject)=>setTimeout(()=>reject(new Error('Page stopped responding after training save')),3000))]);
+ await page.locator('#mfitLiveWorkout').waitFor({state:'attached'});
+ await page.locator('#mfitLiveWorkout button[onclick="mfitStartLiveWorkout()"]').click();
+ await page.locator('#mfitLiveExercise').fill('v196 Live-Test');
+ await page.locator('#mfitLiveWeight').fill('20');
+ await page.locator('#mfitLiveReps').fill('8');
+ await page.locator('#mfitLiveWorkout button[onclick="mfitAddLiveExercise()"]').click();
+ await page.locator('#mfitLiveWorkout button[onclick="mfitFinishLiveWorkout()"]').click();
+ await page.waitForFunction(()=>document.querySelector('#mfitLiveMessage')?.textContent.includes('Workout gespeichert'));
+ const afterLive=await page.evaluate(()=>({logs:JSON.parse(localStorage.getItem('mfit_workout_logs')||'[]'),draft:localStorage.getItem('mfit_live_draft')}));
+ if(!afterLive.logs.some(x=>x.exercise==='v196 Live-Test')||afterLive.draft!==null)throw new Error('Live workout did not finish and persist cleanly');
+ await Promise.race([page.evaluate(()=>document.querySelector('#mfitLiveMessage')?.textContent),new Promise((_,reject)=>setTimeout(()=>reject(new Error('Page stopped responding after live workout finish')),3000))]);
+ await page.setViewportSize({width:390,height:844});
+ await page.screenshot({path:path.resolve(__dirname,'..','artifacts','mfit-v196-stage1-390.png'),fullPage:true});
+ log('v196 emergency interactions passed; 390px screenshot saved');
+
  const v195=await page.evaluate(()=>{
   const controls=[...document.querySelectorAll('input:not([type=hidden]),select,textarea')];
   const unlabeled=controls.filter(el=>!el.labels||!el.labels.length).map(el=>el.id||el.outerHTML.slice(0,90));
