@@ -25,7 +25,7 @@ jobs:
         run: |
           set -e
           for file in tests/*.cjs; do
-            if [ "$file" != "tests/mfit-smoke.cjs" ]; then
+            if [ "$file" != "tests/mfit-smoke.cjs" ] && [ "$file" != "tests/mfit-v197-navigation.cjs" ]; then
               echo "Running $file"
               node "$file"
             fi
@@ -35,7 +35,7 @@ jobs:
       - name: Install Chromium
         run: npx playwright install --with-deps chromium
       - name: Run responsive browser tests
-        run: node tests/mfit-smoke.cjs
+        run: node tests/mfit-v197-navigation.cjs
       - name: Upload Part B screenshots
         if: always()
         uses: actions/upload-artifact@v4
