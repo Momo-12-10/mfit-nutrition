@@ -15,23 +15,24 @@ assert.ok(css.includes('.mfit194-nav'), 'v194 navigation styles missing');
 assert.ok(overlay.includes('MFit v195'), 'v195 overlay stylesheet must remain separate');
 function checkCssSyntax(source, name) {
   const stack = [];
-  let quote = null, escaped = false, comment = false;
+  let quote = null, escaped = false, comment = false, line = 1;
   for (let i = 0; i < source.length; i++) {
     const ch = source[i], next = source[i + 1];
-    if (comment) { if (ch === '*' && next === '/') { comment = false; i++; } continue; }
+    if (ch === '\\n') line++;
+    if (comment) { if (ch === '*' && next === '/') comment = false; continue; }
     if (quote) {
       if (escaped) { escaped = false; continue; }
       if (ch === '\\\\') { escaped = true; continue; }
       if (ch === quote) quote = null;
       continue;
     }
-    if (ch === '/' && next === '*') { comment = true; i++; continue; }
+    if (ch === '/' && next === '*') { comment = true; continue; }
     if (ch === '"' || ch === "'") { quote = ch; continue; }
-    if (ch === '{' || ch === '(' || ch === '[') stack.push({ch, line: source.slice(0, i).split('\\n').length});
+    if (ch === '{' || ch === '(' || ch === '[') stack.push({ch, line});
     if (ch === '}' || ch === ')' || ch === ']') {
       const expected = ch === '}' ? '{' : ch === ')' ? '(' : '[';
       const last = stack.pop();
-      assert.ok(last && last.ch === expected, name + ' has an unexpected ' + ch + ' near line ' + source.slice(0, i).split('\\n').length);
+      assert.ok(last && last.ch === expected, name + ' has an unexpected ' + ch + ' near line ' + line);
     }
   }
   assert.equal(comment, false, name + ' has an unclosed comment');
