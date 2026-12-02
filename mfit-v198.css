@@ -66,6 +66,35 @@ label{margin:8px 0 5px;font-size:13px;font-weight:650}
 .mfit197-today-grid>div{background:#1b2027;border-color:#343b44;border-radius:11px;padding:10px}
 .mfit197-today-workout{padding:11px 0;margin-top:10px}
 .mfit197-today-tip{padding-top:10px}
+/* Neutralize legacy one-off gradients and colored recipe/profile surfaces. */
+body #home>.card:first-child,
+body #home>.grid.three>.card,
+body #profile>.card:first-child,
+body #profile>.card:nth-child(2),
+body #profile>.card:nth-child(3),
+body #profile>.card:nth-child(4),
+body #profile>.card:nth-child(5),
+body #profile>.card:last-child,
+body #fitness .card:first-child,
+body #fitness .card:nth-child(even),
+body #shop .card:first-child,
+body #track .card:first-child{
+ background:#14171c!important;
+ border:1px solid #303640!important;
+ border-left:1px solid #303640!important;
+ box-shadow:none!important;
+}
+body .recipe-card{
+ background:#14171c!important;border:1px solid #303640!important;border-radius:14px!important;box-shadow:none!important
+}
+body .recipe-chip{
+ background:#252b33!important;border:1px solid #414954!important;color:#d1d7df!important
+}
+body .recipe-source{color:#aab2bd!important}
+body .recipe-photo{background:#20252c!important}
+body .notice,body .mfit195-daily-note,body .mfit197-daily-note{
+ background:#20252c!important;border-color:#414954!important;color:#e0e4e9!important
+}
 body .card .card{background:transparent!important;border:0!important;border-top:1px solid var(--line)!important;border-radius:0!important;box-shadow:none!important;padding:10px 0!important;margin:9px 0 0!important}
 button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:2px solid #d5dbe3;outline-offset:3px;box-shadow:none}
 @media(max-width:420px){
