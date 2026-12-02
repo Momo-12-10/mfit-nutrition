@@ -1,7 +1,7 @@
 {
   "name": "MFit Performance",
   "short_name": "MFit",
-  "start_url": "./?v=199",
+  "start_url": "./?v=200",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
