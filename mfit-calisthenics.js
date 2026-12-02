@@ -72,7 +72,7 @@
   function loadState() {
     let saved = {};
     try { saved = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) {}
-    if (saved.week !== mondayKey()) saved = { week:mondayKey(), done:[], level:1, day:'mon' };
+    if (saved.week !== mondayKey()) saved = { week:mondayKey(), done:[], level:Number.isInteger(saved.level) && saved.level >= 1 && saved.level <= 4 ? saved.level : 1, day:'mon' };
     if (!Array.isArray(saved.done)) saved.done = [];
     if (!Number.isInteger(saved.level) || saved.level < 1 || saved.level > 4) saved.level = 1;
     if (!days.some(day => day.id === saved.day)) saved.day = 'mon';
