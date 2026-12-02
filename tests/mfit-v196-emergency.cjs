@@ -48,7 +48,7 @@ assert.match(html, /mfit-v195\.css\?v=198/);
 assert.match(html, /mfit-v198\.css\?v=198/);
 assert.ok(html.indexOf('mfit-v198.css?v=198') > html.indexOf('mfit-v195.css?v=198'), 'v198 design layer must load after the monochrome base');
 assert.match(design, /--radius-card:14px/);
-assert.match(design, /@media\\(max-width:360px\\)/);
+assert.ok(design.includes('@media(max-width:360px)'), '360px layout rules must exist');
 assert.doesNotMatch(design, /#65d58b|#1d3023|#203326/i, 'v198 design must not reintroduce bright green surfaces');
 const js = read('mfit-v195.js');
 assert.match(js, /el\.type==='hidden'\|\|!el\.isConnected/, 'ensureLabel must ignore disconnected elements');
