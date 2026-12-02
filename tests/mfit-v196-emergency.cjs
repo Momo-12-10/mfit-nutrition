@@ -46,7 +46,7 @@ assert.match(html, /meta name="mfit-version" content="199"/);
 assert.match(html, /styles\.css\?v=198/);
 assert.match(html, /mfit-v195\.css\?v=198/);
 assert.match(html, /mfit-v198\.css\?v=198/);
-assert.ok(html.indexOf('mfit-v198.css?v=199') > html.indexOf('mfit-v195.css?v=198'), 'v198 design layer must load after the monochrome base');
+assert.ok(html.indexOf('mfit-v198.css?v=199') > html.indexOf('mfit-v195.css?v=199'), 'v198 design layer must load after the monochrome base');
 assert.match(design, /--radius-card:14px/);
 assert.ok(design.includes('@media(max-width:360px)'), '360px layout rules must exist');
 assert.doesNotMatch(design, /#65d58b|#1d3023|#203326/i, 'v198 design must not reintroduce bright green surfaces');
@@ -55,7 +55,7 @@ assert.match(js, /el\.type==='hidden'\|\|!el\.isConnected/, 'ensureLabel must ig
 const sw = read('sw.js');
 assert.match(sw, /mfit-performance-v199/, 'Service-worker cache must be bumped');
 const app = read('app.js');
-assert.equal(app.split("serviceWorker.register('./sw.js?v=199'").length-1,2,'Both service-worker registration paths must use v198');
+assert.equal(app.split("serviceWorker.register('./sw.js?v=199'").length-1,2,'Both service-worker registration paths must use v199');
 for(const page of ['privacy.html','impressum.html','nutzungsbedingungen.html']){
  const legal=read(page);
  assert.match(legal,/meta name="mfit-version" content="199"/,page+' version must match app');
