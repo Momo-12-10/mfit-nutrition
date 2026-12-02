@@ -215,6 +215,36 @@ Object.assign(dictionaries.ru,{
  "RPE (Rate of Perceived Exertion) beschreibt, wie anstrengend sich das Training für dich anfühlt: 1 = sehr leicht, 10 = maximal.":"RPE (Rate of Perceived Exertion) показывает, насколько тяжёлой кажется тренировка: 1 — очень легко, 10 — максимальное усилие."
 });
 
+
+Object.assign(dictionaries.en,{
+ "DEIN PERSÖNLICHER TRAININGSPLAN":"YOUR PERSONAL TRAINING PLAN",
+ "Calisthenics & Core":"Calisthenics & Core",
+ "Technik, Körperspannung und Kraft Schritt für Schritt aufbauen.":"Build technique, body tension and strength step by step.",
+ "5 Tage":"5 days","Haupttraining":"Main training","3 Tage":"3 days","Core-Fokus":"Core focus","2 Tage":"2 days","Handstandtechnik":"Handstand technique",
+ "Wochenfortschritt: ":"Weekly progress: ","Übungen markiert":"exercises checked","Trainingstag auswählen":"Choose training day",
+ "Montag":"Monday","Dienstag":"Tuesday","Mittwoch":"Wednesday","Donnerstag":"Thursday","Freitag":"Friday","Samstag · optional":"Saturday · optional","Sonntag":"Sunday",
+ "Push + Handstand-Grundlagen":"Push + handstand basics","Pull + Muscle-up-Vorbereitung":"Pull + muscle-up preparation","Beine + Core-Stabilität":"Legs + core stability","Handstandtechnik + Körperspannung":"Handstand technique + body tension","Oberkörper + Core":"Upper body + core","Leichte Technik und Beweglichkeit":"Light technique and mobility","Regeneration":"Recovery",
+ "Pause":"Rest","Als erledigt markieren":"Mark as complete","Erledigt":"Complete","Im Workout tracken":"Track in workout","Diesen Tag zurücksetzen":"Reset this day",
+ "Core-Progression · deine aktuelle Stufe":"Core progression · your current level","Du startest auf Stufe 1. Steigere erst, wenn du die Bewegung kontrolliert und ohne Ausweichen ausführen kannst.":"You start at level 1. Progress only when you can perform the movement with control and without compensating.",
+ "Aktuelle Stufe":"Current level","Stufe 1 · Beckenkippen":"Level 1 · Pelvic tilts","Stufe 2 · Bent Knee March":"Level 2 · Bent knee march","Stufe 3 · Dead Bug Heel Taps":"Level 3 · Dead bug heel taps","Stufe 4 · Tuck Hollow Hold":"Level 4 · Tuck hollow hold",
+ "Wichtige Technikregel:":"Important technique rule:","Beim Hollow Hold sofort die Bewegung verkleinern oder den Satz beenden, sobald der untere Rücken vom Boden abhebt. Nicht die Luft anhalten. Handstand nur mit sicherem Abstieg und ohne Schulter-, Nacken- oder Handgelenkschmerz. Keine Dips, solange die Schulterposition dabei instabil wird.":"During a hollow hold, shorten the movement or stop the set as soon as your lower back lifts off the floor. Do not hold your breath. Practise handstands only if you can exit safely and without shoulder, neck or wrist pain. Avoid dips while your shoulder position is unstable.",
+ "Wand-Handstand · Bauch zur Wand":"Wall handstand · chest to wall","Saubere Klimmzüge":"Strict pull-ups","Explosive Klimmzüge":"Explosive pull-ups","Liegestütze":"Push-ups","Beckenkippen":"Pelvic tilts","Tuck Hollow Hold":"Tuck hollow hold","Dead Bug Heel Taps":"Dead bug heel taps","Hoher Stütz":"High plank","Side Plank auf Knien":"Kneeling side plank","Bird Dog":"Bird dog","Klimmzüge":"Pull-ups","Wadenheben":"Calf raises"
+});
+Object.assign(dictionaries.ru,{
+ "DEIN PERSÖNLICHER TRAININGSPLAN":"ТВОЙ ПЕРСОНАЛЬНЫЙ ПЛАН ТРЕНИРОВОК",
+ "Calisthenics & Core":"Калистеника и мышцы кора",
+ "Technik, Körperspannung und Kraft Schritt für Schritt aufbauen.":"Постепенно развивай технику, напряжение корпуса и силу.",
+ "5 Tage":"5 дней","Haupttraining":"Основные тренировки","3 Tage":"3 дня","Core-Fokus":"Упор на мышцы кора","2 Tage":"2 дня","Handstandtechnik":"Техника стойки на руках",
+ "Wochenfortschritt: ":"Прогресс за неделю: ","Übungen markiert":"упражнений отмечено","Trainingstag auswählen":"Выбрать день тренировки",
+ "Montag":"Понедельник","Dienstag":"Вторник","Mittwoch":"Среда","Donnerstag":"Четверг","Freitag":"Пятница","Samstag · optional":"Суббота · по желанию","Sonntag":"Воскресенье",
+ "Push + Handstand-Grundlagen":"Жим + основы стойки на руках","Pull + Muscle-up-Vorbereitung":"Тяга + подготовка к выходу силой","Beine + Core-Stabilität":"Ноги + стабилизация корпуса","Handstandtechnik + Körperspannung":"Техника стойки на руках + напряжение корпуса","Oberkörper + Core":"Верх тела + мышцы кора","Leichte Technik und Beweglichkeit":"Лёгкая техника и подвижность","Regeneration":"Восстановление",
+ "Pause":"Отдых","Als erledigt markieren":"Отметить выполненным","Erledigt":"Выполнено","Im Workout tracken":"Добавить в тренировку","Diesen Tag zurücksetzen":"Сбросить этот день",
+ "Core-Progression · deine aktuelle Stufe":"Прогрессия кора · твой текущий уровень","Du startest auf Stufe 1. Steigere erst, wenn du die Bewegung kontrolliert und ohne Ausweichen ausführen kannst.":"Начни с уровня 1. Переходи дальше, только когда выполняешь движение контролируемо и без компенсаций.",
+ "Aktuelle Stufe":"Текущий уровень","Stufe 1 · Beckenkippen":"Уровень 1 · Наклоны таза","Stufe 2 · Bent Knee March":"Уровень 2 · Подъём стопы с согнутым коленом","Stufe 3 · Dead Bug Heel Taps":"Уровень 3 · Касания пяткой в Dead Bug","Stufe 4 · Tuck Hollow Hold":"Уровень 4 · Удержание Tuck Hollow",
+ "Wichtige Technikregel:":"Важное правило техники:","Beim Hollow Hold sofort die Bewegung verkleinern oder den Satz beenden, sobald der untere Rücken vom Boden abhebt. Nicht die Luft anhalten. Handstand nur mit sicherem Abstieg und ohne Schulter-, Nacken- oder Handgelenkschmerz. Keine Dips, solange die Schulterposition dabei instabil wird.":"В Hollow Hold уменьши амплитуду или закончи подход, как только поясница отрывается от пола. Не задерживай дыхание. Выполняй стойку на руках только при безопасном выходе и без боли в плече, шее или запястье. Не делай брусья, пока положение плеч нестабильно.",
+ "Wand-Handstand · Bauch zur Wand":"Стойка у стены · лицом к стене","Saubere Klimmzüge":"Строгие подтягивания","Explosive Klimmzüge":"Взрывные подтягивания","Liegestütze":"Отжимания","Beckenkippen":"Наклоны таза","Tuck Hollow Hold":"Удержание Tuck Hollow","Dead Bug Heel Taps":"Касания пяткой в Dead Bug","Hoher Stütz":"Высокая планка","Side Plank auf Knien":"Боковая планка с колен","Bird Dog":"Bird Dog","Klimmzüge":"Подтягивания","Wadenheben":"Подъёмы на носки"
+});
+
 function tr(value,lang){if(lang==='de-AT'||!value)return value;let out=value;const dict=dictionaries[lang]||{};const word=c=>!!c&&/[A-Za-z0-9À-žА-яЁё_]/.test(c);for(const k of Object.keys(dict).sort((a,b)=>b.length-a.length)){let from=0,pos;while((pos=out.indexOf(k,from))!==-1){const left=word(k[0])&&word(out[pos-1]),right=word(k[k.length-1])&&word(out[pos+k.length]);if(!left&&!right){out=out.slice(0,pos)+dict[k]+out.slice(pos+k.length);from=pos+dict[k].length}else from=pos+k.length}}return out}
 function scan(root,lang){
  if(!root)return;
