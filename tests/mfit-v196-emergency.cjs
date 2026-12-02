@@ -43,9 +43,9 @@ function checkCssSyntax(source, name) {
 for (const [name, source] of [['styles.css', css], ['mfit-v195.css', overlay], ['mfit-v198.css', design]]) checkCssSyntax(source, name);
 const html = read('index.html');
 assert.match(html, /meta name="mfit-version" content="199"/);
-assert.match(html, /styles\.css\?v=198/);
-assert.match(html, /mfit-v195\.css\?v=198/);
-assert.match(html, /mfit-v198\.css\?v=198/);
+assert.match(html, /styles\.css\?v=199/);
+assert.match(html, /mfit-v195\.css\?v=199/);
+assert.match(html, /mfit-v198\.css\?v=199/);
 assert.ok(html.indexOf('mfit-v198.css?v=199') > html.indexOf('mfit-v195.css?v=199'), 'v198 design layer must load after the monochrome base');
 assert.match(design, /--radius-card:14px/);
 assert.ok(design.includes('@media(max-width:360px)'), '360px layout rules must exist');
