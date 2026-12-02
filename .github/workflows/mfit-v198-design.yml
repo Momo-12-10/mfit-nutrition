@@ -1,0 +1,40 @@
+name: MFit v199 training tools regression
+on:
+  pull_request:
+    branches: [fix/stage-3-design-v198]
+  push:
+    branches: [fix/stage-4-training-tools-v199]
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check JavaScript and test syntax
+        run: |
+          set -e
+          for file in *.js tests/*.cjs; do node --check "$file"; done
+      - name: Install test dependencies
+        run: npm install --no-save playwright
+      - name: Run regression tests
+        run: |
+          set -e
+          for file in tests/mfit-v196-emergency.cjs tests/mfit-v191.cjs tests/part-a-regression.cjs tests/part-b-consolidation.cjs tests/push-security.cjs; do
+            echo "Running $file"
+            node "$file"
+          done
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Run navigation and responsive design browser tests
+        run: node tests/mfit-v197-navigation.cjs
+          node tests/mfit-v199-tools.cjs
+      - name: Upload responsive screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mfit-v199-training-tools-responsive
+          path: artifacts/*.png
+          if-no-files-found: warn
