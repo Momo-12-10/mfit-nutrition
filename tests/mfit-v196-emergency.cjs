@@ -54,4 +54,11 @@ const js = read('mfit-v195.js');
 assert.match(js, /el\.type==='hidden'\|\|!el\.isConnected/, 'ensureLabel must ignore disconnected elements');
 const sw = read('sw.js');
 assert.match(sw, /mfit-performance-v198/, 'Service-worker cache must be bumped');
+const app = read('app.js');
+assert.equal((app.match(/serviceWorker\\.register\\('\.\/sw\\.js\\?v=198'/g)||[]).length,2,'Both service-worker registration paths must use v198');
+for(const page of ['privacy.html','impressum.html','nutzungsbedingungen.html']){
+ const legal=read(page);
+ assert.match(legal,/meta name="mfit-version" content="198"/,page+' version must match app');
+ assert.match(legal,/mfit-v198\\.css\\?v=198/,page+' must use the current design layer');
+}
 console.log('PASS: v198 CSS syntax/order, monochrome responsive design, exercise-library DOM guard, version and cache checks.');
