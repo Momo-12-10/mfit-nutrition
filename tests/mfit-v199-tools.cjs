@@ -18,7 +18,9 @@ assert.match(diary,/function localDate\(\)/,'symptom diary must format calendar 
 assert.doesNotMatch(workload,/toISOString\(\)\.slice\(0,10\)/,'workload must not shift dates through UTC');
 assert.doesNotMatch(diary,/toISOString\(\)\.slice\(0,10\)/,'diary must not shift dates through UTC');
 assert.match(matchday,/date\.addEventListener\('change'/,'matchday date listener must be registered once during initialization');
-const dateListener=matchday.match(/date\.addEventListener\('change',[\s\S]*?\);/);\nassert.ok(dateListener,'matchday date change listener must exist');\nassert.doesNotMatch(dateListener[0],/\{once:true\}/,'matchday date listener must remain active after the first edit');
+const dateListener=matchday.match(/date\.addEventListener\('change',[\s\S]*?\);/);
+assert.ok(dateListener,'matchday date change listener must exist');
+assert.doesNotMatch(dateListener[0],/\{once:true\}/,'matchday date listener must remain active after the first edit');
 assert.match(matchday,/setInterval\(countdown,60000\)/,'matchday countdown should refresh while the page remains open');
 assert.match(interval,/started=false/,'interval timer must distinguish first start from resume');
 assert.match(interval,/mfitIntervalPause/,'interval timer must expose pause');
