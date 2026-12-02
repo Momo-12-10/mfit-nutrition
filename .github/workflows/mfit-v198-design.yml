@@ -1,9 +1,9 @@
-name: MFit v198 design and responsive checks
+name: MFit v199 training tools regression
 on:
   pull_request:
-    branches: [fix/stage-2-navigation-v197]
-  push:
     branches: [fix/stage-3-design-v198]
+  push:
+    branches: [fix/stage-4-training-tools-v199]
 jobs:
   quality:
     runs-on: ubuntu-latest
@@ -30,10 +30,11 @@ jobs:
         run: npx playwright install --with-deps chromium
       - name: Run navigation and responsive design browser tests
         run: node tests/mfit-v197-navigation.cjs
+          node tests/mfit-v199-tools.cjs
       - name: Upload responsive screenshots
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: mfit-v198-design-responsive
+          name: mfit-v199-training-tools-responsive
           path: artifacts/*.png
           if-no-files-found: warn

@@ -1,0 +1,35 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
+const root=path.resolve(__dirname,'..');
+const read=name=>fs.readFileSync(path.join(root,name),'utf8');
+const interval=read('mfit-interval-timer.js');
+const matchday=read('mfit-matchday.js');
+const warmup=read('mfit-warmup.js');
+const workload=read('mfit-workload.js');
+const diary=read('mfit-symptom-diary.js');
+const sw=read('sw.js'),app=read('app.js'),index=read('index.html');
+for(const file of ['mfit-interval-timer.js','mfit-matchday.js','mfit-warmup.js','mfit-workload.js','mfit-symptom-diary.js','mfit-season-plan.js']) {
+  const {spawnSync}=require('node:child_process');
+  const result=spawnSync(process.execPath,['--check',path.join(root,file)],{encoding:'utf8'});
+  assert.equal(result.status,0,file+' must pass node --check: '+result.stderr);
+}
+assert.match(workload,/function localDate\(d=new Date\(\)\)/,'workload must format calendar dates in local time');
+assert.match(diary,/function localDate\(\)/,'symptom diary must format calendar dates in local time');
+assert.doesNotMatch(workload,/toISOString\(\)\.slice\(0,10\)/,'workload must not shift dates through UTC');
+assert.doesNotMatch(diary,/toISOString\(\)\.slice\(0,10\)/,'diary must not shift dates through UTC');
+assert.match(matchday,/date\.addEventListener\('change'/,'matchday date listener must be registered once during initialization');
+assert.doesNotMatch(matchday,/addEventListener\('change',[\s\S]*?\{once:true\}/,'matchday date listener must not self-remove after the first edit');
+assert.match(matchday,/setInterval\(countdown,60000\)/,'matchday countdown should refresh while the page remains open');
+assert.match(interval,/started=false/,'interval timer must distinguish first start from resume');
+assert.match(interval,/mfitIntervalPause/,'interval timer must expose pause');
+assert.match(warmup,/mfitWarmPause/,'warm-up assistant must expose pause');
+assert.match(warmup,/Fortsetzen/,'warm-up assistant must expose resume');
+assert.match(sw,/mfit-performance-v199/,'service worker cache must be bumped');
+assert.match(app,/sw\.js\?v=199/g,'service worker registration must request v199');
+assert.match(index,/mfit-interval-timer\.js\?v=199/,'index must load current interval timer');
+assert.match(index,/mfit-matchday\.js\?v=199/,'index must load current matchday tool');
+assert.match(index,/mfit-warmup\.js\?v=199/,'index must load current warm-up tool');
+assert.match(index,/mfit-workload\.js\?v=199/,'index must load current workload tool');
+assert.match(index,/mfit-symptom-diary\.js\?v=199/,'index must load current symptom diary');
+assert.match(index,/mfit-season-plan\.js\?v=199/,'index must load current season planner');
+console.log('MFit v199 training-tool regression checks passed.');
