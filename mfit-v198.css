@@ -1,0 +1,94 @@
+/* MFit v198 — compact, consistent monochrome visual system. No feature or data changes. */
+:root{
+ --bg:#0b0d10;
+ --panel:#14171c;
+ --panel2:#1b2027;
+ --line:#303640;
+ --muted:#aab2bd;
+ --text:#f1f3f5;
+ --accent:#b9c2ce;
+ --accent-soft:rgba(185,194,206,.10);
+ --accent-border:rgba(185,194,206,.28);
+ --radius-card:14px;
+ --radius-control:11px;
+}
+html,body{background:#0b0d10;color:var(--text)}
+body{font-size:15px;line-height:1.48}
+main{width:min(100%,1040px);padding:10px 14px 28px}
+header.mfit-app-header{padding:9px 14px;background:#101318;border-bottom:1px solid var(--line);box-shadow:none}
+.card,.mfit193-merged-card,.mfit197-page,.mfit197-today{
+ border:1px solid var(--line)!important;
+ border-radius:var(--radius-card)!important;
+ box-shadow:none!important;
+}
+.card{margin:9px 0;padding:14px;background:var(--panel)}
+.card h2,.mfit193-merged-card h2{font-size:17px;line-height:1.3;letter-spacing:-.015em}
+.card p{margin-top:5px;margin-bottom:8px}
+.mfit197-page.card{margin:9px 0 90px!important;padding:14px!important;background:var(--panel)!important}
+.mfit197-page>h2{font-size:18px;margin:0 0 10px}
+.mfit197-section{padding:10px 0;border-top:1px solid var(--line)}
+.mfit197-section:first-of-type{border-top:0;padding-top:2px}
+.mfit197-section>h3{font-size:15px;font-weight:700;margin:0 0 8px}
+.mfit197-section>.card,.mfit197-section .card,.mfit197-section .mfit193-merged-section{
+ background:transparent!important;border:0!important;border-top:1px solid var(--line)!important;
+ border-radius:0!important;box-shadow:none!important;padding:10px 0!important;margin:8px 0 0!important
+}
+.mfit197-section>.card:first-child,.mfit197-section .card:first-child{border-top:0!important}
+.mfit193-merged-card{padding:0!important;background:var(--panel)!important}
+.mfit193-merged-toggle{min-height:44px!important;padding:10px 13px!important;font-size:16px!important}
+.mfit193-merged-content{padding:0 13px 12px!important}
+.mfit193-merged-section{padding:10px 0!important}
+.mfit194-subnav{gap:6px;padding:8px 12px;margin-bottom:8px;background:var(--bg);border-bottom-color:var(--line)}
+.mfit194-subnav button{min-height:40px;padding:7px 12px;border-radius:10px;background:var(--panel);border-color:var(--line);font-size:12px}
+.mfit194-subnav button.active{background:#303741;color:#fff;border-color:#626c78}
+.mfit194-nav{background:rgba(13,15,19,.98);border-top-color:var(--line)}
+.mfit194-nav button{min-height:52px!important;border-radius:10px;color:var(--muted)}
+.mfit194-nav button.active{background:#282e36;color:#fff}
+button,.button{min-height:42px;border-radius:var(--radius-control);padding:9px 13px;font-size:14px;font-weight:650;box-shadow:none}
+button:not(.secondary):not(.danger):not(.theme-swatch){background:#c2cad4;color:#11151a;border-color:#c2cad4}
+button.secondary,button.danger,.secondary{box-shadow:none}
+button.secondary,.secondary{background:var(--panel2);color:var(--text);border:1px solid var(--line)}
+input:not([type=hidden]):not([type=checkbox]):not([type=radio]):not([type=color]),select,textarea{
+ min-height:42px;padding:9px 11px;border:1px solid #3a414b;border-radius:11px;background:#101318;color:var(--text);font-size:14px
+}
+textarea{min-height:84px}
+label{margin:8px 0 5px;font-size:13px;font-weight:650}
+.grid{gap:9px}
+.row{gap:9px}
+.pill{background:#252b33!important;border:1px solid #414954!important;color:#d1d7df!important}
+.notice,.mfit197-daily-note{background:#20252c!important;border:1px solid #414954!important;color:#e0e4e9!important;box-shadow:none!important}
+.progress{background:#303640!important}
+.progress span{background:#b9c2ce!important;box-shadow:none!important}
+.big,.mfit-progress-kpi b,.mfit-analytics-kpis b{color:#e6eaf0!important;text-shadow:none!important}
+.mfit-today-panel,.mfit197-today{background:#14171c!important;border-color:var(--line)!important;box-shadow:none!important}
+.mfit197-today{padding:14px!important}
+.mfit197-today-grid{gap:8px}
+.mfit197-today-grid>div{background:#1b2027;border-color:#343b44;border-radius:11px;padding:10px}
+.mfit197-today-workout{padding:11px 0;margin-top:10px}
+.mfit197-today-tip{padding-top:10px}
+body .card .card{background:transparent!important;border:0!important;border-top:1px solid var(--line)!important;border-radius:0!important;box-shadow:none!important;padding:10px 0!important;margin:9px 0 0!important}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:2px solid #d5dbe3;outline-offset:3px;box-shadow:none}
+@media(max-width:420px){
+ main{padding:9px 11px 24px}
+ .card{padding:12px}
+ .mfit197-page.card{padding:12px!important}
+ .mfit194-subnav{padding:7px 9px;gap:5px}
+ .mfit194-subnav button{padding:7px 10px}
+ .grid{gap:8px}
+ .mfit197-today-grid{gap:8px}
+ .mfit197-today-grid b{font-size:1.1rem}
+}
+@media(max-width:360px){
+ main{padding-left:9px;padding-right:9px}
+ .card,.mfit197-page.card{padding:11px!important}
+ .mfit194-nav button{font-size:10px!important}
+ .mfit197-today-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(min-width:700px){
+ main{padding:18px 22px 34px}
+ .card{padding:17px}
+ .mfit197-page.card{padding:18px!important}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}
+}
