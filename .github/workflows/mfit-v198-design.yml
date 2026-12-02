@@ -1,7 +1,7 @@
 name: MFit v199 training tools regression
 on:
   pull_request:
-    branches: [fix/stage-2-navigation-v197]
+    branches: [fix/stage-3-design-v198]
   push:
     branches: [fix/stage-4-training-tools-v199]
 jobs:
