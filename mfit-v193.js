@@ -17,6 +17,7 @@ function mergeGroup({title,root,items,extra=[]}){
  let wrap=[...existing].find(x=>x.dataset.mfit193Group===title)||null;
  for(const item of items){
   const raw=typeof item==='string'?$(item):document.querySelector(item.selector);
+  if(raw?.closest?.('.mfit197-page'))continue;
   let el=raw;
   const currentGroup=raw?.closest?.('.mfit193-merged-card');
   if(currentGroup?.dataset.mfit193Group===title)continue;
@@ -27,7 +28,7 @@ function mergeGroup({title,root,items,extra=[]}){
   if(el?.closest?.('.mfit193-merged-card')?.dataset.mfit193Group===title)continue;
   if(el&&el!==host&&!nodes.includes(el)&&!nodes.some(n=>n.contains(el))&&!nodes.some(n=>el.contains(n)))nodes.push(el);
  }
- for(const el of extra){if(!el)continue;const currentGroup=el.closest?.('.mfit193-merged-card');if(currentGroup?.dataset.mfit193Group===title)continue;if(currentGroup){previousGroups.add(currentGroup);if(!el.classList.contains('mfit193-merged-section')&&!el.classList.contains('card'))continue;}if(!nodes.includes(el)&&!nodes.some(n=>n.contains(el))&&!nodes.some(n=>el.contains(n)))nodes.push(el);}
+ for(const el of extra){if(!el||el.closest?.('.mfit197-page'))continue;const currentGroup=el.closest?.('.mfit193-merged-card');if(currentGroup?.dataset.mfit193Group===title)continue;if(currentGroup){previousGroups.add(currentGroup);if(!el.classList.contains('mfit193-merged-section')&&!el.classList.contains('card'))continue;}if(!nodes.includes(el)&&!nodes.some(n=>n.contains(el))&&!nodes.some(n=>el.contains(n)))nodes.push(el);}
  if(!nodes.length)return wrap;
  if(!wrap){
   wrap=document.createElement('article');

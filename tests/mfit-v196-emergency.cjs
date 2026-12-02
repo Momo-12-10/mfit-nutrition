@@ -41,11 +41,11 @@ function checkCssSyntax(source, name) {
 }
 for (const [name, source] of [['styles.css', css], ['mfit-v195.css', overlay]]) checkCssSyntax(source, name);
 const html = read('index.html');
-assert.match(html, /meta name="mfit-version" content="196"/);
-assert.match(html, /styles\.css\?v=196/);
-assert.match(html, /mfit-v195\.css\?v=196/);
+assert.match(html, /meta name="mfit-version" content="197"/);
+assert.match(html, /styles\.css\?v=197/);
+assert.match(html, /mfit-v195\.css\?v=197/);
 const js = read('mfit-v195.js');
 assert.match(js, /el\.type==='hidden'\|\|!el\.isConnected/, 'ensureLabel must ignore disconnected elements');
 const sw = read('sw.js');
-assert.match(sw, /mfit-performance-v196/, 'Service-worker cache must be bumped');
-console.log('PASS: v196 CSS syntax/order, exercise-library DOM guard, disconnected-node guard, version and cache checks.');
+assert.match(sw, /mfit-performance-v197/, 'Service-worker cache must be bumped');
+console.log('PASS: v197 CSS syntax/order, exercise-library DOM guard, disconnected-node guard, version and cache checks.');
