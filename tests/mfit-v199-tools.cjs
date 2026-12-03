@@ -26,12 +26,12 @@ assert.match(interval,/started=false/,'interval timer must distinguish first sta
 assert.match(interval,/mfitIntervalPause/,'interval timer must expose pause');
 assert.match(warmup,/mfitWarmPause/,'warm-up assistant must expose pause');
 assert.match(warmup,/Fortsetzen/,'warm-up assistant must expose resume');
-assert.match(sw,/mfit-performance-v199/,'service worker cache must be bumped');
-assert.match(app,/sw\.js\?v=199/g,'service worker registration must request v199');
+assert.match(sw,/mfit-performance-v200/,'service worker cache must be bumped');
+assert.match(app,/sw\.js\?v=199/g,'service worker registration must request v200');
 assert.match(index,/mfit-interval-timer\.js\?v=199/,'index must load current interval timer');
 assert.match(index,/mfit-matchday\.js\?v=199/,'index must load current matchday tool');
 assert.match(index,/mfit-warmup\.js\?v=199/,'index must load current warm-up tool');
 assert.match(index,/mfit-workload\.js\?v=199/,'index must load current workload tool');
 assert.match(index,/mfit-symptom-diary\.js\?v=199/,'index must load current symptom diary');
 assert.match(index,/mfit-season-plan\.js\?v=199/,'index must load current season planner');
-console.log('MFit v199 training-tool regression checks passed.');
+console.log('MFit v200 training-tool regression checks passed.');
