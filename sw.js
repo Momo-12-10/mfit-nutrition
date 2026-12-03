@@ -57,8 +57,8 @@
 // Release v181: daily overview, local GPX import, mobility timer and share image
 // Release v182: Web Push receive handler and notification navigation
 // Release v199: local-date correctness and reliable training-tool controls
-const CACHE='mfit-performance-v200';
-const FILES=['./mfit-v197.js','./','./index.html','./manifest.webmanifest','./icon.svg','./apple-touch-icon.png','./styles.css','./mfit-v195.css','./mfit-v198.css','./mfit-v195.js','./app-core.js','./app.js','./mfit-plus.js','./i18n.js','./workout-planner.js','./mfit-advanced.js','./mfit-cloud.js','./mfit-pro.js','./mfit-ultimate.js','./mfit-extras.js','./mfit-next.js','./mfit-ui.js','./mfit-enhancements.js','./mfit-v165.js','./mfit-v181.js','./mfit-v191.js','./mfit-v193.js','./mfit-v194.js','./privacy.html','./impressum.html','./nutzungsbedingungen.html','./mfit-interval-timer.js','./mfit-matchday.js','./mfit-warmup.js','./mfit-plate-calculator.js','./mfit-workload.js','./mfit-symptom-diary.js','./mfit-season-plan.js','./mfit-free-coach.js'];
+const CACHE='mfit-performance-v201';
+const FILES=['./mfit-v201.js','./mfit-v197.js','./','./index.html','./manifest.webmanifest','./icon.svg','./apple-touch-icon.png','./styles.css','./mfit-v195.css','./mfit-v198.css','./mfit-v195.js','./app-core.js','./app.js','./mfit-plus.js','./i18n.js','./workout-planner.js','./mfit-advanced.js','./mfit-cloud.js','./mfit-pro.js','./mfit-ultimate.js','./mfit-extras.js','./mfit-next.js','./mfit-ui.js','./mfit-enhancements.js','./mfit-v165.js','./mfit-v181.js','./mfit-v191.js','./mfit-v193.js','./mfit-v194.js','./privacy.html','./impressum.html','./nutzungsbedingungen.html','./mfit-interval-timer.js','./mfit-matchday.js','./mfit-warmup.js','./mfit-plate-calculator.js','./mfit-workload.js','./mfit-symptom-diary.js','./mfit-season-plan.js','./mfit-free-coach.js'];
 
 self.addEventListener('push',event=>{
  let data={title:'MFit Performance',body:'Du hast eine Erinnerung.',tag:'mfit-reminder'};

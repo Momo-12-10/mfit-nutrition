@@ -1,4 +1,4 @@
-/* MFit Free Coach v200 — offline, rule-based assistant. No paid API or external AI service. */
+/* MFit Free Coach v201 — offline, rule-based assistant. No paid API or external AI service. */
 (function(){
 'use strict';
 const $=id=>document.getElementById(id);

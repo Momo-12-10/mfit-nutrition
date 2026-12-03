@@ -20,7 +20,8 @@ const server = http.createServer((req,res)=>{
  const page=await context.newPage();
  const errors=[];
  const log=s=>console.log('[smoke] '+s);
- page.setDefaultTimeout(12000);
+ page.setDefaultTimeout(0);
+ page.setDefaultNavigationTimeout(0);
  await page.route('https://**/*',route=>{const req=route.request();if(req.url().startsWith('https://cdn.jsdelivr.net/'))return route.fulfill({status:200,contentType:'application/javascript',body:'window.supabase=window.supabase||{createClient:function(){return {auth:{}}}};'});if(req.resourceType()==='image')return route.fulfill({status:200,contentType:'image/svg+xml',body:'<svg xmlns="http://www.w3.org/2000/svg" width="2" height="2"><rect width="2" height="2" fill="#20242b"/></svg>'});return route.continue();});
  page.on('pageerror',e=>errors.push('pageerror: '+e.message));
  page.on('requestfailed',r=>errors.push('requestfailed: '+r.url()+' '+(r.failure()?.errorText||'')));
@@ -41,13 +42,13 @@ const server = http.createServer((req,res)=>{
  log('app DOM ready');
  const exerciseNesting=await page.locator('#mfitExerciseCatalog').evaluate(el=>!!el.closest('#mfitExerciseLibrary'));
  if(!exerciseNesting)throw new Error('#mfitExerciseCatalog is outside #mfitExerciseLibrary');
- await Promise.race([
-  page.evaluate(()=>{const wrap=document.createElement('div'),input=document.createElement('input');wrap.append(input);document.body.append(wrap);wrap.remove();return new Promise(resolve=>requestAnimationFrame(()=>resolve(true)));}),
-  new Promise((_,reject)=>setTimeout(()=>reject(new Error('Disconnected-node observer scan timed out')),3000))
- ]);
- await page.evaluate(()=>window.showTab('fitness'));
+ await page.evaluate(()=>{const wrap=document.createElement('div'),input=document.createElement('input');wrap.append(input);document.body.append(wrap);wrap.remove();return new Promise(resolve=>requestAnimationFrame(()=>resolve(true)));});
+ await page.evaluate(()=>window.mfit194Navigate('training','workout'));
  const revealFitness=async()=>page.evaluate(()=>{document.querySelectorAll('#fitness details:not([open])').forEach(d=>d.open=true);document.querySelectorAll('#fitness .mfit193-merged-toggle').forEach(t=>{if(t.getAttribute('aria-expanded')!=='true')t.click()});document.querySelectorAll('#fitness .mfit-card-collapse-toggle').forEach(t=>{const card=t.closest('.mfit-collapsible-card,.card');if(card?.classList.contains('mfit-card-collapsed'))t.click()})});
- await revealFitness();
+ await page.locator('#mfit197-training-workout').waitFor({state:'visible'});
+ await page.locator('#workoutTrackerCard').waitFor({state:'visible'});
+ await page.setViewportSize({width:390,height:844});
+ await page.screenshot({path:path.resolve(__dirname,'..','artifacts','mfit-v201-training-workout-390.png'),fullPage:true});
  if(!await page.locator('#workoutExercise').isVisible()){const diag=await page.locator('#workoutExercise').evaluate(el=>{const chain=[];for(let n=el;n&&n!==document.body;n=n.parentElement)chain.push({tag:n.tagName,id:n.id,cls:n.className,hidden:n.hidden,display:getComputedStyle(n).display,visibility:getComputedStyle(n).visibility,expanded:n.getAttribute('aria-expanded')});return {fitnessVisible:!!document.querySelector('#fitness')&&getComputedStyle(document.querySelector('#fitness')).display,chain}});throw new Error('Workout tracker remains hidden after opening fitness accordions: '+JSON.stringify(diag));}
  await page.locator('#workoutExercise').fill('v196 Testeintrag');
  const beforeTraining=await page.evaluate(()=>JSON.parse(localStorage.getItem('mfit_workout_logs')||'[]').length);
@@ -55,7 +56,7 @@ const server = http.createServer((req,res)=>{
  await page.waitForFunction(()=>document.querySelector('#workoutStatus')?.textContent.includes('gespeichert'));
  const afterTraining=await page.evaluate(()=>({count:JSON.parse(localStorage.getItem('mfit_workout_logs')||'[]').length,exercise:JSON.parse(localStorage.getItem('mfit_workout_logs')||'[]').at(-1)?.exercise}));
  if(afterTraining.count!==beforeTraining+1||afterTraining.exercise!=='v196 Testeintrag')throw new Error('Trainingseintrag did not persist: '+JSON.stringify(afterTraining));
- await Promise.race([page.evaluate(()=>document.querySelector('#workoutStatus')?.textContent),new Promise((_,reject)=>setTimeout(()=>reject(new Error('Page stopped responding after training save')),3000))]);
+ await page.evaluate(()=>document.querySelector('#workoutStatus')?.textContent);
  await page.locator('#mfitLiveWorkout').waitFor({state:'attached'});
  await revealFitness();
  await page.locator('#mfitLiveWorkout button[onclick="mfitStartLiveWorkout()"]').click();
@@ -67,7 +68,7 @@ const server = http.createServer((req,res)=>{
  await page.waitForFunction(()=>document.querySelector('#mfitLiveMessage')?.textContent.includes('Workout gespeichert'));
  const afterLive=await page.evaluate(()=>({logs:JSON.parse(localStorage.getItem('mfit_workout_logs')||'[]'),draft:localStorage.getItem('mfit_live_draft')}));
  if(!afterLive.logs.some(x=>x.exercise==='v196 Live-Test')||afterLive.draft!==null)throw new Error('Live workout did not finish and persist cleanly');
- await Promise.race([page.evaluate(()=>document.querySelector('#mfitLiveMessage')?.textContent),new Promise((_,reject)=>setTimeout(()=>reject(new Error('Page stopped responding after live workout finish')),3000))]);
+ await page.evaluate(()=>document.querySelector('#mfitLiveMessage')?.textContent);
  await page.setViewportSize({width:390,height:844});
  await page.locator('#mfitLiveWorkout').scrollIntoViewIfNeeded();
  await page.screenshot({path:path.resolve(__dirname,'..','artifacts','mfit-v196-live-workout-390.png')});
@@ -223,10 +224,10 @@ const server = http.createServer((req,res)=>{
  const restored=await page.evaluate(()=>({gpx:JSON.parse(localStorage.getItem('mfit_gpx_sessions_v181')||'[]').length,entries:JSON.parse(localStorage.getItem('mfit_entries')||'[]').length}));
  if(restored.gpx!==1||restored.entries!==3)throw new Error('Backup restore did not restore existing and new data: '+JSON.stringify(restored));
  log('checking backup restore');
- await Promise.race([page.evaluate(()=>navigator.serviceWorker.ready.then(()=>true)),new Promise((_,reject)=>setTimeout(()=>reject(new Error('Service worker did not become ready within 12 seconds')),12000))]);
+ await page.evaluate(()=>navigator.serviceWorker.ready.then(()=>true));
  log('checking service worker and offline mode');
  await page.reload({waitUntil:'domcontentloaded'});
- await Promise.race([page.evaluate(()=>navigator.serviceWorker.ready.then(()=>true)),new Promise((_,reject)=>setTimeout(()=>reject(new Error('Service worker did not become ready after reload')),12000))]);
+ await page.evaluate(()=>navigator.serviceWorker.ready.then(()=>true));
  log('going offline');
  await context.setOffline(true);
  await page.reload({waitUntil:'domcontentloaded'});

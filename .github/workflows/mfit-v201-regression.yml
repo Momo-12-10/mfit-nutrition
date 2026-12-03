@@ -1,0 +1,42 @@
+name: MFit v201 browser regression and 390px screenshots
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches:
+      - fix/mfit-v201-navigation-profile-endurance
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check JavaScript and test syntax
+        run: |
+          set -e
+          for file in *.js tests/*.cjs; do node --check "$file"; done
+      - name: Install Playwright
+        run: npm install --no-save playwright
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Run existing regression tests
+        run: |
+          set -e
+          for file in tests/mfit-v196-emergency.cjs tests/mfit-v191.cjs tests/part-a-regression.cjs tests/part-b-consolidation.cjs tests/mfit-v199-tools.cjs tests/push-security.cjs tests/mfit-v197-navigation.cjs; do
+            echo "Running $file"
+            node "$file"
+          done
+      - name: Run smoke test without Playwright action timeouts
+        run: node tests/mfit-smoke.cjs
+      - name: Run v201 navigation, endurance, profile and mobile checks
+        run: node tests/mfit-v201-regression.cjs
+      - name: Upload 390px screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mfit-v201-390px-screenshots
+          path: artifacts/*390*.png
+          if-no-files-found: warn
