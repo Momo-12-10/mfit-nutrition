@@ -42,7 +42,7 @@ function checkCssSyntax(source, name) {
 }
 for (const [name, source] of [['styles.css', css], ['mfit-v195.css', overlay], ['mfit-v198.css', design]]) checkCssSyntax(source, name);
 const html = read('index.html');
-assert.match(html, /meta name="mfit-version" content="200"/);
+assert.match(html, /meta name="mfit-version" content="201"/);
 assert.match(html, /styles\.css\?v=200/);
 assert.match(html, /mfit-v195\.css\?v=200/);
 assert.match(html, /mfit-v198\.css\?v=200/);
@@ -55,10 +55,10 @@ assert.match(js, /el\.type==='hidden'\|\|!el\.isConnected/, 'ensureLabel must ig
 const sw = read('sw.js');
 assert.match(sw, /mfit-performance-v201/, 'Service-worker cache must be bumped');
 const app = read('app.js');
-assert.equal(app.split("serviceWorker.register('./sw.js?v=200'").length-1,2,'Both service-worker registration paths must use v201');
+assert.equal(app.split("serviceWorker.register('./sw.js?v=201'").length-1,2,'Both service-worker registration paths must use v201');
 for(const page of ['privacy.html','impressum.html','nutzungsbedingungen.html']){
  const legal=read(page);
- assert.match(legal,/meta name="mfit-version" content="200"/,page+' version must match app');
+ assert.match(legal,/meta name="mfit-version" content="201"/,page+' version must match app');
  assert.ok(legal.includes('mfit-v198.css?v=200'),page+' must use the current design layer');
 }
 console.log('PASS: v201 app version with v198 design CSS syntax/order, monochrome responsive design, exercise-library DOM guard, version and cache checks.');

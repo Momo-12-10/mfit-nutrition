@@ -25,7 +25,7 @@ assert.match(js,/privacyCenter.*privacy-danger-zone.*remove/);
 assert.doesNotMatch(js,/localStorage\.(?:removeItem|clear)\(/,'Consolidation must not delete user storage');
 assert.match(advanced,/mfit_weekly_training_goal_v192/);
 assert.match(meal,/mfit_weekly_training_goal_v192/);
-assert.match(html,/mfit-version" content="200"/);
+assert.match(html,/mfit-version" content="201"/);
 assert.match(html,/mfit-v193\.js\?v=200/);
 assert.match(html,/styles\.css\?v=200/);
 assert.match(sw,/mfit-performance-v201/);

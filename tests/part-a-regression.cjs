@@ -13,7 +13,7 @@ const sw = read('sw.js');
 const manifest = read('manifest.webmanifest');
 
 assert.ok(!html.includes('\\n</head>'), 'Literal backslash-n must not appear before </head>');
-assert.match(html, /mfit-version" content="200"/);
+assert.match(html, /mfit-version" content="201"/);
 assert.match(html, /styles\.css\?v=200/);
 assert.match(meal, /const getGoals=\(\)=>typeof goals!=='undefined'&&goals/);
 assert.doesNotMatch(meal, /window\.goals/);
