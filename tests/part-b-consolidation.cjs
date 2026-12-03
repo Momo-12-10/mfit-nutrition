@@ -26,12 +26,12 @@ assert.doesNotMatch(js,/localStorage\.(?:removeItem|clear)\(/,'Consolidation mus
 assert.match(advanced,/mfit_weekly_training_goal_v192/);
 assert.match(meal,/mfit_weekly_training_goal_v192/);
 assert.match(html,/mfit-version" content="201"/);
-assert.match(html,/mfit-v193\.js\?v=200/);
-assert.match(html,/styles\.css\?v=200/);
+assert.match(html,/mfit-v193\.js\?v=201/);
+assert.match(html,/styles\.css\?v=201/);
 assert.match(sw,/mfit-performance-v201/);
 assert.match(sw,/\.\/mfit-v193\.js/);
 assert.match(sw,/\.\/mfit-v195\.css/);
-assert.match(manifest,/v=200/);
+assert.match(manifest,/v=201/);
 assert.match(i18n,/Dein Tag & Schnellzugriff/);
 assert.match(i18n,/Kalender & Trainingsplanung/);
 assert.match(css,/\.mfit193-merged-card/);

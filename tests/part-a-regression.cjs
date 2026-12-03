@@ -14,7 +14,7 @@ const manifest = read('manifest.webmanifest');
 
 assert.ok(!html.includes('\\n</head>'), 'Literal backslash-n must not appear before </head>');
 assert.match(html, /mfit-version" content="201"/);
-assert.match(html, /styles\.css\?v=200/);
+assert.match(html, /styles\.css\?v=201/);
 assert.match(meal, /const getGoals=\(\)=>typeof goals!=='undefined'&&goals/);
 assert.doesNotMatch(meal, /window\.goals/);
 assert.match(meal, /g=getGoals\(\)/);
@@ -39,5 +39,5 @@ assert.match(calendar, /title="Saisonphase">S/);
 assert.match(css, /\.mfit191-dots i\.training/);
 assert.match(sw, /mfit-performance-v201/);
 assert.match(sw, /\.\/mfit-v195\.css/);
-assert.match(manifest, /v=200/);
+assert.match(manifest, /v=201/);
 console.log('PASS: MFit v192 Part A regression checks.');

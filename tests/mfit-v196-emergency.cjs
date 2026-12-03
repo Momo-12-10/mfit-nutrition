@@ -43,10 +43,10 @@ function checkCssSyntax(source, name) {
 for (const [name, source] of [['styles.css', css], ['mfit-v195.css', overlay], ['mfit-v198.css', design]]) checkCssSyntax(source, name);
 const html = read('index.html');
 assert.match(html, /meta name="mfit-version" content="201"/);
-assert.match(html, /styles\.css\?v=200/);
-assert.match(html, /mfit-v195\.css\?v=200/);
-assert.match(html, /mfit-v198\.css\?v=200/);
-assert.ok(html.indexOf('mfit-v198.css?v=200') > html.indexOf('mfit-v195.css?v=200'), 'v198 design layer must load after the monochrome base');
+assert.match(html, /styles\.css\?v=201/);
+assert.match(html, /mfit-v195\.css\?v=201/);
+assert.match(html, /mfit-v198\.css\?v=201/);
+assert.ok(html.indexOf('mfit-v198.css?v=201') > html.indexOf('mfit-v195.css?v=201'), 'v198 design layer must load after the monochrome base');
 assert.match(design, /--radius-card:14px/);
 assert.ok(design.includes('@media(max-width:360px)'), '360px layout rules must exist');
 assert.doesNotMatch(design, /#65d58b|#1d3023|#203326/i, 'v198 design must not reintroduce bright green surfaces');
@@ -59,6 +59,6 @@ assert.equal(app.split("serviceWorker.register('./sw.js?v=201'").length-1,2,'Bot
 for(const page of ['privacy.html','impressum.html','nutzungsbedingungen.html']){
  const legal=read(page);
  assert.match(legal,/meta name="mfit-version" content="201"/,page+' version must match app');
- assert.ok(legal.includes('mfit-v198.css?v=200'),page+' must use the current design layer');
+ assert.ok(legal.includes('mfit-v198.css?v=201'),page+' must use the current design layer');
 }
 console.log('PASS: v201 app version with v198 design CSS syntax/order, monochrome responsive design, exercise-library DOM guard, version and cache checks.');
