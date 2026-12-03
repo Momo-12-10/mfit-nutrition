@@ -27,7 +27,7 @@ assert.match(interval,/mfitIntervalPause/,'interval timer must expose pause');
 assert.match(warmup,/mfitWarmPause/,'warm-up assistant must expose pause');
 assert.match(warmup,/Fortsetzen/,'warm-up assistant must expose resume');
 assert.match(sw,/mfit-performance-v201/,'service worker cache must be bumped');
-assert.match(app,/sw\.js\?v=200/g,'service worker registration must request v201');
+assert.match(app,/sw\.js\?v=201/g,'service worker registration must request v201');
 assert.match(index,/mfit-interval-timer\.js\?v=200/,'index must load current interval timer');
 assert.match(index,/mfit-matchday\.js\?v=200/,'index must load current matchday tool');
 assert.match(index,/mfit-warmup\.js\?v=200/,'index must load current warm-up tool');
