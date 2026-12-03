@@ -19,7 +19,8 @@
       ['Saubere Klimmzüge','3 × 5','Ohne Schwung hochziehen. Nur Wiederholungen zählen, die du kontrolliert ausführen kannst; 2 Wiederholungen Reserve lassen.','Rücken'],
       ['Explosive Klimmzüge','2 × 3','Zügig nach oben ziehen, aber nur so explosiv, wie die Technik stabil bleibt. Nicht bis zum Versagen.','Rücken'],
       ['Australian Rows','3 × 10','Körper gerade halten und Brust kontrolliert zur Stange ziehen.','Rücken'],
-      ['Hanging Knee Raises','2 × 8–10','Knie kontrolliert anheben, ohne zu schwingen. Bei Griff- oder Schulterermüdung beenden.','Bauch']
+      ['Hanging Knee Raises','2 × 8–10','Knie kontrolliert anheben, ohne zu schwingen. Bei Griff- oder Schulterermüdung beenden.','Bauch'],
+      ['Dead Bug Heel Taps','2 × 8 je Seite','Rückenlage, Beine in Tischposition. Eine Ferse langsam zum Boden tippen und zurückführen. Den unteren Rücken während der ganzen Bewegung stabil am Boden halten; nur so weit absenken, wie die Kontrolle bleibt.','Bauch']
     ]},
     { id:'wed', label:'Mi', title:'Mittwoch', focus:'Beine + Core-Stabilität', exercises:[
       ['Bulgarian Split Squats','3 × 10 je Bein','Kontrolliert absenken, Oberkörper stabil halten und nur einen schmerzfreien Bewegungsumfang nutzen.','Beine'],
