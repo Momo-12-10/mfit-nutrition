@@ -20,7 +20,8 @@
       ['Explosive Klimmzüge','2 × 3','Zügig nach oben ziehen, aber nur so explosiv, wie die Technik stabil bleibt. Nicht bis zum Versagen.','Rücken'],
       ['Australian Rows','3 × 10','Körper gerade halten und Brust kontrolliert zur Stange ziehen.','Rücken'],
       ['Hanging Knee Raises','2 × 8–10','Knie kontrolliert anheben, ohne zu schwingen. Bei Griff- oder Schulterermüdung beenden.','Bauch'],
-      ['Dead Bug Heel Taps','2 × 8 je Seite','Rückenlage, Beine in Tischposition. Eine Ferse langsam zum Boden tippen und zurückführen. Unteren Rücken am Boden halten; nur so weit absenken, wie die Position stabil bleibt.','Bauch']
+      ['Dead Bug Heel Taps','2 × 8 je Seite','Rückenlage, Beine in Tischposition. Eine Ferse langsam zum Boden tippen und zurückführen. Unteren Rücken am Boden halten; nur so weit absenken, wie die Position stabil bleibt.','Bauch'],
+      ['Farmer Hold / Farmer Carry','2 × 20–30 Sek.','Nimm zwei leichte Kurzhanteln. Stehe aufrecht, halte die Griffe fest und gehe langsam oder halte die Position. Schultern entspannt und stabil, Handgelenke gerade. Beende den Satz, bevor der Griff komplett aufmacht.','Unterarme']
     ]},
     { id:'wed', label:'Mi', title:'Mittwoch', focus:'Beine + Core-Stabilität', exercises:[
       ['Bulgarian Split Squats','3 × 10 je Bein','Kontrolliert absenken, Oberkörper stabil halten und nur einen schmerzfreien Bewegungsumfang nutzen.','Beine'],
@@ -44,7 +45,8 @@
       ['Ring Rows','2 × 10','Körper gerade halten, Ringe zur Brust ziehen und langsam zurückführen.','Rücken'],
       ['Beckenkippen','2 × 12','Beim Ausatmen das Becken sanft kippen und den unteren Rücken Richtung Boden bringen.','Bauch'],
       ['Dead Bug Heel Taps','3 × 8 je Seite','Ferse langsam absenken und zurückführen. Nur so weit, wie der Rücken stabil bleibt.','Bauch'],
-      ['Tuck Hollow Hold','2 × 8–12 Sek.','Knie angewinkelt, Schultern leicht anheben. Unteren Rücken am Boden halten; bei Kontrollverlust Satz beenden.','Bauch']
+      ['Tuck Hollow Hold','2 × 8–12 Sek.','Knie angewinkelt, Schultern leicht anheben. Unteren Rücken am Boden halten; bei Kontrollverlust Satz beenden.','Bauch'],
+      ['Finger Extensions mit Gummiband','2 × 15','Lege ein leichtes Gummiband um die Fingerspitzen. Öffne die Finger langsam gegen den Widerstand und führe sie kontrolliert zurück. Nicht bis zum Brennen erzwingen.','Unterarme']
     ]},
     { id:'sat', label:'Sa', title:'Samstag · optional', focus:'Leichte Technik und Beweglichkeit', optional:true, exercises:[
       ['Pike Hold','2 × 15 Sek.','Nur locker und ohne Schulterermüdung.','Schultern'],
@@ -62,14 +64,40 @@
     ['Stufe 3 · Dead Bug Heel Taps','3 × 8 je Seite','Beine in Tischposition. Eine Ferse langsam zum Boden führen und zurückholen. Nur so weit absenken, wie der Rücken stabil bleibt.'],
     ['Stufe 4 · Tuck Hollow Hold','3 × 8–12 Sekunden','Knie angewinkelt, Schultern leicht anheben und unteren Rücken am Boden halten. Ruhig weiteratmen. Erst später ein Bein und danach beide Beine weiter strecken.']
   ];
+  // Sichtbare Übungsfotos. Die URLs zeigen auf passende, öffentlich erreichbare Übungsabbildungen.
   const exerciseImages = {
-    'Active Hang':'https://miro.medium.com/v2/resize:fit:1400/1*pMxFrzioybzuwVR2HVncKw.png',
-    'Scapular Pull-ups':'https://tarzanweb.jp/uploads/2023/01/846_55-002.jpg',
-    'Saubere Klimmzüge':'https://contents.mediadecathlon.com/m26861815/k%24b2b2d9e2e43a4df55742e3d062b8a267/pullup-bar-station-model-ts5-homefittools-homefittools-c881367e-36a2-42d7-9736-898deac8bc6d.jpg',
-    'Explosive Klimmzüge':'https://contents.mediadecathlon.com/m26861815/k%24b2b2d9e2e43a4df55742e3d062b8a267/pullup-bar-station-model-ts5-homefittools-homefittools-c881367e-36a2-42d7-9736-898deac8bc6d.jpg',
-    'Australian Rows':'https://i.pinimg.com/736x/9f/c8/c5/9fc8c547cb0b82fa44bd711550af28e4--inverted-row-pull-up.jpg',
-    'Hanging Knee Raises':'https://contents.mediadecathlon.com/m26861815/k%24b2b2d9e2e43a4df55742e3d062b8a267/pullup-bar-station-model-ts5-homefittools-homefittools-c881367e-36a2-42d7-9736-898deac8bc6d.jpg',
-    'Dead Bug Heel Taps':'https://i.pinimg.com/1200x/ea/6f/9c/ea6f9cd1ed110048f1af3b7d0cbc3f71.jpg'
+    'Scapular Push-ups':'https://calisthenicsfrance.com/api/media/file/basic-calisthenics-shoulder-exercises.webp',
+    'Wand-Handstand · Bauch zur Wand':'https://livingyogacentre.wordpress.com/wp-content/uploads/2019/04/handstands.jpg',
+    'Dip Support Hold':'https://calisthenicsfrance.com/api/media/file/basic-calisthenics-shoulder-exercises.webp',
+    'Liegestütze':'https://www.ilovefit.org/wp-content/uploads/2017/08/flexiones-hombros.jpg',
+    'Pike Push-ups':'https://tarzanweb.jp/uploads/2023/04/852_28-0015-1536x1536.jpg',
+    'Beckenkippen':'https://media.licdn.com/dms/image/v2/D4E10AQGhHgl1PVxjUw/image-shrink_800/B4EZktgQMfIIAc-/0/1757405054410?e=2147483647&t=6CGM7EK10H2v6GyxLTR2XVeCq9H-9P6mg5UsvlfB_aw&v=beta',
+    'Bent Knee March':'https://media.licdn.com/dms/image/v2/D4E10AQGhHgl1PVxjUw/image-shrink_800/B4EZktgQMfIIAc-/0/1757405054410?e=2147483647&t=6CGM7EK10H2v6GyxLTR2XVeCq9H-9P6mg5UsvlfB_aw&v=beta',
+    'Tuck Hollow Hold':'https://i0.wp.com/e3rehab.com/wp-content/uploads/2023/02/Untitled-design-4.jpg?resize=800%2C450&ssl=1',
+    'Active Hang':'https://www.sharkfitness.ch/12260-medium_default/fitwood-sprossenwand-trollstigen-weisses-holz.jpg',
+    'Scapular Pull-ups':'https://assets.st-note.com/img/1761461102-BkM0ZUe1qSVbHr5ELzJlQKOo.jpg',
+    'Saubere Klimmzüge':'https://i.pinimg.com/originals/1b/50/33/1b50334c9742d3206e7d60d36816e345.jpg',
+    'Explosive Klimmzüge':'https://i.pinimg.com/originals/1b/50/33/1b50334c9742d3206e7d60d36816e345.jpg',
+    'Australian Rows':'https://assets.st-note.com/img/1761461102-BkM0ZUe1qSVbHr5ELzJlQKOo.jpg',
+    'Hanging Knee Raises':'https://i.pinimg.com/originals/1b/50/33/1b50334c9742d3206e7d60d36816e345.jpg',
+    'Dead Bug Heel Taps':'https://i0.wp.com/e3rehab.com/wp-content/uploads/2023/02/Untitled-design-4.jpg?resize=800%2C450&ssl=1',
+    'Farmer Hold / Farmer Carry':'https://i0.wp.com/e3rehab.com/wp-content/uploads/2023/10/Grip-Strength-and-Endurance-scaled.jpg?fit=2560%2C1440&ssl=1',
+    'Bulgarian Split Squats':'https://i.ebayimg.com/images/g/K0UAAeSwMCVpV8KJ/s-l1200.jpg',
+    'Assisted Pistol Squats':'https://alpha.uscreencdn.com/images/programs/1500229/horizontal/thumbnail.jpg',
+    'Nordic Curl · leichte Progression':'https://i.ebayimg.com/images/g/K0UAAeSwMCVpV8KJ/s-l1200.jpg',
+    'Wadenheben':'https://contents.melos.media/wp-content/uploads/2020/12/05122553/collage4-1360x960.jpg',
+    'Bird Dog':'https://media.licdn.com/dms/image/v2/D4E10AQGhHgl1PVxjUw/image-shrink_800/B4EZktgQMfIIAc-/0/1757405054410?e=2147483647&t=6CGM7EK10H2v6GyxLTR2XVeCq9H-9P6mg5UsvlfB_aw&v=beta',
+    'Side Plank auf Knien':'https://static.wixstatic.com/media/d109f6_775700d1af0d4abf936c47e0c57e8f3e~mv2.png/v1/fill/w_980%2Ch_551%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/d109f6_775700d1af0d4abf936c47e0c57e8f3e~mv2.png',
+    'Pike Hold':'https://livingyogacentre.wordpress.com/wp-content/uploads/2019/04/handstands.jpg',
+    'Hoher Stütz':'https://calisthenicsfrance.com/api/media/file/basic-calisthenics-shoulder-exercises.webp',
+    'Dead Bug':'https://i0.wp.com/e3rehab.com/wp-content/uploads/2023/02/Untitled-design-4.jpg?resize=800%2C450&ssl=1',
+    'Klimmzüge':'https://i.pinimg.com/originals/1b/50/33/1b50334c9742d3206e7d60d36816e345.jpg',
+    'Ring Rows':'https://assets.st-note.com/img/1761461102-BkM0ZUe1qSVbHr5ELzJlQKOo.jpg',
+    'Finger Extensions mit Gummiband':'https://s1.abcstatics.com/media/bienestar/2023/02/10/Manos-kQG-U502211604337lXG-510x435%40abc.JPG',
+    'L-Sit-Vorbereitung':'https://cdn.mos.cms.futurecdn.net/3R5p8MQyW4meUvnvru4PUB-1200-80.jpg',
+    'Handgelenk- und Schulterbeweglichkeit':'https://calisthenicsfrance.com/api/media/file/basic-calisthenics-shoulder-exercises.webp',
+    'Lockere Bewegung':'https://contents.melos.media/wp-content/uploads/2020/12/05122553/collage4-1360x960.jpg',
+    'Regeneration':'https://contents.melos.media/wp-content/uploads/2020/12/05122553/collage4-1360x960.jpg'
   };
   const esc = value => String(value == null ? '' : value).replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
   function mondayKey() {
@@ -106,7 +134,8 @@
       const id = day.id + ':' + index;
       const done = state.done.indexOf(id) !== -1;
       const track = day.rest ? '' : '<div class="mfit-cal-actions"><button type="button" data-track="' + esc(ex[0]) + '" data-muscle="' + esc(ex[3]) + '" data-dose="' + esc(ex[1]) + '">Im Workout tracken</button></div>';
-      const photo = exerciseImages[ex[0]] ? '<a class="mfit-cal-photo-link" href="' + exerciseImages[ex[0]] + '" target="_blank" rel="noopener"><img class="mfit-cal-photo" src="' + exerciseImages[ex[0]] + '" alt="Übungsfoto: ' + esc(ex[0]) + '" loading="lazy" onerror="this.parentNode.style.display=\'none\'"></a>' : '';
+      const photoUrl = exerciseImages[ex[0]] || exerciseImages['Liegestütze'];
+      const photo = '<a class="mfit-cal-photo-link" href="' + photoUrl + '" target="_blank" rel="noopener"><img class="mfit-cal-photo" src="' + photoUrl + '" alt="Übungsfoto: ' + esc(ex[0]) + '" loading="lazy" onerror="this.parentNode.style.display=\'none\'"></a>';
       return '<div class="mfit-cal-exercise"><div class="mfit-cal-exercise-top"><button type="button" class="mfit-cal-done" data-done="' + esc(id) + '" aria-pressed="' + String(done) + '" aria-label="' + (done ? 'Erledigt' : 'Als erledigt markieren') + '">' + (done ? '✓' : '○') + '</button><div class="mfit-cal-exercise-copy"><b>' + esc(ex[0]) + '</b><small class="mfit-cal-dose">' + esc(ex[1]) + '</small></div></div><p class="mfit-cal-cue">' + esc(ex[2]) + '</p>' + photo + track + '</div>';
     }).join('');
     return '<div class="mfit-cal-day-title"><div><h3>' + esc(day.title) + '</h3><div class="mfit-cal-muted">' + esc(day.focus) + '</div></div><span class="mfit-cal-muted">' + (day.rest ? 'Pause' : doneCount + '/' + total + ' erledigt') + '</span></div>' +
@@ -121,11 +150,12 @@
     const doneCount = day.exercises.filter((ex, index) => state.done.indexOf(day.id + ':' + index) !== -1).length;
     const weekDone = state.done.length;
     const weekTotal = days.reduce((sum, item) => sum + (item.rest ? 0 : item.exercises.length), 0);
+    const gripHtml = '<div class="mfit-cal-core"><h3>Griffkraft & Handstärke</h3><p class="mfit-cal-muted">Ziel: länger sicher greifen und hängen können. Trainiere kontrolliert, nicht bis zum völligen Griffversagen.</p><div class="mfit-cal-level"><b>1 · Unterstützter Active Hang</b><small>2 × 10–15 Sekunden · Dienstag</small><p>Wenn du noch nicht lange hängen kannst, stelle die Füße leicht auf eine Box und nimm so viel Unterstützung wie nötig. Steigere die Haltezeit langsam um 2–5 Sekunden, sobald beide Sätze sauber sind.</p></div><div class="mfit-cal-level"><b>2 · Farmer Hold / Carry</b><small>2 × 20–30 Sekunden · Dienstag</small><p>Leichte Kurzhanteln, aufrechter Stand, Handgelenke gerade und Schultern ruhig. Gewicht so wählen, dass du sicher absetzen kannst.</p></div><div class="mfit-cal-level"><b>3 · Finger Extensions</b><small>2 × 15 · Freitag</small><p>Finger mit einem leichten Gummiband öffnen. Das trainiert die Gegenspieler der Greifmuskulatur.</p></div><p class="mfit-cal-muted">Zwischen Griffkraft-Sätzen 60–90 Sekunden pausieren. Bei Schulter-, Ellbogen- oder Handgelenkschmerz abbrechen. Keine langen oder einarmigen Hängeversuche erzwingen.</p></div>';
     root.innerHTML = '<div class="mfit-cal-head"><div><span class="mfit-cal-kicker">DEIN PERSÖNLICHER TRAININGSPLAN</span><h2>Calisthenics & Core</h2><p class="mfit-cal-muted">Technik, Körperspannung und Kraft Schritt für Schritt aufbauen.</p></div><span aria-hidden="true" style="font-size:25px">◈</span></div>' +
       '<div class="mfit-cal-stats"><div class="mfit-cal-stat"><b>5 Tage</b><small>Haupttraining</small></div><div class="mfit-cal-stat"><b>3 Tage</b><small>Core-Fokus</small></div><div class="mfit-cal-stat"><b>2 Tage</b><small>Handstandtechnik</small></div></div>' +
       '<div class="mfit-cal-muted">Wochenfortschritt: ' + weekDone + ' von ' + weekTotal + ' Übungen markiert</div><div class="mfit-cal-progress"><span style="width:' + Math.min(100, weekDone / Math.max(1, weekTotal) * 100) + '%"></span></div>' +
       '<div class="mfit-cal-days" role="group" aria-label="Trainingstag auswählen">' + days.map(item => '<button type="button" class="mfit-cal-day" data-day="' + item.id + '" aria-pressed="' + String(item.id === day.id) + '">' + item.label + '</button>').join('') + '</div>' +
-      dayHtml(day) +
+      dayHtml(day) + gripHtml +
       '<div class="mfit-cal-core"><h3>Core-Progression · deine aktuelle Stufe</h3><p class="mfit-cal-muted">Du startest auf Stufe 1. Steigere erst, wenn du die Bewegung kontrolliert und ohne Ausweichen ausführen kannst.</p><label class="mfit-cal-muted" for="mfitCalCoreLevel">Aktuelle Stufe</label><select id="mfitCalCoreLevel" class="mfit-cal-select">' + levels.map((level, index) => '<option value="' + (index + 1) + '"' + (state.level === index + 1 ? ' selected' : '') + '>' + esc(level[0]) + '</option>').join('') + '</select>' +
       levels.map((level, index) => '<div class="mfit-cal-level"><b>' + esc(level[0]) + '</b><small>' + esc(level[1]) + '</small><p>' + esc(level[2]) + '</p></div>').join('') +
       '</div><div class="mfit-cal-note"><b>Wichtige Technikregel:</b> Beim Hollow Hold sofort die Bewegung verkleinern oder den Satz beenden, sobald der untere Rücken vom Boden abhebt. Nicht die Luft anhalten. Handstand nur mit sicherem Abstieg und ohne Schulter-, Nacken- oder Handgelenkschmerz. Keine Dips, solange die Schulterposition dabei instabil wird.</div>';
