@@ -183,13 +183,12 @@ const server = http.createServer((req,res)=>{
  await page.locator('#mfit181YesterdayPreview button').click();
  const copied=await page.evaluate(()=>JSON.parse(localStorage.getItem('mfit_entries')||'[]').filter(x=>x.name==='Test Banane').length);
  if(copied!==2)throw new Error('Yesterday copy did not append the entry as expected');
- await page.evaluate(()=>window.showTab('fitness'));
- await page.locator('#fitness').waitFor({state:'visible'});
+ await page.evaluate(()=>window.mfit194Navigate('progress','strength'));
+ await page.locator('#mfit197-progress-strength').waitFor({state:'visible'});
  log('checking yesterday copy');
  const gpxCard=page.locator('#mfit181Gpx');
- const trainingGroup=page.locator('.mfit193-merged-card').filter({has:gpxCard});
- if(await trainingGroup.evaluate(el=>el.parentElement?.id!=='fitness'))throw new Error('Training group is still nested inside a legacy accordion');
- if(await trainingGroup.locator('.mfit193-merged-toggle').getAttribute('aria-expanded')==='false')await trainingGroup.locator('.mfit193-merged-toggle').click();
+ await gpxCard.waitFor({state:'visible'});
+ if(!(await gpxCard.evaluate(el=>!!el.closest('#mfit197-progress-strength'))))throw new Error('GPX card is not on the Progress > Kraft page');
  const gpx='<?xml version="1.0"?><gpx version="1.1" creator="MFit" xmlns="http://www.topografix.com/GPX/1/1"><trk><name>Test route</name><trkseg><trkpt lat="48.200000" lon="16.300000"><time>2026-01-01T10:00:00Z</time></trkpt><trkpt lat="48.209000" lon="16.300000"><time>2026-01-01T10:06:00Z</time></trkpt></trkseg></trk></gpx>';
  await page.locator('#mfit181GpxFile').setInputFiles({name:'test.gpx',mimeType:'application/gpx+xml',buffer:Buffer.from(gpx)});
  await page.waitForFunction(()=>document.querySelector('#mfit181GpxStatus')?.textContent.includes('gespeichert'));
@@ -257,7 +256,7 @@ const server = http.createServer((req,res)=>{
  await page.locator('#mealBudgetPeriod').scrollIntoViewIfNeeded();
  await page.locator('.meal-preferences summary').click();
  await page.screenshot({path:path.resolve(__dirname,'..','artifacts','part-d-shop-390.png')});
- await page.evaluate(()=>window.showTab('fitness'));
+ await page.evaluate(()=>window.mfit194Navigate('training','plan'));
  const calendar=page.locator('#mfit191Calendar');
  if(await calendar.count()){const toggle=page.locator('.mfit193-merged-card').filter({has:calendar}).locator('.mfit193-merged-toggle');if(await toggle.count()&&await toggle.getAttribute('aria-expanded')==='false')await toggle.click();await calendar.scrollIntoViewIfNeeded();const calendarLayout=await page.locator('#mfit191CalendarGrid').evaluate(el=>({display:getComputedStyle(el).display,columns:getComputedStyle(el).gridTemplateColumns.split(' ').length,legend:getComputedStyle(document.querySelector('.mfit191-calendar-legend')).display,legendItems:[...document.querySelectorAll('.mfit191-calendar-legend span')].map(x=>getComputedStyle(x).display)}));if(calendarLayout.display!=='grid'||calendarLayout.columns!==7||calendarLayout.legend!=='flex'||calendarLayout.legendItems.some(x=>!['inline-flex','flex'].includes(x)))throw new Error('Training calendar grid or legend layout is broken: '+JSON.stringify(calendarLayout));await page.screenshot({path:path.resolve(__dirname,'..','artifacts','part-d-fitness-390.png')});}
  await page.evaluate(()=>window.mfit194Navigate('profile','settings'));
