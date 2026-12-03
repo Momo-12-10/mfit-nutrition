@@ -14,7 +14,7 @@
       ['Tuck Hollow Hold','2 × 5–8 Sek.','Knie angewinkelt, Schultern nur leicht anheben. Unteren Rücken am Boden halten und weiteratmen. Sofort leichter machen, wenn der Rücken abhebt.','Bauch']
     ]},
     { id:'tue', label:'Di', title:'Dienstag', focus:'Pull + Muscle-up-Vorbereitung', exercises:[
-      ['Active Hang','2 × 15 Sek.','An der Stange hängen, Griff sicher halten und Schultern kontrolliert aktivieren. Nur wenn schmerzfrei.','Rücken'],
+      ['Unterstützter Active Hang','2 × 10–15 Sek.','Greife die Stange und stelle die Füße leicht auf eine Box oder den Boden, damit du einen Teil deines Gewichts abnimmst. Schultern kontrolliert aktivieren, ohne in den Nacken zu ziehen. Nur schmerzfrei.','Rücken'],
       ['Scapular Pull-ups','2 × 8','Arme gestreckt lassen und den Körper durch kontrollierte Schulterblattbewegung leicht anheben.','Rücken'],
       ['Saubere Klimmzüge','3 × 5','Ohne Schwung hochziehen. Nur Wiederholungen zählen, die du kontrolliert ausführen kannst; 2 Wiederholungen Reserve lassen.','Rücken'],
       ['Explosive Klimmzüge','2 × 3','Zügig nach oben ziehen, aber nur so explosiv, wie die Technik stabil bleibt. Nicht bis zum Versagen.','Rücken'],
@@ -66,15 +66,15 @@
   ];
   // Sichtbare Übungsfotos. Die URLs zeigen auf passende, öffentlich erreichbare Übungsabbildungen.
   const exerciseImages = {
-    'Scapular Push-ups':'https://calisthenicsfrance.com/api/media/file/basic-calisthenics-shoulder-exercises.webp',
+    'Scapular Push-ups':'https://assets.st-note.com/img/1761461102-BkM0ZUe1qSVbHr5ELzJlQKOo.jpg',
     'Wand-Handstand · Bauch zur Wand':'https://livingyogacentre.wordpress.com/wp-content/uploads/2019/04/handstands.jpg',
-    'Dip Support Hold':'https://calisthenicsfrance.com/api/media/file/basic-calisthenics-shoulder-exercises.webp',
+    'Dip Support Hold':'https://cdn.mos.cms.futurecdn.net/3R5p8MQyW4meUvnvru4PUB-1200-80.jpg',
     'Liegestütze':'https://www.ilovefit.org/wp-content/uploads/2017/08/flexiones-hombros.jpg',
     'Pike Push-ups':'https://tarzanweb.jp/uploads/2023/04/852_28-0015-1536x1536.jpg',
     'Beckenkippen':'https://media.licdn.com/dms/image/v2/D4E10AQGhHgl1PVxjUw/image-shrink_800/B4EZktgQMfIIAc-/0/1757405054410?e=2147483647&t=6CGM7EK10H2v6GyxLTR2XVeCq9H-9P6mg5UsvlfB_aw&v=beta',
     'Bent Knee March':'https://media.licdn.com/dms/image/v2/D4E10AQGhHgl1PVxjUw/image-shrink_800/B4EZktgQMfIIAc-/0/1757405054410?e=2147483647&t=6CGM7EK10H2v6GyxLTR2XVeCq9H-9P6mg5UsvlfB_aw&v=beta',
     'Tuck Hollow Hold':'https://i0.wp.com/e3rehab.com/wp-content/uploads/2023/02/Untitled-design-4.jpg?resize=800%2C450&ssl=1',
-    'Active Hang':'https://www.sharkfitness.ch/12260-medium_default/fitwood-sprossenwand-trollstigen-weisses-holz.jpg',
+    'Unterstützter Active Hang':'https://livingyogacentre.wordpress.com/wp-content/uploads/2019/04/handstands.jpg',
     'Scapular Pull-ups':'https://assets.st-note.com/img/1761461102-BkM0ZUe1qSVbHr5ELzJlQKOo.jpg',
     'Saubere Klimmzüge':'https://i.pinimg.com/originals/1b/50/33/1b50334c9742d3206e7d60d36816e345.jpg',
     'Explosive Klimmzüge':'https://i.pinimg.com/originals/1b/50/33/1b50334c9742d3206e7d60d36816e345.jpg',
@@ -89,13 +89,13 @@
     'Bird Dog':'https://media.licdn.com/dms/image/v2/D4E10AQGhHgl1PVxjUw/image-shrink_800/B4EZktgQMfIIAc-/0/1757405054410?e=2147483647&t=6CGM7EK10H2v6GyxLTR2XVeCq9H-9P6mg5UsvlfB_aw&v=beta',
     'Side Plank auf Knien':'https://static.wixstatic.com/media/d109f6_775700d1af0d4abf936c47e0c57e8f3e~mv2.png/v1/fill/w_980%2Ch_551%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/d109f6_775700d1af0d4abf936c47e0c57e8f3e~mv2.png',
     'Pike Hold':'https://livingyogacentre.wordpress.com/wp-content/uploads/2019/04/handstands.jpg',
-    'Hoher Stütz':'https://calisthenicsfrance.com/api/media/file/basic-calisthenics-shoulder-exercises.webp',
+    'Hoher Stütz':'https://livingyogacentre.wordpress.com/wp-content/uploads/2019/04/handstands.jpg',
     'Dead Bug':'https://i0.wp.com/e3rehab.com/wp-content/uploads/2023/02/Untitled-design-4.jpg?resize=800%2C450&ssl=1',
     'Klimmzüge':'https://i.pinimg.com/originals/1b/50/33/1b50334c9742d3206e7d60d36816e345.jpg',
     'Ring Rows':'https://assets.st-note.com/img/1761461102-BkM0ZUe1qSVbHr5ELzJlQKOo.jpg',
     'Finger Extensions mit Gummiband':'https://s1.abcstatics.com/media/bienestar/2023/02/10/Manos-kQG-U502211604337lXG-510x435%40abc.JPG',
     'L-Sit-Vorbereitung':'https://cdn.mos.cms.futurecdn.net/3R5p8MQyW4meUvnvru4PUB-1200-80.jpg',
-    'Handgelenk- und Schulterbeweglichkeit':'https://calisthenicsfrance.com/api/media/file/basic-calisthenics-shoulder-exercises.webp',
+    'Handgelenk- und Schulterbeweglichkeit':'https://livingyogacentre.wordpress.com/wp-content/uploads/2019/04/handstands.jpg',
     'Lockere Bewegung':'https://contents.melos.media/wp-content/uploads/2020/12/05122553/collage4-1360x960.jpg',
     'Regeneration':'https://contents.melos.media/wp-content/uploads/2020/12/05122553/collage4-1360x960.jpg'
   };
