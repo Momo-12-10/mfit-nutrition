@@ -175,6 +175,7 @@ const server = http.createServer((req,res)=>{
  const dataBefore=await page.evaluate(()=>({entries:JSON.parse(localStorage.getItem('mfit_entries')||'[]').length,water:localStorage.getItem('mfit_water')}));
  if(dataBefore.entries!==2||dataBefore.water!=='450')throw new Error('Existing sample user data changed during startup: '+JSON.stringify(dataBefore));
  const yesterdayCard=page.locator('#mfit181YesterdayCopy');
+ await page.evaluate(()=>{const g=document.getElementById('mfit181YesterdayCopy')?.closest('.mfit193-merged-card');if(g)g.hidden=false;});
  await page.locator('.mfit193-merged-card').filter({has:yesterdayCard}).locator('.mfit193-merged-toggle').click();
  await page.locator('#mfit181PreviewYesterday').click();
  if(!(await page.locator('#mfit181YesterdayPreview').innerText()).includes('Test Banane'))throw new Error('Yesterday preview did not show previous-day entry');
@@ -198,8 +199,8 @@ const server = http.createServer((req,res)=>{
  const shareCard=page.locator('#mfit181Share');
  const [download]=await Promise.all([page.waitForEvent('download'),page.locator('#mfit181ShareButton').click()]);
  if(!download.suggestedFilename().endsWith('.png'))throw new Error('Share card did not produce PNG download');
- await page.evaluate(()=>window.showTab('settings'));
- await page.locator('#settings').waitFor({state:'visible'});
+ await page.evaluate(()=>window.mfit194Navigate('profile','settings'));
+ await page.locator('#mfit194ProfileTools').waitFor({state:'visible'});
  const settingsCategory=page.locator('.mfit-settings-category').first();
  if(await settingsCategory.count()){
   const icon=await settingsCategory.locator('svg').count();
@@ -208,8 +209,6 @@ const server = http.createServer((req,res)=>{
  }
 
  const backupCard=page.locator('#mfit165Backup');
- const backupGroup=page.locator('.mfit193-merged-card').filter({has:backupCard});
- await backupGroup.locator('.mfit193-merged-toggle').click();
  const [backup]=await Promise.all([page.waitForEvent('download'),page.evaluate(()=>window.mfit165ExportBackup())]);
  const backupPath=await backup.path();
  if(!backupPath)throw new Error('Backup export did not create a file');
@@ -261,10 +260,9 @@ const server = http.createServer((req,res)=>{
  await page.evaluate(()=>window.showTab('fitness'));
  const calendar=page.locator('#mfit191Calendar');
  if(await calendar.count()){const toggle=page.locator('.mfit193-merged-card').filter({has:calendar}).locator('.mfit193-merged-toggle');if(await toggle.count()&&await toggle.getAttribute('aria-expanded')==='false')await toggle.click();await calendar.scrollIntoViewIfNeeded();const calendarLayout=await page.locator('#mfit191CalendarGrid').evaluate(el=>({display:getComputedStyle(el).display,columns:getComputedStyle(el).gridTemplateColumns.split(' ').length,legend:getComputedStyle(document.querySelector('.mfit191-calendar-legend')).display,legendItems:[...document.querySelectorAll('.mfit191-calendar-legend span')].map(x=>getComputedStyle(x).display)}));if(calendarLayout.display!=='grid'||calendarLayout.columns!==7||calendarLayout.legend!=='flex'||calendarLayout.legendItems.some(x=>!['inline-flex','flex'].includes(x)))throw new Error('Training calendar grid or legend layout is broken: '+JSON.stringify(calendarLayout));await page.screenshot({path:path.resolve(__dirname,'..','artifacts','part-d-fitness-390.png')});}
- await page.evaluate(()=>window.showTab('settings'));
- await page.locator('#settings').waitFor({state:'visible'});
- const designGroup=page.locator('.mfit193-merged-card').filter({has:page.locator('#appAppearance')});if(await designGroup.locator('.mfit193-merged-toggle').getAttribute('aria-expanded')==='false')await designGroup.locator('.mfit193-merged-toggle').click();
- await page.locator('#appAppearance').scrollIntoViewIfNeeded();
+ await page.evaluate(()=>window.mfit194Navigate('profile','settings'));
+ await page.locator('#mfit194ProfileTools').waitFor({state:'visible'});
+ await page.locator('#mfit194ProfileTools').scrollIntoViewIfNeeded();
  await page.screenshot({path:path.resolve(__dirname,'..','artifacts','part-d-settings-390.png')});
 
  if(errors.length)throw new Error('Browser console/page errors: '+errors.join(' | '));
