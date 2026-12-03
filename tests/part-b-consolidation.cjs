@@ -28,7 +28,7 @@ assert.match(meal,/mfit_weekly_training_goal_v192/);
 assert.match(html,/mfit-version" content="200"/);
 assert.match(html,/mfit-v193\.js\?v=200/);
 assert.match(html,/styles\.css\?v=200/);
-assert.match(sw,/mfit-performance-v200/);
+assert.match(sw,/mfit-performance-v201/);
 assert.match(sw,/\.\/mfit-v193\.js/);
 assert.match(sw,/\.\/mfit-v195\.css/);
 assert.match(manifest,/v=200/);

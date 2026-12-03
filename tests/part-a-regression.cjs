@@ -37,7 +37,7 @@ assert.match(calendar, /title="Wettkampf">W/);
 assert.match(calendar, /title="Ruhetag">R/);
 assert.match(calendar, /title="Saisonphase">S/);
 assert.match(css, /\.mfit191-dots i\.training/);
-assert.match(sw, /mfit-performance-v200/);
+assert.match(sw, /mfit-performance-v201/);
 assert.match(sw, /\.\/mfit-v195\.css/);
 assert.match(manifest, /v=200/);
 console.log('PASS: MFit v192 Part A regression checks.');

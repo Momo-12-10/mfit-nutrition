@@ -33,7 +33,7 @@ assert.match(timer, /mfit_timer_voice/);
 assert.match(html, /mfit-v191\.js\?v=200/);
 assert.match(html, /styles\.css\?v=200/);
 assert.match(html, /mfit-version" content="200"/);
-assert.match(sw, /mfit-performance-v200/);
+assert.match(sw, /mfit-performance-v201/);
 assert.match(sw, /mfit-v191\.js/);
 assert.match(sw, /mfit-v195\.css/);
 assert.match(privacy, /Gesundheitsdaten sind darin standardmäßig ausgeschlossen/);
