@@ -94,7 +94,7 @@ function render(data){
   }else{
    const exerciseHtml=d.exercises.map((e,ei)=>{
     const secondary=esc((e.secondary||secondaryForExercise(e.name)).join('|'));
-    return '<div class="workout-exercise-item mfit-exercise-card"><div class="workout-exercise-copy"><b>'+esc(e.name)+'</b><small>'+esc(e.muscle)+' · '+esc(e.equipment)+' · '+e.sets+' Sätze × '+esc(e.reps)+' Wdh. · Pause '+esc(e.rest)+(e.kneeCare?' · Knie/Kreuzband beachten':'')+'</small></div><div class="workout-exercise-actions"><button type="button" class="secondary smallbtn" onclick="mfitLoadPlanExercise('+di+','+ei+')">Tracken</button><button type="button" class="secondary exercise-detail-toggle" data-name="'+esc(e.name)+'" data-muscle="'+esc(e.muscle)+'" data-secondary="'+secondary+'" onclick="mfitToggleExerciseDetail(this)">Details</button></div></div>';
+    return '<div class="workout-exercise-item mfit-exercise-card"><div class="workout-exercise-copy"><b>'+esc(e.name)+'</b><small>'+esc(e.muscle)+' · '+esc(e.equipment)+' · '+e.sets+' Sätze × '+esc(e.reps)+' Wdh. · Pause '+esc(e.rest)+(e.kneeCare?' · Knie/Kreuzband beachten':'')+'</small></div><div style="width:112px;max-width:38%;margin-top:7px">'+exerciseIllustrationSvg(e.name)+'</div><div class="workout-exercise-actions"><button type="button" class="secondary smallbtn" onclick="mfitLoadPlanExercise('+di+','+ei+')">Tracken</button><button type="button" class="secondary exercise-detail-toggle" data-name="'+esc(e.name)+'" data-muscle="'+esc(e.muscle)+'" data-secondary="'+secondary+'" onclick="mfitToggleExerciseDetail(this)">Details</button></div></div>';
    }).join('');
    content='<div class="workout-day-content"><div class="workout-method-line">'+esc(type.name)+' · '+esc(d.method)+'</div>'+exerciseHtml+'</div>';
   }
