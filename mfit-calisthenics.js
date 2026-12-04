@@ -1,4 +1,4 @@
-/* MFit Performance v204 — Wednesday Legs + Core session details */
+/* MFit Performance v205 — Wednesday exercise photos */
 (function () {
   'use strict';
   const KEY = 'mfit_calisthenics_progress_v1';
@@ -82,9 +82,9 @@
     'Hanging Knee Raises':'https://i.pinimg.com/originals/1b/50/33/1b50334c9742d3206e7d60d36816e345.jpg',
     'Dead Bug Heel Taps':'https://i0.wp.com/e3rehab.com/wp-content/uploads/2023/02/Untitled-design-4.jpg?resize=800%2C450&ssl=1',
     'Farmer Hold / Farmer Carry':'https://i0.wp.com/e3rehab.com/wp-content/uploads/2023/10/Grip-Strength-and-Endurance-scaled.jpg?fit=2560%2C1440&ssl=1',
-    'Bulgarian Split Squats':'https://i.ebayimg.com/images/g/K0UAAeSwMCVpV8KJ/s-l1200.jpg',
-    'Assisted Pistol Squats':'https://alpha.uscreencdn.com/images/programs/1500229/horizontal/thumbnail.jpg',
-    'Nordic Curl · leichte Progression':'https://i.ebayimg.com/images/g/K0UAAeSwMCVpV8KJ/s-l1200.jpg',
+    'Bulgarian Split Squats':'https://ik.imagekit.io/02fmeo4exvw/blogs/blog-fitlife-072815-5.jpg',
+    'Assisted Pistol Squats zur Box':'https://cdn.shopify.com/s/files/1/0641/2979/4268/files/Box_Supported_Pistol_Squats.jpg?v=1753673219',
+    'Nordic Curl · unterstützte Teilbewegung':'https://www.bodybuildingmealplan.com/wp-content/uploads/Nordic-Hamstring-Curl-Machine.jpg',
     'Wadenheben':'https://contents.melos.media/wp-content/uploads/2020/12/05122553/collage4-1360x960.jpg',
     'Bird Dog':'https://media.licdn.com/dms/image/v2/D4E10AQGhHgl1PVxjUw/image-shrink_800/B4EZktgQMfIIAc-/0/1757405054410?e=2147483647&t=6CGM7EK10H2v6GyxLTR2XVeCq9H-9P6mg5UsvlfB_aw&v=beta',
     'Side Plank auf Knien':'https://static.wixstatic.com/media/d109f6_775700d1af0d4abf936c47e0c57e8f3e~mv2.png/v1/fill/w_980%2Ch_551%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/d109f6_775700d1af0d4abf936c47e0c57e8f3e~mv2.png',
