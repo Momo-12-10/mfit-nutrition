@@ -14,7 +14,7 @@ function shorten(ex,max){
  return o;
 }
 function easier(ex,legsOnly){return ex.map(e=>{const leg=LEGS.includes(mapMuscle(e.muscle));if(legsOnly&&!leg)return e;return {...e,sets:Math.max(1,Math.ceil((Number(e.sets)||3)/2))};}).filter(e=>!(legsOnly&&/sprung|jump|pogo|nordic/i.test(e.name)));}
-function match(){const d=read('mfit_matchday_v1',{}).date;if(!d)return null;const k=String(d).slice(0,10),n=Math.round((mfitParseDate(k)-mfitParseDate(U.todayKey()))/864e5);return n>=0&&n<=2?{n,text:n===0?'Heute ist Spieltag':n===1?'Morgen ist Spieltag':'In 2 Tagen ist Spieltag'}:null;}
+function match(){const own=window.mfitCalendar?.matchSoon(),m1=String((read('mfit_matchday_v1',{})||{}).date||'').slice(0,10),d=[own,m1>=U.todayKey()?m1:null].filter(Boolean).sort()[0];if(!d)return null;const k=String(d).slice(0,10),n=Math.round((mfitParseDate(k)-mfitParseDate(U.todayKey()))/864e5);return n>=0&&n<=2?{n,text:n===0?'Heute ist Spieltag':n===1?'Morgen ist Spieltag':'In 2 Tagen ist Spieltag'}:null;}
 function prestart(title,ex){
  if(window.mfitSession.active()||!ex.length)return window.mfitSession.start(title,ex);
  const full=minutes(ex),mt=ex.some(e=>LEGS.includes(mapMuscle(e.muscle)))?match():null,rec=recoveryLogs.find(x=>x.date===U.todayKey()),low=rec&&(rec.energy<=4||rec.soreness>=7);let max=0,easy=!!mt||!!low;

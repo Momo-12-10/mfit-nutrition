@@ -40,7 +40,7 @@ function phase(){
 function run(s){st=s;write(KEY,st);lastKey='';el=document.createElement('div');el.className='z-run';el.setAttribute('role','dialog');el.setAttribute('aria-modal','true');el.setAttribute('aria-label',st.title);document.body.appendChild(el);document.body.classList.add('m2-lock');el.addEventListener('click',click);awake();clearInterval(iv);iv=setInterval(tick,200);tick();}
 async function awake(){try{if(st&&!wake&&navigator.wakeLock){wake=await navigator.wakeLock.request('screen');wake.addEventListener('release',()=>wake=null);}}catch(e){}}
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&st)awake();});
-const img=e=>'<img src="./img/hero/'+(window.mfit3D?.find(e.name)||'stand')+'.webp?v=236" alt="" onerror="this.remove()">';
+const img=e=>'<img src="./img/hero/'+(window.mfit3D?.find(e.name)||'stand')+'.webp?v=237" alt="" onerror="this.remove()">';
 function draw(f){
  const e=st.ex[f.i],nx=st.ex[(f.i+1)%st.ex.length],am=st.t==='amrap',last=st.t==='zirkel'&&f.k>=st.ex.length*st.n-1,sub=f.p==='ready'?'Mach dich bereit':am?'Runde '+(st.rounds+1):st.t==='zirkel'?'Runde '+(f.r+1)+' von '+st.n:'Minute '+(f.r+1)+' von '+st.n;
  el.dataset.p=f.p;
