@@ -716,3 +716,8 @@ input[type=range]{accent-color:var(--accent)}
 .m2-sheet .q-row{display:flex;justify-content:flex-start;align-items:center;gap:12px;width:100%;height:auto;min-height:56px;padding:8px 0;background:transparent;color:var(--text);text-align:left;border-bottom:1px solid var(--line);border-radius:0}.q-row img{width:52px;height:40px;object-fit:cover;border-radius:10px}.q-row b,.q-row small{display:block;line-height:1.35}.q-row small{color:var(--muted);font-size:14px}
 @media(max-width:350px){.mfit-header-actions{gap:0}.mfit-header-actions button{width:40px}}
 #mfitFreeCoachClose{width:44px;height:44px;padding:0!important;display:grid;place-items:center;border-radius:50%}
+/* v244 */
+main .t-jump{margin:14px -16px 4px}main .m2-rowhead.out{scroll-margin-top:12px}
+.m2-chips{touch-action:pan-x pan-y}
+main,.m2-sheet{hyphenate-limit-chars:11 5 5;-webkit-hyphenate-limit-before:5;-webkit-hyphenate-limit-after:5}
+main{scroll-padding-top:66px}main .m2-rowhead.out{scroll-margin-top:0}

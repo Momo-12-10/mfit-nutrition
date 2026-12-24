@@ -102,3 +102,9 @@ Supabase-RLS-Prüfung und Einrichtung: [SUPABASE_SECURITY_SETUP.md](./SUPABASE_S
 - `mfit-more.js`: Gewohnheiten, Gewichtstrend, Wochen- und Monatsrückblick, Abzeichen, Bild zum Teilen
 - `mfit-friends.js`: Challenges per Link oder Code, ohne Server
 - Tests: `tests/mfit-v231-training.cjs`, `tests/mfit-v231-more.cjs`
+
+## Versionen 232 bis 244
+- `mfit-words.js` Sprüche, `mfit-circuit.js` Zirkel/EMOM/AMRAP und geführte Routinen, `mfit-calendar.js` Kalender und Termine
+- `mfit-recipes.js` Rezeptdetails, Essensplan, Einkaufsliste, `mfit-goals.js` Kraftziele, `mfit-football.js` Fußball, `mfit-search.js` Suche
+- Bilder: `img/hero` (freigestellte Figuren, `tools/3d/hero.cjs`), `img/food` (Rezepte, `tools/food/food.py` mit Blender)
+- Beim Zeichnen wird nur die offene Seite neu aufgebaut (`refresh()` in `mfit-app.js`)
