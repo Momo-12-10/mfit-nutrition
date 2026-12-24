@@ -22,7 +22,7 @@ export const MOVES={
  squat:squat(FRONT,[],{b:SQF}),
  gobletSquat:squat({space:1,at:[.045,.16,.27],pole:[.5,-1,.1],palm:[-1,0,-.2],curl:.7},[{t:'dumbbell',one:'mid'}],{b:{...SQB,pitch:24,arm:{at:[.045,.30,.25]}}}),
  backSquat:squat({space:1,at:[.40,.285,-.10],pole:[.2,-1,-.55],palm:[0,0,1],curl:1},[bar({})]),
- frontSquat:squat({space:1,at:[.25,.27,.165],pole:[.15,-.5,1],palm:[0,.5,-1],curl:.75},[bar({})],{b:{...SQB,pitch:22}}),
+ frontSquat:squat({space:1,at:[-.15,.345,.12],pole:[.3,-.2,1],palm:[0,-1,0],fing:[-.3,-.1,-1],curl:.55},[bar({})],{b:{...SQB,pitch:22}}),
  boxSquat:squat(FRONT,[{t:'box',s:[.5,.40,.36],at:[0,.20,-.34]}],{b:{...SQF,hip:[0,.515,-.26],pitch:34}}),
  lunge:{a:st({hip:[0,.86,0],arm:{...DB,at:[.28,.71,.03]},leg:{ball:[.10,.029,.42],yaw:2},legR:{ball:[.10,.029,-.40],yaw:2,heel:44}}),b:{hip:[0,.525,-.01],arm:{at:[.29,.375,.02]},legR:{heel:62}},props:[DBS],pri:[12,11],sec:[13,6],cam:[68,7]},
  bulgarian:{a:st({hip:[0,.87,0],pitch:6,arm:{...DB,at:[.28,.72,.08]},leg:{ball:[.10,.029,.34],yaw:2},legR:{ball:[.10,.475,-.66],yaw:0,heel:158,toe:0,knee:[0,-.6,1]}}),b:{hip:[0,.555,-.06],pitch:14,arm:{at:[.29,.42,.08]}},props:[DBS,{t:'box',s:[.7,.42,.34],at:[0,.21,-.62],c:'pad'}],pri:[12,11],sec:[13,6],cam:[70,7]},

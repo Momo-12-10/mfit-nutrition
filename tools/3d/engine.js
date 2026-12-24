@@ -74,7 +74,8 @@ export class Figure{
   this.set('fore.'+s,axis(fdir,ang*.22).multiply(fg),el);this.set('foreT.'+s,axis(fdir,ang*.68).multiply(fg),el);
   this.set('hand.'+s,hg,wr);const ca=E.pn.clone().cross(E.f).normalize().negate(),cu=a.curl??(grip?1:.12);
   const A=axis(ca,62*cu).multiply(hg);this.set('fingA.'+s,A,this.child('hand.'+s,'fingA.'+s));this.set('fingB.'+s,axis(ca,95*cu).multiply(A),this.child('fingA.'+s,'fingB.'+s));
-  this.set('thumb.'+s,axis(E.f,-34*cu*m).multiply(axis(ca,18*cu)).multiply(hg),this.child('hand.'+s,'thumb.'+s));
+  const w=T.MathUtils.smoothstep(cu,.5,.8),mix=(a,b)=>a+(b-a)*w; // closed grip: the thumb wraps around the bar
+  this.set('thumb.'+s,axis(E.f,mix(-34,66)*cu*m).multiply(axis(ca,mix(18,8)*cu)).multiply(axis(E.pn,mix(0,-15)*cu*m)).multiply(hg),this.child('hand.'+s,'thumb.'+s));
   this.grip[s]={p:wr.clone().addScaledVector(E.f,.088).addScaledVector(E.pn,.026),ax:ca,f:E.f,pn:E.pn,el};
  }
  leg(s,m,l){
