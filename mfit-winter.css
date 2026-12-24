@@ -6,12 +6,12 @@ html[data-winter][data-mfit-theme=light]{--bg:#e6eff6;--surface:#fff;--surface2:
 html[data-winter=xmas][data-mfit-theme=light]{--accent-text:#a3172c}html[data-winter=frost][data-mfit-theme=light]{--accent-text:#0b6391}
 html[data-winter] body::before{background:radial-gradient(70% 55% at 15% 0,rgba(80,170,230,.26),transparent),radial-gradient(60% 50% at 100% 14%,rgba(110,90,220,.17),transparent)}
 html[data-winter=xmas] body::before{background:radial-gradient(70% 50% at 8% 0,rgba(23,120,86,.42),transparent),radial-gradient(60% 45% at 100% 10%,rgba(201,37,60,.24),transparent)}
-#wSnow{position:fixed;inset:0;width:100%;height:100%;z-index:45;pointer-events:none}
+
 .brand-lockup{position:relative}.w-hat{position:absolute;left:8px;top:-15px;width:33px;height:28px;transform:rotate(9deg);filter:drop-shadow(0 2px 2px rgba(0,0,0,.35));pointer-events:none}
 .fc-face{position:relative}.fc-face .w-hat{left:12px;top:-20px;width:42px;height:35px}
 .fc-card .fc-face .w-hat{left:11px;top:-17px;width:36px;height:30px}
-.w-lights{display:block;width:calc(100% + 32px);margin:0 -16px -4px;height:auto;overflow:visible}.w-b{animation:wGlow 2.400s var(--d) ease-in-out infinite alternate}@keyframes wGlow{from{opacity:.5}to{opacity:1;filter:drop-shadow(0 0 5px currentColor) brightness(1.2)}}
-.w-scene{display:block;width:100%;height:170px;border-radius:22px;margin:14px 0 4px}.w-star{animation:wStar 3s var(--d) ease-in-out infinite alternate}@keyframes wStar{to{opacity:.25}}.w-win{animation:wStar 4s ease-in-out infinite alternate}
+.w-lights{display:block;width:calc(100% + 32px);margin:0 -16px -4px;height:auto;overflow:visible}.w-lights{position:relative}.w-lights svg{display:block;width:100%;height:auto;overflow:visible}.w-lights .w-lx{position:absolute;inset:0;will-change:opacity;animation:wLx 1.800s ease-in-out infinite alternate}.w-lights .w-lx.b{animation-delay:-1.800s}@keyframes wLx{from{opacity:.15}to{opacity:1}}
+.w-scene{display:block;width:100%;height:170px;border-radius:22px;margin:14px 0 4px}
 /* Christmas: red card with snow on top, gold button */
 html[data-winter=xmas] main .m2-train:not(.done){color:#fff;background:radial-gradient(110% 90% at 88% 6%,rgba(255,120,120,.55),transparent 60%),linear-gradient(155deg,#c9253c,#8d1226);box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 20px 34px -20px #c9253c}
 html[data-winter=xmas] main .m2-train:not(.done) :is(h2,small,p,span,em,li){color:#fff}html[data-winter=xmas] main .m2-train:not(.done) button{background:var(--accent);color:var(--on-accent)}html[data-winter=xmas] main .m2-train:not(.done) .m2-exlist li{border-color:rgba(255,255,255,.25)}
@@ -24,3 +24,10 @@ html[data-winter=xmas] .mfit194-nav [aria-current=page],html[data-winter=xmas] .
 html[data-winter=xmas] .fc-face{background:linear-gradient(160deg,#e2455a,#b01a31);box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 8px 18px -8px #c9253c}html[data-winter=xmas] .fc-face :is(rect:not(.w-hat *),.fc-ant){fill:#fff;stroke:#fff}html[data-winter=xmas] .fc-face rect:not(.w-hat *){stroke:none}html[data-winter=xmas] .fc-eye{fill:#a3172c}html[data-winter=xmas] .fc-smile{stroke:#a3172c}html[data-winter=xmas] .fc-ant{display:none}
 html[data-winter] #m2Splash{background:radial-gradient(circle at 50% 45%,#17405f,#0a1622 70%)!important}
 .w-hat.ny{transform:rotate(14deg);top:-19px}.w-fw{animation:wBoom 3.200s var(--d) infinite both}@keyframes wBoom{0%{transform:scale(.05);opacity:0}18%{opacity:1}55%{transform:scale(1);opacity:1}85%,100%{transform:scale(1.120);opacity:0}}@media(prefers-reduced-motion:reduce){.w-fw{animation:none}}.mfit-reduced-motion .w-fw{animation:none}
+/* v269: falling things. Each layer is one tile higher than the screen and slides down by exactly one tile. */
+.air{position:fixed;inset:0;z-index:45;pointer-events:none;overflow:hidden;contain:strict}.air span{position:absolute;inset:0 -30px;animation:airX 7s ease-in-out infinite alternate;will-change:transform}.air i{position:absolute;left:0;right:0;top:calc(var(--h)*-1);bottom:0;animation:airY var(--t) linear infinite;will-change:transform;background-repeat:repeat;background-size:var(--w) var(--h)}
+.air span+span{animation-duration:9.500s;animation-direction:alternate-reverse}@keyframes airX{to{transform:translate3d(24px,0,0)}}@keyframes airY{to{transform:translate3d(0,var(--h),0)}}
+#wSnow{--c:#fff;opacity:.62}html[data-mfit-theme=light] #wSnow{--c:#8fb6d3}
+#wSnow span:first-child i{--w:260px;--h:340px;--t:17s;background-image:radial-gradient(circle at 30px 40px,var(--c) 1.800px,transparent 2.400px),radial-gradient(circle at 170px 120px,var(--c) 2.400px,transparent 3px),radial-gradient(circle at 90px 230px,var(--c) 1.500px,transparent 2.100px),radial-gradient(circle at 225px 290px,var(--c) 2px,transparent 2.600px)}
+#wSnow span:last-child i{--w:190px;--h:270px;--t:29s;opacity:.7;background-image:radial-gradient(circle at 50px 70px,var(--c) 1px,transparent 1.600px),radial-gradient(circle at 150px 160px,var(--c) 1.200px,transparent 1.800px),radial-gradient(circle at 20px 220px,var(--c) .9px,transparent 1.500px)}
+@media(prefers-reduced-motion:reduce){.air{display:none}.w-lights .w-lx{animation:none!important;opacity:1}}.mfit-reduced-motion .air{display:none}.mfit-reduced-motion .w-lights .w-lx{animation:none;opacity:1}

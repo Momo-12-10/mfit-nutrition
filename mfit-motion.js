@@ -22,12 +22,13 @@ function count(b,from=0){
 }
 /* ---------- a page comes in: cards one after the other ---------- */
 const CARDS='.m2-hello,.m2-week,.m2-energy,.m2-train,.m2-tile,.m2-block-card,.lf-tile,.z-row>button,.z-tiles>button,.k-grid>*,.b-grid>*,.mfit197-section,.mfit193-merged-section,.recipe-card,main .card,.r-months>*,.ms-card,.h-card';
+let begun=false;
 function enter(){
- if(calm())return;const list=[...document.querySelectorAll(CARDS)].filter(e=>{const r=e.getBoundingClientRect();return r.height&&r.top<innerHeight+60&&r.bottom>0&&!e.parentElement.closest('.m2-block-card,.card,.recipe-card,.mfit197-section')}).slice(0,16);
- list.forEach((e,i)=>e.animate([{opacity:0,transform:'translateY(26px) scale(.965)'},{opacity:1,transform:'none'}],{duration:460,delay:i*42,easing:'cubic-bezier(.2,1.1,.35,1)',fill:'backwards'}));
- const v=e=>e.getBoundingClientRect().top<innerHeight;document.querySelectorAll('.m2-gaugewrap svg .fill,.m2-ring .fill').forEach(e=>{if(!v(e))return;const d=getComputedStyle(e).strokeDasharray;if(d&&d!=='none')e.animate([{strokeDasharray:'0 '+(d.split(/[ ,]+/).pop()||'999')},{strokeDasharray:d}],{duration:1000,delay:180,easing:'cubic-bezier(.2,.9,.25,1)',fill:'backwards'});});
- document.querySelectorAll('.m2-bar span,.m2-macros u,.m2-seg i.on,.mfit-goal-track i,.ms-card .m2-seg i').forEach((e,i)=>{if(v(e)&&e.getClientRects().length){e.style.transformOrigin='left';e.animate([{transform:'scaleX(0)'},{transform:'none'}],{duration:700,delay:200+i%6*60,easing:'cubic-bezier(.2,.9,.25,1)',fill:'backwards'});}});
- document.querySelectorAll('.m2-gaugewrap b,.m2-ringwrap b,.m2-stats b,.m2-charthead b').forEach(b=>v(b)&&count(b));
+ if(calm())return;const H=innerHeight,pg=[...document.querySelectorAll('main .mfit197-page,#mfit197TodayPanel,main > section')].filter(e=>!e.hidden&&!e.classList.contains('hidden')&&e.getClientRects().length).pop();if(!pg)return;
+ /* read everything first, then move: at most eight cards that are really on the screen */
+ const list=[];for(const e of pg.querySelectorAll(CARDS)){const r=e.getBoundingClientRect();if(r.top>H)break;if(r.height&&r.bottom>0&&!e.parentElement.closest('.m2-block-card,.card,.recipe-card,.mfit197-section'))list.push(e);if(list.length>7)break;}
+ list.forEach((e,i)=>e.animate([{opacity:0,transform:'translate3d(0,14px,0)'},{opacity:1,transform:'none'}],{duration:260,delay:i*16,easing:'cubic-bezier(.2,.8,.2,1)',fill:'backwards'}));
+ if(begun)return;begun=true;pg.querySelectorAll('.m2-gaugewrap svg .fill').forEach(e=>{const d=getComputedStyle(e).strokeDasharray;if(d&&d!=='none')e.animate([{strokeDasharray:'0 '+(d.split(/[ ,]+/).pop()||'999')},{strokeDasharray:d}],{duration:800,delay:150,easing:'cubic-bezier(.2,.9,.25,1)',fill:'backwards'});});
 }
 let far=()=>{};const old=window.mfitAfterNavigate;window.mfitAfterNavigate=function(...a){const r=old?.apply(this,a);requestAnimationFrame(()=>{far();enter();});return r;};
 /* ---------- taps ---------- */

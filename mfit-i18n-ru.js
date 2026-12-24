@@ -5757,6 +5757,8 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.ru={
 "Kürzere Startseite, Training nach Themen und ältere Auswertungen hinter einem Knopf. Nichts ist verloren.":"Главная короче, тренировки по темам, старая аналитика за одной кнопкой. Ничего не пропало.",
 "Leichter Start":"Лёгкий старт",
 "Wer neu ist, beginnt mit einem einfachen Ganzkörper-Plan.":"Новички начинают с простого плана на всё тело.",
+"Viel flüssiger":"Намного плавнее",
+"Alle Bewegungen laufen jetzt über den Grafikchip. Das spart auch Akku.":"Все анимации теперь выполняет графический чип. Это экономит и батарею.",
 "Wähle die Sprache für die gesamte App. Deine Auswahl wird auf diesem Gerät gespeichert.":"Выбери язык приложения. Выбор сохранится на этом устройстве.",
 "Deine Check-ins":"Твои отметки",
 "Deine Daten bleiben privat.":"Твои данные остаются конфиденциальными.",

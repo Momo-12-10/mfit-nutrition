@@ -5757,6 +5757,8 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.en={
 "Kürzere Startseite, Training nach Themen und ältere Auswertungen hinter einem Knopf. Nichts ist verloren.":"Shorter start page, training by topic and older analysis behind one button. Nothing is lost.",
 "Leichter Start":"Easy start",
 "Wer neu ist, beginnt mit einem einfachen Ganzkörper-Plan.":"New people begin with a simple full-body plan.",
+"Viel flüssiger":"Much smoother",
+"Alle Bewegungen laufen jetzt über den Grafikchip. Das spart auch Akku.":"All motion now runs on the graphics chip. That saves battery too.",
 "Alles Wichtige an einem Ort – übersichtlich und schnell erreichbar.":"All the important settings in one place.",
 "Deine Einträge werden auf diesem Gerät gespeichert. Mit dem Backup kannst du sie manuell sichern.":"Your entries are stored on this device. Make a backup now and then to keep them safe.",
 "Was hast du konsumiert?":"What did you have?",

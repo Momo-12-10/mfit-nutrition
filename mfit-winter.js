@@ -17,8 +17,8 @@ function decorate(){
 /* string of lights and the village at the end of Today, drawn here */
 function lights(){
  if(root.dataset.winter!=='xmas')return '';const n=13,C=['#ff4d5e','#ffd34d','#4fd07a','#58b8ff'];let p='',b='';
- for(let i=0;i<n;i++){const x=12+i*28,y=9+Math.sin((i%4)/3*Math.PI)*11;p+=(i?' ':'')+x+','+y;b+='<g style="--d:'+(i%4)*.35+'s"><path d="M'+(x-2.5)+' '+y+'h5v4h-5z" fill="#3a5a4a"/><path class="w-b" d="M'+x+' '+(y+3.5)+'c4 0 5 4 4 7-1 3-3 4.500-4 4.500s-3-1.500-4-4.500c-1-3 0-7 4-7z" fill="'+C[i%4]+'"/></g>';}
- return '<svg class="w-lights" viewBox="0 0 360 40" aria-hidden="true"><polyline points="'+p+'" fill="none" stroke="#4c7560" stroke-width="1.600" stroke-linejoin="round"/>'+b+'</svg>';
+ const on=['',''];for(let i=0;i<n;i++){const x=12+i*28,y=9+Math.sin((i%4)/3*Math.PI)*11,c=C[i%4],bulb='<path d="M'+x+' '+(y+3.5)+'c4 0 5 4 4 7-1 3-3 4.500-4 4.500s-3-1.500-4-4.500c-1-3 0-7 4-7z" fill="'+c+'"/>';p+=(i?' ':'')+x+','+y;b+='<path d="M'+(x-2.5)+' '+y+'h5v4h-5z" fill="#3a5a4a"/><g opacity=".5">'+bulb+'</g>';on[i%2]+='<circle cx="'+x+'" cy="'+(y+9)+'" r="11" fill="'+c+'" opacity=".22"/>'+bulb;}
+ const v=(k,x)=>'<svg class="'+k+'" viewBox="0 0 360 40" aria-hidden="true">'+x+'</svg>';return '<div class="w-lights" aria-hidden="true">'+v('','<polyline points="'+p+'" fill="none" stroke="#4c7560" stroke-width="1.600" stroke-linejoin="round"/>'+b)+v('w-lx',on[0])+v('w-lx b',on[1])+'</div>';
 }
 /* 31 December and 1 January: fireworks over the village, party hat on the logo */
 const eve=(d=new Date())=>root.dataset.winter==='xmas'&&(d.getMonth()===11&&d.getDate()===31||d.getMonth()===0&&d.getDate()===1);
@@ -30,21 +30,9 @@ function scene(){
  +'<g transform="translate(236 92)"><path d="M0 22h54v36H0z" fill="#7a3b2c"/><path d="M-7 24 27-4l34 28z" fill="#fff"/><path d="M40-6h8v14h-8z" fill="#5c2b20"/><g class="w-win" fill="#ffd66b"><rect x="8" y="30" width="12" height="11" rx="1.500"/><rect x="34" y="30" width="12" height="11" rx="1.500"/></g><path d="M23 40h8v18h-8z" fill="#40201a"/></g>'
  +'<path d="M0 152q100-22 200-6t190-6v30H0z" fill="#fff"/><g transform="translate(150 118)"><circle cy="28" r="15" fill="#fff" stroke="#cfe2ef"/><circle cy="6" r="10.500" fill="#fff" stroke="#cfe2ef"/><path d="M-9 0h18M-6-1v-11h12v11" stroke="#22313d" stroke-width="3" fill="#22313d"/><circle cx="-3.500" cy="5" r="1.400" fill="#22313d"/><circle cx="3.500" cy="5" r="1.400" fill="#22313d"/><path d="M0 8l9 2-9 1.500z" fill="#ff8a3d"/><path d="M-9 14q9 6 18 0" stroke="#d3223a" stroke-width="4" fill="none"/><path d="M-13 24l-14-8M13 24l14-8" stroke="#6b4a37" stroke-width="2"/></g></svg>';
 }
-/* ---------- snow: few flakes, 30 pictures a second, off during a workout and in the background ---------- */
-let cv=null,cx=null,F=[],raf=0,last=0;
-function size(){const d=Math.min(2,devicePixelRatio||1);cv.width=innerWidth*d;cv.height=innerHeight*d;cx.setTransform(d,0,0,d,0,0);}
-const busy=()=>document.hidden||document.querySelector('.m2-session.on,.z-run,.r-story');
-function frame(t){
- raf=requestAnimationFrame(frame);if(t-last<32)return;const dt=Math.min(.06,(t-last)/1000);last=t;if(busy()){if(!cv.hidden)cv.hidden=true;return;}cv.hidden=false;
- cx.clearRect(0,0,innerWidth,innerHeight);cx.fillStyle=root.dataset.mfitTheme==='light'?'#8fb6d3':'#fff';
- for(const f of F){f.y+=f.v*dt;f.a+=dt*f.w;const x=f.x+Math.sin(f.a)*14;if(f.y>innerHeight+6){f.y=-6;f.x=Math.random()*innerWidth;}cx.globalAlpha=f.o;cx.beginPath();cx.arc(x,f.y,f.r,0,7);cx.fill();}
-}
-function snow(){
- const on=root.dataset.winter&&!calm()&&!navigator.webdriver;if(!on){if(raf)cancelAnimationFrame(raf);raf=0;cv?.remove();cv=null;return;}if(cv)return;
- cv=document.createElement('canvas');cv.id='wSnow';cv.setAttribute('aria-hidden','true');document.body.appendChild(cv);cx=cv.getContext('2d');size();
- F=Array.from({length:Math.min(60,Math.round(innerWidth/9))},()=>{const r=.8+Math.random()**2*2.600;return {x:Math.random()*innerWidth,y:Math.random()*innerHeight,r,v:14+r*13,w:.4+Math.random(),a:Math.random()*6,o:.22+Math.random()*.4};});last=performance.now();raf=requestAnimationFrame(frame);
-}
-addEventListener('resize',()=>cv&&size());
+/* ---------- snow: two layers of dots that the graphics chip moves on its own, nothing is redrawn ---------- */
+let cv=null;
+function snow(){const on=root.dataset.winter&&!calm()&&!navigator.webdriver;if(!on){cv?.remove();cv=null;return;}if(cv)return;cv=document.createElement('div');cv.id='wSnow';cv.className='air';cv.setAttribute('aria-hidden','true');cv.innerHTML='<span><i></i></span><span><i></i></span>';document.body.appendChild(cv);}
 /* ---------- words ---------- */
 function greet(d=new Date()){if(root.dataset.winter!=='xmas')return null;const m=d.getMonth(),n=d.getDate();if(m===11&&n>=24&&n<=26)return ['Frohe Weihnachten','🎄'];if(m===11&&n===31)return ['Guten Rutsch','🎆'];if(m===0&&n===1)return ['Frohes neues Jahr','🥂'];return null;}
 const LINES=['Draußen kalt, drinnen stark.','Kekse genießen, Training genießen. Beides geht.','Schneeflocken fangen zählt als Aufwärmen.','Winterkörper heißt: stark und gut eingepackt.','Auch der Schneemann hat klein angefangen.','Warm anziehen, warm machen, loslegen.'];

@@ -3,7 +3,7 @@
 :root{--lift:inset 0 1px 0 rgba(255,255,255,.07),0 14px 26px -18px #000;--card:linear-gradient(170deg,color-mix(in srgb,var(--surface) 95.5%,#d8f0ff),var(--surface) 50%);--edge:color-mix(in srgb,var(--accent) 62%,#000)}
 html[data-mfit-theme="light"]{--lift:0 1px 0 #fff inset,0 1px 2px rgba(20,40,20,.05),0 16px 28px -20px rgba(20,50,20,.35);--card:linear-gradient(170deg,#fff,color-mix(in srgb,var(--surface) 95%,var(--accent)))}
 /* soft light behind the page */
-body::before{content:"";position:fixed;inset:0 0 auto;height:62vh;z-index:-1;pointer-events:none;background:radial-gradient(70% 60% at 12% 0,color-mix(in srgb,var(--accent) 17%,transparent),transparent),radial-gradient(60% 50% at 100% 18%,color-mix(in srgb,var(--c-water) 13%,transparent),transparent);animation:fxGlow 14s ease-in-out infinite alternate}
+body::before{content:"";position:fixed;inset:0 0 auto;height:62vh;z-index:-1;pointer-events:none;background:radial-gradient(70% 60% at 12% 0,color-mix(in srgb,var(--accent) 17%,transparent),transparent),radial-gradient(60% 50% at 100% 18%,color-mix(in srgb,var(--c-water) 13%,transparent),transparent);}
 body{background:transparent}
 @keyframes fxGlow{to{transform:translate3d(4%,3%,0) scale(1.12)}}
 header.mfit-app-header,.mfit194-subnav{background:transparent}.mfit194-subnav{transition:background-color .2s}
@@ -14,7 +14,7 @@ main .card .card,main .m2-block-card .card,main .mfit197-section .card{backgroun
 main .m2-train:not(.done){background:radial-gradient(120% 90% at 88% 8%,color-mix(in srgb,var(--accent) 55%,#fff),transparent 60%),linear-gradient(155deg,var(--accent),color-mix(in srgb,var(--accent) 80%,#1b8f4a));box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 20px 34px -20px color-mix(in srgb,var(--accent) 75%,transparent)}
 main .m2-train{position:relative;overflow:hidden}
 main .m2-train:not(.done)::after{content:"";position:absolute;inset:-40% auto -40% -60%;width:42%;pointer-events:none;background:linear-gradient(90deg,transparent,rgba(255,255,255,.38),transparent);transform:rotate(16deg);animation:fxShine 6.5s 1.2s ease-in-out infinite}
-@keyframes fxShine{0%{left:-60%}28%,100%{left:130%}}
+@keyframes fxShine{0%{transform:translate3d(0,0,0) rotate(16deg)}28%,100%{transform:translate3d(470%,0,0) rotate(16deg)}}
 .m2-train.hero img{animation:fxFloat 4.2s ease-in-out infinite}
 @keyframes fxFloat{50%{transform:translateY(-8px) rotate(-1.2deg)}}
 /* buttons you can really press */
@@ -25,7 +25,7 @@ main .m2-block:not(.secondary):active,.m2-sheet .m2-block:not(.secondary):active
 main .m2-train .m2-block:not(.secondary){box-shadow:0 4px 0 rgba(0,0,0,.35)}
 main .m2-block.secondary,main .m2-icon,.m2-sheet .m2-icon{box-shadow:inset 0 1px 0 rgba(255,255,255,.06)}
 /* bottom bar */
-.mfit194-nav{background:color-mix(in srgb,var(--surface) 84%,transparent);-webkit-backdrop-filter:blur(18px) saturate(1.5);backdrop-filter:blur(18px) saturate(1.5);border-radius:22px 22px 0 0;box-shadow:0 -14px 30px -18px rgba(0,0,0,.55)}
+.mfit194-nav{background:color-mix(in srgb,var(--surface) 97%,transparent);border-radius:22px 22px 0 0;box-shadow:0 -14px 30px -18px rgba(0,0,0,.55)}
 .mfit194-nav button[data-main]{position:relative}
 .mfit194-nav button[data-main]::before{content:"";position:absolute;top:3px;left:50%;width:46px;height:30px;margin-left:-23px;border-radius:15px;background:color-mix(in srgb,var(--accent) 20%,transparent);opacity:0;transform:scale(.3);transition:transform .34s cubic-bezier(.2,1.6,.4,1),opacity .2s}
 .mfit194-nav button[data-main].active::before{opacity:1;transform:none}
@@ -44,13 +44,13 @@ main .m2-block.secondary,main .m2-icon,.m2-sheet .m2-icon{box-shadow:inset 0 1px
 /* water really moves */
 main .m2-water{overflow:hidden}
 .m2-water::before{border-radius:42% 46% 0 0/9px 13px 0 0;background:linear-gradient(180deg,color-mix(in srgb,var(--c-water) 46%,transparent),color-mix(in srgb,var(--c-water) 20%,transparent));animation:fxWater 3.4s ease-in-out infinite alternate}
-@keyframes fxWater{to{border-radius:46% 42% 0 0/14px 8px 0 0;transform:translateY(2px)}}
+@keyframes fxWater{to{transform:translate3d(0,3px,0)}}
 main .m2-water button{box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 3px 0 color-mix(in srgb,var(--c-water) 60%,#000)}main .m2-water button:active{transform:translateY(3px);box-shadow:none}
 /* glowing progress */
 .m2-gaugewrap svg .fill,.m2-ring .fill{filter:drop-shadow(0 0 7px color-mix(in srgb,currentColor 0%,var(--accent) 45%))}.m2-gaugewrap svg .fill{filter:drop-shadow(0 0 8px color-mix(in srgb,var(--c-kcal) 50%,transparent))}
 .m2-seg i.on{background:linear-gradient(90deg,color-mix(in srgb,var(--accent) 75%,#1b8f4a),var(--accent))}
 /* windows */
-.m2-sheet-wrap{-webkit-backdrop-filter:blur(5px);backdrop-filter:blur(5px)}
+
 .m2-sheet{animation:fxSheet .42s cubic-bezier(.2,1.12,.32,1);background:linear-gradient(180deg,color-mix(in srgb,var(--surface) 93%,#fff),var(--surface) 160px);box-shadow:inset 0 1px 0 rgba(255,255,255,.1),0 -20px 50px rgba(0,0,0,.4)}
 @keyframes fxSheet{from{transform:translateY(60%);opacity:.5}}
 #m2Toast{box-shadow:0 14px 30px -10px rgba(0,0,0,.55);transition:transform .42s cubic-bezier(.2,1.6,.4,1),opacity .2s}
@@ -65,7 +65,7 @@ main .m2-water button{box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 3px 0 colo
 @media(prefers-reduced-motion:reduce){body::before,*,*::before,*::after{animation:none!important;transition:none!important}}
 .mfit-reduced-motion *,.mfit-reduced-motion *::before,.mfit-reduced-motion *::after,.mfit-reduced-motion::before{animation:none!important}
 /* MFit Coach v253 */
-.fc-back{position:fixed;inset:0;z-index:9997;background:rgba(4,8,12,.55);-webkit-backdrop-filter:blur(5px);backdrop-filter:blur(5px)}.fc-back[hidden]{display:none}
+.fc-back{position:fixed;inset:0;z-index:9997;background:rgba(4,8,12,.66)}.fc-back[hidden]{display:none}
 #mfitFreeCoach{position:fixed;z-index:9999;left:0;right:0;margin:0 auto;bottom:var(--kb,0px);width:min(560px,100vw);height:min(760px,calc(var(--vh,100dvh) - env(safe-area-inset-top) - 34px));display:none;grid-template-rows:auto minmax(0,1fr) auto auto;overflow:hidden;border:0;border-radius:28px 28px 0 0;color:var(--text);background:linear-gradient(180deg,color-mix(in srgb,var(--accent) 15%,var(--surface)),var(--surface) 170px);box-shadow:0 -20px 60px -20px rgba(0,0,0,.6);animation:fxSheet .42s cubic-bezier(.2,1.12,.32,1)}
 #mfitFreeCoach.open{display:grid}
 @media(min-width:700px){#mfitFreeCoach{bottom:4vh;border-radius:28px}}
@@ -152,7 +152,7 @@ main :is(.ci-row,.ny-row)>svg{flex:none;width:22px;height:22px;fill:none;stroke:
 .va-n{margin:12px 0!important;padding:14px 16px;border-radius:17px;background:color-mix(in srgb,#36c46c 20%,var(--surface2))}.va-n b{display:block;font-size:17px;color:var(--text)}.va-n span{display:block;margin-top:2px;line-height:1.4;color:var(--muted)}#mfitCloudRekey[hidden]{display:none!important}
 /* v263: first start, tour, ring */
 #mfitWelcome{position:fixed;inset:0;z-index:9000;display:flex;flex-direction:column;color:#fff;background:#0c1024;overflow:hidden;padding:calc(12px + env(safe-area-inset-top)) 0 0}
-.wl-bg i{position:absolute;width:82vmax;height:82vmax;border-radius:50%;filter:blur(60px);opacity:.62;animation:wlFloat 13s ease-in-out infinite alternate}.wl-bg i:nth-child(1){left:-38vmax;top:-34vmax;background:radial-gradient(circle,#5a3bff,transparent 62%)}.wl-bg i:nth-child(2){right:-42vmax;top:16vmax;background:radial-gradient(circle,#ff4d8d,transparent 60%);animation-delay:-5s}.wl-bg i:nth-child(3){left:-20vmax;bottom:-48vmax;background:radial-gradient(circle,#19c37d,transparent 60%);animation-delay:-9s}@keyframes wlFloat{to{transform:translate(9vmax,7vmax) scale(1.18)}}
+.wl-bg i{position:absolute;width:82vmax;height:82vmax;border-radius:50%;opacity:.7;will-change:transform;animation:wlFloat 13s ease-in-out infinite alternate}.wl-bg i:nth-child(1){left:-38vmax;top:-34vmax;background:radial-gradient(circle closest-side,#5a3bff,rgba(90,59,255,.45) 45%,transparent)}.wl-bg i:nth-child(2){right:-42vmax;top:16vmax;background:radial-gradient(circle closest-side,#ff4d8d,rgba(255,77,141,.42) 45%,transparent);animation-delay:-5s}.wl-bg i:nth-child(3){left:-20vmax;bottom:-48vmax;background:radial-gradient(circle closest-side,#19c37d,rgba(25,195,125,.42) 45%,transparent);animation-delay:-9s}@keyframes wlFloat{to{transform:translate(9vmax,7vmax) scale(1.18)}}
 .wl-top{position:relative;display:flex;align-items:center;gap:13px;height:52px;padding:0 20px}.wl-top button{width:46px;height:46px;padding:0;border:0;border-radius:15px;background:rgba(255,255,255,.14);color:#fff;display:grid;place-items:center}.wl-top button[hidden]{display:none}.wl-top svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:2.400;stroke-linecap:round;stroke-linejoin:round}.wl-bar{flex:1;height:9px;border-radius:9px;background:rgba(255,255,255,.18);overflow:hidden}.wl-bar span{display:block;height:100%;width:0;border-radius:9px;background:linear-gradient(90deg,#ffd34d,#ff6b8b);transition:width .6s cubic-bezier(.2,1.2,.35,1)}
 .wl-b{position:relative;flex:1;overflow-y:auto;overscroll-behavior:contain;padding:18px 24px calc(28px + env(safe-area-inset-bottom));display:flex;flex-direction:column;justify-content:safe center;gap:14px;width:100%;max-width:520px;margin:0 auto;box-sizing:border-box}
 #mfitWelcome h1{font:800 34px/1.08 var(--display);margin:0;color:#fff;letter-spacing:0;text-wrap:balance}#mfitWelcome h2{font:800 26px/1.12 var(--display);margin:0;color:#fff}#mfitWelcome p{margin:0;font-size:17px;line-height:1.45;color:#d5d8ef}
@@ -197,7 +197,7 @@ main .bo-row{display:flex;align-items:center;gap:14px;width:100%;height:auto;tex
 .sh-b[data-mb=polar]{background:linear-gradient(160deg,#0c2b3a,#1f8f7a 55%,#7a4dd0)}.sh-b[data-mb=sonne]{background:linear-gradient(160deg,#ff8a4c,#ff4f81 60%,#6a3fc0)}.sh-b[data-mb=meer]{background:linear-gradient(160deg,#6fe0f5,#1f8ad6 55%,#123c86)}.sh-b[data-mb=sterne]{background:radial-gradient(circle at 25% 35%,#fff 1.500px,transparent 2px),radial-gradient(circle at 65% 25%,#fff 1.500px,transparent 2px),radial-gradient(circle at 80% 65%,#ffe9a8 2px,transparent 2.500px),radial-gradient(circle at 42% 72%,#fff 1px,transparent 1.500px),linear-gradient(160deg,#141a4a,#050816)}.sh-b[data-mb=wiese]{background:linear-gradient(160deg,#c9f27a,#4fbf6b 55%,#ffd34d)}
 html[data-mbg] #mfit197TodayPanel{position:relative;isolation:isolate}html[data-mbg] #mfit197TodayPanel::before{content:"";position:absolute;z-index:-1;inset:-60px -40px auto;height:440px;pointer-events:none;opacity:.42;-webkit-mask:linear-gradient(#000 25%,transparent);mask:linear-gradient(#000 25%,transparent)}
 html[data-mbg=polar] #mfit197TodayPanel::before{background:linear-gradient(115deg,#1f8f7a,#2ad6a5 40%,#7a4dd0)}html[data-mbg=sonne] #mfit197TodayPanel::before{background:linear-gradient(115deg,#ff8a4c,#ff4f81 60%,#8a5cf0)}html[data-mbg=meer] #mfit197TodayPanel::before{background:linear-gradient(115deg,#6fe0f5,#1f8ad6 60%,#3f62d8)}html[data-mbg=wiese] #mfit197TodayPanel::before{background:linear-gradient(115deg,#a6e052,#4fbf6b 60%,#ffd34d)}html[data-mbg=sterne] #mfit197TodayPanel::before{opacity:.6;background:radial-gradient(circle,#fff 1.500px,transparent 2px) 10px 20px/93px 71px,radial-gradient(circle,#ffe9a8 1.500px,transparent 2px) 50px 60px/137px 97px,linear-gradient(#26307c,#3b2a72)}
-.rc-g{position:fixed;inset:0;z-index:100002;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:24px;text-align:center;color:#2a1c00;background:radial-gradient(circle at 50% 42%,#fff4bf,#f5c542 48%,#c98a12);overflow:hidden;animation:rcIn .35s}.rc-g.out{opacity:0;transition:opacity .3s}.rc-g>*{position:relative}.rc-g .rc-r{position:absolute;width:200vmax;height:200vmax;left:50%;top:42%;margin:-100vmax;background:repeating-conic-gradient(rgba(255,255,255,.34) 0 9deg,transparent 9deg 18deg);animation:rcSpin 22s linear infinite}.rc-g img{height:min(34vh,290px);filter:drop-shadow(0 14px 18px rgba(70,40,0,.35));animation:rcPop .6s cubic-bezier(.2,1.500,.4,1)}.rc-g p{font:700 26px/1.1 var(--display);text-transform:none;margin:6px 0 0;color:#2a1c00}.rc-g b{font:800 72px/1 var(--display);color:#2a1c00!important}.rc-g span{font-size:20px;font-weight:600}.rc-g small{font-size:17px}.rc-g :is(span,small,p){color:#2a1c00!important}
+.rc-g{position:fixed;inset:0;z-index:100002;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:24px;text-align:center;color:#2a1c00;background:radial-gradient(circle at 50% 42%,#fff4bf,#f5c542 48%,#c98a12);overflow:hidden;animation:rcIn .35s}.rc-g.out{opacity:0;transition:opacity .3s}.rc-g>*{position:relative}.rc-g .rc-r{position:absolute;width:130vmax;height:130vmax;left:50%;top:42%;margin:-65vmax;background:repeating-conic-gradient(rgba(255,255,255,.34) 0 9deg,transparent 9deg 18deg);animation:rcSpin 22s linear infinite}.rc-g img{height:min(34vh,290px);filter:drop-shadow(0 14px 18px rgba(70,40,0,.35));animation:rcPop .6s cubic-bezier(.2,1.500,.4,1)}.rc-g p{font:700 26px/1.1 var(--display);text-transform:none;margin:6px 0 0;color:#2a1c00}.rc-g b{font:800 72px/1 var(--display);color:#2a1c00!important}.rc-g span{font-size:20px;font-weight:600}.rc-g small{font-size:17px}.rc-g :is(span,small,p){color:#2a1c00!important}
 @keyframes rcIn{from{opacity:0;transform:scale(1.080)}}@keyframes rcPop{from{transform:translateY(60px) scale(.6)}}@keyframes rcSpin{to{transform:rotate(1turn)}}
 .tr-i{margin:0 0 12px;min-height:54px}.tr-i b,.tr-i span{display:block}.tr-i b{font:700 26px/1.1 var(--display)}.tr-i span{color:var(--muted)}.tr-w{perspective:760px;touch-action:pan-y;padding:4px 0 26px;overflow:hidden}.tr-r{transform-style:preserve-3d;transform:rotateX(7deg) rotateY(var(--ry,0deg));transition:transform .25s ease-out;display:grid;gap:26px}
 .tr-b{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;padding:10px 8px 16px;border-radius:12px;position:relative;transform-style:preserve-3d;background:linear-gradient(#33220f,#5a3d1f)}.tr-b::after{content:"";position:absolute;left:-4px;right:-4px;bottom:-12px;height:15px;border-radius:4px;background:linear-gradient(#b98247,#7c5227);box-shadow:0 10px 16px rgba(0,0,0,.35);transform:translateZ(12px)}
@@ -217,3 +217,7 @@ main select,.m2-sheet select{text-overflow:ellipsis}input::placeholder{text-over
 .m2-meal>span b{white-space:normal!important;overflow:visible!important}
 main .mfit-exercise-card{min-width:0}main .exercise-detail-toggle{max-width:100%;margin-left:0;margin-right:0;box-sizing:border-box;white-space:normal}
 @media(max-width:350px){main select{padding-left:11px!important;padding-right:30px!important;font-size:15px}main input::placeholder{font-size:15px}}
+
+.m2-train.hero img,.m2-streak svg,.m2-water::before,main .m2-train:not(.done)::after,.z-run .z-fig{will-change:transform}
+/* nothing falls behind a workout, a story or the counter */
+body:has(.m2-session.on,.z-run,.r-story,.cn,.br,.vi,#mfitWelcome) .air{display:none}
