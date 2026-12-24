@@ -24,6 +24,7 @@ function find(text){
  const lib=window.mfitSession.library();add('Übungen',top(lib,q,x=>[x.name,x.muscle+' '+x.eq],6),x=>({t:x.name,s:x.muscle,img:'./img/ex/'+(window.mfit3D?.find(x.name)||'stand')+'-1.webp',run:()=>window.mfitOpen3D(x.name,x.muscle)}));
  const R=window.mfitRecipes?.data||{};add('Rezepte',top(Object.values(R),q,x=>[x.r.name,x.r.desc+' '+x.r.diet],4),x=>({t:x.r.name,s:num(x.r.kcal)+' kcal · '+x.r.min+' Min.',img:x.r.image,run:()=>window.mfitRecipes.detail(x.r.name)}));
  const fo=F.search(text,5).map(x=>({x,s:rate(q,x.name)||1}));add('Lebensmittel',fo,x=>({t:x.name,s:num(x.kcal)+' kcal je 100 '+x.unit,run:()=>window.mfitFood.show(x)}));
+ const br=(window.mfitProducts?.search(text,4)||[]).map(x=>({x,s:.6}));add('Markenprodukte',br,x=>({t:x.name,s:(x.brand?x.brand+' · ':'')+num(x.kcal)+' kcal je 100 '+x.unit,run:()=>window.mfitFood.show(x)}));
  add('Meine Vorlagen',top(window.mfitTrain?.templates()||[],q,x=>[x.name,x.ex.map(e=>e.name).join(' ')],3),x=>({t:x.name,s:x.ex.length+' Übungen',run:()=>window.mfitTrain.prestart(x.name,x.ex)}));
  const ses=new Map();workoutLogs.forEach(x=>{const id=x.sessionId||x.date,o=ses.get(id)||{date:x.date,t:x.sessionTitle||'Training',e:[]};if(!o.e.includes(x.exercise))o.e.push(x.exercise);ses.set(id,o);});
  add('Vergangene Trainings',top([...ses.values()].reverse(),q,x=>[x.t,x.e.join(' ')+' '+mfitParseDate(x.date).toLocaleDateString('de-AT',{month:'long'})],4),x=>({t:x.t+', '+mfitParseDate(x.date).toLocaleDateString('de-AT',{day:'numeric',month:'short'}),s:x.e.slice(0,3).join(', '),run:()=>window.mfitCalendar.open(x.date)}));
@@ -31,6 +32,7 @@ function find(text){
 }
 const DEF=['Lebensmittel eintragen','Training starten','Kalender','Gewicht eintragen','Dehnen','Einkaufsliste','Backup erstellen'];
 function open(){
+ window.mfitProducts?.load().catch(()=>{});
  const b=sheet('Suche','<div class="q-box">'+SI+'<input id="qIn" type="search" placeholder="Übung, Essen oder Funktion" aria-label="In MFit suchen" autocomplete="off" autocapitalize="off" enterkeyhint="search"></div><div id="qOut" aria-live="polite"></div>',{tall:true}),inp=$('qIn');let hits=[];
  const row=x=>{hits.push(x);return '<button type="button" class="q-row" data-q="'+(hits.length-1)+'">'+(x.img?'<img src="'+x.img+'" alt="" loading="lazy" width="52" height="40">':'')+'<span><b>'+esc(x.t)+'</b><small>'+esc(x.s)+'</small></span></button>';};
  const show=()=>{hits=[];const v=inp.value.trim();if(!v){const rec=read('mfit_search_recent_v243',[]),r=(Array.isArray(rec)?rec:[]).map(t=>C.find(c=>c[0]===t)).filter(Boolean).slice(0,4),d=DEF.map(t=>C.find(c=>c[0]===t)).filter(c=>!r.includes(c)),f=c=>row({t:c[0],s:c[3],run:c[2]});$('qOut').innerHTML=(r.length?'<h3>Zuletzt</h3>'+r.map(f).join(''):'')+'<h3>Oft gebraucht</h3>'+d.map(f).join('');return;}

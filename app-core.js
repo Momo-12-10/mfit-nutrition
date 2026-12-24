@@ -100,9 +100,13 @@ async function lookupBarcode(){
  $('barcodeStatus').textContent='Suche Produktdaten für '+code+' …';
  try{
   const fields='code,product_name,product_name_de,generic_name,brands,quantity,product_quantity,product_quantity_unit,nutriments';
-  const res=await fetch('https://world.openfoodfacts.org/api/v2/product/'+encodeURIComponent(code)+'.json?fields='+fields,{cache:'no-store'});
-  if(!res.ok) throw new Error('Netzwerkfehler '+res.status);
-  const j=await res.json(); if(j.status!==1||!j.product) throw new Error('Produkt nicht gefunden');
+  let j=null,why='Produkt nicht gefunden';
+  try{const ac=new AbortController(),tm=setTimeout(()=>ac.abort(),6000);const res=await fetch('https://world.openfoodfacts.org/api/v2/product/'+encodeURIComponent(code)+'.json?fields='+fields,{cache:'no-store',signal:ac.signal});clearTimeout(tm);if(res.ok)j=await res.json();else why='Netzwerkfehler '+res.status;}catch(e){why=navigator.onLine===false?'offline':e.message;}
+  if(j?.status!==1||!j.product||!Object.keys(j.product.nutriments||{}).length){
+   /* offline list on the phone */
+   try{await window.mfitProducts?.load();}catch(e){}const l=window.mfitProducts?.byCode(code);
+   if(l)j={status:1,product:{product_name:l.name,brands:l.brand,nutriments:{'energy-kcal_100g':l.kcal,proteins_100g:l.protein,carbohydrates_100g:l.carbs,fat_100g:l.fat,fiber_100g:l.fiber,sugars_100g:l.sugar}}};
+   else if(j?.status!==1||!j.product)throw new Error(why);}
   const x=j.product,n=x.nutriments||{},name=x.product_name_de||x.product_name||x.generic_name;
   if(!name)throw new Error('Produktname fehlt in der Datenbank');
   $('foodName').value=(x.brands?x.brands+' – ':'')+name;
@@ -139,7 +143,7 @@ function setNutritionFromProduct(n){nutritionBase={kcal:Number(n['energy-kcal_10
   const close=document.createElement('button');close.textContent='Scanner schließen';close.className='secondary';close.onclick=()=>closeScanner();
   torch.onclick=async()=>{if(!scanner||!started)return;try{await scanner.applyVideoConstraints({advanced:[{torch:!torchOn}]});torchOn=!torchOn;torch.textContent=torchOn?'Licht ausschalten':'Licht einschalten';}catch(e){hint.textContent='Die Taschenlampe wird von dieser Kamera oder diesem Browser nicht unterstützt.'}};
   controls.append(torch,close);overlay.append(title,reader,hint,controls);document.body.append(overlay);
-  if(!window.Html5Qrcode)await new Promise((resolve,reject)=>{const script=document.createElement('script');script.src='./vendor/html5-qrcode.min.js?v=244';script.onload=resolve;script.onerror=()=>reject(new Error('Scanner-Bibliothek konnte nicht geladen werden'));document.head.append(script);});
+  if(!window.Html5Qrcode)await new Promise((resolve,reject)=>{const script=document.createElement('script');script.src='./vendor/html5-qrcode.min.js?v=245';script.onload=resolve;script.onerror=()=>reject(new Error('Scanner-Bibliothek konnte nicht geladen werden'));document.head.append(script);});
   if(finished)return;
   const formats=[Html5QrcodeSupportedFormats.EAN_13,Html5QrcodeSupportedFormats.EAN_8,Html5QrcodeSupportedFormats.UPC_A,Html5QrcodeSupportedFormats.UPC_E,Html5QrcodeSupportedFormats.CODE_128].filter(x=>x!==undefined);
   scanner=new Html5Qrcode('mfit-barcode-reader',{formatsToSupport:formats,verbose:false});

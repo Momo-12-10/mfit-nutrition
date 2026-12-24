@@ -965,10 +965,267 @@ Milchshake Schokolade|118|3.4|18.5|3.3|0.5|17.5|300|Glas
 Kombucha|18|0|4.3|0|0|4|330|Flasche
 Sirup verdünnt 1:7|32|0|7.9|0|0|7.8|250|Glas
 Alkoholfreies Bier|25|0.3|5.4|0|0|2.7|500|Flasche
-Malzbier|48|0.5|11.3|0|0|8.5|500|Flasche`;
+Malzbier|48|0.5|11.3|0|0|8.5|500|Flasche
+#Schokolade & Riegel
+Nutella|539|6.3|57.5|30.9|3.5|56.3|15|Teelöffel
+Snickers|484|8.7|60.3|22.6|2|51.4|50|Riegel
+Mars|449|4|69.8|16.6|1|59.9|51|Riegel
+Twix|495|4.4|64.6|23.9|1.5|48.8|50|Packung
+Bounty|487|3.7|58.9|25.7|3|48.2|57|Packung
+Milky Way|448|3.7|71.4|16.1|0.8|61.8|22|Riegel
+Maltesers|498|7.9|61.7|24.1|1|52.7|37|Packung
+M&M's Peanut|512|9.7|59.4|25.4|2.8|52.8|45|Packung
+M&M's Choco|482|4.5|69.7|19.9|2|66.5|45|Packung
+KitKat|514|5.9|62.7|25.8|2.2|49.5|42|Riegel
+KitKat Chunky|519|6.2|60.7|27.6|1.8|51.9|40|Riegel
+Lion|492|4.9|67.4|21.9|1.5|51.6|42|Riegel
+Smarties|468|4|70.9|17.5|2.3|62.8|38|Packung
+After Eight|428|2.5|72.6|12.8|2|67|8|Täfelchen
+Milka Alpenmilch|539|6.3|58.5|31|1.8|57.5|25|Rippe
+Milka Ganze Haselnüsse|551|7.5|49.5|35.5|3|48|25|Rippe
+Milka Oreo|549|5|58|33|1.6|52|25|Rippe
+Milka Noisette|548|6.1|57|33|2.2|56|25|Rippe
+Milka Tender|430|4.7|52|22|1.3|36|37|Stück
+Lila Pause Erdbeer|523|4.6|60|29.5|1.3|58|34|Riegel
+Daim|536|3.4|61.5|30|1.4|59|28|Riegel
+Toblerone Milch|534|5.6|60|30|2.2|59|25|Zacken
+Ritter Sport Alpenmilch|553|7.2|54|34|2.5|53|25|Stücke
+Ritter Sport Nugat|560|5.6|54|35.7|2.9|51|25|Stücke
+Ritter Sport Voll-Nuss|577|8.5|44|41|4|43|25|Stücke
+Ritter Sport Marzipan|501|6.8|53|27|6|49|25|Stücke
+Ritter Sport Joghurt|574|6.5|52|37.5|1.2|51|25|Stücke
+Lindt Lindor Milch|616|4.8|45|46|1.8|43|12.5|Kugel
+Lindt Excellence 70 %|566|9.5|34|41|12|29|20|Stücke
+Lindt Excellence 85 %|584|12.5|22|46|14|15|20|Stücke
+Lindt Goldhase Milch|540|7.1|55|32|2|54|25|Portion
+Ferrero Rocher|603|8.2|44.4|42.7|4.5|39.9|12.5|Stück
+Raffaello|628|7.2|38.3|48.6|5|33|10|Stück
+Mon Chéri|451|3|52|19.5|2.4|45|10.5|Stück
+Duplo|555|6|56|33.8|2.4|51|18|Riegel
+Hanuta|539|7.9|53.5|32|3.6|39|22|Stück
+Kinder Riegel|566|8.7|53.5|35|1|53.3|21|Riegel
+Kinder Schokolade|566|8.7|53.5|35|1|53.3|12.5|Riegel
+Kinder Bueno|572|8.6|49.5|37.3|2.4|41.2|43|Packung
+Kinder Country|561|8.7|53.8|34.3|1.2|46|23.5|Riegel
+Kinder Joy|557|8.6|53.3|34.2|1.5|52.6|20|Stück
+Kinder Überraschung|566|8.7|53.5|35|1|53.3|20|Ei
+Kinder Pinguí|450|7|38|29.7|1.3|30|30|Stück
+Kinder Maxi King|530|8.1|36.5|38.8|1.8|30|35|Stück
+Milchschnitte|421|7.9|34.4|27.9|1|29.5|28|Stück
+Yogurette|576|4.7|55|37.3|0.8|54.8|12.5|Riegel
+Giotto|561|8.5|49|36.5|3|42|4.3|Kugel
+Nimm2 Bonbons|389|0|92.5|0.1|0|71|6|Bonbon
+Werther's Original Bonbons|424|0.1|85.7|8.9|0.1|71|5|Bonbon
+Corny Müsliriegel Schoko|443|6.2|66|16|4.6|28|25|Riegel
+Corny Big Erdnuss-Schoko|466|9|60|20|4|28|50|Riegel
+Nussini Riegel|560|6|54|35|3|48|31|Riegel
+Knoppers|546|9.2|50.5|33.5|3|35|25|Stück
+Knoppers NussRiegel|535|8.8|51|32|3.4|36|40|Riegel
+Balisto Korn-Mix|499|6.8|60|25|4|41|37|Packung
+Oreo Kekse|474|5.4|68|19|2.7|38|11|Keks
+Prinzen Rolle|476|5.9|69|19|3.6|33|25|Keks
+Leibniz Butterkeks|440|8.1|74|12|2.5|22|5|Keks
+Leibniz Choco|503|7.7|62|24|3|37|14|Keks
+Pick Up Choco|514|6.4|62|26|3|36|28|Riegel
+#Österreichische Süßigkeiten
+Manner Neapolitaner|512|5.7|63|25|4.7|46|25|3 Schnitten
+Manner Neapolitaner Vollkorn|498|7.6|55|25|8.4|34|25|3 Schnitten
+Manner Zitronen Schnitten|512|3.7|68|25|1.6|46|25|3 Schnitten
+Manner Mozart Mignon|520|5.6|63|26|3|49|25|Portion
+Casali Rum-Kokos|467|2.9|67|18.5|3|59|8|Kugel
+Casali Schoko-Bananen|402|2.4|77|9|1.7|63|12|Stück
+Napoli Dragee Keksi|482|6.7|67|20|2.6|51|30|Portion
+Mozartkugel|480|5.5|58|24|3.5|52|20|Kugel
+Mirabell Mozartkugel|486|5.4|59|24.5|3.4|53|17|Kugel
+Bensdorp Schokolade Milch|540|7|56|32|2|55|25|Rippe
+Bobby Riegel|460|4.4|69|18|2|55|40|Riegel
+Heindl Schoko-Maroni|440|4|58|20|4|46|13|Stück
+Niemetz Schwedenbombe|427|3.8|61|18|2.5|50|20|Stück
+Tortenecken Manner|525|6|60|28|4|43|25|Stück
+Haribo Goldbären|343|6.9|77|0.5|0|46|25|Portion
+Haribo Tropifrutti|344|6.6|78|0.5|0|46|25|Portion
+Haribo Happy Cola|348|7.7|78|0.5|0|47|25|Portion
+Haribo Saure Pommes|355|6|80|0.5|0|52|25|Portion
+Haribo Phantasia|343|6.6|77|0.5|0|46|25|Portion
+Haribo Color-Rado|362|5.8|78|2.2|0.5|49|25|Portion
+Haribo Lakritz Schnecken|325|5|74|0.5|2|41|25|Portion
+Haribo Pico-Balla|364|2.3|80|3|0.5|51|25|Portion
+Trolli Saure Glühwürmchen|337|5.5|78|0.2|0|50|25|Portion
+Katjes Yoghurt-Gums|335|0.1|82|0.2|0|52|25|Portion
+Katjes Grün-Ohr Hase|337|0.1|82|0.2|0|53|25|Portion
+Maoam Kaubonbons|393|1.1|82|6.5|0|58|22|Stange
+Mentos Mint|385|0|91|2|0|71|2.7|Dragee
+Fritt Kaustreifen|394|1.5|83|6.2|0|56|11.6|Streifen
+Chupa Chups Lolly|387|0|96|0.1|0|77|12|Lolly
+Tic Tac Mint|389|0|96|0.5|0|94|0.5|Dragee
+Skittles|401|0|90.6|4.2|0|89.8|38|Packung
+Sour Patch Kids|356|0.1|88|0.1|0|70|28|Portion
+Popcorn salzig|476|9|54|22|12|1|50|Portion
+Popcorn Mikrowelle Butter|495|8|52|27|10|1.5|45|Portion
+Zuckerwatte|390|0|98|0|0|98|30|Portion
+Gebrannte Mandeln|500|12|50|27|6|46|50|Portion
+#Chips & Snacks
+Pringles Original|536|5.9|51|34|4|0.7|30|Portion
+Pringles Sour Cream & Onion|529|5.8|53|32|3.8|2.5|30|Portion
+Pringles Paprika|533|6|52|33|4|2.5|30|Portion
+Pringles Hot & Spicy|530|6|52|32|3.6|2.5|30|Portion
+Kelly's Chips Classic|530|6|50|33|4.5|0.5|30|Portion
+Kelly's Chips Paprika|530|6.2|50|33|4.5|2.5|30|Portion
+Kelly's Riffels|529|6.2|50|33|4.5|2|30|Portion
+Kelly's Popcorn|470|9|55|21|11|1|30|Portion
+Kelly's Snips|495|10|56|24.5|4|2.5|30|Portion
+Soletti Salzstangen|378|11|76|3.2|4|2.5|30|Portion
+Funny-frisch Chips Ungarisch|535|5.7|50|34|4.4|2.9|30|Portion
+Funny-frisch Chipsfrisch Gesalzen|539|5.5|49|35|4.3|0.5|30|Portion
+Funny-frisch Erdnuss Flippies|501|12|52|26|3.7|2.2|30|Portion
+Lay's Classic|536|6.2|50|34|4.3|0.5|30|Portion
+Doritos Nacho Cheese|497|7|59|25|5|3|30|Portion
+Doritos Sweet Chili|492|6.4|60|24|5.5|4.7|30|Portion
+Cheetos Käse|503|6.5|60|26|1.5|5|30|Portion
+Takis Fuego|490|6|58|26|5|2|30|Portion
+Chio Tortillas Original|489|6.2|63|23|5|0.7|30|Portion
+Crunchips Paprika|526|5.7|51|32|4.3|2.9|30|Portion
+NicNac's|506|14|44|30|4|7|30|Portion
+TUC Original|482|8.3|63|21|2.4|7.2|4|Cracker
+Reiswaffel Schoko|495|6|63|24|3|33|17|Stück
+Erdnüsse geröstet gesalzen|613|26|13|49|7.5|5|30|Portion
+Wasabi-Nüsse|460|15|56|18|4|10|30|Portion
+Minisalami Snack|485|24|1.5|42|0.5|1|25|Stück
+#Eis
+Magnum Classic|296|3.5|29.5|18|1.5|26|79|Stück
+Magnum Mandel|328|4.9|30|20.5|2|26|82|Stück
+Magnum White|293|3.5|32|16.5|0|29.5|79|Stück
+Magnum Double Karamell|357|3.5|37|21.5|1.5|32|73|Stück
+Cornetto Classico|304|4|34|17|1.5|22|75|Stück
+Cornetto Erdbeer|252|2.3|38|10|1|25|79|Stück
+Twister Eis|105|0.7|21|2|0.3|17|80|Stück
+Solero Exotic|97|1.3|17|2.7|0.5|15|92|Stück
+Calippo Cola|84|0|20.5|0|0|16|105|Stück
+Jolly Eskimo|81|0.1|20|0|0.2|17|63|Stück
+Eskimo Twinni|85|0.3|20|0.4|0.3|17|70|Stück
+Brickerl Eskimo|262|3|26|16|1|23|42|Stück
+Nogger Classic|321|4|31|20|1.8|26|72|Stück
+Capri Eis|81|0.1|20|0|0.2|18|57|Stück
+Ben & Jerry's Cookie Dough|270|4|31|14|1|25|85|Portion
+Ben & Jerry's Chocolate Fudge Brownie|255|4.5|29|13|2|25|85|Portion
+Ben & Jerry's Peanut Butter Cup|300|6|26|19|1.5|22|85|Portion
+Häagen-Dazs Vanilla|247|4.2|19.6|16.6|0|18|83|Portion
+Kinder Bueno Eis|310|4.5|33|17.5|1|26|60|Stück
+Snickers Eis|360|7|35|21|1.5|28|46|Riegel
+Oreo Eis Sandwich|290|3.5|41|12.5|1.5|24|50|Stück
+McFlurry|185|4|27|6.5|0.5|21|180|Becher
+Eiskugel Milcheis|200|3.5|24|10|0.5|21|60|Kugel
+Eiskugel Fruchteis|120|0.5|29|0.3|0.7|26|60|Kugel
+Eiskaffee mit Schlag|120|2|13|6.5|0|12|300|Glas
+#Fast Food
+Big Mac|235|12.5|19.5|11.5|1.4|4|216|Stück
+Cheeseburger McDonald's|258|13.5|26|10.5|1.8|6|116|Stück
+Hamburger McDonald's|243|12.5|29|8|1.9|6|105|Stück
+McChicken|237|10|24.5|10.5|1.7|3.2|178|Stück
+McRib|236|10.5|21.5|11.8|1.3|5|211|Stück
+Double Cheeseburger McDonald's|270|16.5|19|14|1.3|4.5|165|Stück
+Chicken McNuggets|250|15.5|17|13|1|0.3|17|Stück
+McDonald's Pommes|289|3.2|36|14|3.7|0.4|114|Mittel
+McToast Käse-Schinken|258|14|28|9.5|1.7|3|95|Stück
+Chicken Wrap McDonald's|224|11|22|10|1.5|2.5|200|Stück
+Apfeltasche McDonald's|290|2.5|33|16|1.5|12|80|Stück
+Whopper|233|10|18|13|1.3|4|274|Stück
+Whopper Jr.|237|10.5|21|12.5|1.5|4.5|145|Stück
+Chili Cheese Burger|260|14|22|13|1.5|4.5|125|Stück
+Onion Rings|330|4.5|38|17.5|3|5|90|Portion
+Chili Cheese Nuggets|300|8|28|17|2|2|19|Stück
+Crispy Chicken Burger|245|10|25|11.5|1.6|3.5|180|Stück
+KFC Zinger Burger|240|12|23|11|1.5|3|185|Stück
+KFC Hot Wings|298|18|13|19|1|0.5|25|Stück
+KFC Filet Bites|230|19|14|11|1|0.3|20|Stück
+KFC Coleslaw|125|1|10|9|1.7|9|110|Portion
+Subway Chicken Teriyaki|140|10|21|2|1.5|6|270|15 cm
+Subway Italian B.M.T.|185|9|18|8|1.5|3|230|15 cm
+Subway Veggie Delite|125|5|22|1.5|2|3.5|165|15 cm
+Döner Kebab|215|12|20|9.5|1.7|2.5|400|Stück
+Dürüm Döner|210|11|20|9.5|1.5|2|420|Stück
+Lahmacun|215|9|28|7.5|2|2.5|250|Stück
+Pide mit Käse|260|11|32|10|1.7|2|300|Stück
+Hot Dog|255|9.5|23|14|1.2|4|150|Stück
+Leberkäsesemmel|280|12|22|16|1.2|1.5|200|Stück
+Currywurst mit Sauce|215|9|9|16|0.7|7|250|Portion
+Pizza Margherita Restaurant|235|10|31|8|2|3|350|Stück
+Pizza Salami Restaurant|255|11|29|10.5|2|3|380|Stück
+Pizza Prosciutto Restaurant|225|11.5|28.5|7.5|2|3|390|Stück
+Starbucks Caramel Frappuccino|95|1.3|14|3.8|0|13.5|355|Tall
+Starbucks Caffè Latte|54|3.5|5|2.2|0|5|355|Tall
+Bubble Tea Milchtee|75|0.7|15.5|1.2|0|11|500|Becher
+Churros mit Zucker|390|5|48|20|2|13|60|Portion
+Donut mit Schokoglasur|420|5.5|50|22|2|23|60|Stück
+#Tiefkühl & Fertiggerichte
+Dr. Oetker Ristorante Mozzarella|253|10|24|12.5|1.7|3|335|Pizza
+Dr. Oetker Ristorante Salami|274|10|25|14.5|1.8|3|320|Pizza
+Dr. Oetker Ristorante Prosciutto|226|9.8|25|9.3|1.6|3|330|Pizza
+Dr. Oetker Ristorante Thunfisch|241|10|23|11.5|1.7|3|355|Pizza
+Dr. Oetker Ristorante Quattro Formaggi|265|10|25|13.5|1.4|3|340|Pizza
+Dr. Oetker Die Ofenfrische Salami|251|10.5|31|9|2|4|390|Pizza
+Wagner Steinofen Salami|258|10.5|27|11.5|1.8|3|320|Pizza
+Wagner Big City Pizza|255|10.5|30|10|1.8|4|400|Pizza
+Gustavo Gusto Margherita|228|9.8|29|7.5|2|2.5|410|Pizza
+Bistro Baguette Salami|261|10|28|11.5|2|3.5|125|Stück
+Iglo Fischstäbchen|188|13|15|8.5|1.2|0.7|30|Stück
+Iglo Chicken Nuggets|227|13.5|17|11.5|1.5|0.7|20|Stück
+Iglo Cremespinat|48|2.3|4|2.2|1.5|1.5|150|Portion
+Iglo Schlemmerfilet Bordelaise|175|11.5|8|10.5|0.7|1.5|190|Portion
+Lasagne Bolognese tiefgekühlt|140|7|12.5|6.8|1.2|3|400|Packung
+Kroketten tiefgekühlt|190|3|24|8.5|2.5|0.7|150|Portion
+Potato Wedges tiefgekühlt|155|2.5|23|5.5|3|0.5|150|Portion
+Frühlingsrollen tiefgekühlt|195|5|24|8.5|2|3|50|Stück
+Ravioli in Tomatensauce Dose|82|3|13.5|1.7|1|3|400|Portion
+Maggi 5 Minuten Terrine Spaghetti|95|2.8|16|2.1|1|3|305|Becher
+Knorr Spaghetteria Carbonara|120|4|18|3.5|0.8|2|300|Portion
+Yum Yum Instantnudeln zubereitet|75|1.6|10|3.2|0.5|0.5|360|Packung
+Cup Noodles zubereitet|85|2|11|3.5|0.7|0.8|320|Becher
+Germknödel tiefgekühlt|285|7|50|6|2|15|150|Stück
+Marillenknödel tiefgekühlt|190|4.5|34|3.5|1.5|11|70|Stück
+Kaiserschmarrn fertig|240|7|35|7.5|1.2|14|250|Portion
+Apfelstrudel tiefgekühlt|230|3|33|9.5|2|15|150|Stück
+Topfenstrudel tiefgekühlt|245|7|30|10.5|1|14|150|Stück
+Käsespätzle fertig|195|8|21|8.5|1.2|1.5|350|Portion
+#Limo & Energy
+Coca-Cola|42|0|10.6|0|0|10.6|330|Dose
+Coca-Cola Zero|0|0|0|0|0|0|330|Dose
+Fanta Orange|38|0|9|0|0|9|330|Dose
+Sprite|34|0|8.2|0|0|8.2|330|Dose
+Pepsi|43|0|10.9|0|0|10.9|330|Dose
+Pepsi Max|0|0|0|0|0|0|330|Dose
+Almdudler|35|0|8.5|0|0|8.5|350|Flasche
+Red Bull|46|0|11|0|0|11|250|Dose
+Red Bull Sugarfree|3|0|0|0|0|0|250|Dose
+Monster Energy|48|0|12|0|0|11|500|Dose
+Monster Energy Ultra|3|0|0.9|0|0|0|500|Dose
+Rauch Eistee Pfirsich|29|0|7|0|0|6.9|500|Flasche
+Capri-Sun Orange|20|0|4.7|0|0|4.6|200|Beutel
+Gatorade|24|0|5.9|0|0|5.9|500|Flasche
+Powerade Mountain Blast|17|0|4.1|0|0|4.1|500|Flasche
+Schartner Bombe Orange|38|0|9.3|0|0|9.2|330|Dose
+Spezi|43|0|10.5|0|0|10.5|330|Flasche
+Dr Pepper|27|0|6.9|0|0|6.9|330|Dose
+7UP|42|0|10.5|0|0|10.5|330|Dose
+Mezzo Mix|43|0|10.6|0|0|10.5|330|Flasche
+Fritz-Kola|42|0|9.9|0|0|9.9|330|Flasche
+Club-Mate|20|0|5|0|0|5|500|Flasche
+Vitamin Water|19|0|4.5|0|0|4.5|500|Flasche
+#Protein & Fitness
+Barebells Riegel|360|36|29|15|6|2.5|55|Riegel
+ESN Designer Bar|370|33|33|16|8|3|45|Riegel
+More Protein Bar|360|33|32|14|9|3|50|Riegel
+Snickers Hi Protein|390|33|35|14|2|18|57|Riegel
+Mars Hi Protein|370|32|38|11|2|22|59|Riegel
+Corny Protein Riegel|376|30|36|14|5|3|50|Riegel
+Ehrmann High Protein Pudding|76|10|5.5|1.5|0.2|4.5|200|Becher
+Milbona High Protein Pudding|76|10|5.7|1.5|0.2|4.5|200|Becher
+High Protein Joghurt|61|10|5|0.1|0|4.5|200|Becher
+High Protein Milchreis|89|8.5|11|1.2|0.3|4.5|180|Becher
+Protein Chips|400|38|33|12|6|3|40|Packung`;
 const norm=s=>String(s||'').toLowerCase().replace(/ä/g,'a').replace(/ö/g,'o').replace(/ü/g,'u').replace(/ß/g,'ss').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
 const foods=[],cats=[];let cat='';
-RAW.split('\n').forEach(l=>{if(l[0]==='#'){cat=l.slice(1);cats.push(cat);return;}const p=l.split('|'),n=p.slice(1,8).map(Number),ml=cat==='Getränke'||p[8]==='Glas'||p[0]==='Isotonisches Getränk'||/^Protein(shake|drink)/.test(p[0]);foods.push({name:p[0],kcal:n[0],protein:n[1],carbs:n[2],fat:n[3],fiber:n[4],sugar:n[5],portion:n[6],label:p[8],cat,unit:ml?'ml':'g',drink:ml,key:norm(p[0])});});
+RAW.split('\n').forEach(l=>{if(l[0]==='#'){cat=l.slice(1);cats.push(cat);return;}const p=l.split('|'),n=p.slice(1,8).map(Number),ml=cat==='Getränke'||cat==='Limo & Energy'||/^(Starbucks|Bubble Tea|Eiskaffee)/.test(p[0])||p[8]==='Glas'||p[0]==='Isotonisches Getränk'||/^Protein(shake|drink)/.test(p[0]);foods.push({name:p[0],kcal:n[0],protein:n[1],carbs:n[2],fat:n[3],fiber:n[4],sugar:n[5],portion:n[6],label:p[8],cat,unit:ml?'ml':'g',drink:ml,key:norm(p[0])});});
 const SYN={kartoffel:'erdapfel',kartoffeln:'erdapfel',pommes:'pommes',quark:'topfen',brotchen:'semmel',hahnchen:'huhn',hahnchenbrust:'huhnerbrust',hendl:'huhn',poulet:'huhn',paradeiser:'tomate',aubergine:'melanzani',blumenkohl:'karfiol',rosenkohl:'kohlsprossen',hackfleisch:'faschiertes',hack:'faschiertes',sahne:'obers',pfannkuchen:'palatschinken',pilze:'champignons',pfifferlinge:'eierschwammerl',aprikose:'marille',aprikosen:'marillen',pflaume:'zwetschken',pflaumen:'zwetschken',frikadelle:'faschierte laibchen',feldsalat:'vogerlsalat',meerrettich:'kren',eis:'speiseeis',weisskohl:'weisskraut',rotkohl:'rotkraut',joghurt:'joghurt',jogurt:'joghurt',yoghurt:'joghurt',eier:'ei',nudel:'nudeln',pasta:'nudeln',reiswaffeln:'reiswaffel',wurstel:'frankfurter',wiener:'wiener',doner:'kebap',kebab:'kebap',whey:'whey',eiweisspulver:'whey',proteinpulver:'proteinpulver',haferbrei:'haferbrei',porridge:'haferbrei',sprudel:'mineralwasser',coke:'cola',brause:'limonade',pute:'puten',truthahn:'puten',kichererbse:'kichererbsen',bohne:'bohnen',nuss:'nusse',cashew:'cashews',mandel:'mandeln',walnuss:'walnusse',beere:'beeren',erdbeere:'erdbeeren',ruhreier:'ruhrei',steak:'steak',schnitzel:'schnitzel',kakao:'kakao'};
 const dist=(a,b,m)=>{if(Math.abs(a.length-b.length)>m)return 9;let r=Array.from({length:b.length+1},(_,i)=>i);for(let i=1;i<=a.length;i++){let q=[i],lo=i;for(let j=1;j<=b.length;j++){q[j]=Math.min(r[j]+1,q[j-1]+1,r[j-1]+(a[i-1]===b[j-1]?0:1));lo=Math.min(lo,q[j]);}if(lo>m)return 9;r=q;}return r[b.length];};
 function scoreKey(key,terms){

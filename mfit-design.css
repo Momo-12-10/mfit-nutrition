@@ -721,3 +721,8 @@ main .t-jump{margin:14px -16px 4px}main .m2-rowhead.out{scroll-margin-top:12px}
 .m2-chips{touch-action:pan-x pan-y}
 main,.m2-sheet{hyphenate-limit-chars:11 5 5;-webkit-hyphenate-limit-before:5;-webkit-hyphenate-limit-after:5}
 main{scroll-padding-top:66px}main .m2-rowhead.out{scroll-margin-top:0}
+
+/* v245 */
+.v-row{display:flex;align-items:center;justify-content:space-between;gap:10px}.v-row .t-check{margin:12px 0!important}.v-row button{flex:none}
+#fList .f-chips{margin:8px 0 4px}
+#fList .f-brands{display:grid;grid-auto-flow:column;grid-template-rows:auto auto;grid-auto-columns:max-content;overflow-x:auto;gap:8px;margin:8px -20px 4px;padding:0 20px;scrollbar-width:none}

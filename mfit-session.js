@@ -31,7 +31,21 @@ const counts=()=>({done:s.ex.reduce((a,e)=>a+work(e).filter(x=>x.done).length,0)
 /* duel: finished sets against the same set last time */
 function duel(){let kg=0,rp=0,n=0,wt=false;s.ex.forEach(e=>work(e).forEach(x=>{if(!x.done||x.pr==null)return;n++;const k=parseFloat(x.kg)||0,r=parseInt(x.reps)||0;if(k||x.pk){wt=true;kg+=k*r-x.pk*x.pr;}else if(e.unit==='Wdh.')rp+=r-x.pr;}));if(!n)return null;const v=wt?kg:rp;return {v,text:(v>0?'+':'')+num(v)+(wt?' kg':' Wdh.')};}
 const better=x=>{if(!x.done||x.pr==null)return '';const a=(parseFloat(x.kg)||0),r=parseInt(x.reps)||0,now=a?a*(1+r/30):r,old=x.pk?x.pk*(1+x.pr/30):x.pr;return now>old+.01?' up':now<old-.01?' down':'';};
-function say(t){if(!opt().voice||!('speechSynthesis' in window))return;try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='de-AT';const v=speechSynthesis.getVoices().find(v=>/^de/i.test(v.lang));if(v)u.voice=v;u.rate=1.02;speechSynthesis.speak(u);}catch(e){}}
+/* iPhone: cancel() directly followed by speak() swallows the text, a language without a voice stays silent,
+   and utterances may be cleaned up while speaking. So: wait after cancel, choose a real voice, keep a reference. */
+let voices=[],uttr=null,sayTimer=0,heard=false,failed=0;
+const loadVoices=()=>{try{voices=speechSynthesis.getVoices()||[];}catch(e){}};
+if('speechSynthesis' in window){loadVoices();try{speechSynthesis.addEventListener('voiceschanged',loadVoices);}catch(e){speechSynthesis.onvoiceschanged=loadVoices;}}
+function voice(){if(!voices.length)loadVoices();const g=voices.filter(v=>/^de([-_]|$)/i.test(v.lang));return g.find(v=>/AT/i.test(v.lang)&&v.localService)||g.find(v=>/de[-_]DE/i.test(v.lang)&&v.localService)||g.find(v=>v.localService)||g[0]||null;}
+function say(t,test){
+ if(!test&&!opt().voice||!('speechSynthesis' in window))return;const S=speechSynthesis;clearTimeout(sayTimer);
+ const go=retry=>{try{const u=uttr=new SpeechSynthesisUtterance(t),v=retry?null:voice();u.lang=v?v.lang.replace('_','-'):'de-DE';if(v)u.voice=v;u.rate=1;u.volume=1;let on=false;u.onstart=()=>{on=heard=true;failed=0;test?.(true);};u.onend=()=>{if(uttr===u)uttr=null;};
+  S.resume();S.speak(u);
+  sayTimer=setTimeout(()=>{if(on||uttr!==u&&uttr)return;S.cancel();if(!retry)sayTimer=setTimeout(()=>go(true),120);else{failed++;if(test)test(false);else if(failed===2&&!heard)toast('Die Stimme bleibt stumm. Prüfe Lautstärke und Stummschalter.');}},1500);}catch(e){test?.(false);}};
+ if(S.speaking||S.pending){S.cancel();sayTimer=setTimeout(()=>go(false),120);}else go(false);
+}
+/* small test: must be called from a tap */
+function testVoice(done){if(!('speechSynthesis' in window))return done(false);let d=false;say('Hallo, ich bin deine Trainer-Stimme. Los geht es!',ok=>{if(d)return;d=true;done(ok);});}
 /* supersets: linked neighbours are done in turns, rest comes after the last one */
 function groups(){const g=[];s.ex.forEach((e,i)=>{if(i&&s.ex[i-1].link)g.at(-1).push(e);else g.push([e]);});return g;}
 const groupOf=e=>groups().find(g=>g.includes(e))||[e];
@@ -143,6 +157,6 @@ function finish(){
  };
 }
 function add(e){if(!s){start(e.name,[e]);return;}s.ex.push(makeEx(e));save();open();const bd=root.querySelector('.m2-s-body');bd.scrollTop=bd.scrollHeight;}
-window.mfitSession={tools:{say,beep,clock,opt,setOpt,unlock(){try{audio=audio||new (window.AudioContext||window.webkitAudioContext)();audio.resume();}catch(e){}}},start,open,add,pick,library,active:()=>s?{title:s.title,...counts()}:null};
+window.mfitSession={tools:{testVoice,say,beep,clock,opt,setOpt,unlock(){try{audio=audio||new (window.AudioContext||window.webkitAudioContext)();audio.resume();}catch(e){}}},start,open,add,pick,library,active:()=>s?{title:s.title,...counts()}:null};
 if(s){ensure();run();}
 })();

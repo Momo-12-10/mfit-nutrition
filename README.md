@@ -108,3 +108,6 @@ Supabase-RLS-Prüfung und Einrichtung: [SUPABASE_SECURITY_SETUP.md](./SUPABASE_S
 - `mfit-recipes.js` Rezeptdetails, Essensplan, Einkaufsliste, `mfit-goals.js` Kraftziele, `mfit-football.js` Fußball, `mfit-search.js` Suche
 - Bilder: `img/hero` (freigestellte Figuren, `tools/3d/hero.cjs`), `img/food` (Rezepte, `tools/food/food.py` mit Blender)
 - Beim Zeichnen wird nur die offene Seite neu aufgebaut (`refresh()` in `mfit-app.js`)
+
+## Produktdaten
+`data/produkte.txt`: rund 15.000 Markenprodukte. Contains data from [Open Food Facts](https://world.openfoodfacts.org), made available under the [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Auch die hier gekürzte und bereinigte Fassung steht unter der ODbL 1.0. Der Programmcode ist davon nicht betroffen.
