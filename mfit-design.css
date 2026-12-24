@@ -505,3 +505,36 @@ main .m2-chips button[aria-pressed=true]{background:var(--text);color:var(--bg)}
 .m2-status:empty{display:none!important}
 .m2-sheet .m2-picklist button{display:flex;align-items:center;gap:12px;padding:9px 2px}
 .m2-sheet .m2-picklist button{justify-content:flex-start}
+
+/* v230 fast food logging */
+.f-meals,.f-tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:0 0 12px}
+.m2-sheet .f-meals button,.m2-sheet .f-tabs button{min-height:44px;padding:4px;background:var(--surface2);color:var(--text);font-size:14px;font-weight:600;overflow:hidden;text-overflow:ellipsis}
+.m2-sheet .f-meals button[aria-pressed=true]{background:var(--text);color:var(--bg)}
+.f-tabs{margin:12px 0 4px}
+.m2-sheet .f-tabs button{background:transparent;color:var(--muted);border-radius:0;border-bottom:3px solid transparent}
+.m2-sheet .f-tabs button[aria-pressed=true]{color:var(--text);border-color:var(--accent)}
+.f-row{display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--line)}
+.m2-sheet .f-row .f-main,main .m2-entry .f-main{flex:1;min-width:0;display:block;padding:11px 0;background:transparent;color:var(--text);text-align:left;border-radius:0;min-height:44px}
+main .m2-entry .f-main{padding:2px 0}
+.f-main b,.f-main small{display:block;overflow-wrap:anywhere}.f-main b{font-weight:600}.f-main small{font-size:14px;font-weight:500;line-height:1.4}
+.m2-sheet .f-row .m2-icon.ok{background:var(--accent);color:var(--on-accent)}
+#fList h3{margin:18px 0 4px}
+.f-cats{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.m2-sheet .f-cats button{background:var(--surface2);color:var(--text);min-height:52px;text-align:left;font-size:15px;font-weight:600}
+.f-title{font-size:19px;margin-bottom:4px}
+.f-amount{display:flex;align-items:center;gap:10px;margin:8px 0 12px}
+.f-amount input.m2-bignum:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=color]):not([type=file]){flex:1;min-width:0;padding:10px}
+.f-amount span{color:var(--muted);font-weight:600}
+.m2-sheet .f-amount .m2-icon{font-size:26px;font-weight:500;width:52px;height:52px}
+.f-chips{display:flex;flex-wrap:wrap;gap:8px}
+.m2-sheet .f-chips button{background:var(--surface2);color:var(--text);font-size:14px;font-weight:600;padding:8px 14px}
+.m2-sheet .f-chips button[aria-pressed=true]{background:var(--text);color:var(--bg)}
+.f-nutri{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:20px 0}
+.f-nutri b{display:block;font:750 24px/1.1 var(--display)}.f-nutri small{font-size:13px}
+.f-foot{display:flex;justify-content:space-between;margin-top:8px}
+.m2-sheet button.m2-link{background:transparent;color:var(--accent-text);padding:0 2px;min-height:44px}
+main button.f-extra{font-size:14px;margin-top:2px}
+#m2Toast.act{pointer-events:auto;display:flex;align-items:center;gap:12px;padding:6px 8px 6px 18px}
+#m2Toast button{flex:none;white-space:nowrap;min-height:44px;padding:0 12px;border:0;border-radius:10px;background:transparent;color:inherit;text-decoration:underline;font:750 15px var(--body)}
+#m2Toast:not(.on){pointer-events:none}
+@media(max-width:350px){.m2-sheet .f-meals button{font-size:13px;letter-spacing:-.02em}}
