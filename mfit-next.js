@@ -15,7 +15,7 @@ const sum=(arr,key)=>arr.reduce((n,x)=>n+(Number(x&&x[key])||0),0);
 function addCard(parent,id,kicker,title,html,after){
  if(!parent||$(id))return;
  const el=document.createElement('article');el.id=id;el.className='card mfit-next-card';
- el.innerHTML='<div class="mfit-next-head"><div><span class="settings-kicker">'+kicker+'</span><h2>'+title+'</h2></div><span class="mfit-next-mark" aria-hidden="true">✦</span></div>'+html;
+ el.innerHTML='<div class="mfit-next-head"><div><span class="settings-kicker">'+kicker+'</span><h2>'+title+'</h2></div><span class="mfit-next-mark" aria-hidden="true"></span></div>'+html;
  if(after&&after.parentNode===parent)after.insertAdjacentElement('afterend',el);else parent.appendChild(el);
 }
 function ring(label,value,target,unit,kind){

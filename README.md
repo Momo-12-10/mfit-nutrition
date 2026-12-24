@@ -15,7 +15,7 @@ Installierbare Fitness- und Ernährungs-Web-App (PWA), gehostet über GitHub Pag
 ## Daten und externe Dienste
 Einträge werden lokal im Browser gespeichert. Nach Anmeldung können MFit-Daten auf ausdrückliche Aktion in das private Supabase-Konto gesichert oder von dort wiederhergestellt werden. Es gibt derzeit keine automatische Hintergrund-Synchronisierung.
 
-Bei der Barcode-Produktsuche wird die EAN an Open Food Facts übermittelt. Für den Kamera-Barcode-Scan kann html5-qrcode von unpkg.com geladen werden. Rezeptbilder können von externen Bildservern bezogen werden.
+Bei der Barcode-Produktsuche wird die EAN an Open Food Facts übermittelt. Der Kamera-Barcode-Scan (html5-qrcode) ist in der App enthalten. Rezeptbilder können von externen Bildservern bezogen werden.
 
 ## Grenzen und Veröffentlichung
 - Lebensmitteldaten und Nährwerte sind Schätzwerte; Verpackungsangaben haben Vorrang.
@@ -88,3 +88,10 @@ Supabase-RLS-Prüfung und Einrichtung: [SUPABASE_SECURITY_SETUP.md](./SUPABASE_S
 - Ein Designsystem: `mfit-design.css` bestimmt das Aussehen, ältere Layoutregeln liegen in `mfit-base.css` in `@layer legacy`. Schrift: Sofia Sans (OFL), lokal eingebunden.
 - Behoben: Wasser wird täglich zurückgesetzt, Einstellungen sowie Rezepte und Einkauf öffnen richtig, der Calisthenics-Plan ist wieder sichtbar.
 - Neue Speicherschlüssel: `mfit_session_v210`, `mfit_active_plan_v210`, `mfit_endurance_v210`, `mfit_water_day`, `mfit_water_history`. Bestehende Daten bleiben erhalten.
+
+## Version 220: 3D-Übungen und App-Gefühl
+
+- Eigene 3D-Figur für alle Übungen mit Bewegung, Drehen per Wisch und markierten Muskeln (`mfit-3d.js`, `mfit-figures.js`, Bilder in `img/ex`). Grundkörper: MakeHuman (CC0), Darstellung: three.js (MIT). Quellen in `tools/3d`. Fremde Übungsfotos wurden entfernt.
+- Fester App-Rahmen: Kopfzeile und Navigation bewegen sich nicht, kein Zoomen oder seitliches Verschieben, Startbild, Installationshinweis, neue App-Symbole.
+- Konto: neues Formular für Anmelden und Konto erstellen, verständliche Meldungen. Supabase und Barcode-Scanner werden lokal ausgeliefert.
+- Updates: alte und neue Dateien werden nicht mehr gemischt, die App lädt sich nach einem Update einmal selbst neu.

@@ -23,9 +23,9 @@ const styles=`
 @media(max-width:480px){#mfitFreeCoach{right:8px;bottom:calc(142px + env(safe-area-inset-bottom));width:calc(100vw - 16px);height:min(68dvh,600px)}}
 `;
 const style=document.createElement('style');style.textContent='@layer legacy{'+styles+'}';document.head.appendChild(style);
-const fab=document.createElement('button');fab.id='mfitFreeCoachFab';fab.type='button';fab.textContent='✦ MFit Coach';fab.setAttribute('aria-expanded','false');
+const fab=document.createElement('button');fab.id='mfitFreeCoachFab';fab.type='button';fab.textContent='MFit Coach';fab.setAttribute('aria-expanded','false');
 const panel=document.createElement('section');panel.id='mfitFreeCoach';panel.setAttribute('aria-label','MFit Free Coach');
-panel.innerHTML='<header><div><h2>✦ MFit Free Coach</h2><small>Kostenlos · direkt auf diesem Gerät</small></div><button id="mfitFreeCoachClose" type="button" aria-label="Chat schließen">Schließen</button></header><div id="mfitFreeCoachLog" aria-live="polite"></div><form id="mfitFreeCoachForm"><input id="mfitFreeCoachInput" autocomplete="off" placeholder="Frag mich oder gib einen Befehl …" aria-label="Nachricht"><button type="submit">Senden</button></form>';
+panel.innerHTML='<header><div><h2>MFit Free Coach</h2><small>Kostenlos · direkt auf diesem Gerät</small></div><button id="mfitFreeCoachClose" type="button" aria-label="Chat schließen">Schließen</button></header><div id="mfitFreeCoachLog" aria-live="polite"></div><form id="mfitFreeCoachForm"><input id="mfitFreeCoachInput" autocomplete="off" placeholder="Frag mich oder gib einen Befehl …" aria-label="Nachricht"><button type="submit">Senden</button></form>';
 document.body.append(fab,panel);
 const log=$('mfitFreeCoachLog');
 function say(text,who='bot',chips=[]){const node=document.createElement('div');node.className='mfit-free-msg '+who;node.textContent=text;log.appendChild(node);if(chips.length){const wrap=document.createElement('div');wrap.className='mfit-free-chips';chips.forEach(([label,cmd])=>{const b=document.createElement('button');b.type='button';b.textContent=label;b.addEventListener('click',()=>handle(cmd));wrap.appendChild(b)});log.appendChild(wrap)}log.scrollTop=log.scrollHeight}

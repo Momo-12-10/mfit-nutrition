@@ -19,7 +19,7 @@ const recipes=[
 function card(parent,id,kicker,title,body,after){
  if(!parent||$(id))return;
  const n=document.createElement('article');n.id=id;n.className='card mfit-ultimate-card';
- n.innerHTML='<div class="mfit-ultimate-head"><div><span class="settings-kicker">'+kicker+'</span><h2>'+title+'</h2></div><span class="mfit-ultimate-mark">✦</span></div>'+body;
+ n.innerHTML='<div class="mfit-ultimate-head"><div><span class="settings-kicker">'+kicker+'</span><h2>'+title+'</h2></div><span class="mfit-ultimate-mark"></span></div>'+body;
  if(after&&after.parentNode===parent)after.insertAdjacentElement('afterend',n);else parent.appendChild(n);
 }
 let liveSets=[],liveStarted=0,restTimer=null,restLeft=90,restDuration=90,restEndsAt=0,restPaused=true,liveSetSequence=1;

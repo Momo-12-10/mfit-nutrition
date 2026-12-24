@@ -30,7 +30,9 @@
  }
  function lock(v){busy=v;document.querySelectorAll('#mfitCloudAccount button').forEach(b=>b.disabled=v);}
  function credentials(){return {email:(byId('mfitCloudEmail')?.value||'').trim(),password:byId('mfitCloudPassword')?.value||''};}
- async function run(fn){if(busy)return;lock(true);try{await fn()}catch(e){say('Fehler: '+(e&&e.message?e.message:String(e)))}finally{lock(false)}}
+ const DE=[[/invalid login credentials/i,'E-Mail oder Passwort ist falsch.'],[/email not confirmed/i,'Bitte bestätige zuerst den Link in deiner E-Mail.'],[/already registered/i,'Für diese E-Mail gibt es schon ein Konto. Melde dich an.'],[/rate limit|too many/i,'Zu viele Versuche. Bitte warte ein paar Minuten.'],[/failed to fetch|network|load failed/i,'Keine Verbindung zum Server. Prüfe dein Internet und versuche es erneut.'],[/unable to validate email|invalid.*email/i,'Diese E-Mail-Adresse ist ungültig.'],[/weak|at least \d+ char/i,'Das Passwort ist zu schwach.']];
+ const german=t=>(DE.find(x=>x[0].test(t))||[0,t])[1];
+ async function run(fn){if(busy)return;lock(true);say('Einen Moment …');try{await fn()}catch(e){say(german(e&&e.message?e.message:String(e)))}finally{lock(false);if(byId('mfitCloudStatus')?.textContent==='Einen Moment …')say('')}}
  function snapshot(){return window.mfitCaptureLocalData?window.mfitCaptureLocalData():(()=>{const d={};for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k&&k.startsWith('mfit_'))d[k]=localStorage.getItem(k)}return d})()}
  function apply(payload){
   if(typeof window.mfitApplyDataSnapshot!=='function')throw new Error('Sichere Wiederherstellung ist nicht verfügbar. Bitte aktualisiere die App.');

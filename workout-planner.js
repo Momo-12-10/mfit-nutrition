@@ -94,7 +94,7 @@ function render(data){
   }else{
    const exerciseHtml=d.exercises.map((e,ei)=>{
     const secondary=esc((e.secondary||secondaryForExercise(e.name)).join('|'));
-    return '<div class="workout-exercise-item mfit-exercise-card"><div class="workout-exercise-copy"><b>'+esc(e.name)+'</b><small>'+esc(e.muscle)+' · '+esc(e.equipment)+' · '+e.sets+' Sätze × '+esc(e.reps)+' Wdh. · Pause '+esc(e.rest)+(e.kneeCare?' · Knie/Kreuzband beachten':'')+'</small></div><div style="width:112px;max-width:38%;margin-top:7px">'+exerciseIllustrationSvg(e.name)+'</div><div class="workout-exercise-actions"><button type="button" class="secondary smallbtn" onclick="mfitLoadPlanExercise('+di+','+ei+')">Tracken</button><button type="button" class="secondary exercise-detail-toggle" data-name="'+esc(e.name)+'" data-muscle="'+esc(e.muscle)+'" data-secondary="'+secondary+'" onclick="mfitToggleExerciseDetail(this)">Details</button></div></div>';
+    return '<div class="workout-exercise-item mfit-exercise-card"><div class="workout-exercise-copy"><b>'+esc(e.name)+'</b><small>'+esc(e.muscle)+' · '+esc(e.equipment)+' · '+e.sets+' Sätze × '+esc(e.reps)+' Wdh. · Pause '+esc(e.rest)+(e.kneeCare?' · Knie/Kreuzband beachten':'')+'</small></div>'+mfitFigure(e.name,e.muscle)+'<div class="workout-exercise-actions"><button type="button" class="secondary smallbtn" onclick="mfitLoadPlanExercise('+di+','+ei+')">Tracken</button><button type="button" class="secondary exercise-detail-toggle" data-name="'+esc(e.name)+'" data-muscle="'+esc(e.muscle)+'" data-secondary="'+secondary+'" onclick="mfitToggleExerciseDetail(this)">Details</button></div></div>';
    }).join('');
    content='<div class="workout-day-content"><div class="workout-method-line">'+esc(type.name)+' · '+esc(d.method)+'</div>'+exerciseHtml+'</div>';
   }
@@ -240,7 +240,7 @@ function anatomyMuscleSvg(primary,secondary,atlasMode=false){
  const key=latin.map(([id,de,la])=>'<div class="anatomy-key-item '+(main.has(id)?'is-primary':support.has(id)?'is-support':'')+'"><span class="anatomy-key-dot"></span><span><b>'+de+'</b><small>'+la+'</small></span></div>').join('');
  return '<div class="mfit-anatomy-graphic"><div class="mfit-anatomy-legend"><span><i class="mfit-dot-primary"></i>Hauptmuskel</span><span><i class="mfit-dot-support"></i>Unterstützend</span></div><svg class="anatomy-body-svg mfit-muscle-atlas" viewBox="0 0 500 380" role="img" aria-label="Anatomische Muskelübersicht, Vorder- und Rückansicht"><text x="140" y="16" text-anchor="middle" class="mfit-anatomy-viewlabel">VORDERANSICHT</text><text x="360" y="16" text-anchor="middle" class="mfit-anatomy-viewlabel">RÜCKANSICHT</text>'+body(0)+body(220)+'<path d="M250 27V345" stroke="#c5c5c5" stroke-dasharray="3 6" opacity=".7"/></svg><div class="anatomy-muscle-key">'+key+'</div></div>';
 }
-function renderNaturalBodyOverviews(){const svg=anatomyMuscleSvg([],[],true);document.querySelectorAll('.mfit-body-overview').forEach(host=>{host.innerHTML=svg;});}renderNaturalBodyOverviews();function exerciseIllustrationSvg(name){
+function renderNaturalBodyOverviews(){document.querySelectorAll('.mfit-body-overview').forEach(host=>{const g=selectedAnatomyGroup;if(host.dataset.group===g)return;host.dataset.group=g;host.innerHTML='<img class="m3-atlas" src="./img/ex/atlas-'+g+'.webp?v=220" alt="Vorder- und Rückansicht, ausgewählte Muskeln farbig" width="640" height="560">';});}function exerciseIllustrationSvg(name){
  const n=String(name).toLowerCase();
  const tests=[
   [/kniebeuge|squat|step.?up|ausfallschritt|split squat|lunge/,'squat'],
@@ -298,7 +298,8 @@ function renderNaturalBodyOverviews(){const svg=anatomyMuscleSvg([],[],true);doc
  const latin=group.subs.find(x=>ids.includes(x[0]))?.[2]||group.subs[0][2];
  return '<div class="exercise-detail-panel"><div class="anatomy-detail-visual"><div class="muscle-map-title">MUSKELATLAS · '+esc(muscle)+' <small>'+esc(latin)+'</small></div>'+anatomyMuscleSvg(ids,secondaryIds)+'<div class="anatomy-legend"><span><i class="primary-dot"></i>Hauptbeanspruchung</span><span><i class="secondary-dot"></i>Unterstützend</span></div></div><div class="exercise-demo-frames">'+exerciseIllustrationSvg(name)+'<small>Originale MFit-Bewegungsskizze · schematische Orientierung</small></div><div class="exercise-detail-copy"><b>Ausführung</b><br>'+esc(note)+'<br><br>Die Muskelkarte zeigt die ungefähre Beteiligung. Sie ist eine Lernhilfe, keine medizinische oder biomechanische Messung.</div></div>';
 }
-window.mfitToggleExerciseDetail=function(btn){const card=btn.closest('.mfit-exercise-card,.workout-exercise-item');if(!card)return;let panel=card.querySelector('.workout-exercise-detail');if(panel){panel.remove();btn.textContent='Details';return;}panel=document.createElement('div');panel.className='workout-exercise-detail';panel.innerHTML=detailHtml(btn.dataset.name||'',btn.dataset.muscle||'Ganzkörper',(btn.dataset.secondary||'').split('|').filter(Boolean),btn.dataset.image||'');card.appendChild(panel);btn.textContent='Schließen';};
+window.mfitToggleExerciseDetail=function(btn){return window.mfitOpen3D(btn.dataset.name||'',btn.dataset.muscle||'Ganzkörper');
+const card=btn.closest('.mfit-exercise-card,.workout-exercise-item');if(!card)return;let panel=card.querySelector('.workout-exercise-detail');if(panel){panel.remove();btn.textContent='Details';return;}panel=document.createElement('div');panel.className='workout-exercise-detail';panel.innerHTML=detailHtml(btn.dataset.name||'',btn.dataset.muscle||'Ganzkörper',(btn.dataset.secondary||'').split('|').filter(Boolean),btn.dataset.image||'');card.appendChild(panel);btn.textContent='Schließen';};
 function allLibraryExercises(){return exerciseCatalog.concat(readCustomExercises().map(e=>({...e,id:'custom',secondary:e.secondary||[]})));}
 let selectedAnatomyGroup='lower',selectedAnatomySub='all';
 const anatomyMuscleTargets={
@@ -320,7 +321,7 @@ window.mfitSelectMuscleFromAtlas=function(id){
 document.addEventListener('click',event=>{const path=event.target.closest?.('.mfit-muscle-hit');if(path)window.mfitSelectMuscleFromAtlas(path.dataset.muscleKey);});
 document.addEventListener('keydown',event=>{if((event.key==='Enter'||event.key===' ')&&event.target.matches?.('.mfit-muscle-hit')){event.preventDefault();window.mfitSelectMuscleFromAtlas(event.target.dataset.muscleKey);}});
 function exerciseMatchesSub(e,sub){if(sub==='all')return true;const terms=muscleExerciseTerms[sub]||[];const n=(e.name+' '+e.muscle+' '+(e.secondary||[]).join(' ')).toLowerCase();return terms.some(t=>n.includes(t.toLowerCase()))||e.muscle.toLowerCase().includes(sub.toLowerCase());}
-function renderAnatomyFilters(){
+function renderAnatomyFilters(){renderNaturalBodyOverviews();
  const groupHost=$('mfitAnatomyGroups'),subHost=$('mfitAnatomySubgroups');if(!groupHost||!subHost)return;
  groupHost.innerHTML=anatomyGroups.map(g=>'<button type="button" class="anatomy-filter-chip '+(selectedAnatomyGroup===g.id?'active':'')+'" onclick="mfitSelectAnatomyGroup(\''+g.id+'\')">'+g.label+'</button>').join('');
  const group=anatomyGroups.find(g=>g.id===selectedAnatomyGroup)||anatomyGroups[0];
@@ -340,7 +341,7 @@ window.mfitRenderExerciseLibrary=function(){
   if(!groupMatch)return false;
   return exerciseMatchesSub(e,selectedAnatomySub);
  });
- host.innerHTML=list.map(e=>{const i=all.indexOf(e);return '<article class="mfit-exercise-card"><div class="mfit-exercise-card-head"><div class="mfit-exercise-copy"><b>'+esc(e.name)+'</b><small>'+esc(e.muscle)+' · '+esc(e.equipment)+(e.custom?' · Eigene Übung':'')+'</small></div><div style="width:112px;max-width:38%;margin-top:7px">'+exerciseIllustrationSvg(e.name)+'</div><div class="mfit-exercise-actions"><button type="button" class="secondary" aria-label="Übung tracken" title="Tracken" onclick="mfitLoadCatalogExercise('+i+')">Tracken</button><button type="button" class="secondary" aria-label="Zum Trainingsplan hinzufügen" title="Zum Plan" onclick="mfitAddCatalogToPlan('+i+')">＋ Plan</button><button type="button" class="secondary exercise-detail-toggle" data-name="'+esc(e.name)+'" data-muscle="'+esc(e.muscle)+'" data-secondary="'+esc((e.secondary||[]).join('|'))+'" onclick="mfitToggleExerciseDetail(this)">Details</button></div></div></article>';}).join('')||'<p class="muted">Keine passenden Übungen gefunden. Wähle eine andere Muskelgruppe oder ändere die Suche.</p>';
+ host.innerHTML=list.map(e=>{const i=all.indexOf(e);return '<article class="mfit-exercise-card"><div class="mfit-exercise-card-head"><div class="mfit-exercise-copy"><b>'+esc(e.name)+'</b><small>'+esc(e.muscle)+' · '+esc(e.equipment)+(e.custom?' · Eigene Übung':'')+'</small></div>'+mfitFigure(e.name,e.muscle)+'<div class="mfit-exercise-actions"><button type="button" class="secondary" aria-label="Übung tracken" title="Tracken" onclick="mfitLoadCatalogExercise('+i+')">Tracken</button><button type="button" class="secondary" aria-label="Zum Trainingsplan hinzufügen" title="Zum Plan" onclick="mfitAddCatalogToPlan('+i+')">＋ Plan</button><button type="button" class="secondary exercise-detail-toggle" data-name="'+esc(e.name)+'" data-muscle="'+esc(e.muscle)+'" data-secondary="'+esc((e.secondary||[]).join('|'))+'" onclick="mfitToggleExerciseDetail(this)">Details</button></div></div></article>';}).join('')||'<p class="muted">Keine passenden Übungen gefunden. Wähle eine andere Muskelgruppe oder ändere die Suche.</p>';
 };
 
 function loadExerciseToTracker(name,muscle,sets,reps){const set=(id,v)=>{const el=$(id);if(el)el.value=v;};set('workoutExercise',name);set('workoutMuscle',muscle==='Beinrückseite'||muscle==='Quadrizeps'?'Beine':muscle==='Rumpf'?'Bauch':muscle);set('workoutSets',sets||3);set('workoutReps',reps||10);set('workoutWeight',0);const status=$('workoutStatus');if(status)status.textContent='Übung übernommen: '+name+'. Gewicht passend zu deiner Technik eintragen.';$('workoutTrackerCard')?.scrollIntoView({behavior:'smooth',block:'start'});}
@@ -352,7 +353,7 @@ window.mfitAddCustomExercise=function(){const name=$('mfitCustomExerciseName')?.
 window.mfitRenderCustomExercises=function(){const host=$('mfitCustomExerciseList');if(!host)return;const items=readCustomExercises();host.innerHTML=items.length?'<p class="muted">Deine eigenen Übungen findest du auch oben in der Übungsbibliothek.</p>':'';};
 window.mfitLoadCustomExercise=function(i){const e=readCustomExercises()[i];if(e)loadExerciseToTracker(e.name,e.muscle,e.sets,e.reps);};
 
-window.mfitAllExercises=allLibraryExercises;window.mfitExerciseArt=exerciseIllustrationSvg;
+window.mfitAllExercises=allLibraryExercises;
 window.generateWorkoutPlan=window.mfitBuildTrainingPlan;
 window.mfitLoadPlanExercise=function(dayIndex,exerciseIndex){
  const d=window.mfitCurrentTrainingPlan?.plan?.[dayIndex],e=d?.exercises?.[exerciseIndex];if(!e)return;

@@ -37,7 +37,7 @@ function draw(){
  const top=root.querySelector('.m2-s-body')?.scrollTop||0;
  root.innerHTML='<div class="m2-s-head"><button type="button" class="m2-icon" data-a="min" aria-label="Training minimieren"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9.500 6 6 6-6"/></svg></button><div><b>'+esc(s.title)+'</b><small class="m2-s-time">0:00</small></div><button type="button" data-a="finish">Beenden</button></div>'
  +'<div class="m2-s-stats"><span><b data-v="done"></b><small>Sätze</small></span><span><b data-v="vol"></b><small>kg bewegt</small></span><span><b data-v="time" class="m2-s-time"></b><small>Dauer</small></span></div><span class="m2-bar"><span data-v="bar"></span></span>'
- +'<div class="m2-s-body">'+s.ex.map((e,i)=>'<section class="m2-ex"><div class="m2-ex-head"><div><h2>'+esc(e.name)+'</h2><small>'+esc(e.muscle)+(e.target?' · Ziel '+esc(e.target)+' '+e.unit:'')+'</small></div><button type="button" class="m2-icon ghost" data-a="rm" data-e="'+i+'" aria-label="'+esc(e.name)+' entfernen">'+ico('trash')+'</button></div>'+(e.hint?'<details class="m2-hint"><summary>Ausführung</summary><p>'+esc(e.hint)+'</p></details>':'')
+ +'<div class="m2-s-body">'+s.ex.map((e,i)=>'<section class="m2-ex"><div class="m2-ex-head">'+mfitFigure(e.name,e.muscle,'sm')+'<div><h2>'+esc(e.name)+'</h2><small>'+esc(e.muscle)+(e.target?' · Ziel '+esc(e.target)+' '+e.unit:'')+'</small></div><button type="button" class="m2-icon ghost" data-a="rm" data-e="'+i+'" aria-label="'+esc(e.name)+' entfernen">'+ico('trash')+'</button></div>'+(e.hint?'<details class="m2-hint"><summary>Ausführung</summary><p>'+esc(e.hint)+'</p></details>':'')
  +'<div class="m2-set head" aria-hidden="true"><span>Satz</span><span>Zuletzt</span><span>kg</span><span>'+e.unit+'</span><span></span></div>'
  +e.sets.map((x,j)=>'<div class="m2-set'+(x.done?' done':'')+'"><span>'+(j+1)+'</span><span>'+esc(x.prev)+'</span><input inputmode="decimal" autocomplete="off" aria-label="Satz '+(j+1)+' Gewicht in kg" placeholder="–" value="'+esc(x.kg)+'" data-f="kg" data-e="'+i+'" data-s="'+j+'"><input inputmode="numeric" autocomplete="off" aria-label="Satz '+(j+1)+' '+e.unit+'" value="'+esc(x.reps)+'" data-f="reps" data-e="'+i+'" data-s="'+j+'"><button type="button" data-a="tick" data-e="'+i+'" data-s="'+j+'" aria-pressed="'+x.done+'" aria-label="Satz '+(j+1)+' erledigt">'+ico('check')+'</button></div>').join('')
  +'<div class="m2-ex-foot"><button type="button" class="secondary" data-a="addset" data-e="'+i+'">Satz hinzufügen</button>'+(e.sets.length>1?'<button type="button" class="secondary" data-a="rmset" data-e="'+i+'">Letzten entfernen</button>':'')+'</div></section>').join('')
@@ -77,7 +77,7 @@ function picker(){
  const lib=(window.mfitAllExercises?.()||[]).map(e=>({name:e.name,muscle:mapMuscle(e.muscle),eq:e.equipment||''})),seen=new Set(lib.map(x=>x.name.toLowerCase()));
  workoutLogs.slice().reverse().forEach(x=>{const k=String(x.exercise||'').toLowerCase();if(k&&!seen.has(k)){seen.add(k);lib.unshift({name:x.exercise,muscle:x.muscle||'Ganzkörper',eq:'Schon trainiert'});}});
  const b=sheet('Übung hinzufügen','<input id="m2Pick" type="search" placeholder="Übung oder Muskel suchen" aria-label="Übung suchen" autocomplete="off"><div class="m2-picklist"></div>',{tall:true}),list=b.querySelector('.m2-picklist'),inp=b.querySelector('#m2Pick');
- let hits=[];const show=()=>{const q=inp.value.trim().toLocaleLowerCase('de');hits=lib.filter(x=>!q||(x.name+' '+x.muscle+' '+x.eq).toLocaleLowerCase('de').includes(q)).slice(0,60);list.innerHTML=hits.map((x,i)=>'<button type="button" data-i="'+i+'"><b>'+esc(x.name)+'</b><small>'+esc(x.muscle)+(x.eq?' · '+esc(x.eq):'')+'</small></button>').join('')+(q&&!lib.some(x=>same(x.name,q))?'<button type="button" data-new><b>„'+esc(inp.value.trim())+'“ anlegen</b><small>Eigene Übung</small></button>':'');};
+ let hits=[];const show=()=>{const q=inp.value.trim().toLocaleLowerCase('de');hits=lib.filter(x=>!q||(x.name+' '+x.muscle+' '+x.eq).toLocaleLowerCase('de').includes(q)).slice(0,60);list.innerHTML=hits.map((x,i)=>'<button type="button" data-i="'+i+'">'+mfitThumb(x.name)+'<span><b>'+esc(x.name)+'</b><small>'+esc(x.muscle)+(x.eq?' · '+esc(x.eq):'')+'</small></span></button>').join('')+(q&&!lib.some(x=>same(x.name,q))?'<button type="button" data-new><b>„'+esc(inp.value.trim())+'“ anlegen</b><small>Eigene Übung</small></button>':'');};
  show();inp.addEventListener('input',show);
  list.addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;const x='new' in t.dataset?{name:inp.value.trim().slice(0,120),muscle:'Ganzkörper'}:hits[t.dataset.i];s.ex.push(makeEx({...x,sets:3,reps:'10'}));save();closeSheet();draw();document.body.classList.add('m2-lock');const bd=root.querySelector('.m2-s-body');bd.scrollTop=bd.scrollHeight;});
 }
@@ -94,6 +94,7 @@ function finish(){
   workoutLogs.splice(0,workoutLogs.length,...next);closeSheet();end();window.renderFitness?.();toast('Training gespeichert');
  };
 }
-window.mfitSession={start,open,active:()=>s?{title:s.title,...counts()}:null};
+function add(e){if(!s){start(e.name,[e]);return;}s.ex.push(makeEx(e));save();open();const bd=root.querySelector('.m2-s-body');bd.scrollTop=bd.scrollHeight;}
+window.mfitSession={start,open,add,active:()=>s?{title:s.title,...counts()}:null};
 if(s){ensure();run();}
 })();

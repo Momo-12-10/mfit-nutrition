@@ -46,7 +46,7 @@ function renderFavorites(){
 function ensureFavorites(){
  const track=$('track');if(!track||$('mfitFoodFavorites'))return;
  const card=document.createElement('div');card.className='card mfit-food-favorites';card.id='mfitFoodFavorites';
- card.innerHTML='<div class="mfit-favorites-heading"><div><span class="settings-kicker">DEINE SCHNELLEINGABE</span><h2>⭐ Lebensmittel-Favoriten</h2><p class="muted">Speichere häufig verwendete Lebensmittel als Vorlage und füge sie schneller ein.</p></div></div><button type="button" class="secondary mfit-save-favorite" id="mfitSaveFoodFavorite">＋ Aktuelle Eingabe als Favorit speichern</button><div id="mfitFoodFavoritesList" class="mfit-food-favorites-list"></div>';
+ card.innerHTML='<div class="mfit-favorites-heading"><div><span class="settings-kicker">DEINE SCHNELLEINGABE</span><h2>Lebensmittel-Favoriten</h2><p class="muted">Speichere häufig verwendete Lebensmittel als Vorlage und füge sie schneller ein.</p></div></div><button type="button" class="secondary mfit-save-favorite" id="mfitSaveFoodFavorite">＋ Aktuelle Eingabe als Favorit speichern</button><div id="mfitFoodFavoritesList" class="mfit-food-favorites-list"></div>';
  (track.querySelector(':scope > .card')||track).insertAdjacentElement(track.querySelector(':scope > .card')?'afterend':'beforeend',card);$('mfitSaveFoodFavorite').addEventListener('click',addFavorite);renderFavorites();
 }
 function navPolish(){

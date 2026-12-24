@@ -1,0 +1,118 @@
+import numpy as np, json, struct, gzip
+D='mh/makehuman/data/'
+V=[];G={};cur=None
+for l in open(D+'3dobjs/base.obj'):
+    if l.startswith('v '): V.append([float(x) for x in l.split()[1:4]])
+    elif l.startswith('g '): cur=l.split()[1]
+    elif l.startswith('f '): G.setdefault(cur,[]).append([int(x.split('/')[0])-1 for x in l.split()[1:]])
+V=np.array(V)
+def tgt(n,w):
+    for l in open(D+'targets/macrodetails/'+n+'.target'):
+        if l[0]=='#' or not l.strip(): continue
+        a=l.split(); V[int(a[0])]+=w*np.array([float(x) for x in a[1:4]])
+for e in ['caucasian','african','asian']: tgt(e+'-male-young',1/3)
+tgt('universal-male-young-maxmuscle-averageweight',.62); tgt('universal-male-young-averagemuscle-averageweight',.38)
+sk=json.load(open(D+'rigs/default.mhskel')); W=json.load(open(D+'rigs/default_weights.mhw'))['weights']
+J={k:V[v].mean(0) for k,v in sk['joints'].items()}
+B=sk['bones']; head=lambda b:J[B[b]['head']]; tail=lambda b:J[B[b]['tail']]
+# reduced skeleton
+names=['pelvis','spine1','spine2','chest','neck','head']
+for s in 'LR': names+=[f'{n}.{s}' for n in ['clav','arm','fore','foreT','hand','fingA','fingB','thumb','thigh','shin','foot','toe']]
+idx={n:i for i,n in enumerate(names)}
+def red(b):
+    s=b[-1] if b.endswith(('.L','.R')) else ''
+    n=b[:-2] if s else b
+    if n in('root','pelvis','spine05'): return 'pelvis'
+    if n=='spine04': return 'spine1'
+    if n=='spine03': return 'spine2'
+    if n in('spine02','spine01','breast'): return 'chest'
+    if n.startswith('neck'): return 'neck'
+    if n in('clavicle','shoulder01'): return 'clav.'+s
+    if n.startswith('upperarm'): return 'arm.'+s
+    if n=='lowerarm01': return 'fore.'+s
+    if n=='lowerarm02': return 'foreT.'+s
+    if n=='wrist' or n.startswith('metacarpal'): return 'hand.'+s
+    if n.startswith('finger1'): return 'thumb.'+s
+    if n.startswith('finger'): return ('fingA.' if n.endswith('-1') else 'fingB.')+s
+    if n.startswith('upperleg'): return 'thigh.'+s
+    if n.startswith('lowerleg'): return 'shin.'+s
+    if n=='foot': return 'foot.'+s
+    if n.startswith('toe'): return 'toe.'+s
+    return 'head'
+heads={}
+P={'pelvis':'root','spine1':'spine04','spine2':'spine03','chest':'spine02','neck':'neck01','head':'head'}
+for n in names:
+    if n in P: heads[n]=head(P[n])
+for s in 'LR':
+    heads.update({f'clav.{s}':head(f'clavicle.{s}'),f'arm.{s}':head(f'upperarm01.{s}'),f'fore.{s}':head(f'lowerarm01.{s}'),f'foreT.{s}':head(f'lowerarm01.{s}'),f'hand.{s}':head(f'wrist.{s}'),
+     f'fingA.{s}':np.mean([head(f'finger{i}-1.{s}') for i in(2,3,4,5)],0),f'fingB.{s}':np.mean([head(f'finger{i}-2.{s}') for i in(2,3,4,5)],0),f'thumb.{s}':head(f'finger1-1.{s}'),
+     f'thigh.{s}':head(f'upperleg01.{s}'),f'shin.{s}':head(f'lowerleg01.{s}'),f'foot.{s}':head(f'foot.{s}'),f'toe.{s}':np.mean([head(f'toe{i}-1.{s}') for i in(1,2,3,4,5)],0)})
+nw=np.zeros((len(V),len(names)))
+for b,ws in W.items():
+    r=idx[red(b)]
+    for i,w in ws: nw[int(i),r]+=w
+# geometry
+body=G['body']; tights=G['helper-tights']; eyes=G['helper-l-eye']+G['helper-r-eye']
+ymin=V[np.unique(np.array(body))][:,1].min(); H=np.ptp(V[np.unique(np.array(body))][:,1]); scale=1.8/H
+hipY=heads['thigh.L'][1]; kneeY=heads['shin.L'][1]
+top=hipY+(heads['spine2'][1]-hipY)*.42; bot=hipY+(kneeY-hipY)*.46
+arm=set(np.where(nw[:,[idx['hand.L'],idx['hand.R'],idx['fore.L'],idx['fore.R'],idx['foreT.L'],idx['foreT.R'],idx['arm.L'],idx['arm.R'],idx['fingA.L'],idx['fingA.R'],idx['fingB.L'],idx['fingB.R']]].sum(1)>.4)[0])
+shorts=[f for f in tights if all(i not in arm for i in f) and any(bot<V[i][1]<top for i in f)]
+for i in {i for f in shorts for i in f}: V[i][1]=min(max(V[i][1],bot),top)
+faces=[(f,0) for f in body]+[(f,1) for f in eyes]+[(f,2) for f in shorts]
+used=sorted({i for f,_ in faces for i in f}); mp={o:n for n,o in enumerate(used)}
+X=(V[used]-[0,ymin,0])*scale
+tri=[];mat=np.zeros(len(used),int)
+for f,m in faces:
+    g=[mp[i] for i in f]; mat[g]=m; tri.append(g[:3]); 
+    if len(g)==4: tri.append([g[0],g[2],g[3]])
+tri=np.array(tri)
+N=np.zeros_like(X); fn=np.cross(X[tri[:,1]]-X[tri[:,0]],X[tri[:,2]]-X[tri[:,0]])
+for k in range(3): np.add.at(N,tri[:,k],fn)
+N/=np.linalg.norm(N,axis=1)[:,None]+1e-9
+X[mat==2]+=N[mat==2]*.007
+for q,i in enumerate(used):
+    if mat[q]==0 and i not in arm and bot+.35<V[i][1]<top-.75: mat[q]=2
+w=nw[used]; w[w.sum(1)==0,idx['pelvis']]=1; w/=w.sum(1)[:,None]
+o=np.argsort(-w,1)[:,:4]; ww=np.take_along_axis(w,o,1); ww/=ww.sum(1)[:,None]
+R={n:((h-[0,ymin,0])*scale) for n,h in heads.items()}
+np.savez('body.npz',X=X,N=N,tri=tri,mat=mat,w=w,o=o,ww=ww,names=names,R=np.array([R[n] for n in names]))
+for n in names[:18]+['thumb.L','shin.L','foot.L','toe.L']: print(n,np.round(R[n],3))
+print(len(X),len(tri),np.round(scale,4),'shorts',len(shorts)); print('fingertip',np.round((tail('finger3-3.L')-[0,ymin,0])*scale,3))
+# ---- muscle masks -------------------------------------------------------
+S=lambda a,b,x: np.clip((x-a)/(b-a),0,1)**2*(3-2*np.clip((x-a)/(b-a),0,1))
+Rr=lambda n:R[n]
+x,y,z=np.abs(X[:,0]),X[:,1],X[:,2]; n=N; wi=lambda *a: sum(w[:,idx[k+s]] for k in a for s in('.L','.R'))
+band=lambda v,a,b,c,d:S(a,b,v)*(1-S(c,d,v))
+M=np.zeros((len(X),16))
+sx=np.sign(X[:,0]); Xm=X*np.c_[sx,np.ones_like(sx),np.ones_like(sx)]; Nm=n*np.c_[sx,np.ones_like(sx),np.ones_like(sx)]
+a0,a1=Rr('arm.L'),Rr('fore.L'); ax=(a1-a0); La=np.linalg.norm(ax); ax/=La; fd=Rr('hand.L')-a1; b=fd-ax*(fd@ax); b/=np.linalg.norm(b)
+t=((Xm-a0)@ax)/La; side=Nm@b; armw=np.clip(wi('arm')*1.4,0,1)
+M[:,3]=armw*band(t,.34,.5,.86,1.0)*S(.05,.45,side)
+M[:,4]=armw*band(t,.26,.42,.88,1.02)*S(.0,.4,-side)
+out=np.clip(wi('arm')+wi('clav')*.9,0,1)*(1-S(.36,.55,t))*S(.150,.195,x)*S(1.27,1.33,y)
+M[:,2]=out*S(-.55,-.2,n[:,2]); M[:,15]=out*S(.15,.5,-n[:,2])
+M[:,5]=np.clip(wi('fore','foreT'),0,1)*S(.0,.2,(((Xm-a1)@(fd/np.linalg.norm(fd)))/np.linalg.norm(fd)))*(1-.0)
+tor=np.clip(1-wi('arm','fore','foreT','hand','fingA','fingB','thumb')*1.5,0,1)
+M[:,1]=tor*band(y,1.265,1.295,1.42,1.46)*S(.05,.35,n[:,2])*S(.006,.02,x)*(1-S(.17,.205,x))
+M[:,6]=tor*band(y,.97,1.0,1.235,1.27)*S(.25,.6,n[:,2])*(1-S(.085,.115,x))
+M[:,7]=tor*band(y,.99,1.03,1.21,1.26)*S(.085,.115,x)*S(-.35,.0,n[:,2])
+M[:,8]=tor*band(y,1.10,1.16,1.36,1.41)*S(.0,.3,-n[:,2]+.35*(x>.1))*S(.02,.06,x)
+M[:,9]=tor*band(y,1.33,1.39,1.53,1.58)*S(.05,.35,-n[:,2])*(1-S(.15,.19,x))
+M[:,10]=tor*band(y,.99,1.02,1.12,1.17)*S(.2,.5,-n[:,2])*(1-S(.07,.11,x))
+leg=1
+M[:,11]=band(y,.80,.86,1.0,1.04)*S(.05,.4,-n[:,2])*tor
+M[:,12]=np.clip(wi('thigh')*1.6,0,1)*band(y,.555,.60,.86,.92)*S(-.15,.25,n[:,2])
+M[:,13]=np.clip(wi('thigh')*1.6,0,1)*band(y,.55,.60,.79,.84)*S(.05,.4,-n[:,2])
+M[:,14]=np.clip(wi('shin')*1.4,0,1)*band(y,.20,.28,.44,.5)*S(-.1,.3,-n[:,2])
+reg=M.argmax(1); mv=M.max(1)
+out={'n':len(X),'t':len(tri),'names':names,'R':[[round(float(q),4) for q in R[k]] for k in names]}
+hd=json.dumps(out,separators=(',',':')).encode(); hd+=b' '*((4-len(hd)%4)%4)
+buf=struct.pack('<I',len(hd))+hd
+buf+=np.round(X*8192).astype('<i2').tobytes(); buf+=b'\0'*((4-len(buf)%4)%4)
+buf+=np.round(N*127).astype('i1').tobytes(); buf+=b'\0'*((4-len(buf)%4)%4)
+q=np.round(ww*255).astype(int); q[:,0]+=255-q.sum(1)
+buf+=o.astype('u1').tobytes()+q.astype('u1').tobytes()
+buf+=np.c_[mat,reg,np.round(mv*255),np.zeros(len(X))].astype('u1').tobytes()
+buf+=tri.astype('<u2').tobytes()
+open('body.bin','wb').write(buf); print('bin',len(buf),'gz',len(gzip.compress(buf)))

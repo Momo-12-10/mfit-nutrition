@@ -9,7 +9,7 @@ const today=()=>typeof localDate==='function'?localDate():new Date().toISOString
 const foods=()=>typeof data!=='undefined'&&Array.isArray(data)?data:(()=>{try{return JSON.parse(localStorage.getItem('mfit_entries')||'[]')}catch(e){return []}})();
 const workouts=()=>typeof workoutLogs!=='undefined'&&Array.isArray(workoutLogs)?workoutLogs:(()=>{try{return JSON.parse(localStorage.getItem('mfit_workout_logs')||'[]')}catch(e){return []}})();
 const getGoals=()=>typeof goals!=='undefined'&&goals&&typeof goals==='object'?goals:(()=>{try{return JSON.parse(localStorage.getItem('mfit_goals')||'{}')}catch(e){return {}}})();
-function card(parent,id,kicker,title,body){if(!parent||$(id))return;const el=document.createElement('article');el.id=id;el.className='card mfit165-card';el.innerHTML='<div class="mfit165-head"><div><span class="settings-kicker">'+kicker+'</span><h2>'+title+'</h2></div><span class="mfit165-mark">✦</span></div>'+body;parent.appendChild(el)}
+function card(parent,id,kicker,title,body){if(!parent||$(id))return;const el=document.createElement('article');el.id=id;el.className='card mfit165-card';el.innerHTML='<div class="mfit165-head"><div><span class="settings-kicker">'+kicker+'</span><h2>'+title+'</h2></div><span class="mfit165-mark"></span></div>'+body;parent.appendChild(el)}
 function install(){
 const home=$('home'),track=$('track'),fitness=$('fitness'),profile=$('profile');
 card(home,'mfit165SmartMeals','SMART NUTRITION','Was passt noch zu deinem Tag?','<p class="muted">Vorschläge orientieren sich an deinen heutigen Einträgen und Tageszielen.</p><div id="mfit165MealSuggestions" class="mfit165-list"></div>');

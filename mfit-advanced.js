@@ -15,7 +15,7 @@
  let themeMode=localStorage.getItem('mfit_theme_mode_v104')||'dark';
 
  function card(id,title,body,cls){
-  return '<div class="card mfit-advanced-card '+(cls||'')+'" id="'+id+'"><div class="mfit-advanced-heading"><div><span class="settings-kicker">MFIT PERFORMANCE TOOLS</span><h2>'+title+'</h2></div><span class="mfit-advanced-mark">✦</span></div>'+body+'</div>';
+  return '<div class="card mfit-advanced-card '+(cls||'')+'" id="'+id+'"><div class="mfit-advanced-heading"><div><span class="settings-kicker">MFIT PERFORMANCE TOOLS</span><h2>'+title+'</h2></div><span class="mfit-advanced-mark"></span></div>'+body+'</div>';
  }
  // Liefert das direkte Kind-Element, falls ein Ziel durch ein Accordion verschachtelt wurde.
  function directChild(parent,target){

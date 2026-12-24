@@ -1,0 +1,10 @@
+const {chromium}=require('/opt/npm-tools/node_modules/playwright');const http=require('http'),fs=require('fs');const out='/home/claude/mfit-nutrition/img/ex';fs.rmSync(out,{recursive:true,force:true});fs.mkdirSync(out,{recursive:true});
+const srv=http.createServer((q,r)=>{const p='/home/claude/work'+q.url.split('?')[0];fs.readFile(p,(e,b)=>{r.writeHead(e?404:200,{'Content-Type':p.endsWith('.js')?'text/javascript':p.endsWith('.html')?'text/html':'application/octet-stream'});r.end(b)})});
+(async()=>{await new Promise(r=>srv.listen(0,r));const b=await chromium.launch({executablePath:'/usr/bin/google-chrome',args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']});const p=await b.newPage();p.on('pageerror',e=>console.log('PE',e.message));await p.goto('http://127.0.0.1:'+srv.address().port+'/shot3d.html');await p.waitForFunction('window.ok');
+await p.evaluate(()=>{window.comp=(w,h,draws)=>{const c=document.createElement('canvas');c.width=w;c.height=h;const x=c.getContext('2d'),g=x.createLinearGradient(0,0,0,h);g.addColorStop(0,'#dfe5e8');g.addColorStop(1,'#cbd3d7');x.fillStyle=g;x.fillRect(0,0,w,h);draws(x);return c.toDataURL('image/webp',.84)};
+window.frame=(id,t)=>{v.size(960,720);v.load(id);v.at(t);v.draw();return comp(480,360,x=>{x.imageSmoothingQuality='high';x.drawImage(document.getElementById('c'),0,0,480,360)})};
+window.atlas=pri=>{return comp(640,560,x=>{x.imageSmoothingQuality='high';[[8,0],[188,1]].forEach(([az,i])=>{v.size(640,1120);v.load('stand',pri,[]);v.az=az;v.el=4;v.at(0);v.draw();x.drawImage(document.getElementById('c'),i*320,0,320,560)})})};v.floor.visible=true});
+const w=(n,d)=>fs.writeFileSync(out+'/'+n+'.webp',Buffer.from(d.split(',')[1],'base64'));
+for(const id of await p.evaluate(()=>Object.keys(MOVES)))for(const t of[0,1])w(id+'-'+t,await p.evaluate(([i,t])=>frame(i,t),[id,t]));
+for(const [n,r] of Object.entries({lower:[11,12,13,14],chest:[1],back:[8,9,10],shoulders:[2,15],arms:[3,4,5],core:[6,7]}))w('atlas-'+n,await p.evaluate(r=>atlas(r),r));
+await b.close();srv.close()})();

@@ -57,8 +57,8 @@
 // Release v181: daily overview, local GPX import, mobility timer and share image
 // Release v182: Web Push receive handler and notification navigation
 // Release v199: local-date correctness and reliable training-tool controls
-const CACHE='mfit-performance-v210';
-const FILES=['./mfit-v197.js','./','./index.html','./manifest.webmanifest','./icon.svg','./apple-touch-icon.png','./mfit-base.css','./mfit-design.css','./mfit-app.js','./mfit-session.js','./mfit-calisthenics.js','./fonts/sofia-sans-condensed-cyrillic-wght-normal.woff2','./fonts/sofia-sans-condensed-latin-ext-wght-normal.woff2','./fonts/sofia-sans-condensed-latin-wght-normal.woff2','./fonts/sofia-sans-cyrillic-wght-normal.woff2','./fonts/sofia-sans-latin-ext-wght-normal.woff2','./fonts/sofia-sans-latin-wght-normal.woff2','./mfit-v195.js','./app-core.js','./app.js','./mfit-plus.js','./i18n.js','./workout-planner.js','./mfit-advanced.js','./mfit-cloud.js','./mfit-pro.js','./mfit-ultimate.js','./mfit-extras.js','./mfit-next.js','./mfit-ui.js','./mfit-enhancements.js','./mfit-v165.js','./mfit-v181.js','./mfit-v191.js','./mfit-v193.js','./mfit-v194.js','./privacy.html','./impressum.html','./nutzungsbedingungen.html','./mfit-interval-timer.js','./mfit-matchday.js','./mfit-warmup.js','./mfit-plate-calculator.js','./mfit-workload.js','./mfit-symptom-diary.js','./mfit-season-plan.js','./mfit-free-coach.js'];
+const CACHE='mfit-performance-v220';
+const FILES=['./mfit-v197.js','./','./index.html','./manifest.webmanifest','./icon.svg','./apple-touch-icon.png','./mfit-base.css','./mfit-design.css','./mfit-app.js','./mfit-session.js','./mfit-figures.js','./vendor/supabase.js','./icons/icon-192.png','./mfit-calisthenics.js','./fonts/sofia-sans-condensed-cyrillic-wght-normal.woff2','./fonts/sofia-sans-condensed-latin-ext-wght-normal.woff2','./fonts/sofia-sans-condensed-latin-wght-normal.woff2','./fonts/sofia-sans-cyrillic-wght-normal.woff2','./fonts/sofia-sans-latin-ext-wght-normal.woff2','./fonts/sofia-sans-latin-wght-normal.woff2','./mfit-v195.js','./app-core.js','./app.js','./mfit-plus.js','./i18n.js','./workout-planner.js','./mfit-advanced.js','./mfit-cloud.js','./mfit-pro.js','./mfit-ultimate.js','./mfit-extras.js','./mfit-next.js','./mfit-ui.js','./mfit-enhancements.js','./mfit-v165.js','./mfit-v181.js','./mfit-v191.js','./mfit-v193.js','./mfit-v194.js','./privacy.html','./impressum.html','./nutzungsbedingungen.html','./mfit-interval-timer.js','./mfit-matchday.js','./mfit-warmup.js','./mfit-plate-calculator.js','./mfit-workload.js','./mfit-symptom-diary.js','./mfit-season-plan.js','./mfit-free-coach.js'];
 
 self.addEventListener('push',event=>{
  let data={title:'MFit Performance',body:'Du hast eine Erinnerung.',tag:'mfit-reminder'};
@@ -80,23 +80,26 @@ self.addEventListener('notificationclick',event=>{
  }));
 });
 
-self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(FILES)).then(()=>self.skipWaiting())));
-self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key!==CACHE).map(key=>caches.delete(key)))).then(()=>self.clients.claim())));
+const EXTRA=['./mfit-3d.js','./vendor/html5-qrcode.min.js','./models/mfit-body.bin','./img/ex/activeHang-0.webp','./img/ex/activeHang-1.webp','./img/ex/atlas-arms.webp','./img/ex/atlas-back.webp','./img/ex/atlas-chest.webp','./img/ex/atlas-core.webp','./img/ex/atlas-lower.webp','./img/ex/atlas-shoulders.webp','./img/ex/ausRow-0.webp','./img/ex/ausRow-1.webp','./img/ex/backExtension-0.webp','./img/ex/backExtension-1.webp','./img/ex/backSquat-0.webp','./img/ex/backSquat-1.webp','./img/ex/bench-0.webp','./img/ex/bench-1.webp','./img/ex/birdDog-0.webp','./img/ex/birdDog-1.webp','./img/ex/boxSquat-0.webp','./img/ex/boxSquat-1.webp','./img/ex/broad-0.webp','./img/ex/broad-1.webp','./img/ex/bulgarian-0.webp','./img/ex/bulgarian-1.webp','./img/ex/cableRow-0.webp','./img/ex/cableRow-1.webp','./img/ex/calfRaise-0.webp','./img/ex/calfRaise-1.webp','./img/ex/calfRaiseFloor-0.webp','./img/ex/calfRaiseFloor-1.webp','./img/ex/chestPass-0.webp','./img/ex/chestPass-1.webp','./img/ex/chestPress-0.webp','./img/ex/chestPress-1.webp','./img/ex/chestRow-0.webp','./img/ex/chestRow-1.webp','./img/ex/cmj-0.webp','./img/ex/cmj-1.webp','./img/ex/crunch-0.webp','./img/ex/crunch-1.webp','./img/ex/curl-0.webp','./img/ex/curl-1.webp','./img/ex/deadBug-0.webp','./img/ex/deadBug-1.webp','./img/ex/deadlift-0.webp','./img/ex/deadlift-1.webp','./img/ex/dipHold-0.webp','./img/ex/dipHold-1.webp','./img/ex/farmer-0.webp','./img/ex/farmer-1.webp','./img/ex/farmerHold-0.webp','./img/ex/farmerHold-1.webp','./img/ex/fingers-0.webp','./img/ex/fingers-1.webp','./img/ex/fly-0.webp','./img/ex/fly-1.webp','./img/ex/frontSquat-0.webp','./img/ex/frontSquat-1.webp','./img/ex/gluteBridge-0.webp','./img/ex/gluteBridge-1.webp','./img/ex/gobletSquat-0.webp','./img/ex/gobletSquat-1.webp','./img/ex/hammer-0.webp','./img/ex/hammer-1.webp','./img/ex/handstand-0.webp','./img/ex/handstand-1.webp','./img/ex/heelTap-0.webp','./img/ex/heelTap-1.webp','./img/ex/hipThrust-0.webp','./img/ex/hipThrust-1.webp','./img/ex/hollow-0.webp','./img/ex/hollow-1.webp','./img/ex/inclineBench-0.webp','./img/ex/inclineBench-1.webp','./img/ex/inclinePush-0.webp','./img/ex/inclinePush-1.webp','./img/ex/kneeRaise-0.webp','./img/ex/kneeRaise-1.webp','./img/ex/lateral-0.webp','./img/ex/lateral-1.webp','./img/ex/legCurl-0.webp','./img/ex/legCurl-1.webp','./img/ex/legExtension-0.webp','./img/ex/legExtension-1.webp','./img/ex/legPress-0.webp','./img/ex/legPress-1.webp','./img/ex/lsit-0.webp','./img/ex/lsit-1.webp','./img/ex/lunge-0.webp','./img/ex/lunge-1.webp','./img/ex/march-0.webp','./img/ex/march-1.webp','./img/ex/mobility-0.webp','./img/ex/mobility-1.webp','./img/ex/nordic-0.webp','./img/ex/nordic-1.webp','./img/ex/oneArmRow-0.webp','./img/ex/oneArmRow-1.webp','./img/ex/overheadExt-0.webp','./img/ex/overheadExt-1.webp','./img/ex/pelvicTilt-0.webp','./img/ex/pelvicTilt-1.webp','./img/ex/pike-0.webp','./img/ex/pike-1.webp','./img/ex/pikePush-0.webp','./img/ex/pikePush-1.webp','./img/ex/pistol-0.webp','./img/ex/pistol-1.webp','./img/ex/plank-0.webp','./img/ex/plank-1.webp','./img/ex/plankHigh-0.webp','./img/ex/plankHigh-1.webp','./img/ex/pogo-0.webp','./img/ex/pogo-1.webp','./img/ex/press-0.webp','./img/ex/press-1.webp','./img/ex/pullUp-0.webp','./img/ex/pullUp-1.webp','./img/ex/pulldown-0.webp','./img/ex/pulldown-1.webp','./img/ex/pushUp-0.webp','./img/ex/pushUp-1.webp','./img/ex/pushdown-0.webp','./img/ex/pushdown-1.webp','./img/ex/rdl-0.webp','./img/ex/rdl-1.webp','./img/ex/reverseFly-0.webp','./img/ex/reverseFly-1.webp','./img/ex/ringRow-0.webp','./img/ex/ringRow-1.webp','./img/ex/rotThrow-0.webp','./img/ex/rotThrow-1.webp','./img/ex/russianTwist-0.webp','./img/ex/russianTwist-1.webp','./img/ex/scapPull-0.webp','./img/ex/scapPull-1.webp','./img/ex/scapPush-0.webp','./img/ex/scapPush-1.webp','./img/ex/sidePlank-0.webp','./img/ex/sidePlank-1.webp','./img/ex/squat-0.webp','./img/ex/squat-1.webp','./img/ex/stand-0.webp','./img/ex/stand-1.webp','./img/ex/stepUp-0.webp','./img/ex/stepUp-1.webp','./img/ex/walk-0.webp','./img/ex/walk-1.webp'];
+self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(FILES.map(f=>new Request(f,{cache:'reload'})))).then(()=>self.skipWaiting())));
+self.addEventListener('activate',event=>{
+ event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key!==CACHE).map(key=>caches.delete(key)))).then(()=>self.clients.claim()));
+ // Bilder und 3D-Modell im Hintergrund für offline laden
+ caches.open(CACHE).then(async cache=>{for(const f of EXTRA){try{if(!await cache.match(f))await cache.add(f)}catch(e){}}});
+});
+const VERSION='220';
 self.addEventListener('fetch',event=>{
  if(event.request.method!=='GET')return;
  const url=new URL(event.request.url);
  if(url.origin!==self.location.origin)return;
- const isPage=event.request.mode==='navigate'||url.pathname.endsWith('/index.html')||url.pathname.endsWith('/mfit-nutrition/');
+ const clean=url.origin+url.pathname,isPage=event.request.mode==='navigate';
+ const store=response=>{if(response.ok&&response.type==='basic'){const copy=response.clone();caches.open(CACHE).then(cache=>cache.put(clean,copy));}return response;};
  if(isPage){
-  event.respondWith(fetch(event.request,{cache:'no-store'}).then(response=>{
-   if(response.ok){const copy=response.clone();caches.open(CACHE).then(cache=>cache.put(event.request,copy));}
-   return response;
-  }).catch(()=>caches.match(event.request).then(cached=>cached||caches.match('./index.html'))));
- }else{
-  const cleanUrl=new URL(event.request.url);cleanUrl.search='';
-  event.respondWith(caches.match(event.request).then(cached=>cached||caches.match(cleanUrl.href).then(baseCached=>baseCached||fetch(event.request).then(response=>{
-   if(response.ok){const copy=response.clone();caches.open(CACHE).then(cache=>cache.put(event.request,copy));}
-   return response;
-  }))));
+  event.respondWith(fetch(event.request,{cache:'no-store'}).then(store).catch(()=>caches.open(CACHE).then(cache=>cache.match(clean).then(hit=>hit||cache.match('./index.html')))));
+  return;
  }
+ const wanted=url.searchParams.get('v');
+ // Gehört die Anfrage zu einer anderen Version, nie die alte Datei liefern, solange Internet da ist.
+ if(wanted&&wanted!==VERSION){event.respondWith(fetch(event.request).catch(()=>caches.match(clean)));return;}
+ event.respondWith(caches.open(CACHE).then(cache=>cache.match(clean)).then(hit=>hit||fetch(event.request).then(store)));
 });

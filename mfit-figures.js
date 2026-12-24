@@ -1,0 +1,47 @@
+/* MFit v220: exercise pictures and the interactive 3D view. Pictures and models are made for MFit (figure based on the CC0 MakeHuman mesh). */
+(function(){
+'use strict';
+const RX=[
+ [/finger ext/,'fingers'],[/farmer hold/,'farmer'],[/farmer/,'farmer'],[/rotationswurf|rotation|woodchop/,'rotThrow'],[/brustpass|medizinball/,'chestPass'],
+ [/explosiver? liege|erhöht/,'inclinePush'],[/scapular push/,'scapPush'],[/pike push/,'pikePush'],[/pike/,'pike'],[/handstand/,'handstand'],[/handgelenk|beweglich|mobil/,'mobility'],[/lockere bewegung|spazier|gehen/,'walk'],[/regeneration/,'stand'],
+ [/liegest|push-?up/,'pushUp'],[/hoher stütz|high plank/,'plankHigh'],[/side plank|seitst/,'sidePlank'],[/plank|unterarmst/,'plank'],[/dip/,'dipHold'],[/l-?sit/,'lsit'],
+ [/active hang|aktiv.*häng/,'activeHang'],[/scapular pull/,'scapPull'],[/latzug|lat.?pull/,'pulldown'],[/klimmz|pull-?up|chin-?up/,'pullUp'],[/knee raise|beinheben|leg raise/,'kneeRaise'],
+ [/australian|inverted/,'ausRow'],[/ring row/,'ringRow'],[/brustgest/,'chestRow'],[/kabelrudern|cable row/,'cableRow'],[/einarm|kurzhantelrud/,'oneArmRow'],[/rudern|row/,'cableRow'],
+ [/becken/,'pelvicTilt'],[/march/,'march'],[/heel tap/,'heelTap'],[/dead bug/,'deadBug'],[/hollow/,'hollow'],[/bird/,'birdDog'],[/crunch|sit-?up/,'crunch'],[/russian/,'russianTwist'],[/back ext|rückenstr/,'backExtension'],
+ [/bulgar/,'bulgarian'],[/pistol/,'pistol'],[/goblet/,'gobletSquat'],[/front ?squat|frontkniebeuge/,'frontSquat'],[/box ?squat/,'boxSquat'],[/kniebeuge.*langh|back ?squat|^kniebeuge$/,'backSquat'],[/kniebeuge|squat/,'squat'],
+ [/ausfall|lunge/,'lunge'],[/step/,'stepUp'],[/beinpresse|leg press/,'legPress'],[/beinstreck|leg ext/,'legExtension'],[/nordic/,'nordic'],[/beinbeug|leg curl/,'legCurl'],[/rumän|hinge|rdl|good morning/,'rdl'],[/kreuzheb|deadlift/,'deadlift'],[/hip thrust/,'hipThrust'],[/glute|brücke/,'gluteBridge'],[/wadenheben stehend/,'calfRaise'],[/waden|calf/,'calfRaiseFloor'],
+ [/schräg|incline/,'inclineBench'],[/bankdr|bench/,'bench'],[/brustpresse|chest press/,'chestPress'],[/reverse|face ?pull|butterfly rev/,'reverseFly'],[/fly|butterfly/,'fly'],[/schulterdr|shoulder press|military|overhead press/,'press'],[/seithe|lateral/,'lateral'],
+ [/hammer/,'hammer'],[/überkopf|overhead/,'overheadExt'],[/trizeps|pushdown/,'pushdown'],[/curl|bizeps/,'curl'],[/counterm|sprungkniebeuge|jump squat/,'cmj'],[/weitspr|broad/,'broad'],[/pogo|fußgelenk|seilspr/,'pogo']
+];
+const BYM={'Brust':[1],'Rücken':[8,9],'oberer Rücken':[9],'unterer Rücken':[10],'Schultern':[2],'hintere Schulter':[15],'Bizeps':[3],'Trizeps':[4],'Unterarme':[5],'Bauch':[6],'Rumpf':[6,7],'Beine':[12,13],'Quadrizeps':[12],'Beinrückseite':[13],'Gesäß':[11],'Waden':[14],'Ganzkörper':[1,8,12]};
+const NAMES={1:'Brust',2:'Schultern',3:'Bizeps',4:'Trizeps',5:'Unterarme',6:'Bauch',7:'Seitliche Bauchmuskeln',8:'Breiter Rücken',9:'Oberer Rücken',10:'Unterer Rücken',11:'Gesäß',12:'Vordere Oberschenkel',13:'Hintere Oberschenkel',14:'Waden',15:'Hintere Schulter'};
+const V='?v=220',esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const find=n=>{const s=String(n||'').toLowerCase();for(const [r,id] of RX)if(r.test(s))return id;return null;};
+const src=(id,f)=>'./img/ex/'+id+'-'+f+'.webp'+V;
+/* Preview button. Two frames fade into each other so the movement is visible without starting 3D. */
+window.mfitFigure=(name,muscle,cls)=>{const id=find(name)||'stand';return '<button type="button" class="m3-fig'+(cls?' '+cls:'')+'" data-fig="'+esc(name)+'" data-figm="'+esc(muscle||'')+'" aria-label="'+esc(name)+' in 3D ansehen"><img src="'+src(id,0)+'" alt="" width="480" height="360" loading="lazy" decoding="async"><img class="b" src="'+src(id,1)+'" alt="" width="480" height="360" loading="lazy" decoding="async"><span>3D</span></button>';};
+window.mfitThumb=name=>'<img class="m3-thumb" src="'+src(find(name)||'stand',1)+'" alt="" width="480" height="360" loading="lazy" decoding="async">';
+let lib=null,buf=null;
+const load=()=>lib||(lib=Promise.all([import('./mfit-3d.js'+V),fetch('./models/mfit-body.bin'+V).then(r=>{if(!r.ok)throw Error('model');return r.arrayBuffer()})]).then(([m,b])=>{buf=b;return m}).catch(e=>{lib=null;throw e}));
+function note(name){const k=String(name).toLowerCase(),e=(window.mfitAllExercises?.()||[]).find(x=>x.name.toLowerCase()===k);if(e?.note)return e.note;for(const d of window.mfitCalisthenicsDays||[])for(const x of d.exercises)if(x[0].toLowerCase()===k)return x[2];return 'Bewege dich kontrolliert, halte die Körperposition stabil und vermeide Schwung.';}
+window.mfitOpen3D=function(name,muscle){
+ const U=window.mfitUI,id=find(name)||'stand';
+ const b=U.sheet(name,'<div class="m3-stage"><img src="'+src(id,0)+'" alt=""><canvas aria-label="3D-Modell: '+esc(name)+'. Zum Drehen wischen."></canvas><button type="button" class="m2-icon m3-play" aria-label="Pause" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12M15 6v12"/></svg></button><p class="m3-hint">Zum Drehen wischen</p></div><div class="m3-legend"></div><h3>So geht es</h3><p class="m3-note">'+esc(note(name))+'</p><button type="button" class="m2-block" data-add>'+(window.mfitSession?.active()?'Zum laufenden Training hinzufügen':'Training mit dieser Übung starten')+'</button>',{tall:true});
+ b.querySelector('[data-add]').onclick=()=>{U.closeSheet();const today=(new Date().getDay()+6)%7,ds=window.mfitCalisthenicsDays||[],hit=[ds[today],...ds].flatMap(d=>d?d.exercises:[]).find(x=>x[0]===name);window.mfitSession.add(hit?U.parseDose(hit[0],hit[1],hit[3],hit[2]):{name,muscle:U.mapMuscle(muscle||'Ganzkörper'),sets:3,reps:'10'});};
+ const legend=(p,s)=>{b.querySelector('.m3-legend').innerHTML=[[p,'Hauptmuskeln','p'],[s,'Unterstützend','s']].filter(x=>x[0].length).map(([l,t,c])=>'<div><i class="'+c+'"></i><span><small>'+t+'</small>'+l.map(i=>NAMES[i]).join(', ')+'</span></div>').join('');};
+ load().then(m=>{
+  const c=b.querySelector('canvas');if(!c?.isConnected)return;let v;
+  try{v=new m.Viewer(c,buf);}catch(e){fail();return;}
+  const own=!find(name),pri=own?m.musclesFor(muscle):m.MOVES[id].pri||[],sec=own?[]:m.MOVES[id].sec||[];v.load(id,pri,sec);legend(pri,sec);
+  const st=c.parentElement,fit=()=>v.size(st.clientWidth,st.clientHeight);fit();let play=true,t0=performance.now(),el=0,last=t0,drag=null;const hold=/plank|hold|hang|handstand|pike$|hoher|stütz|l-sit/i.test(name);
+  const step=n=>{if(!c.isConnected){v.dispose();return;}if(play&&!document.hidden)el+=Math.min(60,n-last);last=n;const per=id==='walk'||id==='farmer'?1100:hold?3600:2600;v.at((1-Math.cos(el/per*2*Math.PI))/2);v.draw();if(!st.classList.contains('on'))st.classList.add('on');requestAnimationFrame(step);};requestAnimationFrame(step);
+  c.addEventListener('pointerdown',e=>{drag=[e.clientX,e.clientY,v.az,v.el];c.setPointerCapture(e.pointerId);b.querySelector('.m3-hint')?.remove();});
+  c.addEventListener('pointermove',e=>{if(!drag)return;v.az=drag[2]-(e.clientX-drag[0])*.6;v.el=Math.max(-4,Math.min(70,drag[3]+(e.clientY-drag[1])*.35));});
+  ['pointerup','pointercancel'].forEach(k=>c.addEventListener(k,()=>drag=null));
+  const pb=b.querySelector('.m3-play');pb.onclick=()=>{play=!play;pb.setAttribute('aria-pressed',play);pb.setAttribute('aria-label',play?'Pause':'Abspielen');pb.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true">'+(play?'<path d="M9 6v12M15 6v12"/>':'<path d="M8 5.5v13l10.500-6.500z" fill="currentColor"/>')+'</svg>';};
+  new ResizeObserver(()=>c.isConnected&&fit()).observe(st);
+ }).catch(fail);
+ function fail(){const s=b.querySelector('.m3-stage');if(!s)return;s.innerHTML=window.mfitFigure(name,muscle);s.querySelector('button').outerHTML='<div class="m3-fig">'+s.querySelector('button').innerHTML.replace(/<span>.*/,'')+'</div>';s.insertAdjacentHTML('beforeend','<p class="m3-hint">3D ist gerade nicht verfügbar</p>');}
+};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-fig]');if(b){e.preventDefault();e.stopPropagation();window.mfitOpen3D(b.dataset.fig,b.dataset.figm);}});
+})();

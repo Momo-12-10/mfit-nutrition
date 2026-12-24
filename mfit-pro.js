@@ -7,7 +7,7 @@ const days=()=>{const a=[];for(let i=6;i>=0;i--){const d=new Date();d.setHours(1
 const foods=()=>typeof data!=='undefined'&&Array.isArray(data)?data:[];
 const workouts=()=>typeof workoutLogs!=='undefined'&&Array.isArray(workoutLogs)?workoutLogs:[];
 const recovery=()=>typeof recoveryLogs!=='undefined'&&Array.isArray(recoveryLogs)?recoveryLogs:[];
-function card(parent,id,title,kicker,body,after){if(!parent||$(id))return;const n=document.createElement('article');n.id=id;n.className='card mfit-pro-card';n.innerHTML='<div class="mfit-pro-head"><div><span class="settings-kicker">'+kicker+'</span><h2>'+title+'</h2></div><span class="mfit-pro-symbol">✦</span></div>'+body;if(after&&after.parentNode===parent)after.insertAdjacentElement('afterend',n);else parent.appendChild(n);}
+function card(parent,id,title,kicker,body,after){if(!parent||$(id))return;const n=document.createElement('article');n.id=id;n.className='card mfit-pro-card';n.innerHTML='<div class="mfit-pro-head"><div><span class="settings-kicker">'+kicker+'</span><h2>'+title+'</h2></div><span class="mfit-pro-symbol"></span></div>'+body;if(after&&after.parentNode===parent)after.insertAdjacentElement('afterend',n);else parent.appendChild(n);}
 function install(){
 const home=$('home');
 card(home,'mfitProCoach','Dein nächster sinnvoller Schritt','MFIT SMART COACH','<p class="muted">Konkrete Hinweise aus deinen Einträgen – keine medizinische Diagnose.</p><div id="mfitProCoachItems" class="mfit-pro-list" aria-live="polite"></div><p id="mfitProCoachFoot" class="mfit-pro-note">Deine Einträge werden lokal ausgewertet.</p>',$('mfitNutritionAnalytics')||$('mfitProgressDashboard'));
@@ -62,7 +62,7 @@ function installExtra(){
  const track=$('track');
  if(track&&!$('mfitAustrianFood')){
   const n=document.createElement('div');n.className='card mfit-pro-card';n.id='mfitAustrianFood';
-  n.innerHTML='<div class="mfit-pro-head"><div><span class="settings-kicker">QUICK FOOD DATABASE</span><h2>Österreichische Lebensmittel</h2></div><span class="mfit-pro-symbol">🥨</span></div><p class="muted">Schnellauswahl mit ungefähren Durchschnittswerten pro 100 g. Produktetikett hat immer Vorrang.</p><div class="mfit-austrian-food-grid">'+austrianFoods.map((f,i)=>'<button type="button" class="secondary" onclick="mfitUseAustrianFood('+i+')"><b>'+esc(f.name)+'</b><small>'+f.kcal+' kcal · '+f.protein+' g Protein / 100 g</small></button>').join('')+'</div>';
+  n.innerHTML='<div class="mfit-pro-head"><div><span class="settings-kicker">QUICK FOOD DATABASE</span><h2>Österreichische Lebensmittel</h2></div><span class="mfit-pro-symbol"></span></div><p class="muted">Schnellauswahl mit ungefähren Durchschnittswerten pro 100 g. Produktetikett hat immer Vorrang.</p><div class="mfit-austrian-food-grid">'+austrianFoods.map((f,i)=>'<button type="button" class="secondary" onclick="mfitUseAustrianFood('+i+')"><b>'+esc(f.name)+'</b><small>'+f.kcal+' kcal · '+f.protein+' g Protein / 100 g</small></button>').join('')+'</div>';
   const anchor=$('mfitQuickMeals'); if(anchor)anchor.insertAdjacentElement('afterend',n);else track.appendChild(n);
  }
  const week=$('mfitProWeek');
