@@ -110,7 +110,7 @@ function trainingCard(k){
  if(k!==todayKey())return '';
  const p=planFor(k);
  if(!p||p.rest)return '<section class="m2-train done"><small>Heutiges Training</small><h2>'+(p?'Ruhetag':'Noch kein Plan')+'</h2><p>'+esc(p?p.focus:'Starte ein freies Training oder lege einen Wochenplan an.')+'</p><button type="button" class="secondary" id="mfit197StartWorkout" data-act="empty">'+ico('play')+'Freies Training starten</button></section>';
- return '<section class="m2-train hero"><div><small>Heutiges Training'+(p.optional?' (optional)':'')+'</small><h2 lang="de">'+esc(p.title)+'</h2><p>'+p.ex.length+' Übungen · ca. '+(window.mfitTrain?.minutes(p.ex)||planMinutes(p))+' Min.</p></div><img src="./img/hero/'+(heroOf(p))+'.webp?v=239" alt="" decoding="async" onerror="this.remove()"><button type="button" id="mfit197StartWorkout" data-act="plan">'+ico('play')+'Training starten</button></section>';
+ return '<section class="m2-train hero"><div><small>Heutiges Training'+(p.optional?' (optional)':'')+'</small><h2 lang="de">'+esc(p.title)+'</h2><p>'+p.ex.length+' Übungen · ca. '+(window.mfitTrain?.minutes(p.ex)||planMinutes(p))+' Min.</p></div><img src="./img/hero/'+(heroOf(p))+'.webp?v=240" alt="" decoding="async" onerror="this.remove()"><button type="button" id="mfit197StartWorkout" data-act="plan">'+ico('play')+'Training starten</button></section>';
 }
 function renderToday(){
  const el=$('mfit197TodayPanel');if(!el)return;
@@ -129,7 +129,7 @@ function renderToday(){
  +'<div class="m2-tile m2-water" style="--fill:'+clamp(w/WATER_GOAL*100,0,100)+'%"><small>Wasser</small><b class="m2-big" id="mfit197TodayWater">'+num(w/1000,2)+' l</b><span class="m2-tile-note">von '+num(WATER_GOAL/1000,1)+' l</span>'+(isT?'<button type="button" data-act="water" aria-label="250 ml Wasser hinzufügen">'+ico('plus')+'250 ml</button>':'')+'</div></div></div></div>'
  +'<section class="m2-block-card"><div class="m2-rowhead"><h2>'+(ws===weekStart(todayKey())?'Diese Woche':'Woche')+'</h2><span>'+done+' von '+goal+' Einheiten</span></div><div class="m2-seg" aria-hidden="true">'+Array.from({length:Math.max(goal,done)},(_,i)=>'<i class="'+(i<done?'on':'')+'"></i>').join('')+'</div><div class="m2-stats"><div><b>'+num(vol)+' kg</b><small>bewegt'+(prev?' · Vorwoche '+num(prev)+' kg':'')+'</small></div><button type="button" data-act="weight"><b>'+(wl?num(wl.weight,1)+' kg':'Eintragen')+'</b><small>Gewicht'+(wl&&wp?' · '+(wl.weight-wp.weight>0?'+':'')+num(wl.weight-wp.weight,1)+' kg':'')+'</small></button><button type="button" data-act="steps"><b>'+num(stepCount)+'</b><small>Schritte heute</small></button></div></section>'
  +(window.mfitMore?.habitsCard(k)||'')
- +'<section class="m2-block-card"><div class="m2-rowhead"><h2>Mahlzeiten</h2><button type="button" class="m2-link" data-act="diary">Tagebuch</button></div>'+MEALS.map(m=>{const r=rows.filter(e=>e.meal===m);return '<div class="m2-meal"><span><b>'+m+'</b><small>'+(r.length?esc(r.map(e=>e.name).join(', ')):'Noch nichts erfasst')+'</small></span>'+(r.length?'<em>'+num(total(r,'kcal'))+' kcal</em>':'')+'<button type="button" class="m2-icon" data-meal="'+m+'" aria-label="'+m+' hinzufügen">'+ico('plus')+'</button></div>'}).join('')+'</section>'
+ +'<section class="m2-block-card"><div class="m2-rowhead"><h2>Mahlzeiten</h2><button type="button" class="m2-link" data-act="diary">Tagebuch</button></div>'+MEALS.map(m=>{const r=rows.filter(e=>e.meal===m);return '<div class="m2-meal"><span><b>'+m+'</b><small>'+(r.length?esc(r.map(e=>e.name).join(', ')):'Noch nichts erfasst')+'</small></span>'+(r.length?'<em>'+num(total(r,'kcal'))+' kcal</em>':'')+'<button type="button" class="m2-icon" data-meal="'+m+'" aria-label="'+m+' hinzufügen">'+ico('plus')+'</button></div>'+(window.mfitRecipes?.todayMeal(k,m)||'')}).join('')+'</section>'
  +'<p class="m2-tip" id="mfit197Tip">'+esc(tip)+'</p>';
 }
 function setDay(k){if(k>todayKey())return;viewDate=k;selectedDate=k;window.render();}
@@ -332,7 +332,7 @@ function setupAccount(){
  new MutationObserver(()=>{document.querySelector('.mfit-health-consent').hidden=mode==='in'&&$('mfitCloudSignedIn').hidden;}).observe($('mfitCloudSignedIn'),{attributes:true,attributeFilter:['hidden']});paint();
 }
 let queued=false;
-function refresh(){if(queued)return;queued=true;requestAnimationFrame(()=>{queued=false;if(mfitRollWaterDay()){viewDate=selectedDate=todayKey();window.render();return;}renderToday();renderDiary();renderTraining();renderProgress();renderProfile();accordions();window.mfitMore?.render();});}
+function refresh(){if(queued)return;queued=true;requestAnimationFrame(()=>{queued=false;if(mfitRollWaterDay()){viewDate=selectedDate=todayKey();window.render();return;}renderToday();renderDiary();renderTraining();renderProgress();renderProfile();accordions();window.mfitMore?.render();window.mfitRecipes?.planCard();});}
 window.mfitRenderToday=renderToday;
 window.mfitUI={planFor,setDay,act:n=>acts[n]?.(),parseDose,openManual,sheet,closeSheet,toast,ico,esc,num,mapMuscle,refresh,todayKey};
 ['render','renderFitness','saveRecovery','saveWeightLog','saveFitnessProfile'].forEach(n=>{const o=window[n];if(typeof o==='function')window[n]=function(){const r=o.apply(this,arguments);if(selectedDate!==viewDate&&selectedDate<=todayKey())viewDate=selectedDate;refresh();return r;};});

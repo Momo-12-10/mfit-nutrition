@@ -99,8 +99,7 @@ function ideas(){
   $('fIdeas').innerHTML=l.map(({r,hit},i)=>'<div class="f-row"><button type="button" class="f-main" data-r="'+recipes.indexOf(r)+'"><b>'+esc(r.name)+'</b><small>'+esc(r.desc)+'</small><small>'+num(r.kcal)+' kcal · '+num(r.p)+' g Protein'+(hit?' · passt zu deinen Zutaten':'')+'</small></button><button type="button" class="m2-icon" data-ra="'+recipes.indexOf(r)+'" aria-label="'+esc(r.name)+' eintragen">'+ico('plus')+'</button></div>').join('');};
  $('fPantry').addEventListener('input',show);show();
  b.addEventListener('click',e=>{const t=e.target.closest('[data-r],[data-ra]');if(!t)return;const r=recipes[t.dataset.r??t.dataset.ra];meal=nowMeal();selectedDate=U.todayKey();
-  // Rezepte haben nur kcal und Protein: Rest bleibt offen statt geraten
-  portion({name:r.name,kcal:r.kcal,protein:r.p,carbs:0,fat:0,unit:'Stück',portion:1});});
+  portion({name:r.name,kcal:r.kcal,protein:r.p,carbs:r.c||0,fat:r.f||0,fiber:r.fib||0,unit:'Stück',portion:1});});
 }
 window.mfitFood={open,editAt,removeAt,yesterday,copyYesterday,saveMeal,ideas};
 })();
