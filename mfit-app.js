@@ -109,7 +109,7 @@ function trainingCard(k){
  if(k!==todayKey())return '';
  const p=planFor(k);
  if(!p||p.rest)return '<section class="m2-train done"><small>Heutiges Training</small><h2>'+(p?'Ruhetag':'Noch kein Plan')+'</h2><p>'+esc(p?p.focus:'Starte ein freies Training oder lege einen Wochenplan an.')+'</p><button type="button" class="secondary" id="mfit197StartWorkout" data-act="empty">'+ico('play')+'Freies Training starten</button></section>';
- return '<section class="m2-train"><small>Heutiges Training'+(p.optional?' (optional)':'')+'</small><h2>'+esc(p.title)+'</h2><p>'+p.ex.length+' Übungen · ca. '+planMinutes(p)+' Min.</p><button type="button" id="mfit197StartWorkout" data-act="plan">'+ico('play')+'Training starten</button></section>';
+ return '<section class="m2-train"><small>Heutiges Training'+(p.optional?' (optional)':'')+'</small><h2>'+esc(p.title)+'</h2><p>'+p.ex.length+' Übungen · ca. '+(window.mfitTrain?.minutes(p.ex)||planMinutes(p))+' Min.</p><button type="button" id="mfit197StartWorkout" data-act="plan">'+ico('play')+'Training starten</button></section>';
 }
 function renderToday(){
  const el=$('mfit197TodayPanel');if(!el)return;
@@ -120,12 +120,13 @@ function renderToday(){
  const greet=h>=5&&h<11?'Guten Morgen':h<18?'Hallo':'Guten Abend';
  const tip=($('tip')?.textContent||'').trim()||'Plane heute eine Einheit, die zu deiner Energie und Erholung passt.';
  el.innerHTML='<div class="m2-hello"><div><small>'+parse(k).toLocaleDateString('de-AT',{weekday:'long',day:'numeric',month:'long'})+'</small><h1>'+(isT?greet:'Rückblick')+'</h1></div>'+(st>1?'<span class="m2-streak" title="Tage in Folge erfasst">'+ico('flame')+'<b>'+st+'</b> Tage in Folge</span>':'')+'</div>'
- +installCard()+weekStrip(k)
+ +installCard()+weekStrip(k)+(window.mfitMore?.todayExtra(k)||'')
  +'<div class="m2-cols"><section class="m2-energy"><div class="m2-gaugewrap">'+gauge(kc/goals.kcal)+'<div><b>'+num(Math.abs(left))+'</b><small>'+(left>=0?'kcal übrig':'kcal über dem Ziel')+'</small></div></div><div class="m2-energy-row"><span><b id="mfit197TodayKcal">'+num(kc)+'</b> gegessen</span><span><b>'+num(goals.kcal)+'</b> Tagesziel</span></div>'+macros(rows).replace('data-id="','id="')+'</section>'
  +'<div class="m2-side">'+trainingCard(k)
  +'<div class="m2-duo"><button type="button" class="m2-tile" data-act="checkin"'+(isT?'':' disabled')+'><small>Bereitschaft</small>'+(rd?'<span class="m2-ringwrap">'+ring(rd.score/100)+'<b>'+rd.score+'</b></span><span class="m2-tile-note">'+rd.label+'</span>':'<span class="m2-ringwrap">'+ring(0)+'<b>–</b></span><span class="m2-tile-note">'+(isT?'Kurz einchecken':'Kein Check-in')+'</span>')+'</button>'
  +'<div class="m2-tile m2-water" style="--fill:'+clamp(w/WATER_GOAL*100,0,100)+'%"><small>Wasser</small><b class="m2-big" id="mfit197TodayWater">'+num(w/1000,2)+' l</b><span class="m2-tile-note">von '+num(WATER_GOAL/1000,1)+' l</span>'+(isT?'<button type="button" data-act="water" aria-label="250 ml Wasser hinzufügen">'+ico('plus')+'250 ml</button>':'')+'</div></div></div></div>'
  +'<section class="m2-block-card"><div class="m2-rowhead"><h2>'+(ws===weekStart(todayKey())?'Diese Woche':'Woche')+'</h2><span>'+done+' von '+goal+' Einheiten</span></div><div class="m2-seg" aria-hidden="true">'+Array.from({length:Math.max(goal,done)},(_,i)=>'<i class="'+(i<done?'on':'')+'"></i>').join('')+'</div><div class="m2-stats"><div><b>'+num(vol)+' kg</b><small>bewegt'+(prev?' · Vorwoche '+num(prev)+' kg':'')+'</small></div><button type="button" data-act="weight"><b>'+(wl?num(wl.weight,1)+' kg':'Eintragen')+'</b><small>Gewicht'+(wl&&wp?' · '+(wl.weight-wp.weight>0?'+':'')+num(wl.weight-wp.weight,1)+' kg':'')+'</small></button><button type="button" data-act="steps"><b>'+num(stepCount)+'</b><small>Schritte heute</small></button></div></section>'
+ +(window.mfitMore?.habitsCard(k)||'')
  +'<section class="m2-block-card"><div class="m2-rowhead"><h2>Mahlzeiten</h2><button type="button" class="m2-link" data-act="diary">Tagebuch</button></div>'+MEALS.map(m=>{const r=rows.filter(e=>e.meal===m);return '<div class="m2-meal"><span><b>'+m+'</b><small>'+(r.length?esc(r.map(e=>e.name).join(', ')):'Noch nichts erfasst')+'</small></span>'+(r.length?'<em>'+num(total(r,'kcal'))+' kcal</em>':'')+'<button type="button" class="m2-icon" data-meal="'+m+'" aria-label="'+m+' hinzufügen">'+ico('plus')+'</button></div>'}).join('')+'</section>'
  +'<p class="m2-tip" id="mfit197Tip">'+esc(tip)+'</p>';
 }
@@ -200,8 +201,8 @@ function renderTraining(){
  const t=todayKey(),p=planFor(t),s=window.mfitSession?.active();
  const hero=s?trainingCard(t).replace('id="mfit197StartWorkout"',''):p&&!p.rest?'<section class="m2-train"><small>Heute im Plan</small><h2>'+esc(p.title)+'</h2><ol class="m2-exlist">'+p.ex.map(e=>'<li>'+mfitFigure(e.name,e.muscle,'xs')+'<span>'+esc(e.name)+'</span><em>'+esc(e.dose.replace(/ je .*/,''))+'</em></li>').join('')+'</ol><button type="button" data-act="plan">'+ico('play')+'Training starten</button></section>':'<section class="m2-train done"><small>Heute im Plan</small><h2>'+(p?'Ruhetag':'Noch kein Plan')+'</h2><p>'+esc(p?p.focus:'Unter „Plan“ legst du deine Woche an.')+'</p></section>';
  el.innerHTML='<h1 class="m2-pagetitle">Training</h1>'+hero+(s?'':'<button type="button" class="secondary m2-block" data-act="empty">'+ico('plus')+'Freies Training starten</button>')
- +'<div class="m2-rowhead out"><h2>Vorlagen</h2></div><div class="m2-tpls">'+Object.keys(TEMPLATES).map(n=>'<button type="button" data-tpl="'+n+'"><b>'+n+'</b><small>'+TEMPLATES[n].length+' Übungen</small></button>').join('')+'</div>'
- +'<div class="m2-rowhead out"><h2>Letzte Einheiten</h2></div>'+(sessions().slice(0,4).map((x,i)=>{const ex=[...new Set(x.rows.map(r=>r.exercise))],v=volume(x.rows);return '<section class="m2-sessionrow"><span><small>'+parse(x.date).toLocaleDateString('de-AT',{weekday:'short',day:'numeric',month:'short'})+(x.min?' · '+x.min+' Min.':'')+'</small><b>'+esc(x.title||ex.slice(0,2).join(', ')+(ex.length>2?' +'+(ex.length-2):''))+'</b><small>'+total(x.rows,'sets')+' Sätze'+(v?' · '+num(v)+' kg':'')+'</small></span><button type="button" class="secondary" data-repeat="'+i+'">Wiederholen</button></section>'}).join('')||'<p class="m2-empty">Deine abgeschlossenen Trainings erscheinen hier. Du kannst sie dann mit einem Tipp wiederholen.</p>')
+ +'<div class="m2-rowhead out"><h2>Meine Vorlagen</h2><button type="button" class="m2-link" data-act="newtpl">Neue Vorlage</button></div>'+((window.mfitTrain?.templates()||[]).map(t=>'<section class="m2-sessionrow"><button type="button" class="f-main" data-own="'+t.id+'"><b>'+esc(t.name)+'</b><small>'+t.ex.length+' '+(t.ex.length===1?'Übung':'Übungen')+' · ca. '+window.mfitTrain.minutes(t.ex)+' Min.</small></button><button type="button" class="secondary" data-owned="'+t.id+'">Bearbeiten</button></section>').join('')||'<p class="m2-empty">Bau dir dein eigenes Training oder speichere nach einer Einheit deine Übungen als Vorlage.</p>')+'<div class="m2-rowhead out"><h2>Fertige Vorlagen</h2></div><div class="m2-tpls">'+Object.keys(TEMPLATES).map(n=>'<button type="button" data-tpl="'+n+'"><b>'+n+'</b><small>'+TEMPLATES[n].length+' Übungen</small></button>').join('')+'</div>'
+ +(window.mfitSkills?.card()||'')+'<div class="m2-rowhead out"><h2>Letzte Einheiten</h2></div>'+(sessions().slice(0,4).map((x,i)=>{const ex=[...new Set(x.rows.map(r=>r.exercise))],v=volume(x.rows);return '<section class="m2-sessionrow"><span><small>'+parse(x.date).toLocaleDateString('de-AT',{weekday:'short',day:'numeric',month:'short'})+(x.min?' · '+x.min+' Min.':'')+'</small><b>'+esc(x.title||ex.slice(0,2).join(', ')+(ex.length>2?' +'+(ex.length-2):''))+'</b><small>'+total(x.rows,'sets')+' Sätze'+(v?' · '+num(v)+' kg':'')+'</small></span><button type="button" class="secondary" data-repeat="'+i+'">Wiederholen</button></section>'}).join('')||'<p class="m2-empty">Deine abgeschlossenen Trainings erscheinen hier. Du kannst sie dann mit einem Tipp wiederholen.</p>')
  +'<div class="m2-rowhead out"><h2>Weitere Eingaben</h2></div>';
 }
 function setupPlan(){
@@ -299,9 +300,9 @@ if(/android/i.test(navigator.userAgent)){history.pushState({m:1},'');window.addE
 const acts={
  install:installSheet,noinstall:()=>{localStorage.setItem('mfit_install_hint_v220','1');renderToday()},
  water:()=>{addWater(250);closeSheet();toast('250 ml Wasser eingetragen')},checkin:checkinSheet,weight:weightSheet,steps:stepsSheet,endurance:enduranceSheet,
- ideas:()=>window.mfitFood.ideas(),diary:()=>window.mfit194Navigate('nutrition','diary'),food:()=>openFood(''),scan:()=>{openManual('');setTimeout(()=>window.startBarcode?.(),50)},
+ newtpl:()=>window.mfitTrain.saveTemplate('',[]),ideas:()=>window.mfitFood.ideas(),diary:()=>window.mfit194Navigate('nutrition','diary'),food:()=>openFood(''),scan:()=>{openManual('');setTimeout(()=>window.startBarcode?.(),50)},
  train:()=>{closeSheet();window.mfit194Navigate('training','workout')},coach:()=>{closeSheet();$('mfitFreeCoachFab')?.click()},
- plan:()=>{const p=planFor(todayKey());window.mfitSession.start(p.title,p.ex)},empty:()=>window.mfitSession.start('Freies Training',[]),resume:()=>window.mfitSession.open()
+ plan:()=>{const p=planFor(todayKey());window.mfitTrain.prestart(p.title,p.ex)},empty:()=>window.mfitSession.start('Freies Training',[]),resume:()=>window.mfitSession.open()
 };
 document.addEventListener('click',e=>{
  const b=e.target.closest('button');if(!b||!b.closest('.m2-today,#m2Diary,#m2Sheet,#m2Training,#m2Strength,#m2Endurance'))return;const d=b.dataset;
@@ -314,8 +315,9 @@ document.addEventListener('click',e=>{
  else if(d.copy)window.mfitFood.copyYesterday(d.copy,viewDate);
  else if(d.savemeal)window.mfitFood.saveMeal(d.savemeal,viewDate);
  else if(d.delend){write('mfit_endurance_v210',enduranceLogs().filter(x=>String(x.id)!==d.delend));refresh();toast('Einheit gelöscht');}
- else if(d.tpl)window.mfitSession.start(d.tpl,tpl(d.tpl));
- else if(d.repeat){const s=sessions()[d.repeat],m=new Map();s.rows.forEach(x=>{const o=m.get(x.exercise)||{name:x.exercise,muscle:x.muscle,sets:0,reps:String(x.reps),unit:x.unit||'Wdh.'};o.sets+=Number(x.sets)||1;m.set(x.exercise,o);});window.mfitSession.start(s.title||'Training',[...m.values()]);}
+ else if(d.tpl)window.mfitTrain.prestart(d.tpl,tpl(d.tpl));
+ else if(d.own||d.owned){const t=window.mfitTrain.templates().find(x=>String(x.id)===(d.own||d.owned));if(t)d.own?window.mfitTrain.prestart(t.name,t.ex):window.mfitTrain.saveTemplate(t.name,t.ex,t.id);}
+ else if(d.repeat){const s=sessions()[d.repeat],m=new Map();s.rows.forEach(x=>{const o=m.get(x.exercise)||{name:x.exercise,muscle:x.muscle,sets:0,reps:String(x.reps),unit:x.unit||'Wdh.'};o.sets+=Number(x.sets)||1;m.set(x.exercise,o);});window.mfitTrain.prestart(s.title||'Training',[...m.values()]);}
  else if(d.ex){chartEx=d.ex;renderProgress();}
 });
 function setupAccount(){
@@ -327,9 +329,9 @@ function setupAccount(){
  new MutationObserver(()=>{document.querySelector('.mfit-health-consent').hidden=mode==='in'&&$('mfitCloudSignedIn').hidden;}).observe($('mfitCloudSignedIn'),{attributes:true,attributeFilter:['hidden']});paint();
 }
 let queued=false;
-function refresh(){if(queued)return;queued=true;requestAnimationFrame(()=>{queued=false;if(mfitRollWaterDay()){viewDate=selectedDate=todayKey();window.render();return;}renderToday();renderDiary();renderTraining();renderProgress();renderProfile();accordions();});}
+function refresh(){if(queued)return;queued=true;requestAnimationFrame(()=>{queued=false;if(mfitRollWaterDay()){viewDate=selectedDate=todayKey();window.render();return;}renderToday();renderDiary();renderTraining();renderProgress();renderProfile();accordions();window.mfitMore?.render();});}
 window.mfitRenderToday=renderToday;
-window.mfitUI={parseDose,openManual,sheet,closeSheet,toast,ico,esc,num,mapMuscle,refresh,todayKey};
+window.mfitUI={act:n=>acts[n]?.(),parseDose,openManual,sheet,closeSheet,toast,ico,esc,num,mapMuscle,refresh,todayKey};
 ['render','renderFitness','saveRecovery','saveWeightLog','saveFitnessProfile'].forEach(n=>{const o=window[n];if(typeof o==='function')window[n]=function(){const r=o.apply(this,arguments);if(selectedDate!==viewDate&&selectedDate<=todayKey())viewDate=selectedDate;refresh();return r;};});
 // Alte Sprungziele öffnen den passenden (eingeklappten) Bereich.
 ['mfitLoadCatalogExercise','mfitLoadPlanExercise','mfitLoadCustomExercise','useWorkoutTemplate'].forEach(n=>{const o=window[n];if(typeof o==='function')window[n]=function(){window.mfit194Navigate('training','workout');openSection($('workoutExercise'));return o.apply(this,arguments);};});

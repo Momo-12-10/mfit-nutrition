@@ -95,3 +95,10 @@ Supabase-RLS-Prüfung und Einrichtung: [SUPABASE_SECURITY_SETUP.md](./SUPABASE_S
 - Fester App-Rahmen: Kopfzeile und Navigation bewegen sich nicht, kein Zoomen oder seitliches Verschieben, Startbild, Installationshinweis, neue App-Symbole.
 - Konto: neues Formular für Anmelden und Konto erstellen, verständliche Meldungen. Supabase und Barcode-Scanner werden lokal ausgeliefert.
 - Updates: alte und neue Dateien werden nicht mehr gemischt, die App lädt sich nach einem Update einmal selbst neu.
+
+## Version 231
+- `mfit-session.js`, `mfit-train.js`: eigene Vorlagen, Übung tauschen, Zeitlimit, Aufwärmsätze, Vergleich zum letzten Mal, Vorschläge, Trainer-Stimme (Sprachausgabe des Geräts)
+- `mfit-skills.js`: Skill-Pfade und 3D-Muskelkarte
+- `mfit-more.js`: Gewohnheiten, Gewichtstrend, Wochen- und Monatsrückblick, Abzeichen, Bild zum Teilen
+- `mfit-friends.js`: Challenges per Link oder Code, ohne Server
+- Tests: `tests/mfit-v231-training.cjs`, `tests/mfit-v231-more.cjs`

@@ -1,9 +1,10 @@
-/* MFit v210 — full-screen workout mode with set table, last values, rest timer and summary.
+/* MFit v231: full-screen workout mode with set table, last values, rest timer, voice, warm-up sets, comparison and summary.
    Draft: mfit_session_v210. Finished sets go to the existing mfit_workout_logs. */
 (function(){
 'use strict';
 const KEY='mfit_session_v210',U=window.mfitUI,{ico,esc,num,toast,sheet,closeSheet,mapMuscle}=U;
-let s=null,tick=null,root=null;
+let s=null,tick=null,root=null,wake=null,spoken10=false;
+const opt=()=>{try{return Object.assign({voice:false,hints:true},JSON.parse(localStorage.getItem('mfit_train_opts_v231')||'{}'))}catch(e){return {voice:false,hints:true}}},setOpt=o=>{try{localStorage.setItem('mfit_train_opts_v231',JSON.stringify({...opt(),...o}))}catch(e){}};
 try{const v=JSON.parse(localStorage.getItem(KEY)||'null');if(v&&Number.isFinite(v.startedAt)&&Array.isArray(v.ex))s=v;}catch(e){}
 const save=()=>{try{s?localStorage.setItem(KEY,JSON.stringify(s)):localStorage.removeItem(KEY)}catch(e){toast('Entwurf konnte nicht gespeichert werden.')}};
 const clock=n=>{n=Math.max(0,Math.floor(n));const h=Math.floor(n/3600),m=Math.floor(n/60)%60;return (h?h+':'+String(m).padStart(2,'0'):m)+':'+String(n%60).padStart(2,'0')};
@@ -13,47 +14,65 @@ function lastSets(name){
  const d=rows.reduce((m,x)=>x.date>m?x.date:m,''),day=rows.filter(x=>x.date===d),id=day.at(-1).sessionId;
  return day.filter(x=>x.sessionId===id).flatMap(x=>Array.from({length:Math.min(20,Number(x.sets)||1)},()=>({kg:Number(x.weight)||0,reps:Number(x.reps)||0})));
 }
-function makeEx(e){
- const prev=lastSets(e.name),n=Math.max(1,Math.min(12,Number(e.sets)||3)),target=(String(e.reps||'10').match(/\d+/)||['10'])[0];
- return {name:e.name,muscle:mapMuscle(e.muscle),unit:e.unit||'Wdh.',hint:e.hint||'',target:String(e.reps||''),sets:Array.from({length:n},(_,i)=>{const p=prev[i]||prev.at(-1);return {kg:p&&p.kg?String(p.kg):'',reps:p?String(p.reps):target,done:false,prev:prev[i]?(prev[i].kg?num(prev[i].kg,1)+' × ':'')+prev[i].reps:'–'}})};
+/* careful progression: only when every set of the last session reached the target */
+function suggest(e,prev){
+ const nums=String(e.reps||'').match(/\d+/g);if(!nums||prev.length<2||e.unit==='Min.')return null;const top=Number(nums.at(-1)),kg=Math.max(...prev.map(p=>p.kg));
+ if(!prev.every(p=>p.reps>=top&&p.kg===kg))return null;
+ if(kg>0){const step=kg>=20?2.5:1;return {kg:kg+step,reps:Number(nums[0]),text:num(kg+step,1)+' kg × '+nums[0],why:'Du hast letztes Mal alle Sätze mit '+num(kg,1)+' kg geschafft.'};}
+ const add=e.unit==='Sek.'?5:1;return {kg:0,reps:prev[0].reps+add,text:(prev[0].reps+add)+' '+(e.unit||'Wdh.'),why:'Du hast letztes Mal alle Sätze geschafft.'};
 }
-const counts=()=>({done:s.ex.reduce((a,e)=>a+e.sets.filter(x=>x.done).length,0),total:s.ex.reduce((a,e)=>a+e.sets.length,0)});
-const vol=()=>s.ex.reduce((a,e)=>a+(e.unit==='Wdh.'?e.sets.reduce((b,x)=>b+(x.done?(parseFloat(x.kg)||0)*(parseInt(x.reps)||0):0),0):0),0);
+function makeEx(e){
+ const mm=memo()[String(e.name).toLocaleLowerCase('de')]||{};e={...e,rest:e.rest||mm.rest,note:e.note||mm.note};
+ const prev=lastSets(e.name),n=Math.max(1,Math.min(12,Number(e.sets)||3)),target=(String(e.reps||'10').match(/\d+/)||['10'])[0];
+ return {name:e.name,muscle:mapMuscle(e.muscle),unit:e.unit||'Wdh.',hint:e.hint||'',note:e.note||'',rest:Number(e.rest)||0,tip:suggest(e,prev),target:String(e.reps||''),sets:Array.from({length:n},(_,i)=>{const p=prev[i]||prev.at(-1);return {kg:p&&p.kg?String(p.kg):'',reps:p?String(p.reps):target,done:false,pk:prev[i]?prev[i].kg:null,pr:prev[i]?prev[i].reps:null,prev:prev[i]?(prev[i].kg?num(prev[i].kg,1)+' × ':'')+prev[i].reps:'–'}})};
+}
+const work=e=>e.sets.filter(x=>!x.warm);
+const counts=()=>({done:s.ex.reduce((a,e)=>a+work(e).filter(x=>x.done).length,0),total:s.ex.reduce((a,e)=>a+work(e).length,0)});
+/* duel: finished sets against the same set last time */
+function duel(){let kg=0,rp=0,n=0,wt=false;s.ex.forEach(e=>work(e).forEach(x=>{if(!x.done||x.pr==null)return;n++;const k=parseFloat(x.kg)||0,r=parseInt(x.reps)||0;if(k||x.pk){wt=true;kg+=k*r-x.pk*x.pr;}else if(e.unit==='Wdh.')rp+=r-x.pr;}));if(!n)return null;const v=wt?kg:rp;return {v,text:(v>0?'+':'')+num(v)+(wt?' kg':' Wdh.')};}
+const better=x=>{if(!x.done||x.pr==null)return '';const a=(parseFloat(x.kg)||0),r=parseInt(x.reps)||0,now=a?a*(1+r/30):r,old=x.pk?x.pk*(1+x.pr/30):x.pr;return now>old+.01?' up':now<old-.01?' down':'';};
+function say(t){if(!opt().voice||!('speechSynthesis' in window))return;try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='de-AT';const v=speechSynthesis.getVoices().find(v=>/^de/i.test(v.lang));if(v)u.voice=v;u.rate=1.02;speechSynthesis.speak(u);}catch(e){}}
+function nextUp(){for(const e of s.ex)for(let j=0;j<e.sets.length;j++)if(!e.sets[j].done)return {e,j,x:e.sets[j]};return null;}
+const describe=n=>n.e.name+(n.x.warm?', Aufwärmsatz':', Satz '+(n.e.sets.slice(0,n.j+1).filter(x=>!x.warm).length))+(parseFloat(n.x.kg)?', '+String(n.x.kg).replace('.',' Komma ')+' Kilo':'')+(n.x.reps?', '+n.x.reps+' '+({'Sek.':'Sekunden','Min.':'Minuten'}[n.e.unit]||'Wiederholungen'):'');
+async function keepAwake(){try{if(s&&root?.classList.contains('on')&&!wake&&navigator.wakeLock){wake=await navigator.wakeLock.request('screen');wake.addEventListener('release',()=>wake=null);}}catch(e){}}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)keepAwake();});
+const vol=()=>s.ex.reduce((a,e)=>a+(e.unit==='Wdh.'?e.sets.reduce((b,x)=>b+(x.done&&!x.warm?(parseFloat(x.kg)||0)*(parseInt(x.reps)||0):0),0):0),0);
 function start(title,ex){
  if(s){open();toast('Es läuft bereits ein Training.');return;}
- s={startedAt:Date.now(),title,ex:ex.map(makeEx),rest:90,restEnd:0};save();open();if(!ex.length)picker();
+ s={startedAt:Date.now(),title,ex:ex.map(makeEx),rest:90,restEnd:0};save();open();if(!ex.length)root.querySelector('[data-a=add]').click();
 }
 function ensure(){
  if(root)return;root=document.createElement('div');root.className='m2-session';root.setAttribute('role','dialog');root.setAttribute('aria-modal','true');root.setAttribute('aria-label','Training');document.body.appendChild(root);
  root.addEventListener('click',onClick);
  root.addEventListener('input',e=>{const i=e.target.closest('[data-f]');if(!i)return;const st=s.ex[i.dataset.e].sets[i.dataset.s];const old=st[i.dataset.f],v=i.value.replace(',','.');st[i.dataset.f]=v;
-  if(i.dataset.f==='kg')s.ex[i.dataset.e].sets.forEach((x,j)=>{if(j>Number(i.dataset.s)&&!x.done&&x.kg===old){x.kg=v;const el=root.querySelector('[data-f="kg"][data-e="'+i.dataset.e+'"][data-s="'+j+'"]');if(el)el.value=v;}});
+  if(i.dataset.f==='kg')s.ex[i.dataset.e].sets.forEach((x,j)=>{if(j>Number(i.dataset.s)&&!x.done&&x.kg===old){x.kg=v;const el=root.querySelector('[data-f="kg"][data-e="'+i.dataset.e+'"][data-s="'+j+'"]');if(el)el.value=v.replace('.',',');}});
   save();stats();});
  const mini=document.createElement('button');mini.type='button';mini.id='m2Mini';mini.innerHTML='<span></span><b></b><em>Öffnen</em>';mini.onclick=open;document.body.appendChild(mini);
 }
-function open(){if(!s)return;ensure();closeSheet();draw();root.classList.add('on');document.body.classList.add('m2-lock');run();}
-function minimize(){root.classList.remove('on');document.body.classList.remove('m2-lock');run();U.refresh();}
+function open(){if(!s)return;ensure();closeSheet();draw();root.classList.add('on');document.body.classList.add('m2-lock');run();keepAwake();}
+function minimize(){wake?.release?.();root.classList.remove('on');document.body.classList.remove('m2-lock');run();U.refresh();}
 function draw(){
  const top=root.querySelector('.m2-s-body')?.scrollTop||0;
- root.innerHTML='<div class="m2-s-head"><button type="button" class="m2-icon" data-a="min" aria-label="Training minimieren"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9.500 6 6 6-6"/></svg></button><div><b>'+esc(s.title)+'</b><small class="m2-s-time">0:00</small></div><button type="button" data-a="finish">Beenden</button></div>'
- +'<div class="m2-s-stats"><span><b data-v="done"></b><small>Sätze</small></span><span><b data-v="vol"></b><small>kg bewegt</small></span><span><b data-v="time" class="m2-s-time"></b><small>Dauer</small></span></div><span class="m2-bar"><span data-v="bar"></span></span>'
- +'<div class="m2-s-body">'+s.ex.map((e,i)=>'<section class="m2-ex"><div class="m2-ex-head">'+mfitFigure(e.name,e.muscle,'sm')+'<div><h2>'+esc(e.name)+'</h2><small>'+esc(e.muscle)+(e.target?' · Ziel '+esc(e.target)+' '+e.unit:'')+'</small></div><button type="button" class="m2-icon ghost" data-a="rm" data-e="'+i+'" aria-label="'+esc(e.name)+' entfernen">'+ico('trash')+'</button></div>'+(e.hint?'<details class="m2-hint"><summary>Ausführung</summary><p>'+esc(e.hint)+'</p></details>':'')
+ root.innerHTML='<div class="m2-s-head"><button type="button" class="m2-icon" data-a="min" aria-label="Training minimieren"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9.500 6 6 6-6"/></svg></button><div><b>'+esc(s.title)+'</b><small class="m2-s-time">0:00</small></div><button type="button" class="m2-icon ghost" data-a="voice" aria-pressed="'+opt().voice+'" aria-label="Trainer-Stimme"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9.5v5h3l4.500 3.500V6L8 9.500z"/>'+(opt().voice?'<path d="M15.500 9a4 4 0 0 1 0 6M18 6.500a8 8 0 0 1 0 11"/>':'<path d="m16 10 4 4m0-4-4 4"/>')+'</svg></button><button type="button" data-a="finish">Beenden</button></div>'
+ +'<div class="m2-s-stats"><span><b data-v="done"></b><small>Sätze</small></span><span><b data-v="vol"></b><small>kg bewegt</small></span><span><b data-v="duel">–</b><small>zum letzten Mal</small></span></div><span class="m2-bar"><span data-v="bar"></span></span>'
+ +'<div class="m2-s-body">'+s.ex.map((e,i)=>'<section class="m2-ex"><div class="m2-ex-head">'+mfitFigure(e.name,e.muscle,'sm')+'<div><h2>'+esc(e.name)+'</h2><small>'+esc(e.muscle)+(e.target?' · Ziel '+esc(e.target)+' '+e.unit:'')+'</small></div><button type="button" class="m2-icon ghost" data-a="menu" data-e="'+i+'" aria-label="Optionen für '+esc(e.name)+'"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12h.01M12 12h.01M18 12h.01" stroke-width="3.200"/></svg></button></div>'+(e.tip&&opt().hints&&!work(e).some(x=>x.done)?'<div class="t-tip"><span><b>Vorschlag: '+esc(e.tip.text)+'</b><small>'+esc(e.tip.why)+' Nur wenn die Technik sauber bleibt.</small></span><button type="button" class="secondary" data-a="tip" data-e="'+i+'">Nehmen</button></div>':'')+(e.note?'<p class="t-note">'+esc(e.note)+'</p>':'')+(e.hint?'<details class="m2-hint"><summary>Ausführung</summary><p>'+esc(e.hint)+'</p></details>':'')
  +'<div class="m2-set head" aria-hidden="true"><span>Satz</span><span>Zuletzt</span><span>kg</span><span>'+e.unit+'</span><span></span></div>'
- +e.sets.map((x,j)=>'<div class="m2-set'+(x.done?' done':'')+'"><span>'+(j+1)+'</span><span>'+esc(x.prev)+'</span><input inputmode="decimal" autocomplete="off" aria-label="Satz '+(j+1)+' Gewicht in kg" placeholder="–" value="'+esc(x.kg)+'" data-f="kg" data-e="'+i+'" data-s="'+j+'"><input inputmode="numeric" autocomplete="off" aria-label="Satz '+(j+1)+' '+e.unit+'" value="'+esc(x.reps)+'" data-f="reps" data-e="'+i+'" data-s="'+j+'"><button type="button" data-a="tick" data-e="'+i+'" data-s="'+j+'" aria-pressed="'+x.done+'" aria-label="Satz '+(j+1)+' erledigt">'+ico('check')+'</button></div>').join('')
+ +e.sets.map((x,j)=>'<div class="m2-set'+(x.done?' done':'')+(x.warm?' warm':'')+better(x)+'"><button type="button" class="t-num" data-a="warm" data-e="'+i+'" data-s="'+j+'" aria-label="Satz '+(j+1)+(x.warm?', Aufwärmsatz':'')+'. Tippen zum Umschalten">'+(x.warm?'A':e.sets.slice(0,j+1).filter(y=>!y.warm).length)+'</button><span>'+esc(x.prev)+'</span><input inputmode="decimal" autocomplete="off" aria-label="Satz '+(j+1)+' Gewicht in kg" placeholder="–" value="'+esc(String(x.kg).replace('.',','))+'" data-f="kg" data-e="'+i+'" data-s="'+j+'"><input inputmode="numeric" autocomplete="off" aria-label="Satz '+(j+1)+' '+e.unit+'" value="'+esc(x.reps)+'" data-f="reps" data-e="'+i+'" data-s="'+j+'"><button type="button" data-a="tick" data-e="'+i+'" data-s="'+j+'" aria-pressed="'+x.done+'" aria-label="Satz '+(j+1)+' erledigt">'+ico('check')+'</button></div>').join('')
  +'<div class="m2-ex-foot"><button type="button" class="secondary" data-a="addset" data-e="'+i+'">Satz hinzufügen</button>'+(e.sets.length>1?'<button type="button" class="secondary" data-a="rmset" data-e="'+i+'">Letzten entfernen</button>':'')+'</div></section>').join('')
  +(s.ex.length?'':'<p class="m2-empty">Füge deine erste Übung hinzu. MFit zeigt dir dann deine Werte vom letzten Mal.</p>')
  +'<button type="button" class="'+(s.ex.length?'secondary ':'')+'m2-block" data-a="add">'+ico('plus')+'Übung hinzufügen</button><button type="button" class="m2-discard" data-a="discard">Training verwerfen</button></div>'
  +'<div class="m2-rest" hidden><div><small>Pause</small><b></b></div><button type="button" class="secondary" data-a="r-">−15</button><button type="button" class="secondary" data-a="r+">+15</button><button type="button" data-a="rskip">Weiter</button><span class="m2-bar"><span></span></span></div>';
  root.querySelector('.m2-s-body').scrollTop=top;stats();paint();
 }
-function stats(){const c=counts(),q=v=>root.querySelector('[data-v="'+v+'"]');q('done').textContent=c.done+' / '+c.total;q('vol').textContent=num(vol());q('bar').style.width=(c.total?c.done/c.total*100:0)+'%';}
+function stats(){const c=counts(),q=v=>root.querySelector('[data-v="'+v+'"]');q('done').textContent=c.done+' / '+c.total;q('vol').textContent=num(vol());const du=duel();q('duel').textContent=du?du.text:'–';q('duel').className=du?(du.v>0?'up':du.v<0?'down':''):'';q('bar').style.width=(c.total?c.done/c.total*100:0)+'%';}
 let audio=null;
 function beep(){try{if(!audio)return;const o=audio.createOscillator(),g=audio.createGain();o.frequency.value=880;g.gain.setValueAtTime(.18,audio.currentTime);g.gain.exponentialRampToValueAtTime(.001,audio.currentTime+.5);o.connect(g).connect(audio.destination);o.start();o.stop(audio.currentTime+.5);}catch(e){}}
 function paint(){
  if(!s)return;const t=clock((Date.now()-s.startedAt)/1000);root.querySelectorAll('.m2-s-time').forEach(x=>x.textContent=t);
  const r=root.querySelector('.m2-rest'),left=Math.ceil((s.restEnd-Date.now())/1000);
- if(s.restEnd&&left<=0){s.restEnd=0;save();beep();if(localStorage.getItem('mfit_vibration_enabled')!=='false')navigator.vibrate?.([160,80,160]);toast('Pause vorbei');}
- if(r){r.hidden=!s.restEnd;if(s.restEnd){r.querySelector('b').textContent=clock(left);r.querySelector('.m2-bar span').style.width=Math.min(100,left/s.rest*100)+'%';}}
+ if(s.restEnd&&left<=10&&left>0&&!spoken10){spoken10=true;say('Noch zehn Sekunden.');}
+ if(s.restEnd&&left<=0){s.restEnd=0;save();beep();const nx=nextUp();if(nx)say('Weiter. '+describe(nx));if(localStorage.getItem('mfit_vibration_enabled')!=='false')navigator.vibrate?.([160,80,160]);toast('Pause vorbei');}
+ if(r){r.hidden=!s.restEnd;if(s.restEnd){r.querySelector('b').textContent=clock(left);r.querySelector('.m2-bar span').style.width=Math.min(100,left/(s.restNow||s.rest)*100)+'%';}}
  const m=document.getElementById('m2Mini'),show=!root.classList.contains('on');m.classList.toggle('on',show);document.body.classList.toggle('m2-hasmini',show);m.querySelector('span').textContent=s.restEnd?'Pause '+clock(left):t;m.querySelector('b').textContent=s.title;
 }
 function run(){clearInterval(tick);tick=null;if(s){paint();tick=setInterval(paint,500);}else{document.getElementById('m2Mini')?.classList.remove('on');document.body.classList.remove('m2-hasmini');}}
@@ -61,40 +80,65 @@ function onClick(ev){
  const b=ev.target.closest('[data-a]');if(!b)return;const a=b.dataset.a,e=s.ex[b.dataset.e];
  if(a==='min')minimize();
  else if(a==='tick'){const x=e.sets[b.dataset.s];if(!x.done&&!(parseInt(x.reps)>0)){toast('Bitte zuerst '+(e.unit==='Wdh.'?'Wiederholungen':'einen Wert')+' eintragen.');return;}x.done=!x.done;try{audio=audio||new (window.AudioContext||window.webkitAudioContext)();audio.resume();}catch(_){}
-  if(x.done){const next=e.sets[Number(b.dataset.s)+1];if(next&&!next.done&&!next.kg&&x.kg)next.kg=x.kg;s.restEnd=counts().done<counts().total?Date.now()+s.rest*1000:0;navigator.vibrate?.(20);}
+  if(x.done){const next=e.sets[Number(b.dataset.s)+1];if(next&&!next.done&&!next.kg&&x.kg)next.kg=x.kg;const rs=x.warm?Math.min(60,e.rest||s.rest):(e.rest||s.rest),nx=nextUp();s.restNow=rs;spoken10=rs<=20;s.restEnd=nx?Date.now()+rs*1000:0;say(nx?'Pause, '+rs+' Sekunden. Danach '+describe(nx):'Stark. Alle Sätze geschafft.');navigator.vibrate?.(20);}
   save();draw();}
+ else if(a==='voice'){const v=!opt().voice;setOpt({voice:v});if(!('speechSynthesis' in window))toast('Dein Browser unterstützt keine Sprachausgabe.');else{if(v){const nx=nextUp();say('Trainer-Stimme ist an.'+(nx?' Als Nächstes: '+describe(nx):''));}else speechSynthesis.cancel();toast(v?'Trainer-Stimme an':'Trainer-Stimme aus');}draw();}
+ else if(a==='warm'){const x=e.sets[b.dataset.s];x.warm=!x.warm;save();draw();toast(x.warm?'Aufwärmsatz: zählt nicht zum Ergebnis':'Normaler Satz');}
+ else if(a==='tip'){work(e).forEach(x=>{if(!x.done){if(e.tip.kg)x.kg=String(e.tip.kg);x.reps=String(e.tip.reps);}});e.tip=null;save();draw();}
+ else if(a==='menu')menu(e);
  else if(a==='addset'){const l=e.sets.at(-1);e.sets.push({kg:l.kg,reps:l.reps,done:false,prev:'–'});save();draw();}
  else if(a==='rmset'){e.sets.pop();save();draw();}
- else if(a==='rm'){if(e.sets.some(x=>x.done)&&!confirm(e.name+' mit erledigten Sätzen entfernen?'))return;s.ex.splice(b.dataset.e,1);save();draw();}
- else if(a==='add')picker();
- else if(a==='r-'||a==='r+'){const d=a==='r+'?15:-15;s.rest=Math.max(15,Math.min(600,s.rest+d));s.restEnd=Math.max(Date.now()+1000,s.restEnd+d*1000);save();paint();}
+ else if(a==='add')pick(x=>{s.ex.push(makeEx({...x,sets:3,reps:'10'}));save();draw();const bd=root.querySelector('.m2-s-body');bd.scrollTop=bd.scrollHeight;});
+ else if(a==='r-'||a==='r+'){const d=a==='r+'?15:-15;s.restNow=Math.max(15,(s.restNow||s.rest)+d);s.restEnd=Math.max(Date.now()+1000,s.restEnd+d*1000);save();paint();}
  else if(a==='rskip'){s.restEnd=0;save();paint();}
  else if(a==='discard'){if(confirm('Dieses Training verwerfen? Die Sätze werden nicht gespeichert.')){end();toast('Training verworfen');}}
  else if(a==='finish')finish();
 }
-function end(){s=null;save();root.classList.remove('on');document.body.classList.remove('m2-lock');run();U.refresh();}
-function picker(){
+function end(){s=null;wake?.release?.();try{speechSynthesis.cancel()}catch(e){}save();root.classList.remove('on');document.body.classList.remove('m2-lock');run();U.refresh();}
+function library(){
  const lib=(window.mfitAllExercises?.()||[]).map(e=>({name:e.name,muscle:mapMuscle(e.muscle),eq:e.equipment||''})),seen=new Set(lib.map(x=>x.name.toLowerCase()));
- workoutLogs.slice().reverse().forEach(x=>{const k=String(x.exercise||'').toLowerCase();if(k&&!seen.has(k)){seen.add(k);lib.unshift({name:x.exercise,muscle:x.muscle||'Ganzkörper',eq:'Schon trainiert'});}});
- const b=sheet('Übung hinzufügen','<input id="m2Pick" type="search" placeholder="Übung oder Muskel suchen" aria-label="Übung suchen" autocomplete="off"><div class="m2-picklist"></div>',{tall:true}),list=b.querySelector('.m2-picklist'),inp=b.querySelector('#m2Pick');
- let hits=[];const show=()=>{const q=inp.value.trim().toLocaleLowerCase('de');hits=lib.filter(x=>!q||(x.name+' '+x.muscle+' '+x.eq).toLocaleLowerCase('de').includes(q)).slice(0,60);list.innerHTML=hits.map((x,i)=>'<button type="button" data-i="'+i+'">'+mfitThumb(x.name)+'<span><b>'+esc(x.name)+'</b><small>'+esc(x.muscle)+(x.eq?' · '+esc(x.eq):'')+'</small></span></button>').join('')+(q&&!lib.some(x=>same(x.name,q))?'<button type="button" data-new><b>„'+esc(inp.value.trim())+'“ anlegen</b><small>Eigene Übung</small></button>':'');};
- show();inp.addEventListener('input',show);
- list.addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;const x='new' in t.dataset?{name:inp.value.trim().slice(0,120),muscle:'Ganzkörper'}:hits[t.dataset.i];s.ex.push(makeEx({...x,sets:3,reps:'10'}));save();closeSheet();draw();document.body.classList.add('m2-lock');const bd=root.querySelector('.m2-s-body');bd.scrollTop=bd.scrollHeight;});
+ (window.mfitCalisthenicsDays||[]).forEach(d=>!d.rest&&d.exercises.forEach(x=>{const k=x[0].toLowerCase();if(!seen.has(k)&&!/beweglichkeit|lockere/.test(k)){seen.add(k);const p=U.parseDose(x[0],x[1],x[3],x[2]);lib.push({name:x[0],muscle:p.muscle,eq:'Calisthenics',unit:p.unit,reps:p.reps,hint:p.hint});}}));
+ workoutLogs.slice().reverse().forEach(x=>{const k=String(x.exercise||'').toLowerCase();if(k&&!seen.has(k)){seen.add(k);lib.unshift({name:x.exercise,muscle:x.muscle||'Ganzkörper',eq:'Schon trainiert',unit:x.unit});}});
+ return lib;
 }
+function pick(cb,o={}){
+ const lib=library().filter(x=>!o.muscle||(x.muscle===o.muscle&&!same(x.name,o.not||'')&&!(s?.ex||[]).some(y=>same(y.name,x.name)))),b=sheet(o.title||'Übung hinzufügen','<input id="m2Pick" type="search" placeholder="Übung oder Muskel suchen" aria-label="Übung suchen" autocomplete="off"><div class="m2-picklist"></div>',{tall:true}),list=b.querySelector('.m2-picklist'),inp=b.querySelector('#m2Pick');
+ let hits=[];const show=()=>{const q=inp.value.trim().toLocaleLowerCase('de');hits=(q&&o.muscle?library():lib).filter(x=>!q||(x.name+' '+x.muscle+' '+x.eq).toLocaleLowerCase('de').includes(q)).slice(0,60);list.innerHTML=hits.map((x,i)=>'<button type="button" data-i="'+i+'">'+mfitThumb(x.name)+'<span><b>'+esc(x.name)+'</b><small>'+esc(x.muscle)+(x.eq?' · '+esc(x.eq):'')+'</small></span></button>').join('')+(q&&!lib.some(x=>same(x.name,q))?'<button type="button" data-new><span><b>„'+esc(inp.value.trim())+'“ anlegen</b><small>Eigene Übung</small></span></button>':'')+(!hits.length&&!q?'<p class="m2-empty">Keine Alternative in der Liste. Such oben nach einer Übung.</p>':'');};
+ show();inp.addEventListener('input',show);
+ list.addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;const x='new' in t.dataset?{name:inp.value.trim().slice(0,120),muscle:o.muscle||'Ganzkörper'}:hits[t.dataset.i];closeSheet();if(root?.classList.contains('on'))document.body.classList.add('m2-lock');cb({name:x.name,muscle:x.muscle,unit:x.unit,hint:x.hint,...(x.reps?{reps:x.reps}:{})});});
+}
+function menu(e){
+ const i=s.ex.indexOf(e),b=sheet(e.name,'<div class="t-menu"><button type="button" class="secondary" data-m="swap">Übung tauschen</button><button type="button" class="secondary" data-m="up"'+(i?'':' disabled')+'>Nach oben</button><button type="button" class="secondary" data-m="down"'+(i<s.ex.length-1?'':' disabled')+'>Nach unten</button><button type="button" class="secondary" data-m="rm">Entfernen</button></div><h3>Pause nach jedem Satz</h3><div class="f-chips">'+[45,60,90,120,180].map(x=>'<button type="button" data-r="'+x+'" aria-pressed="'+((e.rest||s.rest)===x)+'">'+(x<60?x+' Sek.':num(x/60,1)+' Min.')+'</button>').join('')+'</div><label for="tNote">Notiz zur Übung</label><input id="tNote" maxlength="140" value="'+esc(e.note)+'" placeholder="z. B. Sitz auf Stufe 4"><label class="t-check"><input type="checkbox" id="tHints"'+(opt().hints?' checked':'')+'><span>Vorschläge zur Steigerung zeigen</span></label><button type="button" class="m2-block" data-m="ok">Fertig</button>');
+ $n('tNote').addEventListener('input',x=>{e.note=x.target.value;save();notes(e);});$n('tHints').addEventListener('change',x=>setOpt({hints:x.target.checked}));
+ const done=()=>{closeSheet();document.body.classList.add('m2-lock');save();draw();};
+ b.parentElement.querySelector('[data-close]').addEventListener('click',()=>setTimeout(draw,0));
+ b.addEventListener('click',ev=>{const t=ev.target.closest('button');if(!t)return;const m=t.dataset.m;
+  if(t.dataset.r){e.rest=Number(t.dataset.r);save();notes(e);b.querySelectorAll('[data-r]').forEach(x=>x.setAttribute('aria-pressed',x===t));}
+  else if(m==='ok')done();
+  else if(m==='up'||m==='down'){const k=i+(m==='up'?-1:1);s.ex.splice(i,1);s.ex.splice(k,0,e);done();}
+  else if(m==='rm'){if(e.sets.some(x=>x.done)&&!confirm(e.name+' mit erledigten Sätzen entfernen?'))return;s.ex.splice(i,1);done();}
+  else if(m==='swap')pick(x=>{const n=makeEx({...x,sets:work(e).length,reps:x.reps||e.target||'10',rest:e.rest});if(e.sets.some(y=>y.done))s.ex.splice(i+1,0,n);else s.ex[i]=n;save();draw();toast('Getauscht gegen '+x.name);},{title:'Alternativen für '+e.muscle,muscle:e.muscle,not:e.name});
+ });
+}
+const $n=id=>document.getElementById(id);
+/* rest and note are remembered per exercise */
+const memo=()=>{try{return JSON.parse(localStorage.getItem('mfit_exercise_memo_v231')||'{}')||{}}catch(e){return {}}};
+function notes(e){const m=memo();m[e.name.toLocaleLowerCase('de')]={rest:e.rest,note:e.note};try{localStorage.setItem('mfit_exercise_memo_v231',JSON.stringify(m))}catch(_){}}
 function finish(){
  const c=counts();if(!c.done){toast('Hake zuerst mindestens einen Satz ab.');return;}
  const min=Math.max(1,Math.round((Date.now()-s.startedAt)/60000)),v=vol(),best=[];
- s.ex.forEach(e=>{const d=e.sets.filter(x=>x.done);if(!d.length)return;const old=workoutLogs.filter(x=>same(x.exercise,e.name)),ow=Math.max(0,...old.map(x=>Number(x.weight)||0)),or=Math.max(0,...old.filter(x=>!(Number(x.weight)>0)).map(x=>Number(x.reps)||0)),nw=Math.max(...d.map(x=>parseFloat(x.kg)||0)),nr=Math.max(...d.map(x=>parseInt(x.reps)||0));if(old.length&&nw>ow)best.push([e.name,num(nw,1)+' kg']);else if(old.length&&!nw&&!ow&&nr>or)best.push([e.name,nr+' '+e.unit]);});
- const open=c.total-c.done,b=sheet('Training abschließen','<div class="m2-sum big"><span><b>'+min+'</b><small>Minuten</small></span><span><b>'+c.done+'</b><small>'+(c.done===1?'Satz':'Sätze')+'</small></span><span><b>'+num(v)+'</b><small>kg bewegt</small></span></div>'+(best.length?'<div class="m2-best"><b>Neue Bestleistung</b>'+best.map(x=>'<div><span>'+esc(x[0])+'</span><em>'+esc(x[1])+'</em></div>').join('')+'</div>':'')+(open?'<p class="m2-fine">'+open+' offene '+(open===1?'Satz wird':'Sätze werden')+' nicht gespeichert.</p>':'')+'<button type="button" class="m2-block" data-ok>Training speichern</button><button type="button" class="secondary m2-block" data-close>Weiter trainieren</button>');
+ s.ex.forEach(e=>{const d=work(e).filter(x=>x.done);if(!d.length)return;const old=workoutLogs.filter(x=>same(x.exercise,e.name)),ow=Math.max(0,...old.map(x=>Number(x.weight)||0)),or=Math.max(0,...old.filter(x=>!(Number(x.weight)>0)).map(x=>Number(x.reps)||0)),nw=Math.max(...d.map(x=>parseFloat(x.kg)||0)),nr=Math.max(...d.map(x=>parseInt(x.reps)||0));if(old.length&&nw>ow)best.push([e.name,num(nw,1)+' kg']);else if(old.length&&!nw&&!ow&&nr>or)best.push([e.name,nr+' '+e.unit]);});
+ const du=duel(),open=c.total-c.done,b=sheet('Training abschließen','<div class="m2-sum big"><span><b>'+min+'</b><small>Minuten</small></span><span><b>'+c.done+'</b><small>'+(c.done===1?'Satz':'Sätze')+'</small></span><span><b>'+num(v)+'</b><small>kg bewegt</small></span></div>'+(best.length?'<div class="m2-best"><b>Neue Bestleistung</b>'+best.map(x=>'<div><span>'+esc(x[0])+'</span><em>'+esc(x[1])+'</em></div>').join('')+'</div>':'')+(du&&du.v>0?'<p class="t-duel">'+esc(du.text)+' mehr als letztes Mal</p>':'')+(open?'<p class="m2-fine">'+open+' offene '+(open===1?'Satz wird':'Sätze werden')+' nicht gespeichert.</p>':'')+'<button type="button" class="m2-block" data-ok>Training speichern</button><button type="button" class="secondary m2-block" data-close>Weiter trainieren</button><button type="button" class="m2-link" data-tpl>Als Vorlage speichern</button>');
+ b.querySelector('[data-tpl]').onclick=()=>window.mfitTrain?.saveTemplate(s.title,s.ex.map(e=>({name:e.name,muscle:e.muscle,unit:e.unit,sets:work(e).length,reps:e.target||e.sets[0].reps,rest:e.rest,note:e.note})));
  b.querySelector('[data-ok]').onclick=()=>{
   const date=mfitDateKey(new Date(s.startedAt)),id='live-'+s.startedAt,rows=[];
-  s.ex.forEach(e=>e.sets.filter(x=>x.done).forEach(x=>{const weight=Math.min(1000,Math.max(0,parseFloat(x.kg)||0)),reps=Math.max(1,parseInt(x.reps)||1),p=rows.at(-1);if(p&&p.exercise===e.name&&p.weight===weight&&p.reps===reps)p.sets++;else rows.push({id:Date.now()+Math.random(),exercise:e.name,muscle:e.muscle,date,sets:1,reps,weight,unit:e.unit,sessionId:id,sessionTitle:s.title,minutes:min});}));
-  const next=[...workoutLogs,...rows].slice(-500);
+  s.ex.forEach(e=>work(e).filter(x=>x.done).forEach(x=>{const weight=Math.min(1000,Math.max(0,parseFloat(x.kg)||0)),reps=Math.max(1,parseInt(x.reps)||1),p=rows.at(-1);if(p&&p.exercise===e.name&&p.weight===weight&&p.reps===reps)p.sets++;else rows.push({id:Date.now()+Math.random(),exercise:e.name,muscle:e.muscle,date,sets:1,reps,weight,unit:e.unit,sessionId:id,sessionTitle:s.title,minutes:min});}));
+  const next=[...workoutLogs,...rows].slice(-4000);
   try{localStorage.setItem('mfit_workout_logs',JSON.stringify(next));}catch(err){toast('Speichern fehlgeschlagen. Dein Training bleibt als Entwurf erhalten.');return;}
-  workoutLogs.splice(0,workoutLogs.length,...next);closeSheet();end();window.renderFitness?.();toast('Training gespeichert');
+  workoutLogs.splice(0,workoutLogs.length,...next);const sum={title:s.title,min,sets:c.done,vol:v,best,date};closeSheet();end();window.renderFitness?.();toast('Training gespeichert');window.mfitTrain?.after?.(sum);
  };
 }
 function add(e){if(!s){start(e.name,[e]);return;}s.ex.push(makeEx(e));save();open();const bd=root.querySelector('.m2-s-body');bd.scrollTop=bd.scrollHeight;}
-window.mfitSession={start,open,add,active:()=>s?{title:s.title,...counts()}:null};
+window.mfitSession={start,open,add,pick,library,active:()=>s?{title:s.title,...counts()}:null};
 if(s){ensure();run();}
 })();
