@@ -33,7 +33,7 @@ function isPushEndpoint(value: unknown): value is string {
 const isKey = (value: unknown) => typeof value === "string" && /^[A-Za-z0-9+\/_=-]{10,200}$/.test(value);
 
 // Texts live here, the device only sends times. The app on the phone changes the text if the thing is already done.
-const KINDS = ["breakfast", "lunch", "snack", "dinner", "water", "log", "train"];
+const KINDS = ["breakfast", "lunch", "snack", "dinner", "water", "log", "train", "sleep"];
 const TEXTS: Record<string, Record<string, [string, string]>> = {
   de: {
     breakfast: ["Guten Morgen ☀️", "Zeit fürs Frühstück. Trag es danach kurz ein."],
@@ -43,6 +43,7 @@ const TEXTS: Record<string, Record<string, [string, string]>> = {
     water: ["Kurz trinken 💧", "Ein Glas Wasser tut jetzt gut."],
     log: ["Alles eingetragen? 📝", "Schau kurz, ob in deinem Tagebuch noch etwas fehlt."],
     train: ["Bereit fürs Training? 💪", "Keine Zeit? Zehn Minuten reichen auch."],
+    sleep: ["Zeit fürs Bett 🌙", "Leg das Handy weg und schlaf gut."],
   },
   en: {
     breakfast: ["Good morning ☀️", "Time for breakfast. Add it afterwards."],
@@ -52,6 +53,7 @@ const TEXTS: Record<string, Record<string, [string, string]>> = {
     water: ["Have a drink 💧", "A glass of water would do you good now."],
     log: ["Everything logged? 📝", "Take a quick look if something is missing in your diary."],
     train: ["Ready to train? 💪", "No time? Ten minutes are enough too."],
+    sleep: ["Time for bed 🌙", "Put your phone away and sleep well."],
   },
   ru: {
     breakfast: ["Доброе утро ☀️", "Время завтрака. Потом быстро запиши его."],
@@ -61,6 +63,7 @@ const TEXTS: Record<string, Record<string, [string, string]>> = {
     water: ["Попей воды 💧", "Стакан воды сейчас будет кстати."],
     log: ["Всё записано? 📝", "Проверь, не забыто ли что-то в дневнике."],
     train: ["Готов к тренировке? 💪", "Нет времени? Хватит и десяти минут."],
+    sleep: ["Пора спать 🌙", "Отложи телефон. Спокойной ночи."],
   },
 };
 const CLOCK = /^([01]\d|2[0-3]):[0-5]\d$/;

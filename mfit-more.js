@@ -84,6 +84,17 @@ function story(o){
  if(bd.length)S.push([num(bd.length),bd.length===1?'neues Abzeichen':'neue Abzeichen',bd.slice(0,3).map(x=>x[1]).join(', ')]);
  play('Monatsrückblick '+name,S,{over:'Das war dein '+name,big:plural(s.sessions,'Einheit','Einheiten'),small:s.vol?num(s.vol)+' kg bewegt':num(s.min)+' Minuten',share:()=>share({title:'Mein '+name,rows:rowsOf(s)})});
 }
+/* the week in five pictures: Sunday shows the week that ends, later the one before */
+function weekStory(){
+ const t=todayKey(),sun=parse(t).getDay()===0,a=sun?wk(t):shift(wk(t),-7),b=shift(a,6),s=stats(a,b),p=stats(shift(a,-7),shift(a,-1));if(!s.sessions&&!s.foodDays)return toast('In dieser Woche gibt es noch keine Einträge.');
+ const S=[['Deine Woche',fmt(a)+' – '+fmt(b),'Tipp zum Weiterblättern']];
+ if(s.sessions)S.push([num(s.days),s.days===1?'Trainingstag':'Trainingstage',s.days>=goalN()?'Wochenziel geschafft!':s.min?num(s.min)+' Minuten in Bewegung':'']);
+ if(s.vol)S.push([num(s.vol)+' kg','insgesamt bewegt',p.vol?'Woche davor: '+num(p.vol)+' kg':plural(s.sets,'Satz','Sätze')]);
+ if(s.rec[0])S.push(['+'+num(s.rec[0].pct)+' %','stärker: '+s.rec[0].name,recText(s.rec[0])]);else if(s.mus[0])S.push([s.mus[0][0],'am meisten trainiert',plural(s.mus[0][1],'Satz','Sätze')]);
+ const f=window.mfitPlay?.fight?.();if(sun&&f?.won)S.push(['Besiegt!',window.mfitPlay.bosses[f.i][0],'Boss der Woche']);
+ S.push(['Nächste Woche',hint(s,p,false),'']);
+ play('Wochenrückblick',S,{over:'Das war deine Woche',big:plural(s.sessions,'Einheit','Einheiten'),small:s.vol?num(s.vol)+' kg bewegt':num(s.min)+' Minuten',share:()=>share({title:'Meine Woche',rows:rowsOf(s)})});
+}
 const rowsOf=s=>[[num(s.days),s.days===1?'Trainingstag':'Trainingstage'],[num(s.vol)+' kg','bewegt'],[num(s.min),'Minuten'],s.rec[0]?['+'+num(s.rec[0].pct)+' %',s.rec[0].name]:null].filter(r=>r&&!/^0( |$)/.test(r[0]));
 /* full-screen slides. end: {over,big,small,share}; one: optional function that shares a single slide */
 function play(label,S,end,one){
@@ -176,10 +187,10 @@ function goals(){
  const page=$('mfit197-progress-goals');if(!page)return;let el=$('m2Goals');if(!el){el=document.createElement('div');el.id='m2Goals';const h=page.querySelector('.m2-pagetitle');h?h.after(el):page.prepend(el);}
  $('mfitAchievementCenter')?.setAttribute('hidden','');
  const h=read('mfit_badges_v231',{}),f=facts(),got=BADGES.filter(b=>h[b[0]]).length,next=BADGES.filter(b=>!h[b[0]]).map(b=>[b,Math.min(1,f[b[3]]/b[4])]).sort((a,b)=>b[1]-a[1])[0];
- el.innerHTML=(window.mfitFun?.figureCard()||'')+(window.mfitPet?.card()||'')+(window.mfitPlay?.card()||'')+(window.mfitGoals?.card()||'')+(window.mfitCircle?.card()||'')+(window.mfitFriends?.card()||'')+'<section class="m2-block-card"><div class="m2-rowhead"><h2>Abzeichen</h2><span>'+got+' von '+BADGES.length+'</span></div>'+(next?'<div class="b-next"><small>Als Nächstes</small><b>'+esc(next[0][1])+'</b><span class="m2-bar"><span style="width:'+next[1]*100+'%"></span></span><small>'+num(f[next[0][3]],0)+' von '+num(next[0][4])+' '+esc(next[0][5])+'</small></div>':'')+'<div class="b-grid">'+BADGES.map(b=>'<span class="b-medal'+(h[b[0]]?' on':'')+'"><i>'+b[2]+'</i><small>'+esc(b[1])+'</small></span>').join('')+'</div></section>';
+ el.innerHTML=(window.mfitFun?.figureCard()||'')+(window.mfitPet?.card()||'')+(window.mfitPlay?.card()||'')+(window.mfitGoals?.card()||'')+'<section class="m2-block-card"><div class="m2-rowhead"><h2>Abzeichen</h2><span>'+got+' von '+BADGES.length+'</span></div>'+(next?'<div class="b-next"><small>Als Nächstes</small><b>'+esc(next[0][1])+'</b><span class="m2-bar"><span style="width:'+next[1]*100+'%"></span></span><small>'+num(f[next[0][3]],0)+' von '+num(next[0][4])+' '+esc(next[0][5])+'</small></div>':'')+'<div class="b-grid">'+BADGES.map(b=>'<span class="b-medal'+(h[b[0]]?' on':'')+'"><i>'+b[2]+'</i><small>'+esc(b[1])+'</small></span>').join('')+'</div></section>';
 }
 function todayExtra(k){
- const own=k===todayKey()?(window.mfitPet?.row()||'')+(window.mfitCircle?.row()||'')+(window.mfitPlay?.row()||'')+(window.mfitStart30?.card(k)||''):'',d=parse(todayKey()).getDay(),n=parse(todayKey()).getDate();let r='';const mm=parse(todayKey()).getMonth();if(k===todayKey()){if((mm===11&&n>=20||mm===0&&n<=10)&&localStorage.getItem('mfit_year_seen_v246')!==String(yearNo())&&between([...workoutLogs,...end()],yearNo()+'-01-01',yearNo()+'-12-31').length)r='<button type="button" class="r-banner" data-yr><span><small>Jahresrückblick</small><b>Dein '+yearNo()+' ist fertig</b></span>'+ico('play')+'</button>';else if(n<=3&&stats(mfitDateKey(new Date(parse(k).getFullYear(),parse(k).getMonth()-1,1)),mfitDateKey(new Date(parse(k).getFullYear(),parse(k).getMonth(),0))).sessions)r='<button type="button" class="r-banner" data-month="-1"><span><small>Monatsrückblick</small><b>Dein '+new Date(parse(k).getFullYear(),parse(k).getMonth()-1,1).toLocaleDateString('de-AT',{month:'long'})+' ist fertig</b></span>'+ico('play')+'</button>';else if(d===1&&stats(shift(k,-7),shift(k,-1)).sessions)r='<button type="button" class="r-banner" data-mx="lastweek"><span><small>Wochenrückblick</small><b>So war deine letzte Woche</b></span>'+ico('right')+'</button>';}
+ const own='',d=parse(todayKey()).getDay(),n=parse(todayKey()).getDate();let r='';const mm=parse(todayKey()).getMonth();if(k===todayKey()){if((mm===11&&n>=20||mm===0&&n<=10)&&localStorage.getItem('mfit_year_seen_v246')!==String(yearNo())&&between([...workoutLogs,...end()],yearNo()+'-01-01',yearNo()+'-12-31').length)r='<button type="button" class="r-banner" data-yr><span><small>Jahresrückblick</small><b>Dein '+yearNo()+' ist fertig</b></span>'+ico('play')+'</button>';else if(n<=3&&stats(mfitDateKey(new Date(parse(k).getFullYear(),parse(k).getMonth()-1,1)),mfitDateKey(new Date(parse(k).getFullYear(),parse(k).getMonth(),0))).sessions)r='<button type="button" class="r-banner" data-month="-1"><span><small>Monatsrückblick</small><b>Dein '+new Date(parse(k).getFullYear(),parse(k).getMonth()-1,1).toLocaleDateString('de-AT',{month:'long'})+' ist fertig</b></span>'+ico('play')+'</button>';else if(d<2&&stats(d?shift(k,-7):shift(k,-6),d?shift(k,-1):k).sessions)r='<button type="button" class="r-banner" data-mx="week"><span><small>Wochenrückblick</small><b>'+(d?'So war deine letzte Woche':'So war deine Woche')+'</b></span>'+ico('play')+'</button>';}
  return r+own;
 }
 document.addEventListener('click',e=>{
@@ -190,12 +201,13 @@ document.addEventListener('click',e=>{
  else if(d.month)story(Number(d.month));
  else if(d.mx==='habits')editHabits();
  else if(d.mx==='weight')U.act('weight');
+ else if(d.mx==='week')weekStory();
  else if(d.mx==='lastweek'){wrWeek=shift(wk(todayKey()),-7);window.mfit194Navigate('progress','reports');reports();}
 });
 let first=true;
 function render(){weightCard();reports();goals();window.mfitMuscleMap?.render();if(first){first=false;setTimeout(checkBadges,1500);}}
 if(window.mfitTrain)window.mfitTrain.after=after;
-window.mfitMore={badges:()=>BADGES,story,year,tickHabit(id){const h=habits(),k=todayKey();if(h.list?.some(x=>x.id===id)&&!(h.log[k]||[]).includes(id)){h.log[k]=[...(h.log[k]||[]),id];write('mfit_habits_v231',{list:h.list,log:h.log});}},render,habitsCard,todayExtra,checkBadges,share,stats};U.refresh();
+window.mfitMore={weekStory,badges:()=>BADGES,story,year,tickHabit(id){const h=habits(),k=todayKey();if(h.list?.some(x=>x.id===id)&&!(h.log[k]||[]).includes(id)){h.log[k]=[...(h.log[k]||[]),id];write('mfit_habits_v231',{list:h.list,log:h.log});}},render,habitsCard,todayExtra,checkBadges,share,stats};U.refresh();
 /* translations */
 if(typeof dictionaries!=='undefined'){const T=[
 ['Gewohnheiten','Habits','Привычки'],['Gewohnheiten auswählen','Choose habits','Выбрать привычки'],['Ändern','Change','Изменить'],['Meine Vorlagen','My templates','Мои шаблоны'],['Fertige Vorlagen','Ready-made templates','Готовые шаблоны'],['Neue Vorlage','New template','Новый шаблон'],['Bearbeiten','Edit','Изменить'],['Vorlage speichern','Save template','Сохранить шаблон'],['Vorlage löschen','Delete template','Удалить шаблон'],['Als Vorlage speichern','Save as template','Сохранить как шаблон'],

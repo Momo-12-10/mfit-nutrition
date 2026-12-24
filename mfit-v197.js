@@ -10,6 +10,7 @@ const pageDefs={
   tools:{title:'Werkzeuge',ids:['mfitIntervalTimer','mfitWarmup','mfit181Mobility','mfitPlateCalc']}
  },
  progress:{
+  friends:{title:'Freunde',ids:[]},
   strength:{title:'Kraft',ids:['workoutHistoryCard','mfitPRCenter','mfitTrainingAnalytics','mfitMuscleBalance','mfitTrainingCommand','mfitWorkload','mfit181Share']},
   endurance:{title:'Ausdauer',ids:['mfit181Gpx']},
   body:{title:'Körper',ids:['mfitBodyAnalytics','mfitBodyTrend','weightHistory','bodyMeasurements']},

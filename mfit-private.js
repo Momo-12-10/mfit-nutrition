@@ -18,7 +18,7 @@ async function set(v){
 const b=$('mfitPrivate');if(b){b.checked=on();b.addEventListener('change',()=>set(b.checked));}
 if(on())$('mfitCloudAccount')?.insertAdjacentHTML('afterbegin','<p class="pv-off">„Nichts senden“ ist an. Anmeldung und Cloud sind deshalb aus.</p>');
 window.mfitPrivate={on,set};
-const go=()=>{window.mfit194Navigate('profile','settings');setTimeout(()=>{const e=$('privacyCenter');if(!e)return;const g=e.closest('.mfit193-merged-card')?.querySelector('.mfit193-merged-toggle');if(g?.getAttribute('aria-expanded')==='false')g.click();setTimeout(()=>e.scrollIntoView({block:'start'}),80);},150);};
+const go=()=>{window.mfit194Navigate('profile','settings');setTimeout(()=>{const e=$('privacyCenter');if(!e)return;window.mfitReveal?.(e);const g=e.closest('.mfit193-merged-card')?.querySelector('.mfit193-merged-toggle');if(g?.getAttribute('aria-expanded')==='false')g.click();setTimeout(()=>e.scrollIntoView({block:'start'}),80);},150);};
 window.mfitPrivate.open=go;
 if(window.mfitSearch?.commands)window.mfitSearch.commands.push(['Nichts senden','datenschutz privat daten offline wohin gehen meine daten server',go,'Einstellungen']);
 })();

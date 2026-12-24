@@ -24,6 +24,7 @@ const subpages={
   {id:'tools',label:'Werkzeuge',legacy:'fitness',target:'mfitIntervalTimer'}
  ],
  progress:[
+  {id:'friends',label:'Freunde',legacy:'home'},
   {id:'strength',label:'Kraft',legacy:'fitness',target:'workoutHistoryCard'},
   {id:'endurance',label:'Ausdauer',legacy:'fitness',target:'workoutHistoryCard'},
   {id:'body',label:'Körper',legacy:'profile',target:'weightHistory'},
