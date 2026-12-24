@@ -25,7 +25,7 @@ function grid(){
 function detail(){
  const k=sel,t=todayKey(),S=sess(k),E=ends().filter(x=>x.date===k),V=events().filter(x=>x.date===k).sort((a,b)=>(a.time||'').localeCompare(b.time||'')),p=k>=t?U.planFor?.(k):null,food=data.filter(x=>x.date===k),rec=recoveryLogs.find(x=>x.date===k);
  let h='<h3>'+long(k)+'</h3>';
- V.forEach(e=>h+='<div class="m2-entry"><span><b>'+esc(evText(e))+'</b><small>'+TYPES[e.type]+'</small></span><button type="button" class="m2-icon ghost" data-ce="'+e.id+'" aria-label="Termin löschen">'+ico('trash')+'</button></div>');
+ V.forEach(e=>h+='<div class="m2-entry"><span><b>'+esc(evText(e))+'</b><small>'+TYPES[e.type]+'</small></span><button type="button" class="m2-icon ghost" data-ce="'+esc(e.id)+'" aria-label="Termin löschen">'+ico('trash')+'</button></div>');
  if(matchKey()===k)h+='<div class="m2-entry"><span><b>Spieltag</b><small>Aus deiner Spieltag-Planung</small></span></div>';
  S.forEach((s,i)=>{const m=new Map();s.rows.forEach(r=>{const o=m.get(r.exercise)||[];o.push(r);m.set(r.exercise,o);});
   h+='<section class="cal-s"><div class="m2-rowhead"><h3>'+esc(s.title)+'</h3><button type="button" class="m2-link" data-cs="'+i+'">Bearbeiten</button></div><small>'+(s.min?s.min+' Min. · ':'')+num(s.rows.reduce((a,r)=>a+(+r.sets||0),0))+' Sätze</small>'+[...m].map(([n,r])=>'<div><span>'+esc(n)+'</span><em>'+r.map(x=>x.sets+' × '+x.reps+(x.unit==='Sek.'?' Sek.':'')+(+x.weight?' · '+num(x.weight,1)+' kg':'')).join('<br>')+'</em></div>').join('')+'</section>';});
@@ -73,7 +73,7 @@ function edit(k,s,draft){
  show();
 }
 /* next own dates for Today */
-function todayCard(k){const t=todayKey();if(k!==t)return '';const l=events().filter(e=>e.date===t||e.date===shift(t,1)).sort((a,b)=>(a.date+a.time).localeCompare(b.date+b.time)).slice(0,3);return l.map(e=>'<button type="button" class="cal-t" data-cal="'+e.date+'"><small>'+(e.date===t?'Heute':'Morgen')+(e.time?', '+e.time:'')+'</small><b>'+esc(e.title||TYPES[e.type])+'</b></button>').join('');}
+function todayCard(k){const t=todayKey();if(k!==t)return '';const l=events().filter(e=>e.date===t||e.date===shift(t,1)).sort((a,b)=>(a.date+a.time).localeCompare(b.date+b.time)).slice(0,3);return l.map(e=>'<button type="button" class="cal-t" data-cal="'+esc(e.date)+'"><small>'+(e.date===t?'Heute':'Morgen')+(e.time?', '+e.time:'')+'</small><b>'+esc(e.title||TYPES[e.type])+'</b></button>').join('');}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-cal]');if(b)open(b.dataset.cal);});
 window.mfitCalendar={open,todayCard,matchSoon(){const t=todayKey(),d=events().filter(e=>e.type==='spiel'&&e.date>=t&&e.date<=shift(t,2)).map(e=>e.date).sort()[0];return d||null;}};
 U.refresh();

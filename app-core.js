@@ -144,7 +144,7 @@ function setNutritionFromProduct(n){nutritionBase={kcal:Number(n['energy-kcal_10
   const close=document.createElement('button');close.textContent='Scanner schließen';close.className='secondary';close.onclick=()=>closeScanner();
   torch.onclick=async()=>{if(!scanner||!started)return;try{await scanner.applyVideoConstraints({advanced:[{torch:!torchOn}]});torchOn=!torchOn;torch.textContent=torchOn?'Licht ausschalten':'Licht einschalten';}catch(e){hint.textContent='Die Taschenlampe wird von dieser Kamera oder diesem Browser nicht unterstützt.'}};
   controls.append(torch,close);overlay.append(title,reader,hint,controls);document.body.append(overlay);
-  if(!window.Html5Qrcode)await new Promise((resolve,reject)=>{const script=document.createElement('script');script.src='./vendor/html5-qrcode.min.js?v=259';script.onload=resolve;script.onerror=()=>reject(new Error('Scanner-Bibliothek konnte nicht geladen werden'));document.head.append(script);});
+  if(!window.Html5Qrcode)await new Promise((resolve,reject)=>{const script=document.createElement('script');script.src='./vendor/html5-qrcode.min.js?v=260';script.onload=resolve;script.onerror=()=>reject(new Error('Scanner-Bibliothek konnte nicht geladen werden'));document.head.append(script);});
   if(finished)return;
   const formats=[Html5QrcodeSupportedFormats.EAN_13,Html5QrcodeSupportedFormats.EAN_8,Html5QrcodeSupportedFormats.UPC_A,Html5QrcodeSupportedFormats.UPC_E,Html5QrcodeSupportedFormats.CODE_128].filter(x=>x!==undefined);
   scanner=new Html5Qrcode('mfit-barcode-reader',{formatsToSupport:formats,verbose:false});
@@ -663,6 +663,16 @@ function mfitCaptureLocalData(){
  }
  return data;
 }
+/* Backup files can come from anywhere: no html tags in texts, no quotes in ids, dates and units, no odd key names */
+const MFIT_PLAIN_KEYS=/^(id|i|ids|sessionId|date|d|day|created|done|start|end|on|time|unit|u|type|kind|code|c|key|k|status)$/;
+function mfitScrubText(s,plain){s=s.replace(/<(?=[a-z\/!?])/gi,'');return plain?s.replace(/["'<>`\\]/g,''):s;}
+function mfitScrub(v,key,depth=0){
+ if(typeof v==='string')return mfitScrubText(v,MFIT_PLAIN_KEYS.test(key||''));
+ if(!v||typeof v!=='object')return v;if(depth>12)return null;
+ if(Array.isArray(v))return v.map(x=>mfitScrub(x,key,depth+1));
+ const o={};Object.keys(v).forEach(k=>{if(k==='__proto__'||k==='constructor'||k==='prototype')return;o[mfitScrubText(k,true)]=mfitScrub(v[k],k,depth+1);});return o;
+}
+function mfitScrubValue(raw){let v;try{v=JSON.parse(raw);}catch(e){return mfitScrubText(raw);}return v&&typeof v==='object'?JSON.stringify(mfitScrub(v)):typeof v==='string'?JSON.stringify(mfitScrubText(v)):raw;}
 function mfitValidateDataSnapshot(entries){
  if(!entries||typeof entries!=='object'||Array.isArray(entries))throw new Error('Ungültiges Backup-Format.');
  const keys=Object.keys(entries).filter(k=>k.startsWith('mfit_')&&typeof entries[k]==='string');
@@ -672,13 +682,15 @@ function mfitValidateDataSnapshot(entries){
   if(k.length>240)throw new Error('Ein Backup-Schlüssel ist zu lang.');
   bytes+=k.length+entries[k].length;
   if(bytes>4*1024*1024)throw new Error('Das Backup ist größer als 4 MB und wurde aus Sicherheitsgründen nicht wiederhergestellt.');
-  clean[k]=entries[k];
+  clean[k]=mfitScrubValue(entries[k]);
  });
  return clean;
 }
 function mfitApplyDataSnapshot(entries,options={}){
  const clean=mfitValidateDataSnapshot(entries);
  const oldData=mfitCaptureLocalData();
+ /* the key for reminders belongs to this phone and never travels with a backup */
+ for(const k of ['mfit_push_device_token','mfit_push_enabled']){if(k in oldData)clean[k]=oldData[k];else delete clean[k];}
  const oldOwner=localStorage.getItem(MFIT_CLOUD_OWNER_KEY);
  const ownerId=Object.prototype.hasOwnProperty.call(options,'ownerId')?(typeof options.ownerId==='string'&&options.ownerId?options.ownerId:null):oldOwner;
  if(options.saveSafety!==false){
@@ -716,6 +728,7 @@ async function mfitSaveFile(blob,name){
 }
 async function downloadMfitBackup(){
  const payload={app:'MFit Performance',formatVersion:1,exportedAt:new Date().toISOString(),ownerId:localStorage.getItem(MFIT_CLOUD_OWNER_KEY),data:mfitCaptureLocalData()};
+ delete payload.data.mfit_push_device_token;delete payload.data.mfit_push_enabled;
  try{
   /* the photos are written piece by piece behind the data, so one big text is never needed */
   const pics=$('backupPhotos')?.checked===false?[]:(window.mfitPhotos?.pack()||[]),parts=[JSON.stringify(payload,null,2)];

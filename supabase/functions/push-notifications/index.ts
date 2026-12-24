@@ -20,6 +20,18 @@ function getAdmin() {
   return createClient(url, key, { auth: { persistSession: false, autoRefreshToken: false } });
 }
 
+// The server only talks to the push services of the browsers, never to an address somebody made up.
+const PUSH_HOST = /^(fcm\.googleapis\.com|android\.googleapis\.com|([a-z0-9-]+\.)*push\.apple\.com|([a-z0-9-]+\.)*push\.services\.mozilla\.com|([a-z0-9-]+\.)*notify\.windows\.com)$/;
+const MAX_SUBSCRIPTIONS = 5000;
+function isPushEndpoint(value: unknown): value is string {
+  if (typeof value !== "string" || value.length > 1000) return false;
+  try {
+    const url = new URL(value);
+    return url.protocol === "https:" && !url.port && !url.username && PUSH_HOST.test(url.hostname);
+  } catch { return false; }
+}
+const isKey = (value: unknown) => typeof value === "string" && /^[A-Za-z0-9+\/_=-]{10,200}$/.test(value);
+
 function configurePush() {
   const publicKey = Deno.env.get("VAPID_PUBLIC_KEY");
   const privateKey = Deno.env.get("VAPID_PRIVATE_KEY");
@@ -59,10 +71,11 @@ Deno.serve(async (req) => {
 
     if (action === "subscribe") {
       configurePush();
-      const sub = body.subscription;
-      if (!sub || typeof sub.endpoint !== "string" || !sub.endpoint.startsWith("https://") || !sub.keys?.p256dh || !sub.keys?.auth) {
+      const raw = body.subscription;
+      if (!raw || !isPushEndpoint(raw.endpoint) || !isKey(raw.keys?.p256dh) || !isKey(raw.keys?.auth)) {
         return reply({ error: "Ungültiges Push-Abonnement." }, 400);
       }
+      const sub = { endpoint: raw.endpoint, keys: { p256dh: raw.keys.p256dh, auth: raw.keys.auth } };
       const deviceToken = body.deviceToken;
       if (typeof deviceToken !== "string" || !/^[a-f0-9]{64}$/.test(deviceToken)) {
         return reply({ error: "Geräteberechtigung fehlt oder ist ungültig." }, 400);
@@ -105,6 +118,9 @@ Deno.serve(async (req) => {
         if (error) throw error;
         if (!updated?.length) return reply({ error: "Push-Abo wurde gleichzeitig geändert. Bitte erneut versuchen." }, 409);
       } else {
+        const { count, error: countError } = await admin.from("push_subscriptions").select("endpoint", { count: "exact", head: true });
+        if (countError) throw countError;
+        if ((count || 0) >= MAX_SUBSCRIPTIONS) return reply({ error: "Zurzeit sind keine weiteren Erinnerungen möglich." }, 503);
         const { error } = await admin.from("push_subscriptions").insert({ endpoint: sub.endpoint, ...record });
         if (error) throw error;
       }
@@ -141,6 +157,7 @@ Deno.serve(async (req) => {
       if (error) throw error;
       let sent = 0, removed = 0;
       for (const row of rows || []) {
+        if (!isPushEndpoint(row.endpoint)) continue;
         const clock = localClock(row.timezone || "Europe/Vienna");
         const settings = row.settings || {};
         const jobs = [];
@@ -181,6 +198,6 @@ Deno.serve(async (req) => {
         ? String((error as { message: unknown }).message)
         : String(error);
     console.error("push-notifications error:", detail);
-    return reply({ error: "Interner Fehler", detail }, 500);
+    return reply({ error: "Interner Fehler" }, 500);
   }
 });

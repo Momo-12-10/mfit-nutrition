@@ -5,9 +5,9 @@ const PAGES=[['today',''],['nutrition','diary'],['nutrition','recipes'],['nutrit
 const GERMAN=/[äöüß]|\b(und|der|die|das|ist|mit|für|dein|deine|noch|nicht|heute|von|zum|bitte|Woche|Tage|Übung|Sätze|eintragen|speichern)\b/i,OK=/Käsekrainer|Leberkäse|Dürüm|Jalapeños|Schärdinger|Müller|LÖSCHEN|Döner/;
 (async()=>{await new Promise(r=>srv.listen(0,r));const url='http://127.0.0.1:'+srv.address().port+'/';const b=await chromium.launch({executablePath:process.env.CHROME_PATH||undefined,args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']});const errors=[];
 try{const c=await b.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true,serviceWorkers:'block'});await c.route('https://**/*',r=>r.abort());const p=await c.newPage();p.on('pageerror',e=>errors.push(e.message));
-await p.addInitScript(()=>{const d=n=>{const x=new Date();x.setDate(x.getDate()-n);return x.getFullYear()+'-'+String(x.getMonth()+1).padStart(2,'0')+'-'+String(x.getDate()).padStart(2,'0')};const S=(k,v)=>{if(!localStorage[k])localStorage.setItem(k,typeof v==='string'?v:JSON.stringify(v))};S('mfit_setup_done','1');S('mfit_seen_version','259');S('mfit_legal_acceptance_v1',{version:'1.0',terms:true,privacyAcknowledged:true});
+await p.addInitScript(()=>{const d=n=>{const x=new Date();x.setDate(x.getDate()-n);return x.getFullYear()+'-'+String(x.getMonth()+1).padStart(2,'0')+'-'+String(x.getDate()).padStart(2,'0')};const S=(k,v)=>{if(!localStorage[k])localStorage.setItem(k,typeof v==='string'?v:JSON.stringify(v))};S('mfit_setup_done','1');S('mfit_seen_version','260');S('mfit_legal_acceptance_v1',{version:'1.0',terms:true,privacyAcknowledged:true});
  S('mfit_workout_logs',[1,3,8].map((n,i)=>({id:i+1,date:d(n),exercise:'Bankdrücken',muscle:'Brust',sets:3,reps:8,weight:60-i,sessionId:'s'+i,sessionTitle:'Oberkörper'})));S('mfit_entries',[{id:1,date:d(0),name:'Haferflocken',meal:'Frühstück',amount:100,unit:'g',kcal:372,protein:13,carbs:59,fat:7}])});
-await p.goto(url);await p.waitForFunction('window.mfitUI&&window.mfitTr');await p.waitForTimeout(700);
+await p.goto(url);await p.waitForFunction(()=>window.mfitUI&&window.mfitTr);await p.waitForTimeout(700);
 const texts=()=>p.evaluate(()=>{const o=[],w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;while((n=w.nextNode()))if(n.nodeValue.trim()&&!/SCRIPT|STYLE|NOSCRIPT/.test(n.parentElement.tagName))o.push(n.nodeValue.trim());document.querySelectorAll('[placeholder],[aria-label],[title]').forEach(e=>['placeholder','aria-label','title'].forEach(a=>e.hasAttribute(a)&&o.push(e.getAttribute(a))));return [...new Set(o)]});
 const walk=async()=>{const all=new Set();for(const [m,s] of PAGES){await p.evaluate(([m,s])=>{mfit194Navigate(m,s);document.querySelectorAll('.m2-sechead[aria-expanded=false]').forEach(x=>x.click())},[m,s]);await p.waitForTimeout(120);(await texts()).forEach(t=>all.add(t));}return [...all]};
 /* no lines above the content and above the bottom bar */
@@ -29,7 +29,7 @@ const said=await p.evaluate(()=>new Promise(r=>{mfitVoice.setCfg({v:'handy'});co
 /* own names stay as they are */
 assert.equal(await T('Hansis Riegel'),'Hansis Riegel');
 /* stays after a reload, and back to German leaves nothing behind */
-await p.reload();await p.waitForFunction('window.mfitUI');await p.waitForTimeout(700);assert.ok(/Сегодня/.test(await p.evaluate(()=>document.querySelector('.mfit194-nav').textContent)));
+await p.reload();await p.waitForFunction(()=>window.mfitUI);await p.waitForTimeout(700);assert.ok(/Сегодня/.test(await p.evaluate(()=>document.querySelector('.mfit194-nav').textContent)));
 await p.evaluate(()=>{const s=document.getElementById('appLanguage');s.value='de-AT';s.dispatchEvent(new Event('change',{bubbles:true}))});await p.waitForTimeout(600);await p.waitForFunction(()=>window.mfitUI&&document.body.dataset.sub==='settings');t=await walk();bad=t.filter(x=>/[а-яё]{3}/i.test(x)&&!/Русский/.test(x));assert.deepEqual(bad,[],'Russian left in German: '+bad.slice(0,8).join(' | '));
 /* 3D: every exercise of the plans has a figure */
 assert.deepEqual(errors,[]);console.log('v249 languages ok');}finally{await b.close();srv.close();}
