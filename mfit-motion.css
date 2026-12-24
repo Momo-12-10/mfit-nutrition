@@ -1,0 +1,65 @@
+/* MFit v251: depth, colour and movement on top of mfit-design.css */
+#fxLayer{position:fixed;inset:0;width:100%;height:100%;z-index:9999;pointer-events:none}
+:root{--lift:inset 0 1px 0 rgba(255,255,255,.07),0 14px 26px -18px #000;--card:linear-gradient(170deg,color-mix(in srgb,var(--surface) 95.5%,#d8f0ff),var(--surface) 50%);--edge:color-mix(in srgb,var(--accent) 62%,#000)}
+html[data-mfit-theme="light"]{--lift:0 1px 0 #fff inset,0 1px 2px rgba(20,40,20,.05),0 16px 28px -20px rgba(20,50,20,.35);--card:linear-gradient(170deg,#fff,color-mix(in srgb,var(--surface) 95%,var(--accent)))}
+/* soft light behind the page */
+body::before{content:"";position:fixed;inset:0 0 auto;height:62vh;z-index:-1;pointer-events:none;background:radial-gradient(70% 60% at 12% 0,color-mix(in srgb,var(--accent) 17%,transparent),transparent),radial-gradient(60% 50% at 100% 18%,color-mix(in srgb,var(--c-water) 13%,transparent),transparent);animation:fxGlow 14s ease-in-out infinite alternate}
+body{background:transparent}
+@keyframes fxGlow{to{transform:translate3d(4%,3%,0) scale(1.12)}}
+header.mfit-app-header,.mfit194-subnav{background:color-mix(in srgb,var(--bg) 58%,transparent);-webkit-backdrop-filter:blur(16px) saturate(1.4);backdrop-filter:blur(16px) saturate(1.4)}
+/* cards get volume */
+main .m2-block-card,main .m2-energy,main .m2-tile,main .card,main .mfit197-section,main .lf-tile,main .z-row>button,main .z-tiles>button,main .k-grid>button,main .m2-duo>*{background:var(--card);box-shadow:var(--lift)}
+main .card .card,main .m2-block-card .card,main .mfit197-section .card{background:none;box-shadow:none}
+main .m2-train:not(.done){background:radial-gradient(120% 90% at 88% 8%,color-mix(in srgb,var(--accent) 55%,#fff),transparent 60%),linear-gradient(155deg,var(--accent),color-mix(in srgb,var(--accent) 80%,#1b8f4a));box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 20px 34px -20px color-mix(in srgb,var(--accent) 75%,transparent)}
+main .m2-train{position:relative;overflow:hidden}
+main .m2-train:not(.done)::after{content:"";position:absolute;inset:-40% auto -40% -60%;width:42%;pointer-events:none;background:linear-gradient(90deg,transparent,rgba(255,255,255,.38),transparent);transform:rotate(16deg);animation:fxShine 6.5s 1.2s ease-in-out infinite}
+@keyframes fxShine{0%{left:-60%}28%,100%{left:130%}}
+.m2-train.hero img{animation:fxFloat 4.2s ease-in-out infinite}
+@keyframes fxFloat{50%{transform:translateY(-8px) rotate(-1.2deg)}}
+/* buttons you can really press */
+main button,.m2-sheet button,.m2-session button,.z-run button,.mfit194-nav button,.mfit-header-actions button{transition:transform .22s cubic-bezier(.2,1.5,.4,1),box-shadow .16s,background-color .2s,color .2s}
+main button:active,.m2-sheet button:active,.m2-session button:active,.z-run button:active,.mfit-header-actions button:active{transform:scale(.955)}
+main .m2-block:not(.secondary),.m2-sheet .m2-block:not(.secondary),main .mfit195-primary-action:not(.mfit195-secondary-action),.z-run .z-bot .main{box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 4px 0 var(--edge)}
+main .m2-block:not(.secondary):active,.m2-sheet .m2-block:not(.secondary):active,main .mfit195-primary-action:not(.mfit195-secondary-action):active,.z-run .z-bot .main:active{transform:translateY(4px);box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 0 0 var(--edge)}
+main .m2-train .m2-block:not(.secondary){box-shadow:0 4px 0 rgba(0,0,0,.35)}
+main .m2-block.secondary,main .m2-icon,.m2-sheet .m2-icon{box-shadow:inset 0 1px 0 rgba(255,255,255,.06)}
+/* bottom bar */
+.mfit194-nav{background:color-mix(in srgb,var(--surface) 84%,transparent);-webkit-backdrop-filter:blur(18px) saturate(1.5);backdrop-filter:blur(18px) saturate(1.5);border-radius:22px 22px 0 0;box-shadow:0 -14px 30px -18px rgba(0,0,0,.55)}
+.mfit194-nav button[data-main]{position:relative}
+.mfit194-nav button[data-main]::before{content:"";position:absolute;top:3px;left:50%;width:46px;height:30px;margin-left:-23px;border-radius:15px;background:color-mix(in srgb,var(--accent) 20%,transparent);opacity:0;transform:scale(.3);transition:transform .34s cubic-bezier(.2,1.6,.4,1),opacity .2s}
+.mfit194-nav button[data-main].active::before{opacity:1;transform:none}
+.mfit194-nav button[data-main]>*{position:relative}
+.mfit194-nav button[data-main].active svg{animation:fxHop .5s cubic-bezier(.2,1.4,.4,1)}
+@keyframes fxHop{35%{transform:translateY(-6px) scale(1.16)}}
+.mfit194-nav #m2Plus{background:linear-gradient(160deg,color-mix(in srgb,var(--accent) 70%,#fff),var(--accent) 55%);box-shadow:inset 0 1px 0 rgba(255,255,255,.6),0 4px 0 var(--edge),0 12px 22px -8px color-mix(in srgb,var(--accent) 70%,transparent)}
+.mfit194-nav #m2Plus:active{transform:translateY(4px);box-shadow:0 0 0 var(--edge)}.mfit194-nav #m2Plus:active svg{transform:rotate(90deg)}.mfit194-nav #m2Plus svg{transition:transform .3s cubic-bezier(.2,1.6,.4,1)}
+/* friendly details */
+.fx-hi{display:inline-block;margin-left:8px;font-size:.8em;transform-origin:70% 80%;animation:fxWave 2.4s .5s ease-in-out 2}
+@keyframes fxWave{0%,60%,100%{transform:none}12%,36%{transform:rotate(16deg)}24%,48%{transform:rotate(-10deg)}}
+.fx-e{flex:none;display:grid;place-items:center;width:42px;height:42px;border-radius:14px;background:var(--surface2);font-style:normal;font-size:21px}
+.m2-meal>span{flex:1;min-width:0}
+.m2-streak svg{animation:fxFlame 1.5s ease-in-out infinite;transform-origin:50% 95%;fill:color-mix(in srgb,var(--c-kcal) 30%,transparent)}
+@keyframes fxFlame{30%{transform:scale(1.08,1.16) rotate(-4deg)}65%{transform:scale(.96,.94) rotate(4deg)}}
+/* water really moves */
+main .m2-water{overflow:hidden}
+.m2-water::before{border-radius:42% 46% 0 0/9px 13px 0 0;background:linear-gradient(180deg,color-mix(in srgb,var(--c-water) 46%,transparent),color-mix(in srgb,var(--c-water) 20%,transparent));animation:fxWater 3.4s ease-in-out infinite alternate}
+@keyframes fxWater{to{border-radius:46% 42% 0 0/14px 8px 0 0;transform:translateY(2px)}}
+main .m2-water button{box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 3px 0 color-mix(in srgb,var(--c-water) 60%,#000)}main .m2-water button:active{transform:translateY(3px);box-shadow:none}
+/* glowing progress */
+.m2-gaugewrap svg .fill,.m2-ring .fill{filter:drop-shadow(0 0 7px color-mix(in srgb,currentColor 0%,var(--accent) 45%))}.m2-gaugewrap svg .fill{filter:drop-shadow(0 0 8px color-mix(in srgb,var(--c-kcal) 50%,transparent))}
+.m2-seg i.on{background:linear-gradient(90deg,color-mix(in srgb,var(--accent) 75%,#1b8f4a),var(--accent))}
+/* windows */
+.m2-sheet-wrap{-webkit-backdrop-filter:blur(5px);backdrop-filter:blur(5px)}
+.m2-sheet{animation:fxSheet .42s cubic-bezier(.2,1.12,.32,1);background:linear-gradient(180deg,color-mix(in srgb,var(--surface) 93%,#fff),var(--surface) 160px);box-shadow:inset 0 1px 0 rgba(255,255,255,.1),0 -20px 50px rgba(0,0,0,.4)}
+@keyframes fxSheet{from{transform:translateY(60%);opacity:.5}}
+#m2Toast{box-shadow:0 14px 30px -10px rgba(0,0,0,.55);transition:transform .42s cubic-bezier(.2,1.6,.4,1),opacity .2s}
+/* quick add: every button its own colour */
+.m2-sheet .m2-quick button{--q:var(--accent);background:linear-gradient(165deg,color-mix(in srgb,var(--q) 24%,var(--surface2)),var(--surface2) 75%);border-radius:18px;box-shadow:inset 0 1px 0 rgba(255,255,255,.07)}
+.m2-sheet .m2-quick button svg{color:color-mix(in srgb,var(--q) 82%,var(--text));width:28px;height:28px}
+.m2-quick button:nth-child(1){--q:#ff9a4d!important}.m2-quick button:nth-child(2){--q:#b592ff!important}.m2-quick button:nth-child(3){--q:#4db8ff!important}.m2-quick button:nth-child(5){--q:#ff6b8b!important}.m2-quick button:nth-child(6){--q:#ffd34d!important}.m2-quick button:nth-child(7){--q:#8f9dff!important}.m2-quick button:nth-child(8){--q:#4be0b5!important}
+/* training: active rest breathes */
+.z-run .z-fig{animation:fxFloat 5s ease-in-out infinite}
+.z-run[data-p=work]{background:radial-gradient(80% 45% at 50% 34%,color-mix(in srgb,var(--accent) 20%,var(--bg)),var(--bg))}.z-run[data-p=rest]{background:radial-gradient(80% 45% at 50% 34%,color-mix(in srgb,var(--c-water) 20%,var(--bg)),var(--bg))}
+.b-new>*{animation:fxPop .7s .15s cubic-bezier(.2,1.6,.4,1) backwards}@keyframes fxPop{from{transform:scale(.2) rotate(-25deg);opacity:0}}
+@media(prefers-reduced-motion:reduce){body::before,*,*::before,*::after{animation:none!important;transition:none!important}}
+.mfit-reduced-motion *,.mfit-reduced-motion *::before,.mfit-reduced-motion *::after,.mfit-reduced-motion::before{animation:none!important}
