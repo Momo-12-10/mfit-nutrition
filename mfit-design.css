@@ -611,3 +611,5 @@ main .c-row{display:grid;grid-template-columns:1fr auto;gap:6px 10px;width:100%;
 .h-row>i svg{opacity:0}.h-row[aria-pressed=true]>i svg{opacity:1}
 .r-slide b{color:inherit}.r-slide button[data-share]{background:var(--accent);color:var(--on-accent)}.r-story[data-i="1"] .r-slide button[data-share]{background:#0b0d0e;color:#fff}
 .f-chips+h3{margin-top:20px}h3+.f-chips{margin-top:8px}
+.brand-lockup .brand-copy{flex:none;min-width:max-content}.brand-copy h1{white-space:nowrap;overflow-wrap:normal;word-break:normal}
+.m2-version{margin:12px 0 0;text-align:center;color:var(--muted);font-size:14px}
