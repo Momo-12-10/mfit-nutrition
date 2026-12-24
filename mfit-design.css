@@ -700,3 +700,12 @@ main .g-row{display:grid;gap:8px;width:100%;height:auto;padding:14px 0;backgroun
 .g-row small{font-size:14px;line-height:1.4;color:var(--muted)}.g-row .g-next{color:var(--accent-text);font-weight:700}.g-row .m2-bar{display:block;margin:0}
 .g-done{display:flex;flex-wrap:wrap;gap:8px 14px;margin:14px 0 4px}.g-done span{display:flex;align-items:center;gap:6px;font-weight:600}.g-done svg{width:18px;height:18px;fill:none;stroke:var(--accent-text);stroke-width:3}
 .g-in{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0}.g-in [hidden]{display:none}
+
+/* v242 football */
+.fb-two{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:var(--gap)}main .fb-two button{display:grid;gap:4px;justify-items:start;align-content:start;height:auto;padding:16px 14px;background:var(--surface);color:var(--text);border-radius:var(--r);text-align:left}.fb-two b{font:700 24px/1 var(--display)}.fb-two small,.fb-two span{font-size:14px;line-height:1.35;color:var(--muted)}
+.m2-sum.fb-sum{grid-template-columns:repeat(4,1fr)}
+.m2-sheet .fb-m{display:flex;align-items:center;justify-content:flex-start;gap:12px;width:100%;height:auto;padding:12px 0;background:transparent;color:var(--text);text-align:left;border-bottom:1px solid var(--line);border-radius:0}.fb-m span{flex:1;min-width:0}.fb-m b,.fb-m small{display:block;line-height:1.35}.fb-m small{color:var(--muted);font-size:14px}.fb-m em{font:700 26px var(--display);font-style:normal}.fb-m i{font-style:normal;font-weight:700;color:var(--accent-text)}
+.g-in.fb-3{grid-template-columns:1.7fr 1fr 1fr}.g-in.fb-3 input{min-width:0;padding-inline:10px}
+.fb-clock{font:800 clamp(80px,28vw,120px)/1 var(--display);text-align:center;font-variant-numeric:tabular-nums;margin:18px 0 10px}.m2-sheet .fb-go{min-height:84px;font-size:24px;touch-action:manipulation}.m2-sheet .fb-go.on{background:var(--c-protein);color:#1b0008}
+#fbH{margin-top:20px}
+input[type=range]{accent-color:var(--accent)}

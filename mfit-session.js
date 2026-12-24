@@ -16,7 +16,7 @@ function lastSets(name){
 }
 /* careful progression: only when every set of the last session reached the target */
 function suggest(e,prev){
- const nums=String(e.reps||'').match(/\d+/g);if(!nums||prev.length<2||e.unit==='Min.')return null;const top=Number(nums.at(-1)),kg=Math.max(...prev.map(p=>p.kg));
+ const nums=String(e.reps||'').match(/\d+/g);if(!nums||prev.length<2||e.unit==='Min.')return null;const top=Number(nums.at(-1));if(top===1&&/sprint|pendellauf/i.test(e.name))return null;const kg=Math.max(...prev.map(p=>p.kg));
  if(!prev.every(p=>p.reps>=top&&p.kg===kg))return null;
  if(kg>0){const step=kg>=20?2.5:1;return {kg:kg+step,reps:Number(nums[0]),text:num(kg+step,1)+' kg × '+nums[0],why:'Du hast letztes Mal alle Sätze mit '+num(kg,1)+' kg geschafft.'};}
  const add=e.unit==='Sek.'?5:1;return {kg:0,reps:prev[0].reps+add,text:(prev[0].reps+add)+' '+(e.unit||'Wdh.'),why:'Du hast letztes Mal alle Sätze geschafft.'};
