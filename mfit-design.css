@@ -613,3 +613,11 @@ main .c-row{display:grid;grid-template-columns:1fr auto;gap:6px 10px;width:100%;
 .f-chips+h3{margin-top:20px}h3+.f-chips{margin-top:8px}
 .brand-lockup .brand-copy{flex:none;min-width:max-content}.brand-copy h1{white-space:nowrap;overflow-wrap:normal;word-break:normal}
 .m2-version{margin:12px 0 0;text-align:center;color:var(--muted);font-size:14px}
+
+/* v233 lines and hero training card */
+.m2-say{margin:8px 0 0;font:600 18px/1.35 var(--body);color:var(--text);max-width:30ch;text-wrap:balance}
+#m2Sheet .m2-say{margin:0 0 4px;max-width:none;color:var(--text)}
+.m2-train.hero{display:grid;grid-template-columns:minmax(0,1fr) 42%;column-gap:6px;position:relative;overflow:hidden}
+.m2-train.hero h2{hyphens:auto;overflow-wrap:break-word;font-size:30px}
+.m2-train.hero img{width:100%;height:190px;object-fit:contain;object-position:center bottom;margin:-6px 0 -2px;filter:drop-shadow(0 10px 10px rgba(20,40,0,.28))}
+.m2-train.hero button{grid-column:1/-1;margin-top:0;position:relative}

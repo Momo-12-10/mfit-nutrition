@@ -100,6 +100,7 @@ function weekStrip(sel){
   return '<button type="button" data-day="'+k+'"'+(f?' disabled':'')+' aria-pressed="'+(k===sel)+'" class="'+(k===t?'today':'')+'" aria-label="'+d.toLocaleDateString('de-AT',{weekday:'long',day:'numeric',month:'long'})+(tr?', trainiert':'')+(fo?', Essen erfasst':'')+'"><small>'+d.toLocaleDateString('de-AT',{weekday:'short'}).replace('.','')+'</small><b>'+d.getDate()+'</b><span class="dots"><i class="'+(tr?'t':'')+'"></i><i class="'+(fo?'f':'')+'"></i></span></button>'}).join('')+'</div>';
 }
 const MEALS=['Frühstück','Mittagessen','Abendessen','Snack'];
+const heroOf=p=>{const ids=p.ex.map(e=>window.mfit3D?.find(e.name)).filter(x=>x&&!['mobility','walk','stand'].includes(x));const t=window.mfit3D?.find(p.title);return ids.includes(t)||t==='handstand'?t:ids[0]||'stand';};
 function trainingCard(k){
  const s=window.mfitSession?.active();
  if(s)return '<section class="m2-train"><small>Training läuft</small><h2>'+esc(s.title)+'</h2><p>'+s.done+' von '+s.total+' Sätzen erledigt</p><button type="button" id="mfit197StartWorkout" data-act="resume">'+ico('play')+'Weiter trainieren</button></section>';
@@ -109,7 +110,7 @@ function trainingCard(k){
  if(k!==todayKey())return '';
  const p=planFor(k);
  if(!p||p.rest)return '<section class="m2-train done"><small>Heutiges Training</small><h2>'+(p?'Ruhetag':'Noch kein Plan')+'</h2><p>'+esc(p?p.focus:'Starte ein freies Training oder lege einen Wochenplan an.')+'</p><button type="button" class="secondary" id="mfit197StartWorkout" data-act="empty">'+ico('play')+'Freies Training starten</button></section>';
- return '<section class="m2-train"><small>Heutiges Training'+(p.optional?' (optional)':'')+'</small><h2>'+esc(p.title)+'</h2><p>'+p.ex.length+' Übungen · ca. '+(window.mfitTrain?.minutes(p.ex)||planMinutes(p))+' Min.</p><button type="button" id="mfit197StartWorkout" data-act="plan">'+ico('play')+'Training starten</button></section>';
+ return '<section class="m2-train hero"><div><small>Heutiges Training'+(p.optional?' (optional)':'')+'</small><h2 lang="de">'+esc(p.title)+'</h2><p>'+p.ex.length+' Übungen · ca. '+(window.mfitTrain?.minutes(p.ex)||planMinutes(p))+' Min.</p></div><img src="./img/hero/'+(heroOf(p))+'.webp?v=233" alt="" decoding="async" onerror="this.remove()"><button type="button" id="mfit197StartWorkout" data-act="plan">'+ico('play')+'Training starten</button></section>';
 }
 function renderToday(){
  const el=$('mfit197TodayPanel');if(!el)return;
@@ -117,9 +118,10 @@ function renderToday(){
  const ws=weekStart(k),days=Array.from({length:7},(_,i)=>shift(ws,i)),done=days.filter(trainedOn).length,goal=weekGoal();
  const vol=volume(workoutLogs.filter(x=>x.date>=ws&&x.date<=shift(ws,6))),prev=volume(workoutLogs.filter(x=>x.date>=shift(ws,-7)&&x.date<ws));
  const wt=weightHistory.slice().sort((a,b)=>a.date.localeCompare(b.date)),wl=wt.at(-1),wp=wt.at(-2);
- const greet=h>=5&&h<11?'Guten Morgen':h<18?'Hallo':'Guten Abend';
+ const greet=h>=23||h<4?'Noch wach?':h<11?'Guten Morgen':h<18?(planFor(k)?.rest||trainedOn(k)?'Hallo':'Los geht’s'):'Guten Abend',tp=planFor(k),lastT=[...workoutLogs,...enduranceLogs()].reduce((m,x)=>x.date>m?x.date:m,'');
+ const say=isT&&window.mfitWords?mfitWords.line({day:k,hour:h,match:window.mfitTrain?.match()?.n===0,done:trainedOn(k),goal:done>=goal,rest:!!tp?.rest,never:!lastT,gap:lastT?Math.round((parse(k)-parse(lastT))/864e5):0}):'';
  const tip=($('tip')?.textContent||'').trim()||'Plane heute eine Einheit, die zu deiner Energie und Erholung passt.';
- el.innerHTML='<div class="m2-hello"><div><small>'+parse(k).toLocaleDateString('de-AT',{weekday:'long',day:'numeric',month:'long'})+'</small><h1>'+(isT?greet:'Rückblick')+'</h1></div>'+(st>1?'<span class="m2-streak" title="Tage in Folge erfasst">'+ico('flame')+'<b>'+st+'</b> Tage in Folge</span>':'')+'</div>'
+ el.innerHTML='<div class="m2-hello"><div><small>'+parse(k).toLocaleDateString('de-AT',{weekday:'long',day:'numeric',month:'long'})+'</small><h1>'+(isT?greet:'Rückblick')+'</h1>'+(say?'<p class="m2-say">'+esc(say)+'</p>':'')+'</div>'+(st>1?'<span class="m2-streak" title="Tage in Folge erfasst">'+ico('flame')+'<b>'+st+'</b> Tage in Folge</span>':'')+'</div>'
  +installCard()+weekStrip(k)+(window.mfitMore?.todayExtra(k)||'')
  +'<div class="m2-cols"><section class="m2-energy"><div class="m2-gaugewrap">'+gauge(kc/goals.kcal)+'<div><b>'+num(Math.abs(left))+'</b><small>'+(left>=0?'kcal übrig':'kcal über dem Ziel')+'</small></div></div><div class="m2-energy-row"><span><b id="mfit197TodayKcal">'+num(kc)+'</b> gegessen</span><span><b>'+num(goals.kcal)+'</b> Tagesziel</span></div>'+macros(rows).replace('data-id="','id="')+'</section>'
  +'<div class="m2-side">'+trainingCard(k)
