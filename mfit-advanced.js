@@ -87,7 +87,7 @@
   const pct=Math.min(100,trained/Math.max(1,Number(challenge.workouts))*100),pct2=Math.min(100,tracked/Math.max(1,Number(challenge.tracking))*100);
   if($('mfitChallengeProgress'))$('mfitChallengeProgress').innerHTML='<div class="mfit-goal-line"><div><b>Training</b><span>'+trained+' / '+challenge.workouts+' Einheiten</span></div><div class="mfit-goal-track"><i style="width:'+pct+'%"></i></div></div><div class="mfit-goal-line"><div><b>Ernährung dokumentieren</b><span>'+tracked+' / '+challenge.tracking+' Tage</span></div><div class="mfit-goal-track"><i style="width:'+pct2+'%"></i></div></div>';
   const workouts=typeof workoutLogs!=='undefined'?workoutLogs.length:0,foods=typeof data!=='undefined'?data.length:0,recovery=typeof recoveryLogs!=='undefined'?recoveryLogs.length:0,xp=workouts*30+foods*5+recovery*10,level=Math.floor(xp/250)+1,into=xp%250;
-  if($('mfitXPProgress'))$('mfitXPProgress').innerHTML='<div class="mfit-level-head"><span>LEVEL '+level+'</span><b>'+xp+' XP</b></div><div class="mfit-goal-track"><i style="width:'+(into/250*100)+'%"></i></div><small>'+into+' / 250 XP bis Level '+(level+1)+' · Training 30 XP · Ernährung 5 XP · Check-in 10 XP</small>';
+  /* one level is enough: the one of the figure */if($('mfitXPProgress'))$('mfitXPProgress').hidden=true;if(0)$('mfitXPProgress').innerHTML='<div class="mfit-level-head"><span>LEVEL '+level+'</span><b>'+xp+' XP</b></div><div class="mfit-goal-track"><i style="width:'+(into/250*100)+'%"></i></div><small>'+into+' / 250 XP bis Level '+(level+1)+' · Training 30 XP · Ernährung 5 XP · Check-in 10 XP</small>';
  }
  function renderQuickMeals(){
   const host=$('mfitQuickMealList');if(!host)return;
