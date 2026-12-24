@@ -22,7 +22,7 @@ const r=await p.evaluate(async()=>{const f=(await(await fetch('./data/produkte.t
 await p.evaluate(()=>mfitUI.closeSheet());await p.waitForTimeout(400);
 // voice
 await p.evaluate(()=>mfit194Navigate('training','workout'));await p.waitForTimeout(400);
-await p.evaluate(()=>document.querySelector('[data-guide=ganz],[data-guide]:last-of-type').click());await p.waitForTimeout(400);ok(await p.isChecked('#gV'),'voice is on for guided stretching');await shot();
+await p.evaluate(()=>document.querySelector('[data-guide=abend]').click());await p.waitForTimeout(400);ok(await p.isChecked('#gV'),'voice is on for guided stretching');await shot();
 await p.tap('[data-vt]');await p.waitForTimeout(500);ok((await p.evaluate(()=>spoken.length))===1&&/Die Stimme läuft/.test(await p.innerText('#gVm')),'voice test speaks');
 await p.tap('.m2-sheet [data-ok],[data-ok]');await p.waitForTimeout(900);let v=await p.evaluate(()=>spoken);console.log(JSON.stringify(v));ok(v.length>=2&&v.at(-1)[1]==='de-DE'&&v.at(-1)[2]==='Anna','stretching speaks German');await shot();
 await adv(60);await p.waitForTimeout(900);const v2=await p.evaluate(()=>[spoken.length,lost]);ok(v2[0]>v.length&&v2[1]===0,'next stretch is spoken, nothing lost '+v2);

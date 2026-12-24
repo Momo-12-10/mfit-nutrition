@@ -21,7 +21,7 @@ const kcalFor=(f,a)=>f.kcal*(f.unit==='Stück'?a:a/100);
 let meal='Snack',tab='recent',rows=[],online=null;const P=()=>window.mfitProducts;
 function open(m){
  meal=MEALS.includes(m)?m:nowMeal();online=null;tab=recents().length?'recent':'all';
- const b=sheet('Essen eintragen','<div class="f-meals" role="group" aria-label="Mahlzeit">'+MEALS.map(x=>'<button type="button" data-fm="'+x+'" aria-pressed="'+(x===meal)+'">'+x+'</button>').join('')+'</div><div class="m2-searchrow"><input id="fSearch" type="search" enterkeyhint="search" placeholder="Lebensmittel suchen" aria-label="Lebensmittel suchen" autocomplete="off" autocorrect="off"><button type="button" class="secondary m2-scan" data-fscan aria-label="Barcode scannen">'+ico('scan')+'</button></div><div class="f-tabs" role="group" aria-label="Liste">'+[['recent','Zuletzt'],['fav','Favoriten'],['meals','Mahlzeiten'],['all','Alle']].map(([k,l])=>'<button type="button" data-ft="'+k+'">'+l+'</button>').join('')+'</div><div id="fList"></div><button type="button" class="secondary m2-block" data-fmanual>Selbst eingeben</button>',{tall:true});
+ const b=sheet('Essen eintragen','<div class="f-meals" role="group" aria-label="Mahlzeit">'+MEALS.map(x=>'<button type="button" data-fm="'+x+'" aria-pressed="'+(x===meal)+'">'+x+'</button>').join('')+'</div><div class="m2-searchrow"><input id="fSearch" type="search" enterkeyhint="search" placeholder="Lebensmittel suchen" aria-label="Lebensmittel suchen" autocomplete="off" autocorrect="off"><button type="button" class="secondary m2-scan" data-fscan aria-label="Barcode scannen">'+ico('scan')+'</button></div><div class="f-tabs" role="group" aria-label="Liste">'+[['recent','Zuletzt'],['fav','Favoriten'],['meals','Mahlzeiten'],['all','Alle']].map(([k,l])=>'<button type="button" data-ft="'+k+'">'+l+'</button>').join('')+'</div><button type="button" class="p-link" data-fplate>'+ico('food')+'<span><b>Teller-Baukasten</b><small>Döner, Bowl, Burger und mehr zusammentippen</small></span>'+ico('right')+'</button><div id="fList"></div><button type="button" class="secondary m2-block" data-fmanual>Selbst eingeben</button>',{tall:true});
  const inp=b.querySelector('#fSearch');inp.addEventListener('input',()=>{online=null;paint(b);});inp.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();inp.blur();}});
  P()?.load().then(()=>{if(b.isConnected)paint(b);}).catch(()=>{});
  b.addEventListener('click',e=>{
@@ -29,6 +29,7 @@ function open(m){
   if(d.fm){meal=d.fm;b.querySelectorAll('[data-fm]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.fm===meal));}
   else if(d.ft){tab=d.ft;inp.value='';online=null;paint(b);}
   else if('fscan' in d){U.openManual(meal);setTimeout(()=>window.startBarcode?.(),60);}
+  else if('fplate' in d)window.mfitPlate.choose({keep:true,meal});
   else if('fmanual' in d){const n=inp.value.trim();U.openManual(meal);if(n)$('foodName').value=n;}
   else if(d.fcat){inp.value='';tab='all';rows=F.list.filter(f=>f.cat===d.fcat);b.querySelector('#fList').innerHTML='<button type="button" class="m2-link" data-ft="all">Alle Kategorien</button><h3>'+esc(d.fcat)+'</h3>'+list(rows);}
   else if(d.fbrand){inp.value=d.fbrand;online=null;paint(b);b.querySelector('#fList').scrollIntoView({block:'nearest'});}
@@ -42,7 +43,7 @@ function open(m){
 }
 function list(r){return r.length?r.map((f,i)=>{const a=defAmount(f);return '<div class="f-row"><button type="button" class="f-main" data-fopen="'+i+'"><b>'+esc(f.name)+'</b><small>'+(f.brand?esc(f.brand)+' · ':'')+amountText(f,a)+' · '+num(kcalFor(f,a))+' kcal</small></button><button type="button" class="m2-icon" data-fadd="'+i+'" aria-label="'+esc(f.name)+' sofort eintragen">'+ico('plus')+'</button></div>'}).join(''):'';}
 function paint(b){
- const q=b.querySelector('#fSearch').value.trim(),el=b.querySelector('#fList');b.querySelectorAll('[data-ft]').forEach(x=>x.setAttribute('aria-pressed',!q&&x.dataset.ft===tab));
+ const q=b.querySelector('#fSearch').value.trim(),pk=b.querySelector('[data-fplate]');if(pk)pk.hidden=!!q;const el=b.querySelector('#fList');b.querySelectorAll('[data-ft]').forEach(x=>x.setAttribute('aria-pressed',!q&&x.dataset.ft===tab));
  if(q){
   const mine=[...favs(),...recents()].map(f=>({...f,key:F.norm(f.name),boost:14})),seen=new Set();rows=F.search(q,60,mine).filter(f=>{const k=F.norm(f.name);if(seen.has(k))return false;seen.add(k);return true;}).slice(0,30);
   const own=rows.length,br=P()?.search(q,30)||[];rows=own>12?[...rows.slice(0,12),...br]:[...rows,...br];const g=Math.min(own,12),local=rows.length;if(online?.items)rows=[...rows,...online.items];const part=(a,z)=>rows.slice(a,z).map((f,i)=>list([f]).replace(/"0"/g,'"'+(a+i)+'"')).join('');
@@ -92,16 +93,29 @@ function saveMeal(m,day){
  const b=sheet('Mahlzeit speichern','<label for="fMealName">Name</label><input id="fMealName" maxlength="60" value="'+esc(m)+'" placeholder="z. B. Mein Frühstück"><p class="m2-fine">'+esc(items.map(x=>x.name).join(', '))+'</p><button type="button" class="m2-block" data-ok>Speichern</button>');
  b.querySelector('[data-ok]').onclick=()=>{const n=$('fMealName').value.trim();if(!n)return toast('Bitte einen Namen eingeben.');const l=meals();l.unshift({name:n,items:items.map(({date,...e})=>e)});if(write('mfit_saved_meals_v230',l.slice(0,100))){closeSheet();toast('Gespeichert. Du findest sie unter „Mahlzeiten“.');}};
 }
-/* what fits now */
+/* what fits now: quick ideas first, then recipes */
+let idTag='',idMore=false;
 function ideas(){
- const t=U.todayKey(),rowsT=data.filter(e=>e.date===t),left=Math.round(goals.kcal-rowsT.reduce((s,e)=>s+(Number(e.kcal)||0),0)),pl=Math.max(0,Math.round(goals.protein-rowsT.reduce((s,e)=>s+(Number(e.protein)||0),0)));
- const b=sheet('Was esse ich jetzt?','<div class="m2-sum"><span><b>'+num(Math.max(0,left))+'</b><small>kcal bis zum Ziel</small></span><span><b>'+num(pl)+' g</b><small>Protein bis zum Ziel</small></span></div><label for="fPantry">Was hast du zu Hause? (optional)</label><input id="fPantry" value="'+esc(read('mfit_pantry_v230',''))+'" placeholder="z. B. Eier, Reis, Topfen"><div id="fIdeas"></div><p class="m2-fine">Dein Hunger zählt mehr als die Zahl. Wenn du nach dem Training mehr brauchst, iss mehr.</p>',{tall:true});
- const show=()=>{const h=$('fPantry').value;write('mfit_pantry_v230',h);const have=F.norm(h).split(' ').filter(x=>x.length>2),target=left>250?Math.min(left,800):400;
-  const l=recipes.map(r=>{const txt=F.norm(r.name+' '+r.desc),hit=have.filter(w=>txt.includes(w.slice(0,Math.max(3,w.length-1)))).length;return {r,hit,s:hit*60-Math.abs(r.kcal-target)/6+Math.min(r.p,pl||20)*1.2};}).sort((a,b)=>b.s-a.s).slice(0,8);
-  $('fIdeas').innerHTML=l.map(({r,hit},i)=>'<div class="f-row"><button type="button" class="f-main" data-r="'+recipes.indexOf(r)+'"><b>'+esc(r.name)+'</b><small>'+esc(r.desc)+'</small><small>'+num(r.kcal)+' kcal · '+num(r.p)+' g Protein'+(hit?' · passt zu deinen Zutaten':'')+'</small></button><button type="button" class="m2-icon" data-ra="'+recipes.indexOf(r)+'" aria-label="'+esc(r.name)+' eintragen">'+ico('plus')+'</button></div>').join('');};
- $('fPantry').addEventListener('input',show);show();
- b.addEventListener('click',e=>{const t=e.target.closest('[data-r],[data-ra]');if(!t)return;const r=recipes[t.dataset.r??t.dataset.ra];meal=nowMeal();selectedDate=U.todayKey();
+ const t=U.todayKey();idMore=false;
+ const b=sheet('Was passt noch?','<div class="m2-sum id-sum"></div><p class="id-say"></p><div class="f-chips id-tags">'+[['','Alles'],['s','Süß'],['h','Herzhaft'],['u','Zum Mitnehmen']].map(([k,l])=>'<button type="button" data-idt="'+k+'">'+l+'</button>').join('')+'</div><h3>Schnell gemacht</h3><div id="fQuick"></div><button type="button" class="secondary m2-block" data-plate>Teller selbst zusammenstellen</button><h3>Gerichte zum Kochen</h3><label for="fPantry">Was hast du zu Hause? (optional)</label><input id="fPantry" value="'+esc(read('mfit_pantry_v230',''))+'" placeholder="z. B. Eier, Reis, Topfen"><div id="fIdeas"></div><p class="m2-fine">Dein Hunger zählt mehr als die Zahl. Wenn du nach dem Training mehr brauchst, iss mehr.</p>',{tall:true});
+ let qk=[],left=0,pl=0;
+ const show=()=>{const rowsT=data.filter(e=>e.date===t);left=Math.round(goals.kcal-rowsT.reduce((s,e)=>s+(Number(e.kcal)||0),0));pl=Math.max(0,Math.round(goals.protein-rowsT.reduce((s,e)=>s+(Number(e.protein)||0),0)));
+  b.querySelector('.id-sum').innerHTML='<span><b>'+num(Math.max(0,left))+'</b><small>kcal bis zum Ziel</small></span><span><b>'+num(pl)+' g</b><small>Protein bis zum Ziel</small></span>';
+  b.querySelector('.id-say').textContent=left<150?'Dein Ziel ist so gut wie erreicht. Hast du noch Hunger, dann iss trotzdem etwas.':pl>40?'Dir fehlt vor allem noch Protein. Diese Ideen helfen dabei.':'Das passt gut zu dem, was heute noch offen ist.';
+  b.querySelectorAll('[data-idt]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.idt===idTag));
+  qk=(window.mfitPlate?.quick()||[]).filter(x=>!idTag||x.tags.includes(idTag)).map(x=>({x,s:Math.min(x.protein,pl||15)*2+Math.min(x.kcal,Math.max(left,250))/14-Math.max(0,x.kcal-Math.max(left,250))/4})).sort((a,c)=>c.s-a.s).map(o=>o.x);
+  $('fQuick').innerHTML=qk.slice(0,idMore?40:4).map((x,i)=>'<div class="f-row"><button type="button" class="f-main" data-qi="'+i+'"><b>'+esc(x.name)+'</b><small>'+esc(x.text)+'</small><small>'+num(x.kcal)+' kcal · '+num(x.protein)+' g Protein</small></button><button type="button" class="m2-icon" data-qa="'+i+'" aria-label="'+esc(x.name)+' eintragen">'+ico('plus')+'</button></div>').join('')+(!idMore&&qk.length>4?'<button type="button" class="m2-link" data-qmore>Alle '+qk.length+' Ideen zeigen</button>':'');dishes();};
+ const dishes=()=>{const h=$('fPantry').value;write('mfit_pantry_v230',h);const have=F.norm(h).split(' ').filter(x=>x.length>2),target=left>250?Math.min(left,800):400;
+  const l=recipes.map(r=>{const txt=F.norm(r.name+' '+r.desc),hit=have.filter(w=>txt.includes(w.slice(0,Math.max(3,w.length-1)))).length;return {r,hit,s:hit*60-Math.abs(r.kcal-target)/6+Math.min(r.p,pl||20)*1.2};}).sort((a,b)=>b.s-a.s).slice(0,6);
+  $('fIdeas').innerHTML=l.map(({r,hit})=>'<div class="f-row"><button type="button" class="f-main" data-r="'+recipes.indexOf(r)+'"><b>'+esc(r.name)+'</b><small>'+esc(r.desc)+'</small><small>'+num(r.kcal)+' kcal · '+num(r.p)+' g Protein'+(hit?' · passt zu deinen Zutaten':'')+'</small></button><button type="button" class="m2-icon" data-ra="'+recipes.indexOf(r)+'" aria-label="'+esc(r.name)+' eintragen">'+ico('plus')+'</button></div>').join('');};
+ $('fPantry').addEventListener('input',dishes);show();
+ b.addEventListener('click',e=>{const q=e.target.closest('button');if(!q)return;const d=q.dataset;
+  if('idt' in d){idTag=d.idt;idMore=false;show();return;}
+  if('qmore' in d){idMore=true;show();return;}
+  if(d.qa){const x=qk[d.qa],es=x.parts.map(p=>{const f=window.mfitPlate.food(p.n);return toEntry({unit:'g',...f,name:f.name||p.n},p.g,nowMeal(),t);});addEntries(es);show();toast(x.name+' eingetragen',{label:'Rückgängig',run:()=>{es.forEach(e=>{const i=data.indexOf(e);if(i>=0)removeEntry(i);});if(b.isConnected)show();}});return;}
+  if(d.qi){const x=qk[d.qi];meal=nowMeal();selectedDate=t;portion({name:x.name,...Object.fromEntries(KEYS.map(k=>[k,Math.round(x[k]*10)/10])),unit:'Stück',portion:1});return;}
+  const r=recipes[d.r??d.ra];if(!r)return;meal=nowMeal();selectedDate=t;
   portion({name:r.name,kcal:r.kcal,protein:r.p,carbs:r.c||0,fat:r.f||0,fiber:r.fib||0,unit:'Stück',portion:1});});
 }
-window.mfitFood={show(f){meal=nowMeal();selectedDate=U.todayKey();portion(f);},open,editAt,removeAt,yesterday,copyYesterday,saveMeal,ideas};
+window.mfitFood={show(f,o={}){meal=o.keep&&MEALS.includes(o.meal)?o.meal:nowMeal();if(!o.keep)selectedDate=U.todayKey();portion(f);},open,editAt,removeAt,yesterday,copyYesterday,saveMeal,ideas};
 })();

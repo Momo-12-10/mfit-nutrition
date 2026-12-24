@@ -726,3 +726,20 @@ main{scroll-padding-top:66px}main .m2-rowhead.out{scroll-margin-top:0}
 .v-row{display:flex;align-items:center;justify-content:space-between;gap:10px}.v-row .t-check{margin:12px 0!important}.v-row button{flex:none}
 #fList .f-chips{margin:8px 0 4px}
 #fList .f-brands{display:grid;grid-auto-flow:column;grid-template-rows:auto auto;grid-auto-columns:max-content;overflow-x:auto;gap:8px;margin:8px -20px 4px;padding:0 20px;scrollbar-width:none}
+
+/* v246 */
+.p-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}.m2-sheet .p-grid button{display:grid;gap:4px;justify-items:start;align-content:start;height:auto;padding:16px 14px;background:var(--surface2);color:var(--text);text-align:left;border-radius:var(--r)}.p-grid b{font:700 22px/1.05 var(--display)}.p-grid small{font-size:14px;line-height:1.35;color:var(--muted)}
+.p-sum{position:sticky;top:-4px;z-index:2;display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding:10px 0;background:var(--surface);border-bottom:1px solid var(--line)}.p-sum b{display:block;font:700 24px/1.1 var(--display);font-variant-numeric:tabular-nums}.p-sum span:first-child b{color:var(--accent-text)}.p-sum small{font-size:13px;color:var(--muted)}
+.m2-sheet-body h3 small{font:500 14px var(--body);color:var(--muted);margin-left:6px}
+.p-row{display:flex;align-items:center;gap:10px;padding:6px 0;border-bottom:1px solid var(--line)}.p-row>span{flex:1;min-width:0}.p-row>span b,.p-row small{display:block;line-height:1.35}.p-row small{font-size:14px;color:var(--muted)}.p-row .z-step{margin:0;width:150px;flex:none}.p-row .z-step b,.og-s b{font-size:18px;white-space:nowrap}.og-s{max-width:170px}
+.m2-sheet .p-link{display:flex;align-items:center;gap:12px;width:100%;height:auto;min-height:60px;margin:12px 0 4px;padding:10px 14px;background:var(--surface2);color:var(--text);text-align:left;border-radius:var(--r)}.m2-sheet .p-link[hidden]{display:none}.p-link span{flex:1;min-width:0}.p-link b,.p-link small{display:block;line-height:1.35}.p-link small{font-size:14px;color:var(--muted)}.p-link svg{width:22px;height:22px;flex:none}.p-link svg:first-child{color:var(--accent-text)}
+.m2-sum.id-sum{grid-template-columns:1fr 1fr}.id-tags{margin:12px 0}
+main .lf-tile{display:flex;align-items:center;justify-content:flex-start;gap:14px;width:100%;height:auto;margin-bottom:10px;padding:10px 16px 10px 10px;background:var(--surface);color:var(--text);text-align:left;border-radius:var(--r)}.lf-tile img{width:104px;height:78px;object-fit:contain;flex:none}.lf-tile b{display:block;font:700 22px/1.05 var(--display);margin-bottom:4px}.lf-tile small{display:block;font-size:14px;line-height:1.35;color:var(--muted)}
+.lf-n{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}.lf-n label{font-size:14px}
+.lf-km{display:grid;gap:8px;margin:20px auto 0;max-width:240px;text-align:center;font-size:16px;color:inherit}.z-run .lf-km input{background:#1b2023;color:#fff;border:0;border-radius:14px;min-height:54px;text-align:center;font-size:20px}
+main .bd-two button.on{box-shadow:inset 0 0 0 2px var(--accent)}.bd-warn{padding:12px 14px;margin:12px 0;border-radius:14px;background:var(--surface2);font-size:15px;line-height:1.45}.t-ex .bd-w{color:var(--c-protein);font-size:14px;display:block}
+.ms-card>b{display:block;font:700 26px/1.05 var(--display);margin:2px 0 4px}.ms-card>p{margin:0 0 12px;color:var(--muted);line-height:1.4}.ms-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:14px}
+.r-story .r-one{position:absolute;left:28px;right:28px;bottom:calc(28px + env(safe-area-inset-bottom));width:auto;min-height:50px;z-index:2;background:rgba(255,255,255,.14);color:inherit}.r-story[data-i="1"] .r-one{background:rgba(0,0,0,.12)}
+.m2-sheet .p-grid button{grid-template-columns:minmax(0,1fr);justify-content:stretch}
+.m2-sheet-body input+h3,.m2-sheet-body .m2-block+h3,.m2-sheet-body #pHits+h3{margin-top:22px}.m2-sheet-body .p-sum+h3{margin-top:16px}.m2-sheet-body .id-say{margin:12px 0}.m2-sheet-body>p+.f-chips{margin-top:12px}
+.z-run .lf-km input{background:var(--surface);border:1px solid var(--line);color:var(--text)}

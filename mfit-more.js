@@ -66,7 +66,7 @@ let wrWeek=null;
 function reports(){
  const page=$('mfit197-progress-reports');if(!page)return;let el=$('m2Reports');if(!el){el=document.createElement('div');el.id='m2Reports';const h=page.querySelector('.m2-pagetitle');h?h.after(el):page.prepend(el);}
  const n=parse(todayKey()),mo=o=>new Date(n.getFullYear(),n.getMonth()+o,1);
- el.innerHTML='<section class="m2-block-card">'+weekReview(wrWeek||wk(todayKey()))+'</section><div class="r-months">'+[-1,0].map(o=>'<button type="button" data-month="'+o+'"><small>Monatsrückblick</small><b>'+mo(o).toLocaleDateString('de-AT',{month:'long'})+'</b><span>'+ico('play')+'Ansehen</span></button>').join('')+'</div>';
+ el.innerHTML='<section class="m2-block-card">'+weekReview(wrWeek||wk(todayKey()))+'</section>'+(between([...workoutLogs,...data,...end()],yearNo()+'-01-01',yearNo()+'-12-31').length?'<button type="button" class="r-banner" data-yr><span><small>Jahresrückblick</small><b>Dein '+yearNo()+'</b></span>'+ico('play')+'</button>':'')+'<div class="r-months">'+[-1,0].map(o=>'<button type="button" data-month="'+o+'"><small>Monatsrückblick</small><b>'+mo(o).toLocaleDateString('de-AT',{month:'long'})+'</b><span>'+ico('play')+'Ansehen</span></button>').join('')+'</div>';
 }
 
 /* ---------- monthly story ---------- */
@@ -82,11 +82,53 @@ function story(o){
  if(s.mus[0])S.push([s.mus[0][0],'am meisten trainiert',plural(s.mus[0][1],'Satz','Sätze')+(s.mus[1]?', danach '+s.mus[1][0]:'')]);
  if(s.km)S.push([num(s.km,1)+' km','unterwegs','Laufen, Rad und mehr']);
  if(bd.length)S.push([num(bd.length),bd.length===1?'neues Abzeichen':'neue Abzeichen',bd.slice(0,3).map(x=>x[1]).join(', ')]);
- const w=document.createElement('div');w.className='r-story';w.setAttribute('role','dialog');w.setAttribute('aria-modal','true');w.setAttribute('aria-label','Monatsrückblick '+name);let i=0;document.body.appendChild(w);
+ play('Monatsrückblick '+name,S,{over:'Das war dein '+name,big:plural(s.sessions,'Einheit','Einheiten'),small:s.vol?num(s.vol)+' kg bewegt':num(s.min)+' Minuten',share:()=>share({title:'Mein '+name,rows:rowsOf(s)})});
+}
+const rowsOf=s=>[[num(s.days),s.days===1?'Trainingstag':'Trainingstage'],[num(s.vol)+' kg','bewegt'],[num(s.min),'Minuten'],s.rec[0]?['+'+num(s.rec[0].pct)+' %',s.rec[0].name]:null].filter(r=>r&&!/^0( |$)/.test(r[0]));
+/* full-screen slides. end: {over,big,small,share}; one: optional function that shares a single slide */
+function play(label,S,end,one){
+ const w=document.createElement('div');w.className='r-story';w.setAttribute('role','dialog');w.setAttribute('aria-modal','true');w.setAttribute('aria-label',label);let i=0;document.body.appendChild(w);
  const close=()=>{w.remove();document.removeEventListener('keydown',key);},go=k=>{i=Math.max(0,Math.min(S.length,k));show();},key=e=>{if(e.key==='Escape')close();if(e.key==='ArrowRight')go(i+1);if(e.key==='ArrowLeft')go(i-1);};
- const show=()=>{const last=i===S.length,x=S[i];w.dataset.i=i%4;w.innerHTML='<div class="r-prog" aria-hidden="true">'+Array.from({length:S.length+1},(_,k)=>'<i class="'+(k<=i?'on':'')+'"></i>').join('')+'</div><button type="button" class="m2-icon r-x" aria-label="Schließen">'+ico('x')+'</button>'+(last?'<div class="r-slide"><p>Das war dein '+esc(name)+'</p><b>'+plural(s.sessions,'Einheit','Einheiten')+'</b><span>'+(s.vol?num(s.vol)+' kg bewegt':num(s.min)+' Minuten')+'</span><button type="button" data-share>Bild teilen</button><button type="button" class="r-again">Nochmal ansehen</button></div>':'<div class="r-slide"><b>'+esc(x[0])+'</b><p>'+esc(x[1])+'</p><span>'+esc(x[2])+'</span></div><button type="button" class="r-tap l" aria-label="Zurück"></button><button type="button" class="r-tap" aria-label="Weiter"></button>');
-  w.querySelector('.r-x').onclick=close;if(last){w.querySelector('[data-share]').onclick=()=>share({title:'Mein '+name,rows:[[num(s.days),s.days===1?'Trainingstag':'Trainingstage'],[num(s.vol)+' kg','bewegt'],[num(s.min),'Minuten'],s.rec[0]?['+'+num(s.rec[0].pct)+' %',s.rec[0].name]:null].filter(r=>r&&!/^0( |$)/.test(r[0]))});w.querySelector('.r-again').onclick=()=>go(0);}else{const t=w.querySelectorAll('.r-tap');t[0].onclick=()=>go(i-1);t[1].onclick=()=>go(i+1);}};
+ const show=()=>{const last=i===S.length,x=S[i];w.dataset.i=i%4;w.innerHTML='<div class="r-prog" aria-hidden="true">'+Array.from({length:S.length+1},(_,k)=>'<i class="'+(k<=i?'on':'')+'"></i>').join('')+'</div><button type="button" class="m2-icon r-x" aria-label="Schließen">'+ico('x')+'</button>'+(last?'<div class="r-slide"><p>'+esc(end.over)+'</p><b>'+esc(end.big)+'</b><span>'+esc(end.small)+'</span><button type="button" data-share>Bild teilen</button><button type="button" class="r-again">Nochmal ansehen</button></div>':'<div class="r-slide"><b>'+esc(x[0])+'</b><p>'+esc(x[1])+'</p><span>'+esc(x[2])+'</span></div><button type="button" class="r-tap l" aria-label="Zurück"></button><button type="button" class="r-tap" aria-label="Weiter"></button>'+(one&&i?'<button type="button" class="r-one">Diese Seite teilen</button>':''));
+  w.querySelector('.r-x').onclick=close;if(last){w.querySelector('[data-share]').onclick=end.share;w.querySelector('.r-again').onclick=()=>go(0);}else{const t=w.querySelectorAll('.r-tap');t[0].onclick=()=>go(i-1);t[1].onclick=()=>go(i+1);const o=w.querySelector('.r-one');if(o)o.onclick=()=>one(x,i%4);}};
  document.addEventListener('keydown',key);show();
+}
+/* ---------- the year ---------- */
+const yearNo=()=>{const d=parse(todayKey());return d.getMonth()===0?d.getFullYear()-1:d.getFullYear();};
+function year(){
+ const y=yearNo(),a=y+'-01-01',e=y+'-12-31',b=e<todayKey()?e:todayKey(),s=stats(a,b),W=between(workoutLogs,a,b),E=between(end(),a,b),food=between(data,a,b);
+ if(!s.sessions&&!s.foodDays)return toast('Für '+y+' gibt es noch keine Einträge.');
+ const cnt=(l,f)=>{const m=new Map();l.forEach(x=>{const k=f(x);if(k)m.set(k,(m.get(k)||0)+1);});return [...m].sort((p,q)=>q[1]-p[1]);},D=[...new Set([...W,...E].map(x=>x.date))].sort();
+ const fav=cnt([...new Set(W.map(x=>x.date+'|'+x.exercise))],x=>x.slice(11))[0],mo=cnt(D,x=>x.slice(0,7))[0],wd=cnt(D,x=>parse(x).getDay())[0],mob=between(read('mfit_mobility_v238',[]).filter?.(x=>x&&x.date)||[],a,b),ma=between(read('mfit_matches_v242',[]).filter?.(x=>x&&x.date)||[],a,b);
+ const ws=[...new Set(D.map(wk))];let run=0,best=0,l=null;ws.forEach(w=>{run=l&&shift(l,7)===w?run+1:1;l=w;best=Math.max(best,run);});
+ const S=[['Dein '+y,'So war dein Jahr mit MFit','Tipp zum Weiterblättern']];
+ if(s.days)S.push([num(s.days),s.days===1?'Trainingstag':'Trainingstage',s.min?num(s.min)+' Minuten in Bewegung':'']);
+ if(s.vol){const t=TON.filter(x=>s.vol>=x[0]).at(-1);S.push([num(s.vol)+' kg','insgesamt bewegt',t?'Ungefähr so schwer wie '+t[1]:plural(s.sets,'Satz','Sätze')]);}
+ if(fav)S.push([fav[0],'deine Lieblingsübung','An '+plural(fav[1],'Tag','Tagen')+' trainiert']);
+ if(s.rec[0])S.push(['+'+num(s.rec[0].pct)+' %','stärker: '+s.rec[0].name,recText(s.rec[0])]);
+ if(D.length>2){S.push([parse(mo[0]+'-01').toLocaleDateString('de-AT',{month:'long'}),'dein stärkster Monat',plural(mo[1],'Trainingstag','Trainingstage')]);S.push([['Sonntag','Montag','Dienstag','Mittwoch','Donnerstag','Freitag','Samstag'][wd[0]],'dein liebster Trainingstag',plural(wd[1],'Mal','Mal')+' trainiert']);}
+ if(best>1)S.push([num(best)+' Wochen','am Stück trainiert','Deine längste Serie']);
+ if(s.km)S.push([num(s.km,1)+' km','unterwegs','Laufen, Rad und mehr']);
+ if(ma.length){const g=sum(ma,'goals'),v=sum(ma,'assists');S.push([plural(ma.length,'Spiel','Spiele'),'auf dem Platz',plural(g,'Tor','Tore')+' und '+plural(v,'Vorlage','Vorlagen')]);}
+ if(mob.length)S.push([num(sum(mob,'min'))+' Min.','gedehnt und aufgewärmt',plural(mob.length,'Einheit','Einheiten')]);
+ const ff=cnt(food,x=>x.name)[0];if(s.foodDays>2&&ff&&ff[1]>2)S.push([ff[0],'am öftesten gegessen',plural(ff[1],'Mal','Mal')+' eingetragen']);
+ const bg=Object.values(read('mfit_badges_v231',{})).filter(d=>d>=a&&d<=b).length;if(bg)S.push([num(bg),bg===1?'Abzeichen verdient':'Abzeichen verdient','Schau dir an, was als Nächstes kommt']);
+ try{localStorage.setItem('mfit_year_seen_v246',String(y));}catch(x){}U.refresh();
+ play('Jahresrückblick '+y,S,{over:'Das war dein '+y,big:s.sessions?plural(s.sessions,'Einheit','Einheiten'):plural(s.foodDays,'Tag','Tage')+' erfasst',small:s.vol?num(s.vol)+' kg bewegt. Auf ein starkes '+(y+1)+'!':'Auf ein starkes '+(y+1)+'!',share:()=>share({title:'Mein '+y,date:' ',rows:rowsOf(s)})},(x,i)=>shareCanvas(slidePic(x,i,y)));
+}
+async function slidePic(x,i,y){
+ try{await Promise.all([document.fonts.load('700 100px "Sofia Sans Condensed"'),document.fonts.load('500 40px "Sofia Sans"')]);}catch(e){}
+ const acc=getComputedStyle(document.documentElement).getPropertyValue('--accent').trim()||'#a8f03a',c=document.createElement('canvas');c.width=1080;c.height=1920;const g=c.getContext('2d'),li=i===1,bg=li?acc:i===3?'#1d2b38':'#0b0d0e',fg=li?'#0b0d0e':'#fff',D='"Sofia Sans Condensed",sans-serif',F='"Sofia Sans",sans-serif';
+ g.fillStyle=bg;g.fillRect(0,0,1080,1920);g.fillStyle=li?fg:acc;g.font='700 60px '+D;g.fillText('MFIT '+y,90,190);
+ const wrap=(t,f,max,lh,yy,col)=>{g.fillStyle=col;g.font=f;let ln='';const out=[];String(t).split(' ').forEach(q=>{if(ln&&g.measureText(ln+' '+q).width>max){out.push(ln);ln=q;}else ln=ln?ln+' '+q:q;});out.push(ln);out.forEach((q,k)=>g.fillText(q,90,yy+k*lh));return yy+(out.length-1)*lh;};
+ let fs=260;do{g.font='700 '+fs+'px '+D;fs-=10;}while(Math.max(...String(x[0]).split(/(?<=[a-zäöü]{3}) /).map(q=>g.measureText(q).width))>900&&fs>80);
+ let q=wrap(x[0],'700 '+fs+'px '+D,900,fs*1.02,820,li?fg:'#fff');q=wrap(x[1],'600 64px '+F,900,78,q+130,fg);wrap(x[2],'500 44px '+F,900,58,q+100,li?fg:'#aab3b8');return c;
+}
+async function shareCanvas(p){
+ try{const c=await p,blob=await new Promise((r,j)=>c.toBlob(b=>b?r(b):j(Error()),'image/png')),file=new File([blob],'mfit.png',{type:'image/png'});
+  if(navigator.canShare?.({files:[file]}))await navigator.share({files:[file]});
+  else{const u=URL.createObjectURL(blob),a=document.createElement('a');a.href=u;a.download=file.name;a.click();setTimeout(()=>URL.revokeObjectURL(u),2000);toast('Bild gespeichert');}
+ }catch(e){if(e?.name==='NotAllowedError')toast('Bild ist fertig. Tippe noch einmal auf Teilen.');else if(e?.name!=='AbortError')toast('Das Bild konnte nicht geteilt werden.');}
 }
 
 /* ---------- share picture (made on the phone, nothing is uploaded) ---------- */
@@ -100,11 +142,7 @@ async function picture(o){
  const cw=460,rows=o.rows.slice(0,4),rh=o.img?180:260;rows.forEach((r,i)=>{const px=80+(i%2)*cw,py=y+Math.floor(i/2)*rh+100;let f=o.img?92:110;do{x.font='700 '+f+'px '+D;f-=4;}while(x.measureText(r[0]).width>cw-30&&f>40);x.fillStyle=i===0?acc:'#fff';x.fillText(r[0],px,py);x.fillStyle='#98a1a6';let g=36;do{x.font='500 '+g+'px '+F;g-=2;}while(x.measureText(r[1]).width>cw-30&&g>22);x.fillText(r[1],px,py+52);});
  return c;
 }
-async function share(o){
- try{const c=await picture(o),blob=await new Promise((r,j)=>c.toBlob(b=>b?r(b):j(Error()),'image/png')),file=new File([blob],'mfit-training.png',{type:'image/png'});
-  if(navigator.canShare?.({files:[file]}))await navigator.share({files:[file]});
-  else{const u=URL.createObjectURL(blob),a=document.createElement('a');a.href=u;a.download=file.name;a.click();setTimeout(()=>URL.revokeObjectURL(u),2000);toast('Bild gespeichert');}
- }catch(e){if(e?.name==='NotAllowedError')toast('Bild ist fertig. Tippe noch einmal auf Teilen.');else if(e?.name!=='AbortError')toast('Das Bild konnte nicht geteilt werden.');}
+async function share(o){return shareCanvas(picture(o));
 }
 async function after(s){
  const goalHit=window.mfitGoals?.check(),fresh=checkBadges(true),first=workoutLogs.at(-(Math.max(1,s.best.length)))?.exercise||workoutLogs.at(-1)?.exercise,ex=workoutLogs.filter(x=>x.date===s.date&&x.sessionTitle===s.title).at(0)?.exercise||first,id=window.mfit3D?.find(ex)||'stand';
@@ -117,14 +155,14 @@ async function after(s){
 function facts(){
  const days=new Set([...workoutLogs,...end()].map(x=>x.date)),weeks={};days.forEach(d=>{const w=wk(d);weeks[w]=(weeks[w]||0)+1;});const g=goalN(),okW=Object.keys(weeks).filter(w=>weeks[w]>=g).sort();let run=0,best=0,l=null;okW.forEach(w=>{run=l&&shift(l,7)===w?run+1:1;l=w;best=Math.max(best,run);});
  const mw={};workoutLogs.forEach(x=>{(mw[wk(x.date)]??=new Set()).add(U.mapMuscle(x.muscle||''));});const wh=read('mfit_water_history',{}),hb=habits();
- return {sess:new Set(workoutLogs.map(x=>x.sessionId||x.date)).size+end().length,vol:vol(workoutLogs),km:sum(end(),'km'),weeks:best,mus:Math.max(0,...Object.values(mw).map(s=>['Brust','Rücken','Beine','Schultern','Bauch'].filter(m=>s.has(m)).length)),check:recoveryLogs.length,water:Object.values(wh).filter(x=>x>=2000).length+(water>=2000?1:0),diary:new Set(data.map(x=>x.date).filter(Boolean)).size,skill:window.mfitSkills?.total()||0,full:window.mfitSkills?.complete()||0,hab:Object.keys(hb.log).filter(d=>hb.list?.length&&hb.list.every(x=>hb.log[d].includes(x.id))).length,ch:(window.mfitFriends?.won()||0),goal:(window.mfitGoals?.done()||0)};
+ return {sess:new Set(workoutLogs.map(x=>x.sessionId||x.date)).size+end().length,vol:vol(workoutLogs),km:sum(end(),'km'),weeks:best,mus:Math.max(0,...Object.values(mw).map(s=>['Brust','Rücken','Beine','Schultern','Bauch'].filter(m=>s.has(m)).length)),check:recoveryLogs.length,water:Object.values(wh).filter(x=>x>=2000).length+(water>=2000?1:0),diary:new Set(data.map(x=>x.date).filter(Boolean)).size,skill:window.mfitSkills?.total()||0,full:window.mfitSkills?.complete()||0,hab:Object.keys(hb.log).filter(d=>hb.list?.length&&hb.list.every(x=>hb.log[d].includes(x.id))).length,ch:(window.mfitFriends?.won()||0),goal:(window.mfitGoals?.done()||0),mission:(window.mfitMission?.won()||0)};
 }
 const BADGES=[
  ['s1','Erstes Training','1','sess',1,'Einheit'],['s10','10 Einheiten','10','sess',10,'Einheiten'],['s25','25 Einheiten','25','sess',25,'Einheiten'],['s50','50 Einheiten','50','sess',50,'Einheiten'],['s100','100 Einheiten','100','sess',100,'Einheiten'],
  ['w1','Wochenziel','1 W','weeks',1,'Woche'],['w4','4 Wochen am Stück','4 W','weeks',4,'Wochen in Folge'],['w12','12 Wochen am Stück','12 W','weeks',12,'Wochen in Folge'],
  ['v10','10 Tonnen bewegt','10 t','vol',10000,'kg'],['v50','50 Tonnen bewegt','50 t','vol',50000,'kg'],['v200','200 Tonnen bewegt','200 t','vol',200000,'kg'],
  ['m5','Rundum trainiert','5/5','mus',5,'Muskelgruppen in einer Woche'],['k3','3 Skill-Stufen','3','skill',3,'Stufen'],['k12','12 Skill-Stufen','12','skill',12,'Stufen'],['kf','Skill gemeistert','★','full',1,'Skill'],
- ['e10','10 km Ausdauer','10 k','km',10,'km'],['e100','100 km Ausdauer','100 k','km',100,'km'],['c7','Hör auf deinen Körper','7','check',7,'Check-ins'],['wa7','Gut getrunken','7','water',7,'Tage mit 2 Litern'],['d14','Tagebuch','14','diary',14,'Tage erfasst'],['h7','Gewohnheiten','7','hab',7,'Tage alles abgehakt'],['ch1','Challenge geschafft','1','ch',1,'Challenge'],['g1','Kraftziel erreicht','1','goal',1,'Kraftziel'],['g5','5 Kraftziele','5','goal',5,'Kraftziele']];
+ ['e10','10 km Ausdauer','10 k','km',10,'km'],['e100','100 km Ausdauer','100 k','km',100,'km'],['c7','Hör auf deinen Körper','7','check',7,'Check-ins'],['wa7','Gut getrunken','7','water',7,'Tage mit 2 Litern'],['d14','Tagebuch','14','diary',14,'Tage erfasst'],['h7','Gewohnheiten','7','hab',7,'Tage alles abgehakt'],['ch1','Challenge geschafft','1','ch',1,'Challenge'],['ms1','Erste Mission','1','mission',1,'Mission'],['ms8','8 Wochen-Missionen','8','mission',8,'Missionen'],['g1','Kraftziel erreicht','1','goal',1,'Kraftziel'],['g5','5 Kraftziele','5','goal',5,'Kraftziele']];
 const medal=b=>'<span class="b-medal on"><i>'+b[2]+'</i><small>'+esc(b[1])+'</small></span>';
 function checkBadges(quiet){
  const raw=localStorage.getItem('mfit_badges_v231'),h=read('mfit_badges_v231',{}),f=facts(),n=BADGES.filter(b=>!h[b[0]]&&f[b[3]]>=b[4]);if(!n.length&&raw)return [];
@@ -138,13 +176,14 @@ function goals(){
  el.innerHTML=(window.mfitGoals?.card()||'')+(window.mfitFriends?.card()||'')+'<section class="m2-block-card"><div class="m2-rowhead"><h2>Abzeichen</h2><span>'+got+' von '+BADGES.length+'</span></div>'+(next?'<div class="b-next"><small>Als Nächstes</small><b>'+esc(next[0][1])+'</b><span class="m2-bar"><span style="width:'+next[1]*100+'%"></span></span><small>'+num(f[next[0][3]],0)+' von '+num(next[0][4])+' '+esc(next[0][5])+'</small></div>':'')+'<div class="b-grid">'+BADGES.map(b=>'<span class="b-medal'+(h[b[0]]?' on':'')+'"><i>'+b[2]+'</i><small>'+esc(b[1])+'</small></span>').join('')+'</div></section>';
 }
 function todayExtra(k){
- const d=parse(todayKey()).getDay(),n=parse(todayKey()).getDate();let r='';if(k===todayKey()){if(n<=3&&stats(mfitDateKey(new Date(parse(k).getFullYear(),parse(k).getMonth()-1,1)),mfitDateKey(new Date(parse(k).getFullYear(),parse(k).getMonth(),0))).sessions)r='<button type="button" class="r-banner" data-month="-1"><span><small>Monatsrückblick</small><b>Dein '+new Date(parse(k).getFullYear(),parse(k).getMonth()-1,1).toLocaleDateString('de-AT',{month:'long'})+' ist fertig</b></span>'+ico('play')+'</button>';else if(d===1&&stats(shift(k,-7),shift(k,-1)).sessions)r='<button type="button" class="r-banner" data-mx="lastweek"><span><small>Wochenrückblick</small><b>So war deine letzte Woche</b></span>'+ico('right')+'</button>';}
+ const d=parse(todayKey()).getDay(),n=parse(todayKey()).getDate();let r='';const mm=parse(todayKey()).getMonth();if(k===todayKey()){if((mm===11&&n>=20||mm===0&&n<=10)&&localStorage.getItem('mfit_year_seen_v246')!==String(yearNo())&&between([...workoutLogs,...end()],yearNo()+'-01-01',yearNo()+'-12-31').length)r='<button type="button" class="r-banner" data-yr><span><small>Jahresrückblick</small><b>Dein '+yearNo()+' ist fertig</b></span>'+ico('play')+'</button>';else if(n<=3&&stats(mfitDateKey(new Date(parse(k).getFullYear(),parse(k).getMonth()-1,1)),mfitDateKey(new Date(parse(k).getFullYear(),parse(k).getMonth(),0))).sessions)r='<button type="button" class="r-banner" data-month="-1"><span><small>Monatsrückblick</small><b>Dein '+new Date(parse(k).getFullYear(),parse(k).getMonth()-1,1).toLocaleDateString('de-AT',{month:'long'})+' ist fertig</b></span>'+ico('play')+'</button>';else if(d===1&&stats(shift(k,-7),shift(k,-1)).sessions)r='<button type="button" class="r-banner" data-mx="lastweek"><span><small>Wochenrückblick</small><b>So war deine letzte Woche</b></span>'+ico('right')+'</button>';}
  return r;
 }
 document.addEventListener('click',e=>{
  const b=e.target.closest('button');if(!b)return;const d=b.dataset;
  if(d.habit){const h=habits(),l=h.log[d.k]||[];h.log[d.k]=l.includes(d.habit)?l.filter(x=>x!==d.habit):[...l,d.habit];write('mfit_habits_v231',{list:h.list,log:h.log});b.setAttribute('aria-pressed',h.log[d.k].includes(d.habit));U.refresh();checkBadges();}
  else if(d.wr){wrWeek=d.wr;reports();}
+ else if('yr' in d)year();
  else if(d.month)story(Number(d.month));
  else if(d.mx==='habits')editHabits();
  else if(d.mx==='weight')U.act('weight');
@@ -153,7 +192,7 @@ document.addEventListener('click',e=>{
 let first=true;
 function render(){weightCard();reports();goals();window.mfitMuscleMap?.render();if(first){first=false;setTimeout(checkBadges,1500);}}
 if(window.mfitTrain)window.mfitTrain.after=after;
-window.mfitMore={tickHabit(id){const h=habits(),k=todayKey();if(h.list?.some(x=>x.id===id)&&!(h.log[k]||[]).includes(id)){h.log[k]=[...(h.log[k]||[]),id];write('mfit_habits_v231',{list:h.list,log:h.log});}},render,habitsCard,todayExtra,checkBadges,share,stats};U.refresh();
+window.mfitMore={year,tickHabit(id){const h=habits(),k=todayKey();if(h.list?.some(x=>x.id===id)&&!(h.log[k]||[]).includes(id)){h.log[k]=[...(h.log[k]||[]),id];write('mfit_habits_v231',{list:h.list,log:h.log});}},render,habitsCard,todayExtra,checkBadges,share,stats};U.refresh();
 /* translations */
 if(typeof dictionaries!=='undefined'){const T=[
 ['Gewohnheiten','Habits','Привычки'],['Gewohnheiten auswählen','Choose habits','Выбрать привычки'],['Ändern','Change','Изменить'],['Meine Vorlagen','My templates','Мои шаблоны'],['Fertige Vorlagen','Ready-made templates','Готовые шаблоны'],['Neue Vorlage','New template','Новый шаблон'],['Bearbeiten','Edit','Изменить'],['Vorlage speichern','Save template','Сохранить шаблон'],['Vorlage löschen','Delete template','Удалить шаблон'],['Als Vorlage speichern','Save as template','Сохранить как шаблон'],
