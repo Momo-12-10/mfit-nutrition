@@ -123,7 +123,7 @@ function makeProp(p){
   case 'handles':{const g=group(),L=cyl(.016,.13,STEEL()),R=cyl(.016,.13,STEEL()),a=cyl(.02,1,IRON()),b=cyl(.02,1,IRON());g.add(L,R,a,b);g.userData.up=f=>{[[L,a,f.grip.L,1],[R,b,f.grip.R,-1]].forEach(([h,c,q,m])=>{h.position.copy(q.p);h.quaternion.setFromUnitVectors(Y_,q.ax);rod(c,q.p.clone().addScaledVector(V(m,0,0),.05),V(m*p.to[0],p.to[1],p.to[2]));});};return g;}
   case 'shinpad':{const c=cyl(.055,.5,PAD());c.rotation.z=Math.PI/2;const g=group(c);g.userData.up=f=>{const a=f.P['foot.L'].clone().add(f.P['foot.R']).multiplyScalar(.5),k=f.P['shin.L'].clone().add(f.P['shin.R']).multiplyScalar(.5),u=k.sub(a).normalize(),fr=V(1,0,0).cross(u).normalize();c.position.copy(a).addScaledVector(u,.07).addScaledVector(fr,p.front?.10:-.10);};return g;}
   case 'plate':{const b=rbox(.62,.5,.05,IRON());b.userData.up=f=>{const q=f.P['toe.L'].clone().add(f.P['toe.R']).multiplyScalar(.5),h=f.P['foot.L'].clone().add(f.P['foot.R']).multiplyScalar(.5);const n=V(0,-1,0).applyQuaternion(f.G['foot.L']);b.position.copy(q).add(h).multiplyScalar(.5).addScaledVector(n,.085);b.quaternion.setFromUnitVectors(Z_,n);};return b;}
-  case 'band':{const g=mesh(new T.TorusGeometry(.05,.004,8,40),LIME());g.userData.up=f=>{const q=f.grip.L;g.position.copy(f.P['fingB.L']);g.quaternion.setFromUnitVectors(Z_,q.f);};return g;}
+  case 'band':{const one=()=>mesh(new T.TorusGeometry(.05,.004,8,40),LIME()),L=one(),R=one(),g=group(L,R);g.userData.up=f=>{for(const [o,s] of [[L,'L'],[R,'R']]){o.position.copy(f.P['fingB.'+s]);o.quaternion.setFromUnitVectors(Z_,f.grip[s].f);}};return g;}
  }
  return group();
 }
@@ -140,11 +140,12 @@ export class Viewer{
   // frame both end positions
   const bb=new T.Box3();[0,.5,1].forEach(t=>{this.at(t);for(const k in this.fig.P)bb.expandByPoint(this.fig.P[k]);for(const g of Object.values(this.fig.grip))bb.expandByPoint(g.p);});bb.expandByScalar(.10);bb.min.y=Math.min(bb.min.y,0);this.box=bb;this.c=bb.getCenter(V());this.rad=bb.getSize(V());
  }
- at(t){const q=lerp(this.A,this.B,t),k=this.m.arc;if(k){const u=Math.sin(Math.PI*t),f=a=>a&&({...a,at:a.at.map((v,i)=>v+k[i]*u)});q.arm=f(q.arm);q.armR=f(q.armR);}const kh=this.m.arcHip;if(kh){const u=Math.sin(Math.PI*t);q.hip=q.hip.map((v,i)=>v+kh[i]*u);}this.fig.pose(q);(this.props||[]).forEach(p=>{p.userData.up?.(this.fig);});}
+ at(t){const q=lerp(this.A,this.B,t),k=this.m.arc;if(k){const u=Math.sin(Math.PI*t),f=a=>a&&({...a,at:a.at.map((v,i)=>v+k[i]*u)});q.arm=f(q.arm);q.armR=f(q.armR);}for(const [k,w] of [['armR',this.m.arcR],['arm',this.m.arcL]])if(w&&q[k]){const u=Math.sin(Math.PI*t);q[k]={...q[k],at:q[k].at.map((v,i)=>v+w[i]*u)};}const kh=this.m.arcHip;if(kh){const u=Math.sin(Math.PI*t);q.hip=q.hip.map((v,i)=>v+kh[i]*u);}this.fig.pose(q);(this.props||[]).forEach(p=>{p.userData.up?.(this.fig);});}
  size(w,h){this.r.setSize(w,h,false);this.cam.aspect=w/h;this.cam.updateProjectionMatrix();}
  draw(){
-  const a=this.az*D,e=this.el*D,v=V(Math.sin(a)*Math.cos(e),Math.sin(e),Math.cos(a)*Math.cos(e)),z=this.rad,wd=Math.abs(Math.cos(a))*z.x+Math.abs(Math.sin(a))*z.z,hg=z.y*Math.cos(e)+Math.sin(e)*Math.max(z.x,z.z)*.6,f=Math.tan(13*D),dist=Math.max(hg/2/f,wd/2/f/this.cam.aspect)*1.06*(this.m.zoom||1)+(Math.abs(Math.sin(a))*z.x+Math.abs(Math.cos(a))*z.z)*.35;
-  this.cam.position.copy(this.c).addScaledVector(v,dist);this.cam.lookAt(this.c);this.key.position.set(this.c.x+Math.sin(a+.6)*2.6,this.c.y+3.2,this.c.z+Math.cos(a+.6)*2.6);this.key.target.position.copy(this.c);this.floor.position.set(this.c.x,-.002,this.c.z);this.r.render(this.s,this.cam);
+  const a=this.az*D,e=this.el*D,v=V(Math.sin(a)*Math.cos(e),Math.sin(e),Math.cos(a)*Math.cos(e)),z=this.rad,wd=Math.abs(Math.cos(a))*z.x+Math.abs(Math.sin(a))*z.z,hg=z.y*Math.cos(e)+Math.sin(e)*Math.max(z.x,z.z)*.6,f=Math.tan(13*D),dist=Math.max(hg/2/f,wd/2/f/this.cam.aspect)*1.06*(this.m.zoom||(z.y<1?1-.14*Math.abs(Math.sin(a)):1))+(Math.abs(Math.sin(a))*z.x+Math.abs(Math.cos(a))*z.z)*.35;
+  this.cam.position.copy(this.c).addScaledVector(v,dist);this.cam.lookAt(this.c);this.key.position.set(this.c.x+Math.sin(a+.6)*2.6,this.c.y+3.2,this.c.z+Math.cos(a+.6)*2.6);this.key.target.position.copy(this.c);this.floor.position.set(this.c.x,-.002,this.c.z);this.props?.forEach((o,i)=>{const p=this.m.props[i];if(p.t==='wall')o.visible=!o.userData.hide&&((this.cam.position.z-p.z)*(0-p.z)>-.05);}); // never look at the back of a wall
+  this.r.render(this.s,this.cam);
  }
  dispose(){this.r.dispose();this.r.forceContextLoss?.();}
 }

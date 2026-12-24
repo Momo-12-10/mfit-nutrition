@@ -120,7 +120,7 @@ async function slidePic(x,i,y){
  try{await Promise.all([document.fonts.load('700 100px "Sofia Sans Condensed"'),document.fonts.load('500 40px "Sofia Sans"')]);}catch(e){}
  const acc=getComputedStyle(document.documentElement).getPropertyValue('--accent').trim()||'#a8f03a',c=document.createElement('canvas');c.width=1080;c.height=1920;const g=c.getContext('2d'),li=i===1,bg=li?acc:i===3?'#1d2b38':'#0b0d0e',fg=li?'#0b0d0e':'#fff',D='"Sofia Sans Condensed",sans-serif',F='"Sofia Sans",sans-serif';
  g.fillStyle=bg;g.fillRect(0,0,1080,1920);g.fillStyle=li?fg:acc;g.font='700 60px '+D;g.fillText('MFIT '+y,90,190);
- const wrap=(t,f,max,lh,yy,col)=>{g.fillStyle=col;g.font=f;let ln='';const out=[];String(t).split(' ').forEach(q=>{if(ln&&g.measureText(ln+' '+q).width>max){out.push(ln);ln=q;}else ln=ln?ln+' '+q:q;});out.push(ln);out.forEach((q,k)=>g.fillText(q,90,yy+k*lh));return yy+(out.length-1)*lh;};
+ const wrap=(t,f,max,lh,yy,col)=>{g.fillStyle=col;g.font=f;let ln='';const out=[];t=window.mfitTr?.(String(t))??t;String(t).split(' ').forEach(q=>{if(ln&&g.measureText(ln+' '+q).width>max){out.push(ln);ln=q;}else ln=ln?ln+' '+q:q;});out.push(ln);out.forEach((q,k)=>g.fillText(q,90,yy+k*lh));return yy+(out.length-1)*lh;};
  let fs=260;do{g.font='700 '+fs+'px '+D;fs-=10;}while(Math.max(...String(x[0]).split(/(?<=[a-zäöü]{3}) /).map(q=>g.measureText(q).width))>900&&fs>80);
  let q=wrap(x[0],'700 '+fs+'px '+D,900,fs*1.02,820,li?fg:'#fff');q=wrap(x[1],'600 64px '+F,900,78,q+130,fg);wrap(x[2],'500 44px '+F,900,58,q+100,li?fg:'#aab3b8');return c;
 }

@@ -54,7 +54,7 @@ header.mfit-app-header::before,header.mfit-app-header::after,.mfit-header-foot,.
 #mfitFreeCoachFab,#mfitSettingsMenu{display:none!important}
 
 /* bottom navigation */
-.mfit194-nav{position:fixed;inset:auto 0 0 0;z-index:50;display:grid;grid-template-columns:1fr 1fr 64px 1fr 1fr;gap:0;width:auto;max-width:none;margin:0;padding:6px max(8px,calc((100vw - 560px)/2)) calc(6px + env(safe-area-inset-bottom));background:var(--surface);border:0;border-top:1px solid var(--line);border-radius:0;box-shadow:none;transform:none;left:0;right:0}
+.mfit194-nav{position:fixed;inset:auto 0 0 0;z-index:50;display:grid;grid-template-columns:1fr 1fr 64px 1fr 1fr;gap:0;width:auto;max-width:none;margin:0;padding:6px max(8px,calc((100vw - 560px)/2)) calc(6px + env(safe-area-inset-bottom));background:var(--surface);border:0;border-radius:0;box-shadow:none;transform:none;left:0;right:0}
 .mfit194-nav button[data-main]{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:52px;padding:4px 0;border:0;background:transparent;color:var(--muted);border-radius:12px;font:600 12px/1.1 var(--body);box-shadow:none;min-width:0}
 .mfit194-nav button[data-main="profile"]{display:none}
 .mfit194-nav button[data-main].active{color:var(--accent-text);background:transparent}
@@ -64,7 +64,7 @@ header.mfit-app-header::before,header.mfit-app-header::after,.mfit-header-foot,.
 .mfit194-nav #m2Plus svg{width:26px;height:26px;stroke-width:2.4}
 
 /* sub navigation */
-.mfit194-subnav{position:sticky;transform:none;left:auto;right:auto;top:calc(60px + env(safe-area-inset-top));z-index:30;display:flex;gap:22px;overflow-x:auto;scrollbar-width:none;margin:0 -16px 8px;padding:0 16px;background:var(--bg);border:0;border-bottom:1px solid var(--line);border-radius:0;box-shadow:none;justify-content:flex-start}
+.mfit194-subnav{position:sticky;transform:none;left:auto;right:auto;top:calc(60px + env(safe-area-inset-top));z-index:30;display:flex;gap:22px;overflow-x:auto;scrollbar-width:none;margin:0 -16px 8px;padding:0 16px;background:var(--bg);border:0;border-radius:0;box-shadow:none;justify-content:flex-start}
 .mfit194-subnav[hidden]{display:none}
 .mfit194-subnav::-webkit-scrollbar{display:none}
 .mfit194-subnav button{flex:none;min-height:44px;padding:0;border:0;border-bottom:3px solid transparent;border-radius:0;background:transparent;color:var(--muted);font:650 15px/1 var(--body);box-shadow:none}
@@ -756,3 +756,32 @@ main .p4-days button b,main .p4-days button small{color:inherit}.p4-days button{
 #m2PlanSwitch .m2-segctl button{padding:8px 2px;hyphens:none;white-space:nowrap}
 @media(max-width:350px){.p4-days{grid-template-columns:1fr 1fr}#m2PlanSwitch .m2-segctl button{font-size:13px}}
 main .p4-days button{grid-template-columns:minmax(0,1fr)}.p4-card .m2-rowhead{justify-content:space-between}.p4-card .m2-rowhead>div{flex:1}.p4-card .m2-rowhead>span{margin-left:auto}
+
+/* v249: longer words in other languages */
+@media(max-width:350px){.mfit194-nav button[data-main]{font-size:11px;letter-spacing:-.01em}}
+.exercise-actions,.exercise-card .button-row{flex-wrap:wrap}
+/* figures in cards: calm surface, readable text (an old rule painted them green) */
+main .mfit-today-stats>div,main .mfit-progress-kpi,main .mfit-dash-insight,main .mfit-training-kpis>div,main .mfit-data-care-grid>div{background:var(--surface2);color:var(--text);border:0;border-radius:14px}
+main .mfit-training-kpis small,main .mfit-data-care-grid small{color:var(--muted)}
+main .history-day,main .history-day b,main .history-day-stats{color:var(--text)}main .history-status{color:var(--muted)}
+/* a field and the button below it never touch */
+main :is(input,select,textarea)+button:not([class*=toggle]),main button+:is(input,select),main .mfit191-form-actions{margin-top:10px}
+main p.muted+button,main div.muted+button{margin-top:10px}
+main .mfit191-dots i,main .mfit191-calendar-legend i{color:#0d1113;font-style:normal;font-weight:700}
+main :is(.mfit191-dots,.mfit191-calendar-legend) i.training{background:#a8ee3c}main :is(.mfit191-dots,.mfit191-calendar-legend) i.competition{background:#ff9a4d}main :is(.mfit191-dots,.mfit191-calendar-legend) i.rest{background:#c9d0d4}main :is(.mfit191-dots,.mfit191-calendar-legend) i.phase{background:#6fc3ff}
+main .mfit-xp-progress .mfit-level-head>span{background:none!important;color:var(--text)}
+/* 7-day plans: button in line with the text */
+main .mfit-cal-actions{margin:10px 0 0;padding:0;grid-column:1/-1}main .mfit-cal-actions button{width:100%;margin:0}
+main .recipe-title,main .recipe-card b.recipe-title{color:var(--text)}main .recipe-desc{color:var(--muted)}
+main div:has(>input,>select)+button,main div:has(>div>select)+button,main .muted:has(+button),main #mfit191MobilityDone,main #mfitFavoriteSearch{margin-top:10px}
+#themeColorName{background:none;padding:0;color:var(--muted);font-weight:500}
+main .recipe-card{background:var(--surface2)!important;border:0}
+main .mfit-pro-symbol:empty{display:none}
+main .mfit-quick-meal-form,main .meal-quick-grid>div{background:none;padding:0;border:0}
+main button+p.muted,main button+.muted,main .mfit-austrian-food-grid{margin-top:10px}
+main .mfit-cali-day p,main .mfit-cal-hint{margin-top:6px}
+main .item.w-h{display:block;min-height:64px}main .item.w-h>button{float:right;margin:0 0 4px 10px}main .item.w-h>b{display:block;font-size:16px}
+main .recipe-card .pill{background:var(--surface)}main .recipe-title+button{margin-left:auto}
+#mfitFreeCoach header::before{display:none}
+.m2-sheet [data-fplate] svg{width:26px;height:26px;flex:none;fill:none;stroke:var(--accent-text);stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}.m2-sheet [data-fplate]>svg:last-child{width:20px;height:20px;stroke:var(--muted)}
+html[data-mfit-theme="light"]{color-scheme:light}

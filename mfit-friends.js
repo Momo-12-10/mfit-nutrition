@@ -26,7 +26,7 @@ function dec(s){try{const m=String(s).match(/(?:#c=|MFIT-)([\w-]{20,900})/);if(!
 const code=c=>enc([1,c.i,c.t,c.g,c.s,c.e,c.n,[pid(),myName(),value(c),todayKey()]]);
 const link=c=>location.origin+location.pathname+'#c='+code(c);
 async function send(c){
- const t=myName()+' · '+c.n+': '+num(value(c),1)+' von '+num(c.g)+' '+TYPES[c.t][1]+'\nIn MFit öffnen oder dort unter „Code einfügen“ einsetzen:';
+ const X=s=>window.mfitTr?.(s)??s,t=myName()+' · '+X(c.n)+': '+num(value(c),1)+' / '+num(c.g)+' '+X(TYPES[c.t][1])+'\n'+X('In MFit öffnen oder dort unter „Code einfügen“ einsetzen:');
  try{if(navigator.share)await navigator.share({text:t+'\n'+link(c)});else throw Error();}catch(e){if(e.name==='AbortError')return;try{await navigator.clipboard.writeText(t+'\n'+link(c));toast('Kopiert. Füge es in deinen Chat ein.');}catch(_){const b=sheet('Code teilen','<p>Kopiere den Text und schick ihn deinen Freunden.</p><textarea rows="6" readonly></textarea>');b.querySelector('textarea').value=link(c);b.querySelector('textarea').select();}}
 }
 function named(run){if(myName())return run();const b=sheet('Wie heißt du?','<p>Deine Freunde sehen diesen Namen neben deinem Stand.</p><label for="cMe">Name oder Spitzname</label><input id="cMe" maxlength="24" autocomplete="nickname"><button type="button" class="m2-block" data-ok>Weiter</button>');b.querySelector('[data-ok]').onclick=()=>{const v=txt($('cMe').value,24);if(!v)return toast('Bitte einen Namen eingeben.');localStorage.setItem('mfit_friend_name_v231',v);closeSheet();run();};}

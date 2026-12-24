@@ -57,32 +57,62 @@ ymin=V[np.unique(np.array(body))][:,1].min(); H=np.ptp(V[np.unique(np.array(body
 hipY=heads['thigh.L'][1]; kneeY=heads['shin.L'][1]
 top=hipY+(heads['spine2'][1]-hipY)*.42; bot=hipY+(kneeY-hipY)*.46
 arm=set(np.where(nw[:,[idx['hand.L'],idx['hand.R'],idx['fore.L'],idx['fore.R'],idx['foreT.L'],idx['foreT.R'],idx['arm.L'],idx['arm.R'],idx['fingA.L'],idx['fingA.R'],idx['fingB.L'],idx['fingB.R']]].sum(1)>.4)[0])
-shorts=[f for f in tights if all(i not in arm for i in f) and any(bot<V[i][1]<top for i in f)]
-for i in {i for f in shorts for i in f}: V[i][1]=min(max(V[i][1],bot),top)
-faces=[(f,0) for f in body]+[(f,1) for f in eyes]+[(f,2) for f in shorts]
+faces=[(f,0) for f in body]+[(f,1) for f in eyes]
 used=sorted({i for f,_ in faces for i in f}); mp={o:n for n,o in enumerate(used)}
-X=(V[used]-[0,ymin,0])*scale
+X=(V[used]-[0,ymin,0])*scale; w=nw[used].copy(); armv=np.array([i in arm for i in used])
 tri=[];mat=np.zeros(len(used),int)
 for f,m in faces:
-    g=[mp[i] for i in f]; mat[g]=m; tri.append(g[:3]); 
+    g=[mp[i] for i in f]; mat[g]=m; tri.append(g[:3])
     if len(g)==4: tri.append([g[0],g[2],g[3]])
 tri=np.array(tri)
 N=np.zeros_like(X); fn=np.cross(X[tri[:,1]]-X[tri[:,0]],X[tri[:,2]]-X[tri[:,0]])
 for k in range(3): np.add.at(N,tri[:,k],fn)
 N/=np.linalg.norm(N,axis=1)[:,None]+1e-9
-X[mat==2]+=N[mat==2]*.009
-for q,i in enumerate(used):
-    if mat[q]==0 and i not in arm and bot+.25<V[i][1]<top-.25: mat[q]=2
-w=nw[used]
-bi=np.array([q for q in range(len(used)) if mat[q]==0]); si=np.array([q for q in range(len(used)) if mat[q]==2])
-for q in si:   # shorts follow the body underneath exactly
-    d=((X[bi]-X[q])**2).sum(1); k=np.argsort(d)[:4]; g=1/(d[k]+1e-6); w[q]=(w[bi[k]]*g[:,None]).sum(0)/g.sum()
+# shorts are cut out of the body itself, so nothing can tear or poke through when the hips bend
+def cut(c):
+    global X,N,w,mat,armv,tri
+    XL,NL,WL=list(X),list(N),list(w);ML,AL=list(mat),list(armv);E={};T=[]
+    def mid(a,b):
+        k=(min(a,b),max(a,b))
+        if k not in E:
+            a,b=k;t=(c-XL[a][1])/(XL[b][1]-XL[a][1]);n=NL[a]*(1-t)+NL[b]*t
+            E[k]=len(XL);XL.append(XL[a]*(1-t)+XL[b]*t);NL.append(n/np.linalg.norm(n));WL.append(WL[a]*(1-t)+WL[b]*t);ML.append(0);AL.append(False)
+        return E[k]
+    for t in tri:
+        if mat[t[0]]==1 or armv[t].any() or not (X[t,1].min()<c-1e-6 and X[t,1].max()>c+1e-6): T.append(list(t));continue
+        up=[X[q,1]>c for q in t]; k=next(k for k in range(3) if up[k]!=up[(k+1)%3] and up[k]!=up[(k+2)%3]); a,b,d=t[k],t[(k+1)%3],t[(k+2)%3]
+        p,q=mid(a,b),mid(a,d); T+=[[a,p,q],[p,b,d],[p,d,q]]
+    X,N,w,mat,armv,tri=np.array(XL),np.array(NL),np.array(WL),np.array(ML),np.array(AL),np.array(T)
+lo,hi=[(v-ymin)*scale for v in(bot,top)]; cut(lo); cut(hi)
+cy=X[tri][:,:,1].mean(1); inS=(cy>lo)&(cy<hi)&(mat[tri[:,0]]==0)&~armv[tri].any(1)
+sv=np.unique(tri[inS]); re=np.full(len(X),-1); re[sv]=np.arange(len(sv))+len(X)
+h=np.clip(np.minimum(X[sv,1]-lo,hi-X[sv,1])/.03,0,1); h=h*h*(3-2*h)
+XS=X[sv]+N[sv]*(.007*h)[:,None]
+X=np.vstack([X,XS]);N=np.vstack([N,N[sv]]);w=np.vstack([w,w[sv]]);mat=np.r_[mat,np.full(len(sv),2)];tri[inS]=re[tri[inS]]
+keep=np.unique(tri); r2=np.full(len(X),-1); r2[keep]=np.arange(len(keep)); X,N,w,mat,tri=X[keep],N[keep],w[keep],mat[keep],r2[tri]
+# plain, smooth cloth between the legs and over the seat
+from collections import defaultdict
+nb=defaultdict(set)
+for t in tri:
+    if mat[t[0]]==2:
+        for k in range(3): nb[t[k]]|={t[(k+1)%3],t[(k+2)%3]}
+ids=np.array([q for q in nb if lo+.012<X[q,1]<hi-.012]); st=lambda v,a,b:np.clip((v-a)/(b-a),0,1)**2*(3-2*np.clip((v-a)/(b-a),0,1))
+k0=(1-st(np.abs(X[ids,0]),.055,.115))*(1-st(X[ids,1],hi-.075,hi-.02))
+L=[np.array(sorted(nb[q])) for q in ids]
+for it in range(60):
+    D=np.array([X[l].mean(0) for l in L])-X[ids]; W2=np.array([w[l].mean(0) for l in L])-w[ids]
+    if it<13: X[ids]+=D*(k0*.6)[:,None]
+    w[ids]+=W2*(k0*.6)[:,None]
+fn=np.cross(X[tri[:,1]]-X[tri[:,0]],X[tri[:,2]]-X[tri[:,0]]); N2=np.zeros_like(X)
+for k in range(3): np.add.at(N2,tri[:,k],fn)
+N2/=np.linalg.norm(N2,axis=1)[:,None]+1e-9; N[ids]=N2[ids]
+print('verts',len(X))
 w[w.sum(1)==0,idx['pelvis']]=1; w/=w.sum(1)[:,None]
 o=np.argsort(-w,1)[:,:4]; ww=np.take_along_axis(w,o,1); ww/=ww.sum(1)[:,None]
 R={n:((h-[0,ymin,0])*scale) for n,h in heads.items()}
 np.savez('body.npz',X=X,N=N,tri=tri,mat=mat,w=w,o=o,ww=ww,names=names,R=np.array([R[n] for n in names]))
 for n in names[:18]+['thumb.L','shin.L','foot.L','toe.L']: print(n,np.round(R[n],3))
-print(len(X),len(tri),np.round(scale,4),'shorts',len(shorts)); print('fingertip',np.round((tail('finger3-3.L')-[0,ymin,0])*scale,3))
+print(len(X),len(tri),np.round(scale,4),'shorts',int(inS.sum())); print('fingertip',np.round((tail('finger3-3.L')-[0,ymin,0])*scale,3))
 # ---- muscle masks -------------------------------------------------------
 S=lambda a,b,x: np.clip((x-a)/(b-a),0,1)**2*(3-2*np.clip((x-a)/(b-a),0,1))
 Rr=lambda n:R[n]

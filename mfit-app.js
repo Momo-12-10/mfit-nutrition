@@ -112,7 +112,7 @@ function trainingCard(k){
  if(k!==todayKey())return '';
  const p=planFor(k);
  if(!p||p.rest)return '<section class="m2-train done"><small>Heutiges Training</small><h2>'+(p?'Ruhetag':'Noch kein Plan')+'</h2><p>'+esc(p?p.focus:'Starte ein freies Training oder lege einen Wochenplan an.')+'</p><button type="button" class="secondary" id="mfit197StartWorkout" data-act="empty">'+ico('play')+'Freies Training starten</button></section>';
- return '<section class="m2-train hero"><div><small>Heutiges Training'+(p.optional?' (optional)':'')+'</small><h2 lang="de">'+esc(p.title)+'</h2><p>'+p.ex.length+' Übungen · ca. '+(window.mfitTrain?.minutes(p.ex)||planMinutes(p))+' Min.</p></div><img src="./img/hero/'+(heroOf(p))+'.webp?v=248" alt="" decoding="async" onerror="this.remove()"><button type="button" id="mfit197StartWorkout" data-act="plan">'+ico('play')+'Training starten</button></section>';
+ return '<section class="m2-train hero"><div><small>Heutiges Training'+(p.optional?' (optional)':'')+'</small><h2>'+esc(p.title)+'</h2><p>'+p.ex.length+' Übungen · ca. '+(window.mfitTrain?.minutes(p.ex)||planMinutes(p))+' Min.</p></div><img src="./img/hero/'+(heroOf(p))+'.webp?v=249" alt="" decoding="async" onerror="this.remove()"><button type="button" id="mfit197StartWorkout" data-act="plan">'+ico('play')+'Training starten</button></section>';
 }
 function renderToday(){
  const el=$('mfit197TodayPanel');if(!el)return;
@@ -313,7 +313,7 @@ const acts={
 document.addEventListener('click',e=>{
  const b=e.target.closest('button');if(!b||!b.closest('.m2-today,#m2Diary,#m2Sheet,#m2Training,#m2Strength,#m2Endurance'))return;const d=b.dataset;
  if(d.act)acts[d.act]?.();
- else if(d.jump)[...document.querySelectorAll('#m2Training .m2-rowhead h2')].find(h=>h.textContent===d.jump)?.parentElement.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'});
+ else if(d.jump)[...document.querySelectorAll('#m2Training .m2-rowhead h2')].find(h=>h.textContent===d.jump||h.textContent===window.mfitTr?.(d.jump))?.parentElement.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'});
  else if(d.day)setDay(d.day);
  else if(d.shift)setDay(shift(viewDate,Number(d.shift)));
  else if('meal' in d)openFood(d.meal);

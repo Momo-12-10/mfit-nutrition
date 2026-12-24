@@ -240,7 +240,7 @@ function anatomyMuscleSvg(primary,secondary,atlasMode=false){
  const key=latin.map(([id,de,la])=>'<div class="anatomy-key-item '+(main.has(id)?'is-primary':support.has(id)?'is-support':'')+'"><span class="anatomy-key-dot"></span><span><b>'+de+'</b><small>'+la+'</small></span></div>').join('');
  return '<div class="mfit-anatomy-graphic"><div class="mfit-anatomy-legend"><span><i class="mfit-dot-primary"></i>Hauptmuskel</span><span><i class="mfit-dot-support"></i>Unterstützend</span></div><svg class="anatomy-body-svg mfit-muscle-atlas" viewBox="0 0 500 380" role="img" aria-label="Anatomische Muskelübersicht, Vorder- und Rückansicht"><text x="140" y="16" text-anchor="middle" class="mfit-anatomy-viewlabel">VORDERANSICHT</text><text x="360" y="16" text-anchor="middle" class="mfit-anatomy-viewlabel">RÜCKANSICHT</text>'+body(0)+body(220)+'<path d="M250 27V345" stroke="#c5c5c5" stroke-dasharray="3 6" opacity=".7"/></svg><div class="anatomy-muscle-key">'+key+'</div></div>';
 }
-function renderNaturalBodyOverviews(){document.querySelectorAll('.mfit-body-overview').forEach(host=>{const g=selectedAnatomyGroup;if(host.dataset.group===g)return;host.dataset.group=g;host.innerHTML='<img class="m3-atlas" src="./img/ex/atlas-'+g+'.webp?v=248" alt="Vorder- und Rückansicht, ausgewählte Muskeln farbig" width="640" height="560">';});}function exerciseIllustrationSvg(name){
+function renderNaturalBodyOverviews(){document.querySelectorAll('.mfit-body-overview').forEach(host=>{const g=selectedAnatomyGroup;if(host.dataset.group===g)return;host.dataset.group=g;host.innerHTML='<img class="m3-atlas" src="./img/ex/atlas-'+g+'.webp?v=249" alt="Vorder- und Rückansicht, ausgewählte Muskeln farbig" width="640" height="560">';});}function exerciseIllustrationSvg(name){
  const n=String(name).toLowerCase();
  const tests=[
   [/kniebeuge|squat|step.?up|ausfallschritt|split squat|lunge/,'squat'],
@@ -334,7 +334,7 @@ window.mfitRenderExerciseLibrary=function(){
  const q=($('mfitExerciseSearch')?.value||'').toLowerCase(),group=anatomyGroups.find(g=>g.id===selectedAnatomyGroup)||anatomyGroups[0],all=allLibraryExercises();
  const groupNames={lower:['Beine','Quadrizeps','Beinrückseite','Gesäß','Waden'],chest:['Brust'],back:['Rücken','unterer Rücken','oberer Rücken'],shoulders:['Schultern','hintere Schulter'],arms:['Bizeps','Trizeps','Unterarme'],core:['Bauch','Rumpf','unterer Rücken']};
  let list=all.filter(e=>{
-  const txt=(e.name+' '+e.muscle+' '+(e.secondary||[]).join(' ')+' '+e.equipment).toLowerCase();
+  const txt=(window.mfitBoth||String)(e.name+' · '+e.muscle+' · '+(e.secondary||[]).join(', ')+' · '+e.equipment).toLowerCase();
   if(q&&!txt.includes(q))return false;
   const names=groupNames[group.id]||[];
   const groupMatch=names.some(n=>e.muscle.toLowerCase().includes(n.toLowerCase())||(e.secondary||[]).some(x=>x.toLowerCase().includes(n.toLowerCase())));

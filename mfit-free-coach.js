@@ -37,9 +37,12 @@ function navigate(tab){if(typeof window.showTab==='function'){window.showTab(tab
 function click(id){const el=$(id);if(el){el.click();el.scrollIntoView({behavior:'smooth',block:'center'});return true}return false}
 function text(id){return $(id)?.textContent?.trim()||'–'}
 function summary(){return 'Dein aktueller Überblick laut App:\nKalorien: '+text('kcalTotal')+'\nProtein: '+text('proteinTotal')+'\nWasser: '+text('waterTotal')+'\nBallaststoffe: '+text('fiberTotal')+'\nTrainingstage (7 Tage): '+text('mfitDashWorkouts')+'\nGewicht: '+text('mfitDashWeight')+'\nDiese Werte stammen aus den Einträgen, die MFit gerade anzeigt.'}
+/* English and Russian requests are mapped to the German commands below */
+const ASK=[[/pain|hurt|injur|sick|medic|боль|болит|травм|лекарств/,'schmerz'],[/delete|remove|reset|restore|удал|сброс|восстанов/,'löschen'],[/(training|workout|weekly) plan|plan.*(training|workout)|план трен|составь мой план/,'erstelle meinen trainingsplan'],[/meal plan|план питания/,'erstelle meinen essensplan'],[/shopping|покуп/,'einkaufsliste öffnen'],[/recipe|рецепт/,'rezepte öffnen'],[/timer|interval|таймер|интервал/,'timer'],[/profile|профил/,'profil öffnen'],[/settings|настро/,'einstellungen öffnen'],[/values|overview|calories|how much|показател|обзор|калори|сколько/,'übersicht'],[/nutrition|food|eat|питани|еда|еду/,'ernährung öffnen'],[/training|workout|exercise|трениров|упражнен/,'training öffnen'],[/help|what can you|помо|что ты умеешь/,'hilfe'],[/^(hi|hello|hey|привет|здравств)/,'hallo']];
+function understand(s){if((window.mfitLang?.()||'de')==='de')return s;return ASK.find(([r])=>r.test(s))?.[1]||s;}
 function handle(raw){
  const q=String(raw||'').trim();if(!q)return;say(q,'user');
- const s=q.toLowerCase();
+ const s=understand(q.toLowerCase());
  if(/^(hi|hallo|hey|servus|guten morgen|guten abend)/.test(s)){say('Hallo! Ich kann dir in MFit helfen, Bereiche zu öffnen, deine angezeigten Werte zusammenzufassen und vorhandene Plan-Funktionen zu starten. Was möchtest du machen?', 'bot',[['Tagesübersicht','Wie sehen meine heutigen Werte aus?'],['Trainingsplan erstellen','Erstelle meinen Trainingsplan'],['Ernährung öffnen','Öffne Ernährung']]);return}
  if(/(übersicht|werte|kalorien heute|protein heute|wie viel.*(gegessen|protein|kalorien)|fortschritt heute)/.test(s)){say(summary());return}
  if(/(ernährung öffnen|lebensmittel|essen eintragen|food öffnen)/.test(s)){navigate('track');say('Ich habe den Bereich Ernährung geöffnet. Trage Lebensmittel und Mengen ein und speichere sie dort. Ich speichere nichts ohne deine Eingabe.');return}

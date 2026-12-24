@@ -216,17 +216,123 @@ Object.assign(dictionaries.ru,{
  "RPE (Rate of Perceived Exertion) beschreibt, wie anstrengend sich das Training für dich anfühlt: 1 = sehr leicht, 10 = maximal.":"RPE (Rate of Perceived Exertion) показывает, насколько тяжёлой кажется тренировка: 1 — очень легко, 10 — максимальное усилие."
 });
 
-function tr(value,lang){if(lang==='de-AT'||!value)return value;let out=value;const dict=dictionaries[lang]||{};const word=c=>!!c&&/[A-Za-z0-9À-žА-яЁё_]/.test(c);for(const k of Object.keys(dict).sort((a,b)=>b.length-a.length)){let from=0,pos;while((pos=out.indexOf(k,from))!==-1){const left=word(k[0])&&word(out[pos-1]),right=word(k[k.length-1])&&word(out[pos+k.length]);if(!left&&!right){out=out.slice(0,pos)+dict[k]+out.slice(pos+k.length);from=pos+dict[k].length}else from=pos+k.length}}return out}
-function scan(root,lang){
- if(!root)return;
- const options=[];if(root.matches&&root.matches('option'))options.push(root);if(root.querySelectorAll)options.push(...root.querySelectorAll('option'));
- for(const option of options)if(!option.hasAttribute('value'))option.setAttribute('value',option.textContent.trim());
- const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);let n;
- while((n=walker.nextNode())){if(!n.parentElement||['SCRIPT','STYLE','NOSCRIPT'].includes(n.parentElement.tagName))continue;if(!originalText.has(n))originalText.set(n,n.nodeValue);const v=tr(originalText.get(n),lang);if(n.nodeValue!==v)n.nodeValue=v}
- const els=[root,...(root.querySelectorAll?root.querySelectorAll('*'):[])];
- for(const el of els){if(!el||!el.getAttribute)continue;for(const a of ['placeholder','title','aria-label','alt'])if(el.hasAttribute(a)){let o=originalAttrs.get(el);if(!o){o={};originalAttrs.set(el,o)}if(!(a in o))o[a]=el.getAttribute(a);const v=tr(o[a],lang);if(el.getAttribute(a)!==v)el.setAttribute(a,v)}}
+/* v249: every text goes through here. Order: exact text, sentence patterns with {}, then parts, then known phrases. */
+/* month and weekday names are already in the right language */
+let cal={},ready={},cache={},patterns={},phrase={};
+const LETTER=/[A-Za-zÄÖÜäöüß]/,HEAD=/^(?:[\s\d·:,.;–\-+×%&/()„“"!?|>→←✓＋✕★☆●−↗↓≈<=*#’'…]|Ø(?= ))+/,TAIL=/(?:[\s\d·:,;–\-+×/()„“”"|>→←&✓✕★●−↗↓%!?.…*’']|)+$/;
+const known=(lang,s)=>{const a=window.mfitI18n?.[lang];if(a&&Object.prototype.hasOwnProperty.call(a,s))return a[s];const b=dictionaries[lang];return b&&Object.prototype.hasOwnProperty.call(b,s)?b[s]:undefined;};
+function prepare(lang){
+ if(ready[lang])return;ready[lang]=1;const all={...dictionaries[lang],...(window.mfitI18n?.[lang]||{})};cache[lang]=new Map();
+ if(!cal[lang]){cal[lang]=new Set();for(let i=0;i<12;i++)for(const o of [{month:'long'},{month:'short'},{day:'numeric',month:'long'},{day:'numeric',month:'short'},{weekday:'long'},{weekday:'short'}]){const t=new Date(2026,o.weekday?0:i,1+i).toLocaleDateString(lang==='en'?'en-GB':'ru-RU',o);(t.match(/[A-Za-zА-яё]+/g)||[]).forEach(x=>cal[lang].add(x.toLowerCase()));}}
+ const esc=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+ patterns[lang]=Object.keys(all).filter(k=>/\{\d?\}/.test(k)&&LETTER.test(k.replace(/\{\d?\}/g,''))).map(k=>{const lit=k.replace(/\{\d?\}/g,'');return {re:new RegExp('^'+k.split(/\{\d?\}/).map(esc).join('([\\s\\S]*?)')+'$'),out:all[k],w:lit.length,lit:k.split(/\{\d?\}/).reduce((a,b)=>b.length>a.length?b:a,'')};}).sort((a,b)=>b.w-a.w);
+ /* phrases sorted by their first word: a quick look-up instead of one huge expression */
+ const m=phrase[lang]=new Map();for(const k of Object.keys(all)){if(k.length<4||/[{}]/.test(k)||!LETTER.test(k))continue;const w=k.match(WORD)[0];if(!k.startsWith(w))continue;(m.get(w)||m.set(w,[]).get(w)).push(k);}for(const l of m.values())l.sort((x,y)=>y.length-x.length);
 }
+const WORD=/[A-Za-zÀ-žА-яЁё0-9_]+/;
+const low=s=>s.charAt(0).toLowerCase()+s.slice(1),up=s=>s.charAt(0).toUpperCase()+s.slice(1);
+function exact(s,lang){
+ let v=known(lang,s);if(v!==undefined)return v;
+ if(s.includes('\u00a0')){v=known(lang,s.replace(/\u00a0/g,' '));if(v!==undefined)return v;}
+ if(s.length>3&&s===s.toUpperCase()&&/[A-ZÄÖÜ]{3}/.test(s)){for(const k of [up(s.toLowerCase()),s.toLowerCase(),s.toLowerCase().replace(/(^|[\s-])([a-zäöü])/g,(m,a,b)=>a+b.toUpperCase())]){v=known(lang,k);if(v!==undefined)return v.toUpperCase();}}
+ return undefined;
+}
+function glue(head,v,tail){
+ if(v[0]==='-'||/^дн\./.test(v))head=head.replace(/[\s-]+$/,v[0]==='-'?'':' ');else if(/[А-я]/.test(v[0]))head=head.replace(/(\d)-$/,'$1 ');
+ if(/[.!?]$/.test(v)&&/^[.!?]/.test(tail))tail=tail.replace(/^[.!?]/,'');
+ return head+v+tail;
+}
+/* number + noun: right plural in both languages */
+const PL={Übung:'exercise,exercises|упражнение,упражнения,упражнений',Training:'workout,workouts|тренировка,тренировки,тренировок',Einheit:'session,sessions|тренировка,тренировки,тренировок',Tag:'day,days|день,дня,дней',Satz:'set,sets|подход,подхода,подходов',Woche:'week,weeks|неделя,недели,недель',Minute:'minute,minutes|минута,минуты,минут',Sekunde:'second,seconds|секунда,секунды,секунд',Stunde:'hour,hours|час,часа,часов',Runde:'round,rounds|круг,круга,кругов',Eintrag:'entry,entries|запись,записи,записей',Mahlzeit:'meal,meals|приём пищи,приёма пищи,приёмов пищи',Portion:'portion,portions|порция,порции,порций',Wiederholung:'rep,reps|повторение,повторения,повторений',Trainingstag:'training day,training days|день тренировок,дня тренировок,дней тренировок',Monat:'month,months|месяц,месяца,месяцев',Schritt:'step,steps|шаг,шага,шагов',Punkt:'point,points|балл,балла,баллов',Produkt:'product,products|продукт,продукта,продуктов',Lebensmittel:'food,foods|продукт,продукта,продуктов',Rezept:'recipe,recipes|рецепт,рецепта,рецептов',Zutat:'ingredient,ingredients|продукт,продукта,продуктов',Idee:'idea,ideas|идея,идеи,идей',Kraftziel:'strength goal,strength goals|силовая цель,силовые цели,силовых целей',Trainingseintrag:'training entry,training entries|запись тренировок,записи тренировок,записей тренировок',Muskelgruppe:'muscle group,muscle groups|группа мышц,группы мышц,групп мышц',Spiel:'match,matches|матч,матча,матчей',Messung:'measurement,measurements|замер,замера,замеров',Stufe:'level,levels|уровень,уровня,уровней',Kapitel:'chapter,chapters|глава,главы,глав',Person:'person,people|человек,человека,человек',Abzeichen:'badge,badges|награда,награды,наград','Check-in':'check-in,check-ins|отметка,отметки,отметок',Mission:'mission,missions|миссия,миссии,миссий'},
+ PLU={Übungen:'Übung',Trainings:'Training',Einheiten:'Einheit',Trainingseinheiten:'Einheit',Tage:'Tag',Tagen:'Tag',Sätze:'Satz',Sätzen:'Satz',Wochen:'Woche',Minuten:'Minute',Sekunden:'Sekunde',Stunden:'Stunde',Runden:'Runde',Einträge:'Eintrag',Einträgen:'Eintrag',Mahlzeiten:'Mahlzeit',Portionen:'Portion',Wiederholungen:'Wiederholung',Trainingstage:'Trainingstag',Monate:'Monat',Schritte:'Schritt',Punkte:'Punkt',Produkte:'Produkt',Rezepte:'Rezept',Zutaten:'Zutat',Ideen:'Idee',IDEEN:'Idee',Kraftziele:'Kraftziel',Trainingseinträge:'Trainingseintrag',Muskelgruppen:'Muskelgruppe',Spiele:'Spiel',Messungen:'Messung',Stufen:'Stufe',Personen:'Person','Check-ins':'Check-in',Missionen:'Mission'};
+function count(num,noun,lang,all){
+ const f=PL[PLU[noun]||noun]?.split('|')[lang==='en'?0:1].split(',');if(!f)return;const n=Number(num.replace(/[\s\u00a0\u202f]/g,'').replace(',','.'));
+ if(lang==='en')return n===1?f[0]:f[1];if(all)return f[2];if(!Number.isInteger(n))return f[1];
+ const d=n%10,h=n%100;return d===1&&h!==11?f[0]:d>1&&d<5&&(h<12||h>14)?f[1]:f[2];
+}
+function edges(s,lang){
+ const q=s.match(/^([^A-Za-zÄÖÜäöüß\d]*)(\d[\d.,\u00a0\u202f]*)( von \d+)? ([A-ZÄÖÜ][A-Za-zäöüß-]+)( in Folge)?([.!:]?)$/);
+ if(q){const w=count(q[3]?q[3].slice(5):q[2],q[4],lang,!!q[3]);if(w)return q[1]+q[2]+(q[3]?q[3].replace('von',lang==='en'?'of':'из'):'')+' '+w+(q[5]?lang==='en'?' in a row':' подряд':'')+q[6];}
+ let v=exact(s,lang);if(v!==undefined)return v;
+ const h=(s.match(HEAD)||[''])[0],a=s.slice(h.length);if(!LETTER.test(a))return s;
+ if(h){v=exact(a,lang);if(v!==undefined)return glue(h,v,'');}
+ let t=(a.match(TAIL)||[''])[0];
+ while(t){const c=a.slice(0,a.length-t.length);if(!c)break;v=exact(c,lang);if(v!==undefined)return glue(h,v,t);v=h&&exact(h+c,lang);if(v)return v+t;t=t.slice(1);}
+ return undefined;
+}
+function pattern(s,lang,depth){
+ for(const p of patterns[lang]){if(p.w>s.length||!s.includes(p.lit))continue;const m=p.re.exec(s);if(!m)continue;
+  if(p.w<16&&m.slice(1).some(x=>LETTER.test(x)&&(x.length>60||/[.!?] /.test(x))))continue;
+  if(p.w<9&&m.slice(1).some(x=>LETTER.test(x)&&!solved(x,lang)))continue;
+  let i=0;return p.out.replace(/\{(\d?)\}/g,(q,n)=>{const c=m[n?+n:++i]??'';return LETTER.test(c)?work(c,lang,depth+1):c;});}
+}
+const CUT=[/(\n+)/,/( · | \| | • )/,null,/( – | → |: )/,/( \()/,/(; |, )/,/( \+ | \/ | & | × )/,/( und | oder | mit )/];
+function work(s,lang,depth){
+ if(depth>8||!LETTER.test(s))return s;
+ const o=s.match(/^(\s*)([\s\S]*?)(\s*)$/);if(o[1]||o[3])return o[1]+work(o[2],lang,depth+1)+o[3];
+ let v=edges(s,lang);if(v!==undefined)return v;
+ v=pattern(s,lang,depth);if(v!==undefined)return v;
+ const q=s.match(/^([\d.,–×x ]*\d) ?(kg|g|mg|µg|ml|l|km|cm|m|Stück|EL|TL|Scheiben?|Dosen?|Packung(?:en)?|Min\.|Sek\.|Wdh\.|kcal) (?=\S)([\s\S]+)$/);if(q)return q[1]+' '+(exact(q[2],lang)??q[2])+' '+(lang==='ru'?low(work(q[3],lang,depth+1)):work(q[3],lang,depth+1));
+ const h=(s.match(HEAD)||[''])[0];if(h&&(v=pattern(s.slice(h.length),lang,depth))!==undefined)return glue(h,v,'');
+ for(let i=0;i<CUT.length;i++){const p=CUT[i]?s.split(CUT[i]):s.replace(/([.!?…]) +(?=[^a-zäöü\s])/g,'$1\u0001 \u0001').split('\u0001');if(p.length<3)continue;
+  const join=i===7?{' und ':lang==='en'?' and ':' и ',' oder ':lang==='en'?' or ':' или ',' mit ':lang==='en'?' with ':' с '}:null;
+  if(join&&!p.filter((x,j)=>j%2===0).every(x=>!LETTER.test(x)||solved(x,lang)))continue;
+  return p.map((x,j)=>j%2?(join?join[x]:x):work(x,lang,depth+1)).join('');}
+ /* known words inside an unknown text: only when almost everything is covered, never a mix of two languages */
+ let out='',left='',i=0;const re=new RegExp(WORD.source,'g');let w;
+ while((w=re.exec(s))){const at=w.index;if(at<i)continue;const k=(phrase[lang].get(w[0])||[]).find(k=>s.startsWith(k,at)&&!(/[A-Za-zÀ-žА-яЁё0-9_]$/.test(k)&&/^[A-Za-zÀ-žА-яЁё0-9_]/.test(s.slice(at+k.length))));
+  const gap=s.slice(i,at);if(k){out+=gap+(known(lang,k)??k);left+=gap+' ';i=at+k.length;re.lastIndex=i;}else{out+=gap+w[0];left+=gap+w[0];i=at+w[0].length;}}
+ out+=s.slice(i);const count=x=>(x.match(/[A-Za-zÄÖÜäöüß]/g)||[]).length;
+ return count(left)<=count(s)*.12?out:s;
+}
+const solved=(s,lang)=>{s=s.trim();return (s.match(/[A-Za-zА-яё]+/g)||[]).every(x=>cal[lang]?.has(x.toLowerCase()))||edges(s,lang)!==undefined||pattern(s,lang,6)!==undefined||s.split(/, | · | (?:und|oder|mit) /).every((x,i,a)=>a.length>1&&edges(x,lang)!==undefined);};
+function tr(value,lang){
+ if(typeof value==='string'&&value.length>9&&value.includes('20'))value=value.replace(/(^|[^\d-])(20\d\d)-(\d\d)-(\d\d)(?![\dT-])/g,(m,p,y,mo,d)=>p+(active()==='en'?d+'/'+mo+'/'+y:d+'.'+mo+'.'+y));
+ lang=lang||active();if(lang==='de-AT'||!value||typeof value!=='string'||!LETTER.test(value))return value;
+ prepare(lang);const c=cache[lang];let v=c.get(value);if(v===undefined){v=work(value,lang,0);if(c.size>6000)c.clear();c.set(value,v);}
+ return v;
+}
+const ATTR=['placeholder','title','aria-label','alt','data-label'];
+const own=n=>!!n?.closest?.('[translate="no"]');
+/* each node remembers its German text; when the app writes a new text the memory is renewed */
+function text(n,lang){
+ const p=n.parentElement;if(!p||/^(SCRIPT|STYLE|NOSCRIPT|TEXTAREA)$/.test(p.tagName)||own(p))return;
+ const m=originalText.get(n);const de=m&&m.out===n.nodeValue?m.de:n.nodeValue;const v=tr(de,lang);originalText.set(n,{de,out:v});if(n.nodeValue!==v)n.nodeValue=v;
+}
+function attr(el,a,lang){
+ if(!el.hasAttribute(a)||own(el))return;let m=originalAttrs.get(el);if(!m)originalAttrs.set(el,m={});
+ const cur=el.getAttribute(a),de=m[a]&&m[a].out===cur?m[a].de:cur,v=tr(de,lang);m[a]={de,out:v};if(cur!==v)el.setAttribute(a,v);
+}
+function scan(root,lang){
+ if(!root)return;if(root.nodeType===3){const o=root.parentElement;if(o?.tagName==='OPTION'&&!o.hasAttribute('value'))o.setAttribute('value',root.nodeValue.trim());return text(root,lang);}
+ if(!root.querySelectorAll)return;
+ for(const o of [...(root.matches?.('option')?[root]:[]),...root.querySelectorAll('option:not([value])')])if(!o.hasAttribute('value'))o.setAttribute('value',o.textContent.trim());
+ const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);let n;while((n=walker.nextNode()))text(n,lang);
+ for(const a of ATTR){if(root.hasAttribute?.(a))attr(root,a,lang);root.querySelectorAll('['+a+']').forEach(el=>attr(el,a,lang));}
+}
+/* language files are only loaded when they are needed */
+const file=lang=>(document.currentScript?.src||[...document.scripts].map(s=>s.src).find(s=>/\/i18n\.js/.test(s))||'./i18n.js').replace('i18n.js','mfit-i18n-'+lang+'.js');
+const here=file('XX');
+function load(lang,done){if(lang==='de-AT'||window.mfitI18n?.[lang])return done();const s=document.createElement('script');s.src=here.replace('XX',lang);s.onload=()=>{ready={};done();};s.onerror=()=>done();document.head.append(s);}
+if(active()!=='de-AT'&&document.readyState==='loading')document.write('<script src="'+here.replace('XX',active())+'"><\/script>');
+/* dates and numbers follow the language */
+const LOC={en:'en-GB',ru:'ru-RU'},loc=l=>{const a=LOC[active()];return a&&(l===undefined||/^de/.test(String(l)))?a:l;};
+for(const [P,names] of [[Date.prototype,['toLocaleDateString','toLocaleTimeString','toLocaleString']],[Number.prototype,['toLocaleString']]])for(const k of names){const f=P[k];P[k]=function(l,o){return f.call(this,loc(l),o);};}
+for(const k of ['alert','confirm','prompt']){const f=window[k];if(f)window[k]=function(m,...r){return f.call(window,tr(m),...r);};}
+{const C=window.CanvasRenderingContext2D?.prototype;if(C)for(const k of ['fillText','measureText']){const f=C[k];C[k]=function(t,...r){return f.call(this,tr(String(t)),...r);};}}
+window.mfitTr=(s,lang)=>tr(s,lang);window.mfitBoth=s=>active()==='de-AT'?String(s):String(s)+' '+tr(String(s));
+/* typed words back to German, so that search, ingredients and exclusions work in every language */
+let back={};window.mfitDe=s=>{const l=active();if(l==='de-AT')return s;const t=window.mfitI18n?.[l];if(!t)return s;if(!back[l]){const m=back[l]=new Map();for(const k in t){const v=t[k].toLowerCase();if(k.length<40&&!m.has(v))m.set(v,k);}}
+ const q=String(s).trim().toLowerCase();return back[l].get(q)||back[l].get(q.replace(/s$/,''))||back[l].get(q+'s')||s;};window.mfitLang=()=>{const a=active();return a==='de-AT'?'de':a;};window.mfitTrNode=n=>scan(n,active());
 function apply(lang){lang=lang==='en'||lang==='ru'?lang:'de-AT';document.documentElement.lang=lang;document.title=lang==='ru'?'MFit Performance — питание и фитнес':lang==='en'?'MFit Performance — nutrition & fitness':'MFit Performance';scan(document.body,lang);const s=document.getElementById('appLanguage');if(s&&s.value!==lang)s.value=lang}
-window.setMfitLanguage=function(lang){try{localStorage.setItem(key,lang)}catch(e){}apply(lang)};
-document.addEventListener('DOMContentLoaded',function(){const s=document.getElementById('appLanguage');if(s){s.value=active();s.addEventListener('change',()=>window.setMfitLanguage(s.value))}apply(active());const observer=new MutationObserver(records=>{const lang=active();for(const r of records){if(r.type==='characterData'){if(!originalText.has(r.target))originalText.set(r.target,r.target.nodeValue);const v=tr(originalText.get(r.target),lang);if(r.target.nodeValue!==v)r.target.nodeValue=v}else for(const node of r.addedNodes)if(node.nodeType===1||node.nodeType===3)scan(node,lang)}});observer.observe(document.body,{subtree:true,childList:true,characterData:true})});
+let live=false;
+window.setMfitLanguage=function(lang){try{localStorage.setItem(key,lang)}catch(e){}load(active(),()=>{apply(active());if(live){try{window.render?.()}catch(e){}try{window.mfitUI?.refresh?.()}catch(e){}apply(active());}});};
+document.addEventListener('DOMContentLoaded',function(){
+ ready={}; /* all files have added their words now */
+ const s=document.getElementById('appLanguage');if(s){s.value=active();s.addEventListener('change',()=>{/* a fresh start in the new language, back on the same page */try{localStorage.setItem(key,s.value);sessionStorage.setItem('mfit_after_language','1')}catch(e){}load(active(),()=>location.reload());})}
+ load(active(),()=>apply(active()));
+ const observer=new MutationObserver(records=>{const lang=active();for(const r of records){if(r.type==='characterData')text(r.target,lang);else if(r.type==='attributes')attr(r.target,r.attributeName,lang);else for(const node of r.addedNodes)if(node.nodeType===1||node.nodeType===3)scan(node,lang)}});
+ observer.observe(document.body,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:ATTR});
+});
+window.addEventListener('load',()=>{live=true;try{if(sessionStorage.getItem('mfit_after_language')){sessionStorage.removeItem('mfit_after_language');setTimeout(()=>window.mfit194Navigate?.('profile','settings'),60);}}catch(e){}});
 })();

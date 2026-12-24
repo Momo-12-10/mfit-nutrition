@@ -21,7 +21,7 @@
  };
  window.mfitExportCsv=function(){
   const headers=['Datum','Taille_cm','Brust_cm','Oberarm_cm','Oberschenkel_cm'],rows=measurements.map(x=>[x.date,...fields.map(([k])=>x[k]??'')]);
-  const csv=[headers,...rows].map(r=>r.map(v=>'"'+String(v).replace(/"/g,'""')+'"').join(';')).join('\r\n');
+  const csv=[headers,...rows].map(r=>r.map(v=>'"'+(window.mfitTr?.(String(v))??String(v)).replace(/"/g,'""')+'"').join(';')).join('\r\n');
   const blob=new Blob(['\ufeff'+csv],{type:'text/csv;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='mfit-koerpermasse-'+(typeof localDate==='function'?localDate():new Date().toISOString().slice(0,10))+'.csv';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
  };
  window.mfitRenderSmartCoach=function(){

@@ -45,7 +45,7 @@ window.renderShopItems=function(){
  el.innerHTML=l.length?[...g].filter(x=>x[1].length).map(([n,a])=>'<h3 class="s-dept">'+n+'</h3>'+a.map(row).join('')).join('')+(done.length?'<h3 class="s-dept">Im Wagen</h3>'+done.map(row).join(''):''):'<p class="m2-empty">Deine Liste ist leer. Füge Produkte hinzu oder übernimm sie aus Rezepten und deinem Essensplan.</p>';
  const c=$('shopCount');if(c)c.textContent=l.filter(x=>!x.done).length+' offen';if($('shopBudgetSummary'))$('shopBudgetSummary').textContent='Geschätzter Einkauf bei '+store+': '+num(total,2)+' € · Budget: '+num(Number($('budget')?.value)||0,2)+' € · Richtwerte, keine Livepreise.';
 };
-window.copyShopping=function(){const l=items().filter(x=>!x.done),t=l.map(x=>'- '+x.name+' ('+(x.qty||'1')+')').join('\n');if(!l.length)return toast('Noch nichts auf der Liste.');if(navigator.share&&navigator.maxTouchPoints>0)navigator.share({text:'Einkaufsliste\n'+t}).catch(()=>{});else navigator.clipboard?.writeText(t).then(()=>toast('Liste kopiert'));};
+window.copyShopping=function(){const l=items().filter(x=>!x.done),X=s=>window.mfitTr?.(s)??s,t=l.map(x=>'- '+X(x.name)+' ('+X(String(x.qty||'1'))+')').join('\n');if(!l.length)return toast('Noch nichts auf der Liste.');if(navigator.share&&navigator.maxTouchPoints>0)navigator.share({text:X('Einkaufsliste')+'\n'+t}).catch(()=>{});else navigator.clipboard?.writeText(t).then(()=>toast('Liste kopiert'));};
 window.addRecipeIngredients=t=>{if(R[t]){buy([{name:t,s:1}]);toast('Zutaten auf der Einkaufsliste');}};
 
 /* ---------- plan ---------- */

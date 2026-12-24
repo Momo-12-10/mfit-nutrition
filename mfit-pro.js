@@ -71,7 +71,7 @@ function installExtra(){
 window.mfitUseAustrianFood=function(i){
  const f=austrianFoods[Number(i)];if(!f)return;
  const set=(id,v)=>{const e=$(id);if(e)e.value=String(v??0)};
- set('foodName',f.name);set('amount',100);set('unit','g');set('meal','Snack');
+ set('foodName',window.mfitTr?.(f.name)??f.name);set('amount',100);set('unit','g');set('meal','Snack');
  if(typeof nutritionBase!=='undefined'){nutritionBase={...nutritionBase,kcal:f.kcal,protein:f.protein,carbs:f.carbs||0,fat:f.fat||0,fiber:f.fiber||0,sugar:0,addedSugar:0,freeSugar:0};}
  if(typeof recalculateNutrition==='function')recalculateNutrition();
  $('foodName')?.scrollIntoView({behavior:'smooth',block:'center'});
@@ -81,7 +81,7 @@ function exportWeek(){
  const ds=days(),f=foods(),w=workouts();
  const rows=[['Datum','Lebensmittel-Einträge','Kalorien_kcal','Protein_g','Kohlenhydrate_g','Fett_g','Trainingseinträge','Trainingsvolumen_kg']];
  ds.forEach(d=>{const fd=f.filter(x=>(x.date||today())===d),wd=w.filter(x=>x.date===d);const sum=k=>fd.reduce((s,x)=>s+(Number(x[k])||0),0);rows.push([d,fd.length,Math.round(sum('kcal')),Math.round(sum('protein')*10)/10,Math.round(sum('carbs')*10)/10,Math.round(sum('fat')*10)/10,wd.length,Math.round(wd.reduce((s,x)=>s+(Number(x.sets)||0)*(Number(x.reps)||0)*(Number(x.weight)||0),0))]);});
- const csv='\uFEFF'+rows.map(row=>row.map(v=>'"'+String(v).replace(/"/g,'""')+'"').join(';')).join('\r\n');
+ const csv='\uFEFF'+rows.map(row=>row.map(v=>'"'+(window.mfitTr?.(String(v))??String(v)).replace(/"/g,'""')+'"').join(';')).join('\r\n');
  mfitSaveFile(new Blob([csv],{type:'text/csv'}),'mfit-wochenreport-'+today()+'.csv');
 }
 
