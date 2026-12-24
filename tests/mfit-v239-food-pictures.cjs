@@ -1,0 +1,3 @@
+/* every recipe has an own local picture, nothing is loaded from foreign sites */
+const fs=require('fs'),path=require('path');const root=path.resolve(__dirname,'..'),s=fs.readFileSync(root+'/app-core.js','utf8'),a=s.slice(s.indexOf('const recipes=['),s.indexOf('];',s.indexOf('const recipes=['))),im=[...a.matchAll(/image:'([^']+)'/g)].map(x=>x[1]);const ok=(c,m)=>{console.log(c?'ok':'FAIL',m);if(!c)process.exitCode=1};
+ok(im.length===16&&new Set(im).size===16,'16 pictures');ok(im.every(x=>x.startsWith('./img/food/')&&fs.statSync(path.join(root,x)).size>8000),'files exist');ok(im.every(x=>fs.readFileSync(root+'/sw.js','utf8').includes("'"+x+"'")),'available offline');
