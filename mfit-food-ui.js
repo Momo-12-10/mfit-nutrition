@@ -101,5 +101,5 @@ function ideas(){
  b.addEventListener('click',e=>{const t=e.target.closest('[data-r],[data-ra]');if(!t)return;const r=recipes[t.dataset.r??t.dataset.ra];meal=nowMeal();selectedDate=U.todayKey();
   portion({name:r.name,kcal:r.kcal,protein:r.p,carbs:r.c||0,fat:r.f||0,fiber:r.fib||0,unit:'Stück',portion:1});});
 }
-window.mfitFood={open,editAt,removeAt,yesterday,copyYesterday,saveMeal,ideas};
+window.mfitFood={show(f){meal=nowMeal();selectedDate=U.todayKey();portion(f);},open,editAt,removeAt,yesterday,copyYesterday,saveMeal,ideas};
 })();

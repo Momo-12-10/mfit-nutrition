@@ -709,3 +709,10 @@ main .g-row{display:grid;gap:8px;width:100%;height:auto;padding:14px 0;backgroun
 .fb-clock{font:800 clamp(80px,28vw,120px)/1 var(--display);text-align:center;font-variant-numeric:tabular-nums;margin:18px 0 10px}.m2-sheet .fb-go{min-height:84px;font-size:24px;touch-action:manipulation}.m2-sheet .fb-go.on{background:var(--c-protein);color:#1b0008}
 #fbH{margin-top:20px}
 input[type=range]{accent-color:var(--accent)}
+
+/* v243 search */
+.q-box{position:sticky;top:-4px;z-index:2;background:var(--surface);padding:0 0 10px}.q-box svg{position:absolute;left:14px;top:14px;width:22px;height:22px;fill:none;stroke:var(--muted);stroke-width:2;stroke-linecap:round}.m2-sheet .q-box input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=color]):not([type=file]){margin:0;padding-left:46px;min-height:50px}
+#qOut h3{margin:14px 0 2px;font-size:15px;color:var(--muted)}
+.m2-sheet .q-row{display:flex;justify-content:flex-start;align-items:center;gap:12px;width:100%;height:auto;min-height:56px;padding:8px 0;background:transparent;color:var(--text);text-align:left;border-bottom:1px solid var(--line);border-radius:0}.q-row img{width:52px;height:40px;object-fit:cover;border-radius:10px}.q-row b,.q-row small{display:block;line-height:1.35}.q-row small{color:var(--muted);font-size:14px}
+@media(max-width:350px){.mfit-header-actions{gap:0}.mfit-header-actions button{width:40px}}
+#mfitFreeCoachClose{width:44px;height:44px;padding:0!important;display:grid;place-items:center;border-radius:50%}
