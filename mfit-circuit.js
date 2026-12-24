@@ -8,9 +8,20 @@ const PRE={
  zirkel:[['Core',30,15,3,[['Plank','Bauch'],['Dead Bug','Bauch'],['Side Plank','Bauch'],['Hollow Hold','Bauch']]],['Ganzkörper ohne Geräte',40,20,3,[['Kniebeugen','Beine'],['Liegestütze','Brust'],['Ausfallschritte','Beine'],['Bird Dog','Rücken'],['Plank','Bauch']]],['Kurz und knackig',20,10,4,[['Sprungkniebeugen','Beine'],['Liegestütze','Brust']]]],
  emom:[['Kraft-EMOM',0,0,12,[['Klimmzüge','Rücken',5],['Liegestütze','Brust',12],['Kniebeugen','Beine',15]]],['Beine und Rumpf',0,0,10,[['Ausfallschritte','Beine',16],['Crunches','Bauch',15]]]],
  amrap:[['Klassiker',0,0,12,[['Klimmzüge','Rücken',5],['Liegestütze','Brust',10],['Kniebeugen','Beine',15]]],['Ohne Geräte',0,0,10,[['Liegestütze','Brust',10],['Ausfallschritte','Beine',12],['Crunches','Bauch',15]]]]};
-const card=()=>'<div class="m2-rowhead out"><h2>Zirkel und Intervalle</h2></div><div class="z-tiles">'+Object.keys(T).map(k=>'<button type="button" data-circuit="'+k+'"><b>'+T[k].n+'</b><small>'+T[k].s+'</small></button>').join('')+'</div>';
+const N={'Armkreisen':['Schultern',30,'Große, ruhige Kreise. Nach der Hälfte die Richtung wechseln.'],'Rumpfdrehen':['Bauch',30,'Aus der Mitte drehen, die Hüfte bleibt vorne.'],'Beinschwingen':['Beine',40,'Locker vor und zurück. Halt dich fest, wenn du wackelst.',1],'Knieheben im Stehen':['Beine',40,'Knie bis auf Hüfthöhe, Oberkörper aufrecht.',1],'Kniebeugen':['Beine',30,'Langsam und nur so tief, wie es angenehm ist.'],'Ausfallschritte':['Beine',40,'Großer Schritt, das hintere Knie senkt sich ruhig.',1],'Katze-Kuh':['Rücken',40,'Mit der Atmung: rund machen, dann sanft durchstrecken.'],'Scapular Push-ups':['Schultern',30,'Arme gestreckt. Nur die Schulterblätter bewegen sich.'],'Pogo Jumps':['Waden',20,'Kleine, federnde Sprünge aus den Sprunggelenken.'],
+'Beinrückseite dehnen':['Beine',40,'Hüfte weit nach hinten, Knie locker. Nicht wippen.'],'Oberschenkel vorne dehnen':['Beine',60,'Ferse Richtung Gesäß, Knie zeigen nach unten.',1],'Hüftbeuger dehnen':['Beine',60,'Gesäß anspannen und die Hüfte sanft nach vorne schieben.',1],'Waden dehnen':['Waden',60,'Hintere Ferse bleibt am Boden, Knie gestreckt.',1],'Brust dehnen':['Brust',30,'Arme weit öffnen, Schultern tief, ruhig atmen.'],'Kindhaltung':['Rücken',45,'Gesäß zu den Fersen, Arme lang, Stirn sinken lassen.'],'Schmetterling':['Beine',45,'Fußsohlen zusammen, Knie sinken von selbst.'],'Kobra':['Bauch',30,'Hüfte bleibt am Boden. Nur so hoch, wie der Rücken es mag.']};
+const R={auf:['Aufwärmen','Ganzer Körper',['Armkreisen','Rumpfdrehen','Katze-Kuh','Beinschwingen','Kniebeugen']],fuss:['Fußball-Aufwärmen','Beine und Sprunggelenke',['Knieheben im Stehen','Beinschwingen','Ausfallschritte','Rumpfdrehen','Pogo Jumps']],dehn:['Dehnen danach','Nach dem Training',['Beinrückseite dehnen','Oberschenkel vorne dehnen','Hüftbeuger dehnen','Waden dehnen','Brust dehnen','Kindhaltung']],ruecken:['Rücken locker','Nach langem Sitzen',['Katze-Kuh','Rumpfdrehen','Brust dehnen','Kobra','Kindhaltung']],abend:['Abendroutine','Ruhig vor dem Schlafen',['Katze-Kuh','Schmetterling','Beinrückseite dehnen','Kindhaltung']]};
+const mk=l=>l.map(n=>({name:n,muscle:N[n][0],sec:N[n][1],note:N[n][2],side:!!N[n][3]})),mins=l=>Math.max(1,Math.round(total({t:'guide',ex:mk(l)})/60));
+const guideCard=()=>'<div class="m2-rowhead out"><h2>Aufwärmen und Dehnen</h2></div><div class="z-row">'+Object.entries(R).map(([k,r])=>'<button type="button" data-guide="'+k+'"><img src="./img/hero/'+(window.mfit3D?.find(r[2][k==='auf'?3:k==='abend'?1:0])||'stand')+'.webp?v=238" alt="" loading="lazy"><b>'+r[0]+'</b><small>'+r[1]+' · '+mins(r[2])+' Min.</small></button>').join('')+'</div>';
+function guide(k){
+ if(window.mfitSession.active())return toast('Beende zuerst dein laufendes Training.');const r=R[k],l=mk(r[2]),b=sheet(r[0],'<p>'+r[1]+'. Die Figur zeigt dir jede Bewegung, die Trainer-Stimme sagt sie an.</p><ol class="m2-exlist plain">'+l.map(e=>'<li>'+mfitFigure(e.name,e.muscle,'xs')+'<span>'+e.name+'</span><em>'+e.sec+' Sek.</em></li>').join('')+'</ol><label class="t-check"><input type="checkbox" id="gV"'+(opt().voice?' checked':'')+'><span>Trainer-Stimme an</span></label><button type="button" class="m2-block" data-ok>'+ico('play')+'Starten · '+mins(r[2])+' Min.</button><p class="m2-fine">Es darf ziehen, aber nie wehtun.</p>',{tall:true});
+ b.querySelector('[data-ok]').onclick=()=>{setOpt({voice:$('gV').checked});unlock();closeSheet();run({t:'guide',title:r[0],ex:l,at:Date.now()+8000,off:0,paused:0,rounds:0});};
+}
+/* short warm-up that fits the workout, the workout starts right after it */
+function warm(title,ex){const m=ex.map(e=>mapMuscle(e.muscle)),leg=m.some(x=>['Beine','Gesäß','Waden'].includes(x)),up=m.some(x=>['Brust','Rücken','Schultern','Trizeps','Bizeps'].includes(x)),l=[...(up||!leg?['Armkreisen','Katze-Kuh']:[]),...(leg?['Knieheben im Stehen','Beinschwingen','Kniebeugen']:['Rumpfdrehen','Scapular Push-ups'])].slice(0,5);unlock();run({t:'guide',title:'Aufwärmen',ex:mk(l),at:Date.now()+6000,off:0,paused:0,rounds:0,then:{title,ex}});}
+const card=()=>guideCard()+'<div class="m2-rowhead out"><h2>Zirkel und Intervalle</h2></div><div class="z-tiles">'+Object.keys(T).map(k=>'<button type="button" data-circuit="'+k+'"><b>'+T[k].n+'</b><small>'+T[k].s+'</small></button>').join('')+'</div>';
 const fromPre=(t,p)=>({t,title:p[0],work:p[1]||30,rest:p[2]||0,n:p[3],ex:p[4].map(x=>({name:x[0],muscle:x[1],reps:x[2]||10}))});
-const total=c=>c.t==='zirkel'?c.ex.length*c.n*(c.work+c.rest)-c.rest:c.n*60;
+const GAP=6,total=c=>c.t==='guide'?c.ex.reduce((a,e)=>a+e.sec+GAP,0)-GAP:c.t==='zirkel'?c.ex.length*c.n*(c.work+c.rest)-c.rest:c.n*60;
 function setup(t,cfg){
  if(window.mfitSession.active())return toast('Beende zuerst dein laufendes Training.');
  let c=cfg||read(LAST,{})[t]||fromPre(t,PRE[t][0]);if(!Array.isArray(c.ex)||!c.ex.length)c=fromPre(t,PRE[t][0]);c=JSON.parse(JSON.stringify(c));
@@ -30,9 +41,17 @@ function setup(t,cfg){
  });show();
 }
 /* ---------- running: everything follows from the clock, so a locked phone keeps the right time ---------- */
-let st=null,el=null,iv=null,lastKey='',lastSec=-1,wake=null;
+let st=null,el=null,iv=null,lastKey='',lastSec=-1,wake=null,halfDone='';
+/* live 3D figure, falls back to the still picture */
+let vw=null,cv=null,raf=0,want=null,t0=0;
+function figure(e){want=e;const box=el.querySelector('.z-fig');if(!box||!window.mfit3D)return;
+ mfit3D.load().then(({m,buf})=>{if(!st||want!==e||!box.isConnected)return;const id=mfit3D.find(e.name)||'stand';try{if(!vw){cv=document.createElement('canvas');vw=new m.Viewer(cv,buf);vw.floor.visible=false;}}catch(x){return;}
+  box.appendChild(cv);vw.load(id,[],[]);vw.fig.paint(m.MOVES[id].pri||[],[],{primary:'#3f7d00',skin:'#eef1f2',shorts:'#14181a'});vw.size(box.clientWidth,box.clientHeight);box.classList.add('on');t0=performance.now();cancelAnimationFrame(raf);let last=0;const slow=/dehnen|kindhaltung|schmetterling|kobra|plank|hold/i.test(e.name)?5200:e.name==='Pogo Jumps'?700:2600;
+  const f=n=>{if(!st||!cv.isConnected)return;raf=requestAnimationFrame(f);if(n-last<32||document.hidden||st.paused&&last)return;last=n;vw.at((1-Math.cos((n-t0)/slow*2*Math.PI))/2);vw.draw();};raf=requestAnimationFrame(f);}).catch(()=>{});}
+function stopFigure(){cancelAnimationFrame(raf);vw?.dispose();vw=cv=want=null;}
 function phase(){
  const t=((st.paused||Date.now())-st.at)/1000;if(t<0)return {p:'ready',left:-t,i:0,r:0,key:'ready'};if(t>=total(st))return {p:'end',left:0,i:0,r:st.n,key:'end'};
+ if(st.t==='guide'){let a=0;for(let i=0;i<st.ex.length;i++){const d=st.ex[i].sec;if(t<a+d)return {p:'work',left:a+d-t,i,r:0,k:i,half:st.ex[i].side&&t-a>=d/2,key:'w'+i};a+=d;if(t<a+GAP)return {p:'rest',left:a+GAP-t,i,r:0,k:i,key:'r'+i};a+=GAP;}}
  if(st.t==='zirkel'){const L=st.work+st.rest,k=Math.floor(t/L),o=t-k*L,w=o<st.work;return {p:w?'work':'rest',left:w?st.work-o:L-o,i:k%st.ex.length,r:Math.floor(k/st.ex.length),k,key:(w?'w':'r')+k};}
  if(st.t==='emom'){const k=Math.floor(t/60);return {p:'work',left:60-(t-k*60),i:k%st.ex.length,r:k,k,key:'w'+k};}
  return {p:'work',left:total(st)-t,i:0,r:0,key:'w'};
@@ -40,18 +59,19 @@ function phase(){
 function run(s){st=s;write(KEY,st);lastKey='';el=document.createElement('div');el.className='z-run';el.setAttribute('role','dialog');el.setAttribute('aria-modal','true');el.setAttribute('aria-label',st.title);document.body.appendChild(el);document.body.classList.add('m2-lock');el.addEventListener('click',click);awake();clearInterval(iv);iv=setInterval(tick,200);tick();}
 async function awake(){try{if(st&&!wake&&navigator.wakeLock){wake=await navigator.wakeLock.request('screen');wake.addEventListener('release',()=>wake=null);}}catch(e){}}
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&st)awake();});
-const img=e=>'<img src="./img/hero/'+(window.mfit3D?.find(e.name)||'stand')+'.webp?v=237" alt="" onerror="this.remove()">';
+const img=e=>'<img src="./img/hero/'+(window.mfit3D?.find(e.name)||'stand')+'.webp?v=238" alt="" onerror="this.remove()">';
 function draw(f){
- const e=st.ex[f.i],nx=st.ex[(f.i+1)%st.ex.length],am=st.t==='amrap',last=st.t==='zirkel'&&f.k>=st.ex.length*st.n-1,sub=f.p==='ready'?'Mach dich bereit':am?'Runde '+(st.rounds+1):st.t==='zirkel'?'Runde '+(f.r+1)+' von '+st.n:'Minute '+(f.r+1)+' von '+st.n;
+ const G=st.t==='guide',e=st.ex[f.i],nx=st.ex[(f.i+1)%st.ex.length],am=st.t==='amrap',last=G?f.i===st.ex.length-1:st.t==='zirkel'&&f.k>=st.ex.length*st.n-1,show=f.p==='rest'?nx:e,sub=f.p==='ready'?'Mach dich bereit':G?'Übung '+(f.i+1)+' von '+st.ex.length:am?'Runde '+(st.rounds+1):st.t==='zirkel'?'Runde '+(f.r+1)+' von '+st.n:'Minute '+(f.r+1)+' von '+st.n;
  el.dataset.p=f.p;
  el.innerHTML='<div class="z-top"><div><b>'+esc(st.title)+'</b><small>'+sub+'</small></div><button type="button" class="m2-icon" data-z="voice" aria-pressed="'+opt().voice+'" aria-label="Trainer-Stimme"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9.500v5h3l4.500 3.500V6L8 9.500z"/>'+(opt().voice?'<path d="M15.500 9a4 4 0 0 1 0 6"/>':'<path d="m16 10 4 4m0-4-4 4"/>')+'</svg></button><button type="button" class="m2-icon" data-z="stop" aria-label="Beenden">'+ico('x')+'</button></div>'
- +'<div class="z-mid">'+(am&&f.p==='work'?'<h2>'+st.ex.map(x=>x.reps+' '+esc(x.name)).join('<br>')+'</h2>':img(f.p==='rest'?nx:e)+(f.p==='rest'?'<p>Pause, gleich:</p>':'')+'<h2>'+esc((f.p==='rest'?nx:e).name)+'</h2>'+(st.t!=='zirkel'&&f.p!=='ready'?'<p>'+e.reps+' Wiederholungen, dann Pause bis zur nächsten Minute</p>':''))+'<div class="z-time" role="timer"></div><p class="z-next">'+(f.p==='work'&&!am&&!last&&st.ex.length>1?'Danach: '+esc(nx.name):'')+'</p></div>'
- +'<div class="z-bot">'+(am&&f.p==='work'?'<button type="button" class="main wide" data-z="round">Runde geschafft ('+st.rounds+')</button>':'')+'<button type="button"'+(am?'':' class="main"')+' data-z="pause">'+(st.paused?'Weiter':'Pause')+'</button><button type="button" data-z="skip">'+(f.p==='ready'?'Sofort los':am?'Runde zurück':'Überspringen')+'</button></div>';
+ +'<div class="z-mid">'+(am&&f.p==='work'?'<h2>'+st.ex.map(x=>x.reps+' '+esc(x.name)).join('<br>')+'</h2>':'<div class="z-fig">'+img(show)+'</div>'+(f.p==='rest'?'<p>Pause, gleich:</p>':'')+'<h2>'+esc((f.p==='rest'?nx:e).name)+'</h2>'+(G?'<p class="z-tip">'+esc(show.note||'')+'</p>':st.t!=='zirkel'&&f.p!=='ready'?'<p>'+e.reps+' Wiederholungen, dann Pause bis zur nächsten Minute</p>':''))+'<div class="z-time" role="timer"></div><p class="z-next">'+(f.p==='work'&&!am&&!last&&st.ex.length>1?'Danach: '+esc(nx.name):'')+'</p></div>'
+ +'<div class="z-bot">'+(am&&f.p==='work'?'<button type="button" class="main wide" data-z="round">Runde geschafft ('+st.rounds+')</button>':'')+'<button type="button"'+(am?'':' class="main"')+' data-z="pause">'+(st.paused?'Weiter':'Pause')+'</button><button type="button" data-z="skip">'+(f.p==='ready'?'Sofort los':am?'Runde zurück':'Überspringen')+'</button></div>';if(!am)figure(show);
 }
 function tick(){
  if(!st)return;const f=phase();if(f.p==='end')return finish();
  if(f.key!==lastKey){const first=lastKey==='';lastKey=f.key;lastSec=-1;draw(f);if(!st.paused){const e=st.ex[f.i],nx=st.ex[(f.i+1)%st.ex.length];if(!first)beep();navigator.vibrate?.(f.p==='work'?[120,60,120]:120);
-  say(f.p==='ready'?'Gleich geht es los. '+(st.t==='amrap'?st.ex.map(x=>x.reps+' '+x.name).join(', '):'Erste Übung: '+e.name):f.p==='rest'?'Pause. Danach '+nx.name:st.t==='amrap'?'Los.':st.t==='emom'?e.reps+' '+e.name:'Los. '+e.name);}}
+  say(f.p==='ready'?'Gleich geht es los. '+(st.t==='amrap'?st.ex.map(x=>x.reps+' '+x.name).join(', '):'Erste Übung: '+e.name):st.t==='guide'?(f.p==='rest'?'Gleich: '+nx.name:e.name+'. '+(e.note||'')):f.p==='rest'?'Pause. Danach '+nx.name:st.t==='amrap'?'Los.':st.t==='emom'?e.reps+' '+e.name:'Los. '+e.name);}}
+ if(f.half&&halfDone!==f.key){halfDone=f.key;beep();say('Seite wechseln.');navigator.vibrate?.([80,60,80]);el.querySelector('.z-next').textContent='Seite wechseln';}
  const s=Math.ceil(f.left);el.querySelector('.z-time').textContent=s>=60?clock(s):s;
  if(s!==lastSec){if(lastSec!==-1&&s<=3&&s>0&&!st.paused)beep();lastSec=s;}
 }
@@ -63,7 +83,7 @@ function click(ev){
  else if(a==='skip'){if(st.t==='amrap'&&f.p==='work'){st.rounds=Math.max(0,st.rounds-1);write(KEY,st);draw(f);tick();return;}st.at-=Math.max(0,f.left*1000);write(KEY,st);tick();}
  else if(a==='stop'){const was=st.paused;if(!was){st.paused=Date.now();write(KEY,st);draw(f);tick();}if(f.p==='ready'){close();return;}finish(true);}
 }
-function close(){st=null;write(KEY,null);clearInterval(iv);el?.remove();el=null;wake?.release?.();window.speechSynthesis?.cancel();document.body.classList.remove('m2-lock');U.refresh();}
+function close(){const then=st?.then,go=then&&st.ok;st=null;stopFigure();if(go)setTimeout(()=>window.mfitSession.start(then.title,then.ex),60);write(KEY,null);clearInterval(iv);el?.remove();el=null;wake?.release?.();window.speechSynthesis?.cancel();document.body.classList.remove('m2-lock');U.refresh();}
 /* finished work intervals per exercise */
 function result(early){
  const t=early?((st.paused||Date.now())-st.at)/1000:total(st),n=st.ex.length;
@@ -71,6 +91,9 @@ function result(early){
  const L=st.t==='emom'?60:st.work+st.rest,full=st.t==='emom'?60:st.work,k=Math.min(st.n*(st.t==='emom'?1:n),Math.floor(t/L)+(t%L>=full*.8?1:0));return st.ex.map((_,i)=>Math.floor(k/n)+(i<k%n?1:0));
 }
 function finish(early){
+ if(st.t==='guide'){const sec=early?((st.paused||Date.now())-st.at)/1000:total(st),min=Math.max(1,Math.round(sec/60)),t=st;clearInterval(iv);if(!early){beep();say(t.then?'Aufgewärmt. Jetzt geht es richtig los.':'Fertig. Gut gemacht.');}
+  if(sec>=60){const l=read('mfit_mobility_v238',[]);write('mfit_mobility_v238',[...(Array.isArray(l)?l:[]),{id:t.at,date:mfitDateKey(new Date(t.at)),title:t.title,min}].slice(-1000));if(min>=8)window.mfitMore?.tickHabit?.('h1');}
+  st.ok=true;close();toast(t.then?'Aufgewärmt':t.title+': '+min+' Min. geschafft');return;}
  const res=result(early),done=res.reduce((a,b)=>a+b,0),min=Math.max(1,Math.round((early?((st.paused||Date.now())-st.at)/1000:total(st))/60)),cur=st;clearInterval(iv);
  if(!early){beep();say('Geschafft. Stark!');st.paused=st.at+total(st)*1000;write(KEY,st);}
  el.dataset.p='end';el.innerHTML='<div class="z-mid"><h2>'+(early?'Schon fertig?':'Geschafft!')+'</h2><p>'+(cur.t==='amrap'?num(cur.rounds)+' '+(cur.rounds===1?'Runde':'Runden')+' in '+min+' Min.':num(done)+' '+(done===1?'Satz':'Sätze')+' in '+min+' Min.')+'</p></div><div class="z-bot"><button type="button" class="main wide" data-e="save"'+(done?'':' disabled')+'>Speichern</button>'+(cur.t==='amrap'?'<button type="button" class="wide" data-e="plus">Noch eine Runde zählen</button>':'')+(early?'<button type="button" class="wide" data-e="back">Weiter trainieren</button>':'')+'<button type="button" class="wide" data-e="drop">Nicht speichern</button></div>';
@@ -83,7 +106,7 @@ function finish(early){
    workoutLogs.splice(0,workoutLogs.length,...next);close();window.renderFitness?.();toast('Training gespeichert');window.mfitTrain?.after?.({title,min,sets:done,vol:0,best:[],date});}
  });
 }
-document.addEventListener('click',e=>{const b=e.target.closest('[data-circuit]');if(b)setup(b.dataset.circuit);});
-const old=read(KEY,null);if(old&&T[old.t]&&Array.isArray(old.ex)&&old.ex.length&&Number.isFinite(old.at)){if(Date.now()-old.at<6*36e5)setTimeout(()=>run(old),1200);else write(KEY,null);}
-window.mfitCircuit={card,setup};U.refresh();
+document.addEventListener('click',e=>{const b=e.target.closest('[data-circuit],[data-guide]');if(b)b.dataset.guide?guide(b.dataset.guide):setup(b.dataset.circuit);});
+const old=read(KEY,null);if(old&&(T[old.t]||old.t==='guide')&&Array.isArray(old.ex)&&old.ex.length&&Number.isFinite(old.at)){if(Date.now()-old.at<6*36e5)setTimeout(()=>run(old),1200);else write(KEY,null);}
+window.mfitCircuit={card,setup,guide,warm,note:n=>Object.entries(N).find(([k])=>k.toLowerCase()===n)?.[1][2]};U.refresh();
 })();

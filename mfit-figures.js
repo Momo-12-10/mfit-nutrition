@@ -2,7 +2,7 @@
 (function(){
 'use strict';
 const RX=[
- [/muscle-?up/,'muscleUp'],[/freier handstand|freestanding/,'handstandFree'],[/schulterheben im handstand/,'handstandShrug'],[/dips an der stange|bar dip/,'barDip'],[/dip support|stützhalte/,'dipHold'],[/dip/,'dips'],[/tuck l-?sit/,'lsitTuck'],[/l-?sit.*ein bein/,'lsitOne'],[/l-?sit-?vor/,'lsit'],[/l-?sit/,'lsitFull'],[/finger ext/,'fingers'],[/farmer hold/,'farmer'],[/farmer/,'farmer'],[/rotationswurf|rotation|woodchop/,'rotThrow'],[/brustpass|medizinball/,'chestPass'],
+ [/armkreis/,'armCircle'],[/rumpfdreh/,'torsoTwist'],[/beinschw/,'legSwing'],[/knieheben im stehen|kniehebelauf/,'kneeLift'],[/katze/,'catCow'],[/kindhaltung/,'childPose'],[/kobra/,'cobra'],[/hüftbeuger/,'hipFlexor'],[/oberschenkel vorne dehnen/,'quadStretch'],[/beinrückseite dehnen/,'hamStretch'],[/waden dehnen/,'calfStretch'],[/schmetterling/,'butterfly'],[/brust dehnen/,'chestStretch'],[/muscle-?up/,'muscleUp'],[/freier handstand|freestanding/,'handstandFree'],[/schulterheben im handstand/,'handstandShrug'],[/dips an der stange|bar dip/,'barDip'],[/dip support|stützhalte/,'dipHold'],[/dip/,'dips'],[/tuck l-?sit/,'lsitTuck'],[/l-?sit.*ein bein/,'lsitOne'],[/l-?sit-?vor/,'lsit'],[/l-?sit/,'lsitFull'],[/finger ext/,'fingers'],[/farmer hold/,'farmer'],[/farmer/,'farmer'],[/rotationswurf|rotation|woodchop/,'rotThrow'],[/brustpass|medizinball/,'chestPass'],
  [/explosiver? liege|erhöht/,'inclinePush'],[/scapular push/,'scapPush'],[/pike push/,'pikePush'],[/pike/,'pike'],[/handstand/,'handstand'],[/handgelenk|beweglich|mobil/,'mobility'],[/lockere bewegung|spazier|gehen/,'walk'],[/regeneration/,'stand'],
  [/liegest|push-?up/,'pushUp'],[/hoher stütz|high plank/,'plankHigh'],[/side plank|seitst/,'sidePlank'],[/plank|unterarmst/,'plank'],
  [/active hang|aktiv.*häng/,'activeHang'],[/scapular pull/,'scapPull'],[/latzug|lat.?pull/,'pulldown'],[/klimmz|pull-?up|chin-?up/,'pullUp'],[/knee raise|beinheben|leg raise/,'kneeRaise'],
@@ -15,7 +15,7 @@ const RX=[
 ];
 const BYM={'Brust':[1],'Rücken':[8,9],'oberer Rücken':[9],'unterer Rücken':[10],'Schultern':[2],'hintere Schulter':[15],'Bizeps':[3],'Trizeps':[4],'Unterarme':[5],'Bauch':[6],'Rumpf':[6,7],'Beine':[12,13],'Quadrizeps':[12],'Beinrückseite':[13],'Gesäß':[11],'Waden':[14],'Ganzkörper':[1,8,12]};
 const NAMES={1:'Brust',2:'Schultern',3:'Bizeps',4:'Trizeps',5:'Unterarme',6:'Bauch',7:'Seitliche Bauchmuskeln',8:'Breiter Rücken',9:'Oberer Rücken',10:'Unterer Rücken',11:'Gesäß',12:'Vordere Oberschenkel',13:'Hintere Oberschenkel',14:'Waden',15:'Hintere Schulter'};
-const V='?v=237',esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const V='?v=238',esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const find=n=>{const s=String(n||'').toLowerCase();for(const [r,id] of RX)if(r.test(s))return id;return null;};
 const src=(id,f)=>'./img/ex/'+id+'-'+f+'.webp'+V;
 /* Preview button. Two frames fade into each other so the movement is visible without starting 3D. */
@@ -23,7 +23,7 @@ window.mfitFigure=(name,muscle,cls)=>{const id=find(name)||'stand';return '<butt
 window.mfitThumb=name=>'<img class="m3-thumb" src="'+src(find(name)||'stand',1)+'" alt="" width="480" height="360" loading="lazy" decoding="async">';
 let lib=null,buf=null;
 const load=()=>lib||(lib=Promise.all([import('./mfit-3d.js'+V),fetch('./models/mfit-body.bin'+V).then(r=>{if(!r.ok)throw Error('model');return r.arrayBuffer()})]).then(([m,b])=>{buf=b;return m}).catch(e=>{lib=null;throw e}));
-function note(name){const k=String(name).toLowerCase(),sk=window.mfitSkills?.note(k);if(sk)return sk;const e=(window.mfitAllExercises?.()||[]).find(x=>x.name.toLowerCase()===k);if(e?.note)return e.note;for(const d of window.mfitCalisthenicsDays||[])for(const x of d.exercises)if(x[0].toLowerCase()===k)return x[2];return 'Bewege dich kontrolliert, halte die Körperposition stabil und vermeide Schwung.';}
+function note(name){const k=String(name).toLowerCase(),sk=window.mfitSkills?.note(k)||window.mfitCircuit?.note?.(k);if(sk)return sk;const e=(window.mfitAllExercises?.()||[]).find(x=>x.name.toLowerCase()===k);if(e?.note)return e.note;for(const d of window.mfitCalisthenicsDays||[])for(const x of d.exercises)if(x[0].toLowerCase()===k)return x[2];return 'Bewege dich kontrolliert, halte die Körperposition stabil und vermeide Schwung.';}
 window.mfit3D={load:()=>load().then(m=>({m,buf})),find,NAMES,BYM,src};
 window.mfitOpen3D=function(name,muscle){
  const U=window.mfitUI,id=find(name)||'stand',hold=/plank|hold|hang|handstand|pike$|hoher|stützhalte|l-sit/i.test(name)&&!/schulterheben/i.test(name);

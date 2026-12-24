@@ -153,7 +153,7 @@ document.addEventListener('click',e=>{
 let first=true;
 function render(){weightCard();reports();goals();window.mfitMuscleMap?.render();if(first){first=false;setTimeout(checkBadges,1500);}}
 if(window.mfitTrain)window.mfitTrain.after=after;
-window.mfitMore={render,habitsCard,todayExtra,checkBadges,share,stats};U.refresh();
+window.mfitMore={tickHabit(id){const h=habits(),k=todayKey();if(h.list?.some(x=>x.id===id)&&!(h.log[k]||[]).includes(id)){h.log[k]=[...(h.log[k]||[]),id];write('mfit_habits_v231',{list:h.list,log:h.log});}},render,habitsCard,todayExtra,checkBadges,share,stats};U.refresh();
 /* translations */
 if(typeof dictionaries!=='undefined'){const T=[
 ['Gewohnheiten','Habits','Привычки'],['Gewohnheiten auswählen','Choose habits','Выбрать привычки'],['Ändern','Change','Изменить'],['Meine Vorlagen','My templates','Мои шаблоны'],['Fertige Vorlagen','Ready-made templates','Готовые шаблоны'],['Neue Vorlage','New template','Новый шаблон'],['Bearbeiten','Edit','Изменить'],['Vorlage speichern','Save template','Сохранить шаблон'],['Vorlage löschen','Delete template','Удалить шаблон'],['Als Vorlage speichern','Save as template','Сохранить как шаблон'],
