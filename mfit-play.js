@@ -1,0 +1,81 @@
+/* MFit v264: boss of the week, coins and shop, record moment, trophy room.
+   Coins only come from training days, full weeks, badges and beaten bosses. Never from money, eating less or weight.
+   New keys: mfit_shop_v264 {own:[ids],bg}, mfit_boss_v264 {week:boss} */
+(function(){
+'use strict';
+const U=window.mfitUI,{sheet,closeSheet,toast,ico,esc,num,todayKey,weekStart}=U,shift=mfitAddDays,parse=mfitParseDate;
+const read=(k,f)=>{try{return JSON.parse(localStorage.getItem(k))??f}catch(e){return f}},obj=k=>{const v=read(k,{});return v&&typeof v==='object'&&!Array.isArray(v)?v:{}},write=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){toast('Speicher voll. Bitte zuerst ein Backup erstellen.');return false}};
+const calm=()=>matchMedia('(prefers-reduced-motion:reduce)').matches||document.documentElement.classList.contains('mfit-reduced-motion')||document.body.classList.contains('mfit-reduced-motion'),pl=(n,a,b)=>num(n)+' '+(n===1?a:b);
+
+/* ---------- eight creatures, drawn for MFit ---------- */
+const eye=(x,y,r=11,p=5)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="#fff"/><circle class="bo-p" cx="'+x+'" cy="'+y+'" r="'+p+'" fill="#14171a"/>',mouth=(x,y,w,t=1)=>'<path d="M'+(x-w)+' '+y+'q'+w+' '+(w*.9)+' '+(w*2)+' 0z" fill="#14171a"/>'+(t?'<path d="M'+(x-w*.5)+' '+y+'l6 10 6-10z" fill="#fff"/>':'');
+const B=[
+ ['Couchmonster','Es will, dass du sitzen bleibst.','<rect x="22" y="72" width="156" height="82" rx="26" fill="#8a5cf0"/><rect x="38" y="46" width="124" height="66" rx="24" fill="#a47cff"/><rect x="10" y="86" width="34" height="62" rx="17" fill="#7446dc"/><rect x="156" y="86" width="34" height="62" rx="17" fill="#7446dc"/><path d="M44 154v14M156 154v14" stroke="#4d2c9e" stroke-width="12" stroke-linecap="round"/>'+eye(78,78)+eye(122,78)+mouth(100,102,24)],
+ ['Schlummer-Drache','Noch fünf Minuten, sagt er. Seit Jahren.','<path d="M40 96q-34-44-20-66 24 12 44 40zM160 96q34-44 20-66-24 12-44 40z" fill="#1d8f7c"/><ellipse cx="100" cy="106" rx="62" ry="58" fill="#2fc6a5"/><ellipse cx="100" cy="126" rx="36" ry="32" fill="#c9f7e6"/><path d="M70 54l8-26 12 22zM130 54l-8-26-12 22z" fill="#ffd34d"/><path d="M68 88q10 8 20 0M112 88q10 8 20 0" stroke="#14171a" stroke-width="5" fill="none" stroke-linecap="round"/>'+mouth(100,108,14,0)+'<text x="150" y="42" font-size="26" font-weight="800" fill="#7fd9ff">z</text><text x="168" y="24" font-size="18" font-weight="800" fill="#7fd9ff">z</text>'],
+ ['Ausreden-Krake','Acht Arme und in jedem eine Ausrede.','<g fill="none" stroke="#e0406b" stroke-width="17" stroke-linecap="round"><path d="M58 112q-34 8-38 44"/><path d="M76 122q-20 18-18 42"/><path d="M92 126q-6 22 0 40"/><path d="M110 126q8 20 2 40"/><path d="M126 122q20 18 18 42"/><path d="M142 112q34 8 38 44"/></g><path d="M46 92a54 54 0 0 1 108 0v26q-54 26-108 0z" fill="#ff5f8a"/>'+eye(78,86,13)+eye(122,86,13)+mouth(100,108,15,0)+'<circle cx="66" cy="58" r="6" fill="#ff9ab5"/><circle cx="134" cy="54" r="8" fill="#ff9ab5"/>'],
+ ['Regenwolke Grummel','Bei dem Wetter geht man doch nicht raus.','<g stroke="#4aa8ff" stroke-width="7" stroke-linecap="round" class="bo-r"><path d="M62 136l-6 22M92 140l-6 24M122 138l-6 22M148 132l-6 20"/></g><g fill="#74859a"><circle cx="58" cy="100" r="34"/><circle cx="98" cy="78" r="44"/><circle cx="142" cy="98" r="36"/><rect x="50" y="96" width="98" height="38" rx="19"/></g><path d="M66 76l24 8M134 76l-24 8" stroke="#14171a" stroke-width="6" stroke-linecap="round"/>'+eye(80,96,10)+eye(120,96,10)+'<path d="M84 122q16-14 32 0" stroke="#14171a" stroke-width="6" fill="none" stroke-linecap="round"/>'],
+ ['Handy-Schlinger','Nur noch ein Video. Oder zwanzig.','<rect x="52" y="16" width="96" height="146" rx="20" fill="#20262c"/><rect x="60" y="28" width="80" height="118" rx="10" fill="#38e0ff"/><path d="M52 60q-34 0-32 34M148 60q34 0 32 34" stroke="#20262c" stroke-width="12" fill="none" stroke-linecap="round"/>'+eye(84,66,12)+eye(116,66,12)+mouth(100,94,26)+'<circle cx="146" cy="24" r="15" fill="#ff3b4e"/><text x="146" y="30" text-anchor="middle" font-size="17" font-weight="800" fill="#fff">99</text>'],
+ ['Müffel-Socke','Wenn du sie nicht trägst, wird sie größer.','<path d="M66 20h62v74q0 14 16 22 26 12 26 28 0 20-28 20H96q-30 0-30-34z" fill="#f2f4ef"/><path d="M66 20h62v22H66zM150 122q20 10 20 22 0 20-28 20h-8q14-20 16-42z" fill="#ff7a3d"/><path d="M34 40q-12 10 0 20t0 20M164 34q12 10 0 20t0 20" stroke="#8fd14a" stroke-width="7" fill="none" stroke-linecap="round"/>'+eye(84,68,11)+eye(112,68,11)+mouth(98,92,18)],
+ ['Montags-Golem','Schwer, grau und immer zu früh da.','<path d="M52 50l24-28h52l22 30-6 62H56z" fill="#8b8f96"/><path d="M30 78l26-14 6 46-28 10zM170 78l-26-14-6 46 28 10z" fill="#74787f"/><path d="M62 114h30v46H58zM108 114h30l4 46h-34z" fill="#666a71"/><path d="M76 22l10 20-8 18M128 50l-10 14 8 16" stroke="#5b5f66" stroke-width="4" fill="none"/><path d="M66 62h26v12H66zM108 62h26v12h-26z" fill="#ffb02e"/><path d="M78 92h44" stroke="#14171a" stroke-width="8" stroke-linecap="round"/>'],
+ ['Keks-Kobold','Er klaut dir die Lust, nicht die Kekse.','<path d="M38 62q-28-22-30-40 30 0 48 22zM162 62q28-22 30-40-30 0-48 22z" fill="#5f9e2f"/><circle cx="100" cy="92" r="60" fill="#7cc142"/><path d="M52 58q48-44 96 0-48-14-96 0z" fill="#c43c3c"/><circle cx="100" cy="26" r="9" fill="#ffd34d"/>'+eye(76,86,13)+eye(124,86,13)+mouth(100,112,26)+'<circle cx="154" cy="140" r="22" fill="#d79a55"/><g fill="#5b3517"><circle cx="146" cy="134" r="4"/><circle cx="160" cy="142" r="4"/><circle cx="150" cy="150" r="3"/></g>']];
+const weekNo=w=>Math.round(parse(w).getTime()/6048e5),art=i=>'<svg viewBox="0 0 200 180" aria-hidden="true">'+B[i][2]+'</svg>';
+/* one training day hits with 8, each set with 1. Rest days are part of it: from day 6 on days count no more. */
+const hit=r=>Math.min(5,r.d)*8+Math.min(50,r.s);
+function fight(){
+ const w=weekStart(todayKey()),i=((weekNo(w)%B.length)+B.length)%B.length,all=window.mfitCircle?.table()||[],act=all.filter(x=>x.me||x.r.w>=shift(w,-7)).map(x=>({me:x.me,n:x.r.n,v:x.r.w===w?hit(x.r):0})).sort((a,b)=>b.v-a.v);
+ const hp=45*Math.max(1,act.length),dmg=act.reduce((a,x)=>a+x.v,0),my=act.find(x=>x.me)?.v||0,s=obj('mfit_boss_v264');
+ if(dmg>=hp&&my>0&&!(w in s)){s[w]=i;if(write('mfit_boss_v264',s))fresh=true;}
+ return {w,i,hp,left:w in s?0:Math.max(0,hp-dmg),l:act,my,won:w in s};
+}
+let fresh=false;const won=()=>Object.keys(obj('mfit_boss_v264')).length;
+function boss(){
+ const f=fight(),b=B[f.i],pc=f.left/f.hp*100,b0=sheet(b[0],'<div class="bo'+(f.won?' won':'')+'"><div class="bo-a">'+art(f.i)+'</div><p>'+(f.won?'Besiegt! Am Montag kommt der nächste.':b[1])+'</p><div class="bo-h" role="img" aria-label="Lebenspunkte: '+num(f.left)+' von '+num(f.hp)+'"><i style="width:'+pc+'%"></i></div><b>'+num(f.left)+' von '+num(f.hp)+' Lebenspunkten</b></div><h3>Treffer diese Woche</h3><div class="bo-l">'+f.l.map(x=>'<div class="'+(x.me?'me':'')+'"><b translate="no">'+(x.me?window.mfitTr?.('Du')??'Du':esc(x.n))+'</b><span class="m2-bar"><span style="width:'+Math.min(100,x.v/90*100)+'%"></span></span><em>'+num(x.v)+'</em></div>').join('')+'</div><p class="m2-fine">Jeder Trainingstag trifft mit 8, jeder Satz mit 1. Ab dem 6. Tag zählen Tage nicht mehr. Pausen gehören dazu.</p>'+(f.won?'':'<button type="button" class="m2-block" data-go>Jetzt trainieren</button>')+'<button type="button" class="secondary m2-block" data-fr>Freunde dazuholen</button>',{tall:true});
+ b0.querySelector('[data-go]')?.addEventListener('click',()=>{closeSheet();window.mfit194Navigate('training','workout');});b0.querySelector('[data-fr]').addEventListener('click',()=>{closeSheet();window.mfitCircle.open();});
+ if(fresh&&f.won){fresh=false;window.mfitMotion?.party();}
+ const a=b0.querySelector('.bo-a');a.addEventListener('click',()=>{a.classList.remove('hit');void a.offsetWidth;a.classList.add('hit');navigator.vibrate?.(20);});
+}
+const row=()=>{const f=fight();return '<button type="button" class="m2-block-card bo-row" data-play="boss">'+art(f.i)+'<span><small>'+(f.won?'Boss besiegt':'Boss der Woche')+'</small><b>'+B[f.i][0]+'</b><span class="bo-h"><i style="width:'+f.left/f.hp*100+'%"></i></span></span>'+ico('right')+'</button>';};
+
+/* ---------- coins and shop ---------- */
+const BG=[['polar','Nordlicht',120],['sonne','Abendsonne',120],['meer','Ozean',160],['sterne','Sterne',200],['wiese','Frühling',200]],PRICE={feuer:80,eis:120,wald:120,nacht:160,rosa:200,held:400};
+const st=()=>{const s=obj('mfit_shop_v264'),all=[...Object.keys(PRICE),...BG.map(x=>x[0])];return {own:(Array.isArray(s.own)?s.own:[]).filter((x,i,l)=>all.includes(x)&&l.indexOf(x)===i),bg:BG.some(x=>x[0]===s.bg)?s.bg:''};},owns=id=>st().own.includes(id),cost=id=>PRICE[id]??BG.find(x=>x[0]===id)?.[2]??0;
+function earned(){const e=read('mfit_endurance_v210',[]),d=new Set([...workoutLogs,...(Array.isArray(e)?e:[])].map(x=>x?.date).filter(x=>x&&x<=todayKey())),w={};d.forEach(x=>{const k=weekStart(x);w[k]=(w[k]||0)+1;});const full=Object.values(w).filter(n=>n>=U.weekGoal()).length;return d.size*10+full*20+Object.keys(obj('mfit_badges_v231')).length*15+won()*40;}
+const coins=()=>Math.max(0,earned()-st().own.reduce((a,x)=>a+cost(x),0)),coin='<i class="co" aria-hidden="true"></i>';
+function paintBg(){const b=st();if(b.bg&&b.own.includes(b.bg))document.documentElement.dataset.mbg=b.bg;else delete document.documentElement.dataset.mbg;}
+function buy(id,n){const s=st(),c=cost(id);if(s.own.includes(id))return false;if(coins()<c){toast('Dir fehlen noch '+num(c-coins())+' Münzen. Trainiere weiter!');return false;}s.own.push(id);if(!write('mfit_shop_v264',s))return false;toast(n+' gehört jetzt dir');window.mfitMotion?.party();return true;}
+function shop(){
+ const b=sheet('Shop','<div class="sh-c"></div><h3>Outfits für deine Figur</h3><div class="sh-g" data-o></div><h3>Hintergründe</h3><div class="sh-g" data-b></div><p class="m2-fine">10 Münzen für jeden Trainingstag, 20 für jede volle Woche, 15 für jedes Abzeichen, 40 für jeden Boss. Echtes Geld gibt es hier nicht.</p>',{tall:true});
+ const O=window.mfitFun.outfits.filter(o=>o[4]==='shop');
+ const show=()=>{const s=st(),wear=read('mfit_outfit_v254',''),c=coins();b.querySelector('.sh-c').innerHTML=coin+'<b>'+num(c)+'</b><span>Münzen</span>';
+  const btn=(id,n,on,pic)=>'<button type="button" data-id="'+id+'" data-n="'+n+'" aria-pressed="'+on+'" class="'+(s.own.includes(id)?'own':c<cost(id)?'no':'')+'">'+pic+'<b>'+n+'</b><small>'+(on?'Ausgewählt':s.own.includes(id)?'Gehört dir':coin+num(cost(id)))+'</small></button>';
+  b.querySelector('[data-o]').innerHTML=O.map(o=>btn(o[0],o[1],wear===o[0]&&s.own.includes(o[0]),'<i class="fg-s" style="--t:'+o[3].top+';--h:'+o[3].shorts+'"></i>')).join('');b.querySelector('[data-b]').innerHTML=BG.map(x=>btn(x[0],x[1],s.bg===x[0],'<i class="sh-b" data-mb="'+x[0]+'"></i>')).join('');};show();
+ b.addEventListener('click',e=>{const t=e.target.closest('[data-id]');if(!t)return;const id=t.dataset.id,isB=BG.some(x=>x[0]===id);if(!owns(id)){const n=t.dataset.n;if(coins()>=cost(id)&&!t.classList.contains('ask')){b.querySelectorAll('.ask').forEach(x=>x.classList.remove('ask'));t.classList.add('ask');t.querySelector('small').textContent='Nochmal tippen';return;}if(!buy(id,n))return show();}
+  if(isB){const s=st();s.bg=s.bg===id?'':id;write('mfit_shop_v264',s);paintBg();}else{write('mfit_outfit_v254',id);window.mfitLookChanged?.();}show();U.refresh();});
+}
+
+/* ---------- record moment ---------- */
+function record(e,x){
+ if(e.rec)return false;const old=workoutLogs.filter(l=>l.exercise?.toLowerCase()===e.name.toLowerCase());if(new Set(old.map(l=>l.date)).size<2)return false;
+ const kg=parseFloat(x.kg)||0,r=parseInt(x.reps)||0,ow=Math.max(0,...old.map(l=>Number(l.weight)||0)),or=Math.max(0,...old.filter(l=>!(Number(l.weight)>0)).map(l=>Number(l.reps)||0));
+ const v=kg>ow&&ow>0?[num(kg,1)+' kg','Vorher: '+num(ow,1)+' kg']:!kg&&!ow&&r>or&&or>0?[num(r)+' '+(e.unit||'Wdh.'),'Vorher: '+num(or)+' '+(e.unit||'Wdh.')]:null;if(!v)return false;setTimeout(()=>golden(e.name,v),60);return true;
+}
+function golden(name,v){
+ document.querySelector('.rc-g')?.remove();const w=document.createElement('div'),p=obj('mfit_figure_v254').p,src=typeof p==='string'&&/^data:image\/(webp|png|jpeg);base64,[\w+/=]+$/.test(p)?p:'./img/hero/stand.webp?v=264';w.className='rc-g';w.setAttribute('role','status');w.innerHTML='<div class="rc-r" aria-hidden="true"></div><img src="'+src+'" alt=""><p>Neuer Rekord!</p><b>'+esc(v[0])+'</b><span>'+esc(name)+'</span><small>'+esc(v[1])+'</small>';document.body.appendChild(w);
+ const bye=()=>{w.classList.add('out');setTimeout(()=>w.remove(),300);};w.addEventListener('click',bye);setTimeout(bye,3200);navigator.vibrate?.([60,40,60,40,160]);if(!calm())window.mfitMotion?.party();
+ const o=window.mfitSession?.tools?.opt?.();if(!o?.voice&&!window.mfitVoice?.tracking?.())try{const a=new (window.AudioContext||window.webkitAudioContext)();[523,659,784,1047].forEach((f,i)=>{const s=a.createOscillator(),g=a.createGain(),t=a.currentTime+i*.12;s.type='triangle';s.frequency.value=f;g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.16,t+.02);g.gain.exponentialRampToValueAtTime(.0001,t+(i===3?.7:.2));s.connect(g).connect(a.destination);s.start(t);s.stop(t+.8);});setTimeout(()=>a.close(),1800);}catch(e){}
+}
+
+/* ---------- trophy room ---------- */
+const MET=['#f5c542','#cfd8df','#e08a4f','#7fd3ff'],tone=b=>/100|200|12|★|B10/.test(b[2])?0:/50|25|8|14|30/.test(b[2])?1:/^k|^g|^b|^ch|^ny/.test(b[0])?3:2;
+const troph=(b,on)=>'<button type="button" class="tr-t'+(on?' on':'')+'" data-tr="'+b[0]+'" style="--m:'+MET[tone(b)]+'" aria-label="'+esc(b[1])+(on?'':', noch offen')+'"><span class="tr-c">'+(on?[0,1,2,3,4].map(i=>'<i style="--z:'+(i*2-4)+'px"></i>').join('')+'<em class="f">'+b[2]+'</em><em class="k">M</em>':'<em class="f">'+b[2]+'</em>')+'</span><span class="tr-s"></span></button>';
+function room(){
+ const h=obj('mfit_badges_v231'),L=window.mfitMore.badges(),on=L.filter(b=>h[b[0]]),all=[...on.sort((a,b)=>String(h[b[0]]).localeCompare(h[a[0]])),...L.filter(b=>!h[b[0]])],rows=[];for(let i=0;i<all.length;i+=4)rows.push(all.slice(i,i+4));
+ const b=sheet('Trophäenraum','<p class="tr-i" aria-live="polite"><b>'+num(on.length)+' von '+num(L.length)+'</b><span>'+(on.length?'Tippe auf eine Trophäe. Wisch zum Drehen.':'Nach deinem ersten Training steht hier schon etwas.')+'</span></p><div class="tr-w"><div class="tr-r">'+rows.map(r=>'<div class="tr-b">'+r.map(x=>troph(x,!!h[x[0]])).join('')+'</div>').join('')+'</div></div>',{tall:true}),r=b.querySelector('.tr-r'),inf=b.querySelector('.tr-i');
+ b.addEventListener('click',e=>{const t=e.target.closest('[data-tr]');if(!t)return;const x=L.find(q=>q[0]===t.dataset.tr),d=h[x[0]];inf.innerHTML='<b>'+esc(x[1])+'</b><span>'+(d?/^\d{4}-/.test(d)?'Geschafft am '+parse(d).toLocaleDateString('de-AT',{day:'numeric',month:'long',year:'numeric'}):'Geschafft':'Noch offen: '+num(x[4])+' '+esc(x[5]))+'</span>';if(d){const c=t.querySelector('.tr-c');c.classList.remove('go');void c.offsetWidth;c.classList.add('go');window.mfitMotion?.burst(t,null,12);}});
+ let q=null;const w=b.querySelector('.tr-w');w.addEventListener('pointerdown',e=>q=e.clientX);w.addEventListener('pointermove',e=>{if(q!==null)r.style.setProperty('--ry',Math.max(-38,Math.min(38,(e.clientX-q)*.35))+'deg');});['pointerup','pointercancel','pointerleave'].forEach(k=>w.addEventListener(k,()=>{q=null;r.style.setProperty('--ry','0deg');}));
+}
+const card=()=>row()+'<div class="pl-two"><button type="button" data-play="shop">'+coin+'<span><b>'+num(coins())+'</b><small>Münzen · Shop</small></span></button><button type="button" data-play="room"><i aria-hidden="true">🏆</i><span><b>'+num(Object.keys(obj('mfit_badges_v231')).length)+'</b><small>Trophäenraum</small></span></button></div>';
+document.addEventListener('click',e=>{const b=e.target.closest('[data-play]');if(b)({boss,shop,room})[b.dataset.play]?.();});
+if(window.mfitSearch?.commands)window.mfitSearch.commands.push(['Boss-Kampf','monster gegner freunde woche spiel',boss,'Mehr'],['Shop','münzen outfit hintergrund kaufen',shop,'Mehr'],['Trophäenraum','abzeichen pokale medaillen 3d',room,'Mehr']);
+paintBg();window.mfitPlay={boss,row,card,shop,room,record,golden,won,coins,earned,owns,fight,bosses:B,art};U.refresh();
+})();

@@ -32,6 +32,46 @@ function isPushEndpoint(value: unknown): value is string {
 }
 const isKey = (value: unknown) => typeof value === "string" && /^[A-Za-z0-9+\/_=-]{10,200}$/.test(value);
 
+// Texts live here, the device only sends times. The app on the phone changes the text if the thing is already done.
+const KINDS = ["breakfast", "lunch", "snack", "dinner", "water", "log", "train"];
+const TEXTS: Record<string, Record<string, [string, string]>> = {
+  de: {
+    breakfast: ["Guten Morgen ☀️", "Zeit fürs Frühstück. Trag es danach kurz ein."],
+    lunch: ["Mittagspause 🍝", "Iss etwas Gutes und trag es in MFit ein."],
+    snack: ["Kleine Stärkung? 🍎", "Ein Snack gibt dir Energie für den Rest des Tages."],
+    dinner: ["Zeit fürs Abendessen 🥗", "Lass es dir schmecken und trag es kurz ein."],
+    water: ["Kurz trinken 💧", "Ein Glas Wasser tut jetzt gut."],
+    log: ["Alles eingetragen? 📝", "Schau kurz, ob in deinem Tagebuch noch etwas fehlt."],
+    train: ["Bereit fürs Training? 💪", "Keine Zeit? Zehn Minuten reichen auch."],
+  },
+  en: {
+    breakfast: ["Good morning ☀️", "Time for breakfast. Add it afterwards."],
+    lunch: ["Lunch break 🍝", "Eat something good and add it in MFit."],
+    snack: ["A little boost? 🍎", "A snack gives you energy for the rest of the day."],
+    dinner: ["Time for dinner 🥗", "Enjoy your meal and add it quickly."],
+    water: ["Have a drink 💧", "A glass of water would do you good now."],
+    log: ["Everything logged? 📝", "Take a quick look if something is missing in your diary."],
+    train: ["Ready to train? 💪", "No time? Ten minutes are enough too."],
+  },
+  ru: {
+    breakfast: ["Доброе утро ☀️", "Время завтрака. Потом быстро запиши его."],
+    lunch: ["Обед 🍝", "Поешь вкусно и запиши это в MFit."],
+    snack: ["Небольшой перекус? 🍎", "Перекус даст энергию на остаток дня."],
+    dinner: ["Время ужина 🥗", "Приятного аппетита! И быстро запиши."],
+    water: ["Попей воды 💧", "Стакан воды сейчас будет кстати."],
+    log: ["Всё записано? 📝", "Проверь, не забыто ли что-то в дневнике."],
+    train: ["Готов к тренировке? 💪", "Нет времени? Хватит и десяти минут."],
+  },
+};
+const CLOCK = /^([01]\d|2[0-3]):[0-5]\d$/;
+function cleanList(value: unknown) {
+  if (!Array.isArray(value)) return null;
+  const seen = new Set<string>();
+  return value.filter((x) => x && KINDS.includes(x.k) && typeof x.t === "string" && CLOCK.test(x.t))
+    .map((x) => ({ k: x.k as string, t: x.t as string }))
+    .filter((x) => !seen.has(x.k + x.t) && seen.add(x.k + x.t)).slice(0, 12);
+}
+
 function configurePush() {
   const publicKey = Deno.env.get("VAPID_PUBLIC_KEY");
   const privateKey = Deno.env.get("VAPID_PRIVATE_KEY");
@@ -54,6 +94,19 @@ function localClock(timeZone: string) {
   }).formatToParts(new Date());
   const values = Object.fromEntries(parts.map((part) => [part.type, part.value]));
   return { date: values.year + "-" + values.month + "-" + values.day, time: values.hour + ":" + values.minute };
+}
+
+// deno-lint-ignore no-explicit-any
+async function deliver(admin: any, row: any, payload: Record<string, string>) {
+  try {
+    await webpush.sendNotification(row.subscription, JSON.stringify(payload), { TTL: 1800, urgency: "normal" });
+    return true;
+  } catch (error) {
+    const statusCode = (error as { statusCode?: number }).statusCode;
+    if (statusCode === 404 || statusCode === 410) await admin.from("push_subscriptions").delete().eq("endpoint", row.endpoint);
+    else console.error("Push delivery failed:", statusCode || error);
+    return false;
+  }
 }
 
 Deno.serve(async (req) => {
@@ -94,6 +147,7 @@ Deno.serve(async (req) => {
           mealEnabled: settings.mealEnabled !== false,
           mealTime: /^([01]\d|2[0-3]):[0-5]\d$/.test(settings.mealTime || "") ? settings.mealTime : "14:00",
           mealName: ["Frühstück", "Mittagessen", "Abendessen"].includes(settings.mealName) ? settings.mealName : "Mittagessen",
+          ...(Array.isArray(settings.list) ? { list: cleanList(settings.list), lang: ["de", "en", "ru"].includes(settings.lang) ? settings.lang : "de" } : {}),
         },
         timezone,
         device_token_hash: tokenHash,
@@ -125,6 +179,24 @@ Deno.serve(async (req) => {
         if (error) throw error;
       }
       return reply({ saved: true });
+    }
+
+    if (action === "test") {
+      const deviceToken = body.deviceToken;
+      if (!isPushEndpoint(body.endpoint) || typeof deviceToken !== "string" || !/^[a-f0-9]{64}$/.test(deviceToken)) return reply({ error: "Geräteberechtigung fehlt oder ist ungültig." }, 400);
+      configurePush();
+      const admin = getAdmin();
+      const { data: row, error } = await admin.from("push_subscriptions").select("endpoint,subscription,settings")
+        .eq("endpoint", body.endpoint).eq("device_token_hash", await hashDeviceToken(deviceToken)).maybeSingle();
+      if (error) throw error;
+      if (!row) return reply({ error: "Dieses Gerät ist nicht angemeldet." }, 404);
+      const now = localClock("UTC");
+      const { data: mine, error: claimError } = await admin.rpc("mfit_push_claim", { p_endpoint: row.endpoint, p_key: "test@" + now.time, p_date: now.date });
+      if (claimError) throw claimError;
+      if (mine !== true) return reply({ error: "Bitte warte eine Minute." }, 429);
+      const lang = row.settings?.lang;
+      const ok = await deliver(admin, row, { title: "MFit 💪", body: lang === "en" ? "Notifications work!" : lang === "ru" ? "Уведомления работают!" : "Benachrichtigungen funktionieren!", tag: "mfit-test", kind: "test" });
+      return reply({ sent: ok }, ok ? 200 : 502);
     }
 
     if (action === "unsubscribe") {
@@ -160,6 +232,18 @@ Deno.serve(async (req) => {
         if (!isPushEndpoint(row.endpoint)) continue;
         const clock = localClock(row.timezone || "Europe/Vienna");
         const settings = row.settings || {};
+        if (Array.isArray(settings.list)) {
+          for (const item of settings.list) {
+            if (item.t !== clock.time) continue;
+            const text = (TEXTS[settings.lang] || TEXTS.de)[item.k];
+            if (!text) continue;
+            const { data: mine, error: claimError } = await admin.rpc("mfit_push_claim", { p_endpoint: row.endpoint, p_key: item.k + "@" + item.t, p_date: clock.date });
+            if (claimError) { console.error("claim failed:", claimError.message); continue; }
+            if (mine !== true) continue;
+            if (await deliver(admin, row, { title: text[0], body: text[1], tag: "mfit-" + item.k, kind: item.k })) sent++; else removed++;
+          }
+          continue;
+        }
         const jobs = [];
         if (settings.waterEnabled !== false && settings.waterTime === clock.time && row.last_water_date !== clock.date) {
           jobs.push({ kind: "water", title: "Zeit für eine Trinkpause 💧", body: "Denk daran, etwas zu trinken und deinen Wassereintrag in MFit zu aktualisieren.", field: "last_water_date" });
