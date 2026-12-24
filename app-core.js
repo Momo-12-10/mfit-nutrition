@@ -17,6 +17,8 @@ function resetThemeColor(){applyThemeColor(defaultThemeColor);}
 const storage={get:key=>{try{return localStorage.getItem(key)}catch(e){return null}},set:(key,value)=>{try{localStorage.setItem(key,value)}catch(e){}}};
 function mfitDateKey(d=new Date()){const y=d.getFullYear(),m=String(d.getMonth()+1).padStart(2,'0'),day=String(d.getDate()).padStart(2,'0');return y+'-'+m+'-'+day}
 let selectedDate=mfitDateKey(),historyCursor=mfitDateKey(),historyMode='day';
+/* leere Einträge aus beschädigten Listen entfernen, damit die App immer startet */
+['mfit_entries','mfit_workout_logs','mfit_weight_history','mfit_recovery_logs'].forEach(k=>{try{const v=JSON.parse(localStorage.getItem(k)||'[]');if(Array.isArray(v)&&v.some(x=>!x||typeof x!=='object'))localStorage.setItem(k,JSON.stringify(v.filter(x=>x&&typeof x==='object')))}catch(e){}});
 let data=(()=>{try{const v=JSON.parse(storage.get('mfit_entries')||'[]');return Array.isArray(v)?v.filter(x=>x&&typeof x==='object'):[]}catch(e){return []}})();
 let mfitMigratedDates=false;data.forEach(e=>{if(!e.date){e.date=mfitDateKey();mfitMigratedDates=true}});if(mfitMigratedDates)storage.set('mfit_entries',JSON.stringify(data));
 let nutritionBase={kcal:0,protein:0,carbs:0,fat:0,fiber:0,sugar:0,addedSugar:0,freeSugar:0,vitc:0,vitd:0,calcium:0,iron:0,magnesium:0,potassium:0,zinc:0,b12:0};
@@ -36,7 +38,7 @@ function mfitRollWaterDay(){
 mfitRollWaterDay();
 let stepCount=(()=>{const day=mfitDateKey();return storage.get('mfit_steps_day')===day?(Number(storage.get('mfit_steps'))||0):0})();
 let stepGoal=8000,stepActive=false,stepLastPeak=0,stepBaseline=null,stepMotionHandler=null;
-let weightHistory=(()=>{try{return JSON.parse(storage.get('mfit_weight_history')||'[]')}catch(e){return []}})();
+let weightHistory=(()=>{try{const v=JSON.parse(storage.get('mfit_weight_history')||'[]');return Array.isArray(v)?v.filter(x=>x&&typeof x==='object'&&typeof x.date==='string'):[]}catch(e){return []}})();
 let goals=(()=>{try{const v=JSON.parse(storage.get('mfit_goals')||'{"kcal":2800,"protein":150}');return {kcal:Number(v.kcal)||2800,protein:Number(v.protein)||150}}catch(e){return {kcal:2800,protein:150}}})();
 const presets=[
 {name:'Skyr natur',kcal:63,protein:11,carbs:4,fat:.2,fiber:0,drink:0},
@@ -137,7 +139,7 @@ function setNutritionFromProduct(n){nutritionBase={kcal:Number(n['energy-kcal_10
   const close=document.createElement('button');close.textContent='Scanner schließen';close.className='secondary';close.onclick=()=>closeScanner();
   torch.onclick=async()=>{if(!scanner||!started)return;try{await scanner.applyVideoConstraints({advanced:[{torch:!torchOn}]});torchOn=!torchOn;torch.textContent=torchOn?'Licht ausschalten':'Licht einschalten';}catch(e){hint.textContent='Die Taschenlampe wird von dieser Kamera oder diesem Browser nicht unterstützt.'}};
   controls.append(torch,close);overlay.append(title,reader,hint,controls);document.body.append(overlay);
-  if(!window.Html5Qrcode)await new Promise((resolve,reject)=>{const script=document.createElement('script');script.src='./vendor/html5-qrcode.min.js?v=234';script.onload=resolve;script.onerror=()=>reject(new Error('Scanner-Bibliothek konnte nicht geladen werden'));document.head.append(script);});
+  if(!window.Html5Qrcode)await new Promise((resolve,reject)=>{const script=document.createElement('script');script.src='./vendor/html5-qrcode.min.js?v=235';script.onload=resolve;script.onerror=()=>reject(new Error('Scanner-Bibliothek konnte nicht geladen werden'));document.head.append(script);});
   if(finished)return;
   const formats=[Html5QrcodeSupportedFormats.EAN_13,Html5QrcodeSupportedFormats.EAN_8,Html5QrcodeSupportedFormats.UPC_A,Html5QrcodeSupportedFormats.UPC_E,Html5QrcodeSupportedFormats.CODE_128].filter(x=>x!==undefined);
   scanner=new Html5Qrcode('mfit-barcode-reader',{formatsToSupport:formats,verbose:false});
@@ -698,13 +700,20 @@ function mfitApplyDataSnapshot(entries,options={}){
  }
  return Object.keys(clean).length;
 }
-function downloadMfitBackup(){
+/* iPhone: installed web apps cannot always download, the share sheet offers "In Dateien sichern". */
+async function mfitSaveFile(blob,name){
+ const file=typeof File==='function'?new File([blob],name,{type:blob.type}):null;
+ if(file&&navigator.maxTouchPoints>0&&navigator.canShare?.({files:[file]})){
+  try{await navigator.share({files:[file]});return 'shared';}catch(e){if(e?.name==='AbortError')return 'cancelled';}
+ }
+ const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),60000);return 'downloaded';
+}
+async function downloadMfitBackup(){
  const payload={app:'MFit Performance',formatVersion:1,exportedAt:new Date().toISOString(),ownerId:localStorage.getItem(MFIT_CLOUD_OWNER_KEY),data:mfitCaptureLocalData()};
  try{
   const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});
-  const url=URL.createObjectURL(blob),a=document.createElement('a');
-  a.href=url;a.download='mfit-backup-'+mfitDateKey()+'.json';
-  document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
+  const r=await mfitSaveFile(blob,'mfit-backup-'+mfitDateKey()+'.json');
+  if(r==='cancelled'){if($('backupStatus'))$('backupStatus').textContent='Backup nicht gespeichert. Tippe noch einmal und wähle „In Dateien sichern“.';return;}
   if($('backupStatus'))$('backupStatus').textContent='Backup erstellt: '+Object.keys(payload.data).length+' Datensätze/Einstellungen gesichert. Bewahre die Datei an einem sicheren Ort auf.';
  }catch(e){if($('backupStatus'))$('backupStatus').textContent='Backup konnte nicht erstellt werden. Prüfe den verfügbaren Gerätespeicher.';}
 }

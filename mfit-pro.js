@@ -81,8 +81,8 @@ function exportWeek(){
  const ds=days(),f=foods(),w=workouts();
  const rows=[['Datum','Lebensmittel-Einträge','Kalorien_kcal','Protein_g','Kohlenhydrate_g','Fett_g','Trainingseinträge','Trainingsvolumen_kg']];
  ds.forEach(d=>{const fd=f.filter(x=>(x.date||today())===d),wd=w.filter(x=>x.date===d);const sum=k=>fd.reduce((s,x)=>s+(Number(x[k])||0),0);rows.push([d,fd.length,Math.round(sum('kcal')),Math.round(sum('protein')*10)/10,Math.round(sum('carbs')*10)/10,Math.round(sum('fat')*10)/10,wd.length,Math.round(wd.reduce((s,x)=>s+(Number(x.sets)||0)*(Number(x.reps)||0)*(Number(x.weight)||0),0))]);});
- const csv='\\uFEFF'+rows.map(row=>row.map(v=>'"'+String(v).replace(/"/g,'""')+'"').join(';')).join('\\r\\n');
- const blob=new Blob([csv],{type:'text/csv;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='mfit-wochenreport-'+today()+'.csv';document.body.appendChild(a);a.click();a.remove();URL.revokeObjectURL(url);
+ const csv='\uFEFF'+rows.map(row=>row.map(v=>'"'+String(v).replace(/"/g,'""')+'"').join(';')).join('\r\n');
+ mfitSaveFile(new Blob([csv],{type:'text/csv'}),'mfit-wochenreport-'+today()+'.csv');
 }
 
 function boot(){install();installExtra();refresh();['render','renderFitness','saveRecovery','addWorkout','removeWorkout'].forEach(hook);document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh();});}

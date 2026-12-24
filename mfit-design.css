@@ -621,3 +621,7 @@ main .c-row{display:grid;grid-template-columns:1fr auto;gap:6px 10px;width:100%;
 .m2-train.hero h2{hyphens:auto;overflow-wrap:break-word;font-size:30px}
 .m2-train.hero img{width:100%;height:190px;object-fit:contain;object-position:center bottom;margin:-6px 0 -2px;filter:drop-shadow(0 10px 10px rgba(20,40,0,.28))}
 .m2-train.hero button{grid-column:1/-1;margin-top:0;position:relative}
+
+/* v235 landscape and large text */
+@media(max-height:480px) and (orientation:landscape){header.mfit-app-header{padding-block:calc(2px + env(safe-area-inset-top)) 2px}.mfit194-nav button{min-height:44px;padding-block:3px}#m2Plus{width:44px;height:44px;min-height:44px}.m2-sheet{max-height:96dvh}}
+main,.m2-sheet{hyphens:auto}

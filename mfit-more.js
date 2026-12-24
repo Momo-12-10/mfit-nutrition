@@ -5,13 +5,13 @@
 const U=window.mfitUI,{sheet,closeSheet,toast,ico,esc,num,todayKey}=U,$=id=>document.getElementById(id);
 const read=(k,f)=>{try{return JSON.parse(localStorage.getItem(k))??f}catch(e){return f}},write=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){toast('Speicher voll. Bitte zuerst ein Backup erstellen.');return false}};
 const shift=mfitAddDays,parse=mfitParseDate,wk=k=>shift(k,-((parse(k).getDay()+6)%7)),fmt=(k,o={day:'numeric',month:'short'})=>parse(k).toLocaleDateString('de-AT',o);
-const end=()=>{const v=read('mfit_endurance_v210',[]);return Array.isArray(v)?v:[]},vol=r=>r.reduce((s,x)=>s+(+x.sets||0)*(+x.reps||0)*(+x.weight||0),0),sum=(r,f)=>r.reduce((s,x)=>s+(Number(x[f])||0),0);
+const end=()=>{const v=read('mfit_endurance_v210',[]);return Array.isArray(v)?v.filter(x=>x&&typeof x.date==='string'):[]},vol=r=>r.reduce((s,x)=>s+(+x.sets||0)*(+x.reps||0)*(+x.weight||0),0),sum=(r,f)=>r.reduce((s,x)=>s+(Number(x[f])||0),0);
 const between=(r,a,b)=>r.filter(x=>x.date>=a&&x.date<=b);
 const plural=(n,a,b)=>num(n)+' '+(n===1?a:b);
 
 /* ---------- habits ---------- */
 const DEF=[{id:'h1',name:'10 Min. Beweglichkeit'},{id:'h2',name:'Vor Mitternacht schlafen'},{id:'h3',name:'Obst oder Gemüse zu jeder Mahlzeit'}];
-const habits=()=>{const v=read('mfit_habits_v231',null)||{};return {list:Array.isArray(v.list)?v.list:null,log:v.log&&typeof v.log==='object'?v.log:{}}};
+const habits=()=>{const v=read('mfit_habits_v231',null)||{};return {list:Array.isArray(v.list)?v.list.filter(x=>x&&x.id&&x.name):null,log:v.log&&typeof v.log==='object'?v.log:{}}};
 function habitsCard(k){
  const h=habits();if(!h.list)return k===todayKey()?'<section class="m2-block-card"><div class="m2-rowhead"><h2>Gewohnheiten</h2></div><p class="m2-empty">Hak jeden Tag ab, was dir wichtig ist, zum Beispiel Schlaf oder Beweglichkeit.</p><button type="button" class="secondary m2-block" data-mx="habits">Gewohnheiten auswählen</button></section>':'';
  if(!h.list.length)return '';

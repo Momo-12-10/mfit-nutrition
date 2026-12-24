@@ -3,7 +3,7 @@
 'use strict';
 const U=window.mfitUI,{sheet,closeSheet,toast,ico,esc,num,mapMuscle}=U,$=id=>document.getElementById(id);
 const read=(k,f)=>{try{return JSON.parse(localStorage.getItem(k))??f}catch(e){return f}},write=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){toast('Speicher voll. Bitte zuerst ein Backup erstellen.');return false}};
-const templates=()=>{const v=read('mfit_templates_v231',[]);return Array.isArray(v)?v:[]};
+const templates=()=>{const v=read('mfit_templates_v231',[]);return Array.isArray(v)?v.filter(t=>t&&t.id&&Array.isArray(t.ex)):[]};
 const LEGS=['Beine','Gesäß','Waden'];
 const secs=e=>{const n=Number((String(e.reps).match(/\d+/g)||[10]).at(-1)),w=e.unit==='Min.'?n*60:e.unit==='Sek.'?n+10:n*3.500+8;return e.sets*(w+(Number(e.rest)||90));};
 const minutes=ex=>Math.max(5,Math.round((ex.reduce((s,e)=>s+secs(e),0)+ex.length*45+180)/300)*5);
