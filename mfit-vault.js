@@ -32,9 +32,10 @@ const unlock=(user,e,replace)=>ask('Sicherung öffnen','<p>Diese Sicherung ist v
  if(replace)b.querySelector('[data-new]').onclick=()=>{if(confirm('Die alte Sicherung in der Cloud wird durch die Daten auf diesem Handy ersetzt. Sie ist dann endgültig weg. Fortfahren?'))fin('new');};});
 
 /* cloudEnc: what is in the cloud right now, or null. fresh: new password and new code */
-async function seal(user,data,cloudEnc,fresh){
+async function seal(user,data,cloudEnc,fresh,quiet){
  if(!window.isSecureContext||!S())throw Error('Verschlüsseln geht in diesem Browser nicht. Es wurde nichts gesendet.');
  let k=fresh?null:local(user.id);
+ if(quiet&&(!k||cloudEnc&&k.kid!==cloudEnc.kid))throw Error('key');
  if(!fresh&&okEnc(cloudEnc)){if(k&&k.kid===cloudEnc.kid)k={...k,e:cloudEnc};else{k=await unlock(user,cloudEnc,true);if(k==='new')k=null;}}
  if(!k)k=await setup(user);
  const key=await box(un(k.k)),ad=aad(user.id,k.kid),text=JSON.stringify(data),b=await lock(key,enc(text),ad);

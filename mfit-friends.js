@@ -61,7 +61,7 @@ function receive(s){
 }
 function paste(){const b=sheet('Code einfügen','<p>Kopiere die Nachricht deines Freundes und füge sie hier ein.</p><label for="cCode">Link oder Code</label><textarea id="cCode" rows="4"></textarea><button type="button" class="m2-block" data-ok>Übernehmen</button>');b.querySelector('[data-ok]').onclick=()=>receive($('cCode').value);}
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;if(d.ch)detail(d.ch);else if('cnew' in d)create();else if('cpaste' in d)paste();});
-function hash(){if(!location.hash.startsWith('#c='))return;const h=location.hash;history.replaceState(null,'',location.pathname+location.search);const go=()=>{if(document.querySelector('#onboarding,.mfit-legal-gate')&&localStorage.getItem('mfit_setup_done')!=='1')return setTimeout(go,1500);receive(h);};setTimeout(go,900);}
+function hash(){if(!location.hash.startsWith('#c='))return;window.mfitInvite=true;const h=location.hash;history.replaceState(null,'',location.pathname+location.search);const go=()=>{if(document.querySelector('#onboarding,.mfit-legal-gate')&&localStorage.getItem('mfit_setup_done')!=='1')return setTimeout(go,1500);receive(h);};setTimeout(go,900);}
 window.addEventListener('hashchange',hash);hash();
 window.mfitFriends={pid,myName,setName:v=>{try{localStorage.setItem('mfit_friend_name_v231',txt(v,24))}catch(e){}},card,receive,won:()=>all().filter(c=>value(c)>=c.g).length};U.refresh();
 })();

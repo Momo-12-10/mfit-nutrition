@@ -29,7 +29,7 @@
    else say('Angemeldet als '+(user.email||'MFit-Nutzer')+'. Lokale Daten sind diesem Konto zugeordnet.');
   }
  }
- function vaultButton(){const b=byId('mfitCloudRekey');if(b)b.hidden=!(user&&window.mfitVault?.has(user.id));}
+ function vaultButton(){autoState='';autoRow();const b=byId('mfitCloudRekey');if(b)b.hidden=!(user&&window.mfitVault?.has(user.id));}
  window.mfitCloudRekey=()=>{if(confirm('Neues Passwort und neuen Rettungscode festlegen? MFit macht dabei gleich eine neue Sicherung von diesem Handy. Das alte Passwort und der alte Code gelten dann nicht mehr.'))window.mfitCloudUpload(true);};
  function lock(v){busy=v;document.querySelectorAll('#mfitCloudAccount button').forEach(b=>b.disabled=v);}
  function credentials(){return {email:(byId('mfitCloudEmail')?.value||'').trim(),password:byId('mfitCloudPassword')?.value||''};}
@@ -76,6 +76,26 @@
   const {error}=await client().auth.signOut();if(error)throw error;
   show(null);say('Abgemeldet. Push-Mitteilungen wurden auf diesem Gerät ausgeschaltet. Deine lokalen Daten und die Kontozuordnung bleiben erhalten.');
  });
+ const LAST='__mfit_cloud_last_v1',AUTO='mfit_autobackup_v263',last=()=>{try{const v=JSON.parse(localStorage.getItem(LAST));return v&&user&&v.uid===user.id?v:null}catch(e){return null}},remember=(t,n)=>{try{localStorage.setItem(LAST,JSON.stringify({uid:user.id,t,n}))}catch(e){}};
+ async function put(sealed,n){
+  const {data:back,error}=await client().from('mfit_user_data').upsert({user_id:user.id,data:sealed.payload,updated_at:new Date().toISOString()},{onConflict:'user_id'}).select('updated_at').single();
+  if(error)throw error;sealed.done();remember(back?.updated_at||'',n);
+ }
+ /* once a week, only when it is safe: same account, known key, nobody else saved in between, and not suddenly much less data */
+ async function auto(force){
+  if(localStorage.getItem(AUTO)!=='1'||busy||!user||owner()!==user.id||!window.mfitVault?.has(user.id)||window.mfitPrivate?.on())return 'off';
+  const l=last();if(!l)return 'off';if(!force&&Date.now()-Date.parse(l.t)<6048e5)return 'fresh';busy=true;
+  try{const {data:row,error}=await client().from('mfit_user_data').select('updated_at,enc:data->__mfit_enc').eq('user_id',user.id).maybeSingle();if(error)return 'offline';
+   if(row&&Date.parse(row.updated_at)!==Date.parse(l.t))return 'other';const data=snapshot(),n=JSON.stringify(data).length;if(l.n&&n<l.n*.5)return 'small';
+   data.__mfit_health_data_consent={version:'1.0',acceptedAt:new Date().toISOString(),purpose:'Einwilligung über „Jede Woche automatisch sichern“, Art. 9 Abs. 2 lit. a DSGVO.'};
+   const sealed=await window.mfitVault.seal(user,data,row?.enc||null,false,true);await put(sealed,n);return 'saved';
+  }catch(e){return e.message==='key'?'other':'offline';}finally{busy=false;}
+ }
+ const AT={other:'Pausiert: Ein anderes Handy hat zuletzt gesichert. Lade zuerst die Cloud-Daten oder sichere einmal von Hand.',small:'Pausiert: Auf diesem Handy sind viel weniger Daten als in der letzten Sicherung. Sichere einmal von Hand, wenn das stimmt.'};let autoState='';
+ async function autoRun(force){const r=await auto(force);if(r!=='off'&&r!=='fresh')autoState=r;autoRow();if(AT[r])window.mfitUI?.toast('Die automatische Sicherung ist pausiert.',{label:'Ansehen',run:()=>window.mfit194Navigate('profile','account')});return r;}
+ function autoRow(){const r=byId('mfitAutoRow'),b=byId('mfitAutoBackup'),i=byId('mfitAutoInfo');if(!r)return;r.hidden=!(user&&window.mfitVault?.has(user.id)&&last());b.checked=localStorage.getItem(AUTO)==='1';const l=last();i.textContent=AT[autoState]||(l?.t?'Letzte Sicherung: '+new Date(l.t).toLocaleDateString('de-AT',{day:'numeric',month:'long',year:'numeric'}):'');}
+ byId('mfitAutoBackup')?.addEventListener('change',e=>{if(e.target.checked){if(!confirm('Automatisch sichern? MFit schickt dann einmal pro Woche alle deine Einträge, auch Gesundheitsdaten, verschlüsselt in dein Konto. Du kannst es jederzeit ausschalten.')){e.target.checked=false;return;}localStorage.setItem(AUTO,'1');autoRun();}else localStorage.removeItem(AUTO);});
+ window.mfitCloudAuto=autoRun;
  window.mfitCloudUpload=fresh=>run(async()=>{
   if(!user)throw Error('Bitte zuerst anmelden.');
   const consent=byId('mfitHealthConsent')?.checked===true;
@@ -88,8 +108,7 @@
   if(!window.mfitVault)throw Error('Die Verschlüsselung wurde nicht geladen. Bitte die App neu öffnen. Es wurde nichts gesendet.');
   const {data:row,error:readError}=await client().from('mfit_user_data').select('enc:data->__mfit_enc').eq('user_id',user.id).maybeSingle();if(readError)throw readError;
   const count=Object.keys(data).length,sealed=await window.mfitVault.seal(user,data,row?.enc||null,fresh===true);
-  const {error}=await client().from('mfit_user_data').upsert({user_id:user.id,data:sealed.payload,updated_at:new Date().toISOString()},{onConflict:'user_id'});
-  if(error)throw error;sealed.done();vaultButton();
+  await put(sealed,JSON.stringify(data).length);vaultButton();
   try{localStorage.setItem(OWNER_KEY,user.id)}catch(e){say('Cloud-Backup gespeichert. Die lokale Kontozuordnung konnte nicht gespeichert werden; bestätige sie beim nächsten Upload erneut.');return}
   say('Verschlüsselt in der Cloud gespeichert ('+count+' lokale Datensätze/Einstellungen). Die lokalen Daten sind diesem Konto zugeordnet.');
  });
@@ -103,7 +122,7 @@
   const {data,error}=await client().functions.invoke('delete-mfit-account',{body:{confirmation:'DELETE_MY_ACCOUNT'}});
   if(error)throw error;
   if(!data||data.deleted!==true)throw Error(data&&data.error?data.error:'Das Konto konnte nicht eindeutig gelöscht werden.');
-  try{localStorage.removeItem(OWNER_KEY);localStorage.removeItem('__mfit_cloud_key_v1')}catch(e){}
+  try{localStorage.removeItem(OWNER_KEY);localStorage.removeItem('__mfit_cloud_key_v1');localStorage.removeItem(LAST);localStorage.removeItem(AUTO)}catch(e){}
   user=null;show(null);
   say('Dein MFit-Konto und die Cloud-Daten wurden gelöscht. Deine lokalen Daten auf diesem Gerät bleiben erhalten.');
  });
@@ -114,9 +133,10 @@
   if(error)throw error;if(!data||!data.data)throw Error('Noch kein Cloud-Backup für dieses Konto vorhanden.');
   if(typeof data.data!=='object'||Array.isArray(data.data))throw Error('Das Cloud-Backup ist ungültig.');
   apply(await window.mfitVault.open(user,data.data));
+  remember(data.updated_at||'',0);
   say('Cloud-Backup vom '+(data.updated_at?new Date(data.updated_at).toLocaleString('de-AT'):'unbekannten Datum')+' sicher geladen. MFit wird neu gestartet …');
   setTimeout(()=>location.reload(),700);
  });
- async function init(){try{const {data,error}=await client().auth.getSession();if(error)throw error;show(data.session)}catch(e){say('Cloud momentan nicht verfügbar: '+e.message)}}
+ async function init(){try{const {data,error}=await client().auth.getSession();if(error)throw error;show(data.session);setTimeout(()=>autoRun(),9000)}catch(e){say('Cloud momentan nicht verfügbar: '+e.message)}}
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
 })();

@@ -114,7 +114,7 @@ function row(){
 const RUN={join:()=>open(),paste,open};
 document.addEventListener('click',e=>{const b=e.target.closest('[data-cx]');if(b)RUN[b.dataset.cx]();});
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)soon();});
-function hash(){if(!/^#[gf]=/.test(location.hash))return;const h=location.hash;history.replaceState(null,'',location.pathname+location.search);const go=()=>{if(document.querySelector('#onboarding,.mfit-legal-gate')&&localStorage.getItem('mfit_setup_done')!=='1')return setTimeout(go,1500);if(!receive(h))toast('Dieser Code passt nicht. Kopiere bitte den ganzen Link.');};setTimeout(go,1200);}
+function hash(){if(!/^#[gf]=/.test(location.hash))return;window.mfitInvite=true;const h=location.hash;history.replaceState(null,'',location.pathname+location.search);const go=()=>{if(document.querySelector('#onboarding,.mfit-legal-gate')&&localStorage.getItem('mfit_setup_done')!=='1')return setTimeout(go,1500);if(!receive(h))toast('Dieser Code passt nicht. Kopiere bitte den ganzen Link.');};setTimeout(go,1200);}
 window.addEventListener('hashchange',hash);hash();
 window.mfitCircle={open,card,row,receive,read,clean,points,table,mine,sync,leave,link,paste,state:()=>state,active,has:()=>!!get().code};
 if(window.mfitSearch?.commands)window.mfitSearch.commands.push(['Freunde','bestenliste rangliste gruppe vergleichen leaderboard was machen die anderen',open,'Fortschritt'],['Einladung einfügen','freund gruppe link code beitreten',paste,'Fortschritt']);
