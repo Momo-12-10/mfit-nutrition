@@ -29,7 +29,7 @@ function enter(){
  document.querySelectorAll('.m2-bar span,.m2-macros u,.m2-seg i.on,.mfit-goal-track i,.ms-card .m2-seg i').forEach((e,i)=>{if(v(e)&&e.getClientRects().length){e.style.transformOrigin='left';e.animate([{transform:'scaleX(0)'},{transform:'none'}],{duration:700,delay:200+i%6*60,easing:'cubic-bezier(.2,.9,.25,1)',fill:'backwards'});}});
  document.querySelectorAll('.m2-gaugewrap b,.m2-ringwrap b,.m2-stats b,.m2-charthead b').forEach(b=>v(b)&&count(b));
 }
-const old=window.mfitAfterNavigate;window.mfitAfterNavigate=function(...a){const r=old?.apply(this,a);requestAnimationFrame(enter);return r;};
+let far=()=>{};const old=window.mfitAfterNavigate;window.mfitAfterNavigate=function(...a){const r=old?.apply(this,a);requestAnimationFrame(()=>{far();enter();});return r;};
 /* ---------- taps ---------- */
 const soon=(sel,f)=>setTimeout(()=>{const e=document.querySelector(sel);if(e)f(e);},30);
 document.addEventListener('click',e=>{
@@ -42,6 +42,8 @@ document.addEventListener('click',e=>{
 /* ---------- something to celebrate ---------- */
 new MutationObserver(l=>{for(const r of l)for(const n of r.addedNodes){if(n.nodeType!==1)continue;if(n.id==='m2Sheet'&&n.querySelector('.b-new,.m2-sheet [data-share],.sm-new')||n.matches?.('.z-run')&&0)party();if(n.id==='m2Sheet'){const t=n.querySelector('.m2-sheet-head b')?.textContent||'';if([t,window.mfitDe?.(t)].includes('Training gespeichert'))party();if(!calm())[...n.querySelector('.m2-sheet-body').children].slice(0,9).forEach((e,i)=>e.animate([{opacity:0,transform:'translateY(16px)'},{opacity:1,transform:'none'}],{duration:320,delay:60+i*30,easing:'cubic-bezier(.2,.9,.3,1)',fill:'backwards'}));}}}).observe(document.body,{childList:true});
 let seen='';setInterval(()=>{const t=document.getElementById('m2Toast'),x=t?.classList.contains('on')?t.textContent:'';if(x&&x!==seen&&/Mission geschafft|Neue Bestzeit|geschafft|Neues Abzeichen|Ziel erreicht|New best|mission done|New badge|reached|рекорд|выполнена|Новая награда|достигнута/i.test(x))party();seen=x;const z=document.querySelector('.z-run[data-p=end]');if(z&&!z.dataset.fx){z.dataset.fx='1';party();}},700);
+/* the bars at the top only get a background when content moves below them */
+far=e=>{const m=document.querySelector('main');if(!e||e.target===m||e.target===document)document.body.classList.toggle('fx-scrolled',(m?.scrollTop||0)>4||scrollY>4);};document.addEventListener('scroll',far,{capture:true,passive:true});
 addEventListener('load',()=>setTimeout(enter,120));
 window.mfitMotion={burst,party,enter,count};
 })();

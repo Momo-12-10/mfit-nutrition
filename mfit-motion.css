@@ -6,7 +6,8 @@ html[data-mfit-theme="light"]{--lift:0 1px 0 #fff inset,0 1px 2px rgba(20,40,20,
 body::before{content:"";position:fixed;inset:0 0 auto;height:62vh;z-index:-1;pointer-events:none;background:radial-gradient(70% 60% at 12% 0,color-mix(in srgb,var(--accent) 17%,transparent),transparent),radial-gradient(60% 50% at 100% 18%,color-mix(in srgb,var(--c-water) 13%,transparent),transparent);animation:fxGlow 14s ease-in-out infinite alternate}
 body{background:transparent}
 @keyframes fxGlow{to{transform:translate3d(4%,3%,0) scale(1.12)}}
-header.mfit-app-header,.mfit194-subnav{background:color-mix(in srgb,var(--bg) 58%,transparent);-webkit-backdrop-filter:blur(16px) saturate(1.4);backdrop-filter:blur(16px) saturate(1.4)}
+header.mfit-app-header,.mfit194-subnav{background:transparent}.mfit194-subnav{transition:background-color .2s}
+body.fx-scrolled header.mfit-app-header,body.fx-scrolled .mfit194-subnav{background:var(--bg)}
 /* cards get volume */
 main .m2-block-card,main .m2-energy,main .m2-tile,main .card,main .mfit197-section,main .lf-tile,main .z-row>button,main .z-tiles>button,main .k-grid>button,main .m2-duo>*{background:var(--card);box-shadow:var(--lift)}
 main .card .card,main .m2-block-card .card,main .mfit197-section .card{background:none;box-shadow:none}
