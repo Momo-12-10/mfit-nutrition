@@ -1,0 +1,24 @@
+// v253: the coach answers from the entries, asks before saving, can undo, and speaks three languages
+const {chromium}=require('playwright');const http=require('http'),fs=require('fs'),path=require('path'),assert=require('assert');const root=path.join(__dirname,'..'),mime={'.html':'text/html','.js':'text/javascript','.css':'text/css','.svg':'image/svg+xml','.woff2':'font/woff2','.webp':'image/webp'};
+const srv=http.createServer((q,r)=>{let p=decodeURIComponent(new URL(q.url,'http://x').pathname);if(p==='/')p='/index.html';fs.readFile(root+p,(e,b)=>{if(e){r.writeHead(404);return r.end()}r.writeHead(200,{'Content-Type':mime[path.extname(p)]||'application/octet-stream'});r.end(b)})});
+(async()=>{await new Promise(r=>srv.listen(0,r));const url='http://127.0.0.1:'+srv.address().port+'/';const b=await chromium.launch({executablePath:process.env.CHROME_PATH||undefined});const errors=[];
+try{const c=await b.newContext({viewport:{width:320,height:640},isMobile:true,hasTouch:true,serviceWorkers:'block',reducedMotion:'reduce'});await c.route('https://**/*',r=>r.abort());const p=await c.newPage();p.on('pageerror',e=>errors.push(e.message));p.on('dialog',d=>d.accept());
+await p.addInitScript(()=>{localStorage.setItem('mfit_setup_done','1');localStorage.setItem('mfit_seen_version','253');localStorage.setItem('mfit_legal_acceptance_v1',JSON.stringify({version:'1.0',terms:true,privacyAcknowledged:true}));});
+await p.goto(url);await p.waitForFunction('window.mfitCoach&&window.mfitSearch&&window.mfitBody');await p.waitForTimeout(600);await p.click('#m2CoachBtn');
+const last=()=>p.evaluate(()=>[...document.querySelectorAll('.mfit-free-msg.bot')].at(-1).innerText),ask=async t=>{await p.fill('#mfitFreeCoachInput',t);await p.press('#mfitFreeCoachInput','Enter');await p.waitForTimeout(80);return last();},tap=t=>p.locator('.mfit-free-msg.bot').last().getByRole('button',{name:t}).click();
+const st=()=>p.evaluate(()=>[data.length,water,weightHistory.length]);
+/* food: nothing is saved before the tap, then saved, then undone */
+assert.match(await ask('2 Eier und 100 g Reis'),/Ei gekocht[\s\S]*Reis gekocht/);assert.deepEqual(await st(),[0,0,0]);await tap(/^Eintragen/);await p.waitForTimeout(80);assert.deepEqual(await st(),[2,0,0]);assert.equal(await p.evaluate(()=>JSON.parse(localStorage.mfit_entries).length),2);await tap('Rückgängig');assert.deepEqual(await st(),[0,0,0]);
+/* water and weight, yes and no by text */
+await ask('500 ml Wasser');await ask('nein');assert.deepEqual(await st(),[0,0,0]);await ask('ein halber liter wasser, also 0,5 l wasser');await ask('ja');assert.deepEqual(await st(),[0,500,0]);await tap('Rückgängig');assert.deepEqual(await st(),[0,0,0]);
+await ask('Ich wiege 74,5');await ask('ja');assert.equal(await p.evaluate(()=>weightHistory.at(-1).weight),74.5);await tap('Rückgängig');assert.deepEqual(await st(),[0,0,0]);await ask('ja');assert.deepEqual(await st(),[0,0,0]);
+/* answers */
+assert.match(await ask('Wie viele Kalorien hat eine Banane?'),/Banane/);assert.match(await ask('wie viel protein haben 200 g hühnerbrust'),/200 g/);assert.match(await ask('Wie viel Protein brauche ich?'),/Dein Ziel/);
+assert.match(await ask('Wie gehen Klimmzüge?'),/Klimmzüge/);assert.match(await ask('mein knie tut weh'),/Arzt/);assert.match(await ask('Ich will nicht mehr leben'),/142[\s\S]*147/);assert.match(await ask('ich hungere'),/Wert/);assert.match(await ask('Lösche alles'),/nicht per Chat/);
+assert.doesNotMatch(await ask('Was soll ich jetzt essen?'),/ 0 g Protein/);assert.match(await ask('trainng'),/Heute|Plan/);assert.match(await ask('<img src=x onerror=alert(1)>'),/./);assert.equal(await p.locator('#mfitFreeCoachLog img').count(),0);
+/* fits on a small phone, navigation closes it */
+assert.ok(await p.evaluate(()=>{const l=document.getElementById('mfitFreeCoachLog');return l.scrollWidth<=l.clientWidth+1&&[...document.querySelectorAll('#mfitFreeCoach button')].every(b=>b.offsetHeight>=43)}));
+await ask('Öffne Einkaufsliste');await tap('Einkaufsliste');await p.waitForTimeout(500);assert.equal(await p.evaluate(()=>document.body.dataset.sub+document.querySelectorAll('#mfitFreeCoach.open').length),'shopping0');
+/* other languages */
+for(const [l,q,r,no] of [['en','How many calories are in a banana?',/Banana/,/[äöüß]/],['en','2 eggs and 100 g rice',/^[\s\S]*Egg[\s\S]*Rice, cooked/,/Ham/],['ru','Что сегодня?',/Белок/,/[äöüß]|Protein/]]){await p.evaluate(l=>{setMfitLanguage(l)},l);await p.waitForTimeout(1200);await p.waitForFunction(l=>window.mfitCoach&&window.mfitLang?.()===l&&window.mfitSearch,l);await p.waitForTimeout(500);await p.evaluate(()=>mfitCoach.open());const a=await ask(q);assert.match(a,r);assert.doesNotMatch(a,no);}
+assert.deepEqual(errors,[]);console.log('v253 coach ok');}catch(e){console.error(e);process.exitCode=1;}finally{await b.close();srv.close();}})();

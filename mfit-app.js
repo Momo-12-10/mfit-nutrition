@@ -112,7 +112,7 @@ function trainingCard(k){
  if(k!==todayKey())return '';
  const p=planFor(k);
  if(!p||p.rest)return '<section class="m2-train done"><small>Heutiges Training</small><h2>'+(p?'Ruhetag':'Noch kein Plan')+'</h2><p>'+esc(p?p.focus:'Starte ein freies Training oder lege einen Wochenplan an.')+'</p><button type="button" class="secondary" id="mfit197StartWorkout" data-act="empty">'+ico('play')+'Freies Training starten</button></section>';
- return '<section class="m2-train hero"><div><small>Heutiges Training'+(p.optional?' (optional)':'')+'</small><h2>'+esc(p.title)+'</h2><p>'+p.ex.length+' Übungen · ca. '+(window.mfitTrain?.minutes(p.ex)||planMinutes(p))+' Min.</p></div><img src="./img/hero/'+(heroOf(p))+'.webp?v=252" alt="" decoding="async" onerror="this.remove()"><button type="button" id="mfit197StartWorkout" data-act="plan">'+ico('play')+'Training starten</button></section>';
+ return '<section class="m2-train hero"><div><small>Heutiges Training'+(p.optional?' (optional)':'')+'</small><h2>'+esc(p.title)+'</h2><p>'+p.ex.length+' Übungen · ca. '+(window.mfitTrain?.minutes(p.ex)||planMinutes(p))+' Min.</p></div><img src="./img/hero/'+(heroOf(p))+'.webp?v=253" alt="" decoding="async" onerror="this.remove()"><button type="button" id="mfit197StartWorkout" data-act="plan">'+ico('play')+'Training starten</button></section>';
 }
 function renderToday(){
  const el=$('mfit197TodayPanel');if(!el)return;
@@ -173,10 +173,12 @@ function checkinSheet(){
  const show=()=>b.querySelectorAll('[data-k]').forEach(i=>i.closest('label').querySelector('b').textContent=i.dataset.k==='sleep'?num(i.value,1)+' Std.':i.value+' / 10');show();b.addEventListener('input',show);
  b.querySelector('[data-save]').onclick=()=>{const v=q=>Number(b.querySelector('[data-k="'+q+'"]').value),entry={date:todayKey(),sleep:v('sleep'),soreness:v('soreness'),energy:v('energy')},i=recoveryLogs.findIndex(x=>x.date===entry.date);if(i>=0)recoveryLogs[i]=entry;else recoveryLogs.push(entry);if(!write('mfit_recovery_logs',recoveryLogs.slice(-90)))return;renderRecovery();closeSheet();refresh();toast('Check-in gespeichert');};
 }
+/* saves today's weight, gives back an undo */
+function setWeight(v){const t=todayKey(),i=weightHistory.findIndex(x=>x.date===t),old=i>=0?weightHistory[i].weight:null,put=()=>{write('mfit_weight_history',weightHistory.slice(-60));renderWeightHistory();refresh();};if(i>=0)weightHistory[i].weight=v;else weightHistory.push({date:t,weight:v});put();return ()=>{const j=weightHistory.findIndex(x=>x.date===t);if(j<0)return;if(old===null)weightHistory.splice(j,1);else weightHistory[j].weight=old;put();};}
 function weightSheet(){
  const last=weightHistory.at(-1);
  const b=sheet('Gewicht eintragen','<label for="m2Weight">Gewicht in kg</label><input id="m2Weight" class="m2-bignum" type="number" inputmode="decimal" step="0.1" min="25" max="300" value="'+(last?last.weight:'')+'"><button type="button" class="m2-block" data-save>Speichern</button><p class="m2-fine">Schwankungen von Tag zu Tag sind normal. Aussagekräftig ist der Verlauf über Wochen.</p>');
- b.querySelector('[data-save]').onclick=()=>{const v=Number(String($('m2Weight').value).replace(',','.'));if(!(v>=25&&v<=300))return toast('Bitte ein Gewicht zwischen 25 und 300 kg eintragen.');const t=todayKey(),i=weightHistory.findIndex(x=>x.date===t);if(i>=0)weightHistory[i].weight=v;else weightHistory.push({date:t,weight:v});write('mfit_weight_history',weightHistory.slice(-60));renderWeightHistory();closeSheet();refresh();toast('Gewicht gespeichert');};
+ b.querySelector('[data-save]').onclick=()=>{const v=Number(String($('m2Weight').value).replace(',','.'));if(!(v>=25&&v<=300))return toast('Bitte ein Gewicht zwischen 25 und 300 kg eintragen.');setWeight(v);closeSheet();toast('Gewicht gespeichert');};
 }
 function stepsSheet(){
  const b=sheet('Schritte heute','<label for="m2Steps">Schritte insgesamt</label><input id="m2Steps" class="m2-bignum" type="number" inputmode="numeric" min="0" max="100000" value="'+(stepCount||'')+'"><button type="button" class="m2-block" data-save>Speichern</button><p class="m2-fine">Eine Web-App darf nicht auf Apple Health oder Google Fit zugreifen. Lies den Wert dort ab und trag ihn hier ein.</p>');
@@ -340,7 +342,7 @@ let drawn=false;
 function refresh(){if(queued)return;queued=true;requestAnimationFrame(()=>{queued=false;if(mfitRollWaterDay()){viewDate=selectedDate=todayKey();window.render();return;}/* only the open page, everything once at the start */
  const m=drawn?main:'all',on=x=>m==='all'||m===x;drawn=!!window.mfitSearch;renderToday();if(on('nutrition')){renderDiary();window.mfitRecipes?.planCard();}if(on('training'))renderTraining();if(on('progress')){renderProgress();window.mfitMore?.render();}if(on('profile'))renderProfile();accordions();});}
 window.mfitRenderToday=renderToday;
-window.mfitUI={lineChart,planFor,setDay,act:n=>acts[n]?.(),parseDose,openManual,sheet,closeSheet,toast,ico,esc,num,mapMuscle,refresh,todayKey};
+window.mfitUI={weekStart,weekGoal,streak,readiness,setWeight,lineChart,planFor,setDay,act:n=>acts[n]?.(),parseDose,openManual,sheet,closeSheet,toast,ico,esc,num,mapMuscle,refresh,todayKey};
 ['render','renderFitness','saveRecovery','saveWeightLog','saveFitnessProfile'].forEach(n=>{const o=window[n];if(typeof o==='function')window[n]=function(){const r=o.apply(this,arguments);if(selectedDate!==viewDate&&selectedDate<=todayKey())viewDate=selectedDate;refresh();return r;};});
 // Alte Sprungziele öffnen den passenden (eingeklappten) Bereich.
 ['mfitLoadCatalogExercise','mfitLoadPlanExercise','mfitLoadCustomExercise','useWorkoutTemplate'].forEach(n=>{const o=window[n];if(typeof o==='function')window[n]=function(){window.mfit194Navigate('training','workout');openSection($('workoutExercise'));return o.apply(this,arguments);};});

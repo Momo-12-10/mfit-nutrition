@@ -117,5 +117,5 @@ function ideas(){
   const r=recipes[d.r??d.ra];if(!r)return;meal=nowMeal();selectedDate=t;
   portion({name:r.name,kcal:r.kcal,protein:r.p,carbs:r.c||0,fat:r.f||0,fiber:r.fib||0,unit:'Stück',portion:1});});
 }
-window.mfitFood={show(f,o={}){meal=o.keep&&MEALS.includes(o.meal)?o.meal:nowMeal();if(!o.keep)selectedDate=U.todayKey();portion(f);},open,editAt,removeAt,yesterday,copyYesterday,saveMeal,ideas};
+window.mfitFood={meal:nowMeal,/* [[food,amount]], gives back an undo */log(list,m){const n=list.map(([f,a])=>toEntry(f,a,MEALS.includes(m)?m:nowMeal(),U.todayKey()));addEntries(n);return ()=>n.forEach(e=>{const i=data.indexOf(e);if(i>=0)removeEntry(i);});},show(f,o={}){meal=o.keep&&MEALS.includes(o.meal)?o.meal:nowMeal();if(!o.keep)selectedDate=U.todayKey();portion(f);},open,editAt,removeAt,yesterday,copyYesterday,saveMeal,ideas};
 })();
