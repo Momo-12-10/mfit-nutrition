@@ -785,3 +785,5 @@ main .recipe-card .pill{background:var(--surface)}main .recipe-title+button{marg
 #mfitFreeCoach header::before{display:none}
 .m2-sheet [data-fplate] svg{width:26px;height:26px;flex:none;fill:none;stroke:var(--accent-text);stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}.m2-sheet [data-fplate]>svg:last-child{width:20px;height:20px;stroke:var(--muted)}
 html[data-mfit-theme="light"]{color-scheme:light}
+/* v250: voice and music */
+.vo-mode{margin:12px 0 4px}.vo-mode .f-chips{display:grid;grid-template-columns:1fr 1fr;margin:0}.vo-mode .f-chips button{width:100%}.vo-mode .m2-fine{margin:8px 0 0}

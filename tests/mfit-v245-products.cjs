@@ -6,7 +6,7 @@ await p.addInitScript(th=>{let off=0;const N=Date.now.bind(Date);Date.now=()=>N(
 const ls=k=>p.evaluate(k=>JSON.parse(localStorage.getItem(k)),k),adv=async s=>{await p.evaluate(s=>localStorage.setItem('t_off',Number(localStorage.getItem('t_off')||0)+s*1000),s);await p.waitForTimeout(450)};
 await p.addInitScript(()=>{/* fake iPhone: speak() right after cancel() is lost; unknown voices stay silent */
  let last=0,fire=()=>{};window.spoken=[];window.lost=0;window.mute=false;const S={speaking:false,pending:false,getVoices:()=>[{lang:'en-US',localService:true},{lang:'de-DE',name:'Anna',localService:true}],cancel(){last=performance.now();this.speaking=false},resume(){},addEventListener(){},speak(u){if(performance.now()-last<50||window.mute){window.lost++;return}window.spoken.push([u.text,u.lang,u.voice?.name]);this.speaking=true;setTimeout(()=>u.onstart?.(),20);setTimeout(()=>{this.speaking=false;u.onend?.()},300)}};
- Object.defineProperty(window,'speechSynthesis',{value:S,configurable:true});window.SpeechSynthesisUtterance=function(t){this.text=t}});
+ Object.defineProperty(window,'speechSynthesis',{value:S,configurable:true});window.SpeechSynthesisUtterance=function(t){this.text=t};localStorage.setItem('mfit_voice_v250','{"v":"handy"}')});
 await p.goto('http://127.0.0.1:'+srv.address().port+'/');await p.waitForTimeout(2800);
 ok(!(await p.evaluate(()=>mfitProducts.ready())),'product list is not loaded at start');
 await p.evaluate(()=>mfitFood.open('Snack'));await p.waitForFunction(()=>mfitProducts.ready(),null,{timeout:15000});await p.waitForTimeout(300);

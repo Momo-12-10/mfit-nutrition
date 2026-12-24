@@ -1,0 +1,11 @@
+const {chromium}=require('/opt/npm-tools/node_modules/playwright');const http=require('http'),fs=require('fs'),path=require('path');const root='/home/claude/mfit-nutrition',mime={'.html':'text/html','.js':'text/javascript','.css':'text/css','.svg':'image/svg+xml'};
+const srv=http.createServer((q,r)=>{let p=decodeURIComponent(new URL(q.url,'http://x').pathname);if(p==='/')p='/index.html';fs.readFile(root+p,(e,b)=>{if(e){r.writeHead(404);return r.end()}r.writeHead(200,{'Content-Type':mime[path.extname(p)]||'application/octet-stream'});r.end(b)})});
+(async()=>{await new Promise(r=>srv.listen(0,r));const b=await chromium.launch({executablePath:'/usr/bin/google-chrome'});const c=await b.newContext({serviceWorkers:'block'});const p=await c.newPage();await p.route('https://**/*',r=>r.abort());await p.addInitScript(()=>{localStorage.setItem('mfit_setup_done','1');localStorage.setItem('mfit_legal_acceptance_v1',JSON.stringify({version:'1.0',terms:true,privacyAcknowledged:true}))});await p.goto('http://127.0.0.1:'+srv.address().port+'/');await p.waitForFunction('window.mfitSession');
+await p.waitForTimeout(1500);const n=new Set(await p.evaluate(()=>mfitSession.library().map(x=>x.name)));
+const src=f=>fs.readFileSync(root+'/'+f,'utf8');const m3=await p.evaluate(()=>!!window.mfit3D);
+// names anywhere in the code that have a figure or a muscle next to them
+const M='Brust|Rücken|Beine|Schultern|Bauch|Bizeps|Trizeps|Waden|Gesäß|Unterarme|Ganzkörper|Rumpf';
+for(const f of ['mfit-circuit.js','mfit-football.js','mfit-body.js','mfit-train.js','mfit-app.js','app.js','mfit-calisthenics.js','mfit-plan4.js','mfit-skills.js','mfit-mission.js','workout-planner.js'])for(const x of src(f).matchAll(new RegExp("\\['([A-ZÄÖÜ][^'\\]]{2,45})',\\s*'(?:"+M+")'",'g')))n.add(x[1]);
+const G=[...src('mfit-circuit.js').matchAll(/'([^']+)':\['(?:[A-Za-zäöüß]+)',\d+,'([^']+)'/g)].map(x=>[x[1],x[2]]);G.forEach(x=>n.add(x[0]));
+const names=[...n];const tr={};for(const l of ['en','ru']){await p.evaluate(l=>new Promise(r=>{setMfitLanguage(l);setTimeout(r,900)}),l);tr[l]=await p.evaluate(([a])=>a.map(x=>mfitTr(x)),[[...names,...G.map(x=>x[1])]]);}
+fs.writeFileSync('names.json',JSON.stringify({names,notes:G.map(x=>x[1]),tr},null,0));console.log(names.length,G.length);console.log(names.join(' | '));await b.close();srv.close()})();

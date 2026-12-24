@@ -4468,5 +4468,18 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.en={
 "Assist":"assist",
 "Backup-Datei auswählen":"Choose backup file",
 "{} sofort eintragen":"Log {} right away",
-"Beweglichkeit":"Mobility"
+"Beweglichkeit":"Mobility",
+"Stimme und Musik":"Voice and music",
+"Musik und Stimme":"Music and voice",
+"Trainer-Stimme beim Training":"Coach voice during training",
+"Wie trainierst du?":"How do you train?",
+"Welche Stimme?":"Which voice?",
+"Natürliche Stimme":"Natural voice",
+"Stimme vom Handy":"Phone's voice",
+"Mit Musik":"With music",
+"Handy gesperrt":"Phone locked",
+"Musik läuft weiter und wird leiser, wenn die Stimme spricht. Lass den Bildschirm an.":"Music keeps playing and gets quieter when the voice speaks. Keep the screen on.",
+"Die Stimme spricht auch weiter, wenn das Handy aus ist. Musik aus anderen Apps stoppt dabei.":"The voice keeps speaking with the screen off. Music from other apps stops.",
+"Beides zugleich, Musik aus einer anderen App und Stimme bei gesperrtem Handy, erlaubt Apple nur Apps aus dem App Store.":"Apple allows both at once, music from another app and voice on a locked phone, only for App Store apps.",
+"Sperr jetzt dein Handy. Nach neun Sekunden spricht die Stimme noch einmal.":"Lock your phone now. After nine seconds the voice speaks again."
 };
