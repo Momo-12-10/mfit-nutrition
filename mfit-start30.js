@@ -1,0 +1,31 @@
+/* MFit v259: New Year challenge, 30 small tasks from 1 January. Missing a day is fine.
+   New key: mfit_start30_v259 {year:{on:day,t:{n:day}}} */
+(function(){
+'use strict';
+const U=window.mfitUI,{sheet,closeSheet,toast,ico,todayKey}=U,KEY='mfit_start30_v259',parse=mfitParseDate;
+const D=[['🚶','Geh 20 Minuten spazieren'],['🏋️','Mach 3 × 10 Kniebeugen'],['💧','Trink heute genug Wasser'],['🤸','Dehne dich 5 Minuten'],['💪','Mach 3 × 8 Liegestütze, gern auf den Knien'],['😴','Leg das Handy eine Stunde vor dem Schlafen weg'],['🥦','Iss zu zwei Mahlzeiten Gemüse'],['🔥','Mach heute ein ganzes Training'],['🧘','Atme 3 Minuten ruhig durch'],['⏱️','Halte 3 × 30 Sekunden Plank'],['🚶','Nimm heute überall die Treppe'],['🍳','Iss ein Frühstück mit viel Protein'],['🦵','Mach 3 × 10 Ausfallschritte pro Bein'],['🛌','Ruhetag: heute nur locker bewegen'],['🎉','Halbzeit! Mach deine Lieblingsübung'],['🎵','Trainiere mit deinem Lieblingslied'],['🤸','Dehne Hüfte und Beine 5 Minuten'],['💪','Mach heute einen Satz mehr als sonst'],['🍲','Koch heute etwas Neues'],['🏃','Beweg dich 15 Minuten an der frischen Luft'],['🛌','Ruhetag: schlaf dich heute richtig aus'],['🍑','Mach 3 × 15 Glute Bridges'],['👫','Trainiere oder spaziere mit jemandem'],['⏱️','Halte 3 × 20 Sekunden Side Plank pro Seite'],['📝','Schreib auf, was dir schon leichter fällt'],['🔥','Mach heute ein ganzes Training'],['🧍','Steh jede Stunde kurz auf und beweg dich'],['💪','Mach 3 × 10 Liegestütze oder die leichte Variante'],['🧘','Dehne dich 10 Minuten'],['🏆','Geschafft: Such dir dein Ziel für Februar aus']];
+const all=()=>{try{const v=JSON.parse(localStorage.getItem(KEY));return v&&typeof v==='object'&&!Array.isArray(v)?v:{}}catch(e){return {}}},write=v=>{try{localStorage.setItem(KEY,JSON.stringify(v))}catch(e){toast('Speicher voll. Bitte zuerst ein Backup erstellen.')}};
+/* the year it belongs to: from 20 December it is the coming one */
+const now=()=>{const d=parse(todayKey()),m=d.getMonth(),n=d.getDate(),y=d.getFullYear();return m===11&&n>=20?{y:y+1,wait:32-n,day:0}:m===0?{y,wait:0,day:Math.min(30,n)}:m===1&&n<=7?{y,wait:0,day:30,late:1}:null;};
+const st=y=>{const v=all()[y];return {on:v?.on||'',t:v?.t&&typeof v.t==='object'?v.t:{}}},ticks=y=>Object.keys(st(y).t).filter(k=>+k>=1&&+k<=30).length,count=()=>{const w=now();return w&&st(w.y).on?ticks(w.y):0;},best=()=>Math.max(0,...Object.keys(all()).map(ticks));
+const left=n=>n===1?'Morgen geht es los':'Noch '+n+' Tage';
+function card(k){
+ const w=now();if(!w||k&&k!==todayKey())return '';const s=st(w.y),n=ticks(w.y);
+ if(w.late&&(!s.on||n>=30))return '';
+ if(!s.on)return '<section class="m2-block-card ny-card"><small>Neujahrs-Challenge '+w.y+'</small><h2>30 Tage, 30 kleine Aufgaben</h2><p>'+(w.wait?'<b>'+left(w.wait)+'</b>. ':'')+'Jeden Tag ein paar Minuten. Ein verpasster Tag ist kein Problem.</p><button type="button" class="m2-block" data-ny="in">Ich bin dabei</button></section>';
+ if(w.wait)return '<button type="button" class="m2-block-card ny-row" data-ny="open"><i aria-hidden="true">🎆</i><span><b>'+left(w.wait)+'</b><small>Neujahrs-Challenge '+w.y+': du bist dabei</small></span>'+ico('right')+'</button>';
+ const d=w.day,ok=!!s.t[d];
+ return '<section class="m2-block-card ny-card on"><small>Neujahrs-Challenge · Tag '+d+' von 30</small><div class="ny-t"><i aria-hidden="true">'+D[d-1][0]+'</i><h2>'+D[d-1][1]+'</h2></div><span class="m2-bar big"><span style="width:'+n/30*100+'%"></span></span><p>'+n+' von 30 geschafft</p>'+(ok?'<p class="ny-ok">'+ico('check')+'<span>Heute erledigt</span></p>':'<button type="button" class="m2-block" data-ny="'+d+'">Erledigt</button>')+'<button type="button" class="m2-link" data-ny="open">Alle Tage ansehen</button></section>';
+}
+function tick(n,el){const w=now();if(!w||n>w.day)return;const v=all(),s=st(w.y);if(s.t[n])delete s.t[n];else{s.t[n]=todayKey();window.mfitMotion?.burst(el,null,26);}v[w.y]={on:s.on||todayKey(),t:s.t};write(v);const c=ticks(w.y);U.refresh();if(s.t[n]&&c===30){window.mfitMotion?.party();toast('Alle 30 geschafft. Was für ein Start ins Jahr!');}window.mfitMore?.checkBadges();}
+function open(){
+ const w=now();if(!w)return toast('Die nächste Challenge startet am 1. Januar.');const y=w.y,b=sheet('Neujahrs-Challenge '+y,'<div class="ny"></div>',{tall:true}),el=b.querySelector('.ny'),care=window.mfitBody?.active?.();
+ const show=()=>{const s=st(y),n=ticks(y);el.innerHTML='<div class="ny-h"><strong>'+n+'</strong><span>'+(w.wait?left(w.wait):'von 30 geschafft')+'</span></div><div class="ny-g">'+D.map((x,i)=>'<button type="button" data-d="'+(i+1)+'" class="'+(i+1===w.day?'now':'')+'" aria-pressed="'+!!s.t[i+1]+'"'+(i+1>w.day?' disabled':'')+' aria-label="Tag '+(i+1)+'"><small>'+(i+1)+'</small><i aria-hidden="true">'+(s.t[i+1]?'✓':x[0])+'</i></button>').join('')+'</div><ol class="ny-l">'+D.map((x,i)=>i+1<=Math.max(w.day,3)?'<li class="'+(s.t[i+1]?'ok':'')+'"><i aria-hidden="true">'+x[0]+'</i><span>'+x[1]+'</span></li>':'').join('')+'</ol>'+(care?'<p class="m2-fine">Du schonst gerade etwas. Lass Übungen weg, die wehtun, und geh stattdessen spazieren.</p>':'')+'<p class="m2-fine">Tippe einen Tag an, um ihn abzuhaken. Vergessene Tage kannst du nachholen. Ab 24 Tagen bekommst du das Abzeichen.</p>'+(s.on?'<button type="button" class="m2-link" data-stop>Challenge beenden</button>':'<button type="button" class="m2-block" data-in>Ich bin dabei</button>');};show();
+ el.addEventListener('click',e=>{const q=e.target.closest('button');if(!q)return;if(q.dataset.d){tick(+q.dataset.d,q);show();}else if('in' in q.dataset){start();show();}else{const v=all(),old=v[y];delete v[y];write(v);closeSheet();U.refresh();toast('Challenge beendet',{label:'Rückgängig',run:()=>{const z=all();z[y]=old;write(z);U.refresh();}});}});
+}
+function start(){const w=now(),v=all();v[w.y]={on:todayKey(),t:st(w.y).t};write(v);U.refresh();toast(w.wait?'Super! Am 1. Januar geht es los.':'Super! Hak gleich die erste Aufgabe ab.');}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-ny]');if(!b)return;const a=b.dataset.ny;if(a==='in'){window.mfitMotion?.burst(b,null,30);start();}else if(a==='open')open();else tick(+a,b);});
+window.mfitStart30={card,open,count,best,tasks:D};
+if(window.mfitSearch?.commands)window.mfitSearch.commands.push(['Neujahrs-Challenge','30 tage januar vorsatz neues jahr silvester',open,'Heute']);
+U.refresh();
+})();

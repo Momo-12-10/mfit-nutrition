@@ -144,7 +144,7 @@ function setNutritionFromProduct(n){nutritionBase={kcal:Number(n['energy-kcal_10
   const close=document.createElement('button');close.textContent='Scanner schließen';close.className='secondary';close.onclick=()=>closeScanner();
   torch.onclick=async()=>{if(!scanner||!started)return;try{await scanner.applyVideoConstraints({advanced:[{torch:!torchOn}]});torchOn=!torchOn;torch.textContent=torchOn?'Licht ausschalten':'Licht einschalten';}catch(e){hint.textContent='Die Taschenlampe wird von dieser Kamera oder diesem Browser nicht unterstützt.'}};
   controls.append(torch,close);overlay.append(title,reader,hint,controls);document.body.append(overlay);
-  if(!window.Html5Qrcode)await new Promise((resolve,reject)=>{const script=document.createElement('script');script.src='./vendor/html5-qrcode.min.js?v=258';script.onload=resolve;script.onerror=()=>reject(new Error('Scanner-Bibliothek konnte nicht geladen werden'));document.head.append(script);});
+  if(!window.Html5Qrcode)await new Promise((resolve,reject)=>{const script=document.createElement('script');script.src='./vendor/html5-qrcode.min.js?v=259';script.onload=resolve;script.onerror=()=>reject(new Error('Scanner-Bibliothek konnte nicht geladen werden'));document.head.append(script);});
   if(finished)return;
   const formats=[Html5QrcodeSupportedFormats.EAN_13,Html5QrcodeSupportedFormats.EAN_8,Html5QrcodeSupportedFormats.UPC_A,Html5QrcodeSupportedFormats.UPC_E,Html5QrcodeSupportedFormats.CODE_128].filter(x=>x!==undefined);
   scanner=new Html5Qrcode('mfit-barcode-reader',{formatsToSupport:formats,verbose:false});
@@ -717,24 +717,29 @@ async function mfitSaveFile(blob,name){
 async function downloadMfitBackup(){
  const payload={app:'MFit Performance',formatVersion:1,exportedAt:new Date().toISOString(),ownerId:localStorage.getItem(MFIT_CLOUD_OWNER_KEY),data:mfitCaptureLocalData()};
  try{
-  const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});
+  /* the photos are written piece by piece behind the data, so one big text is never needed */
+  const pics=$('backupPhotos')?.checked===false?[]:(window.mfitPhotos?.pack()||[]),parts=[JSON.stringify(payload,null,2)];
+  if(pics.length){parts[0]=parts[0].replace(/\n\}$/,',\n  "photos": [');pics.forEach((p,i)=>parts.push((i?',':'')+'\n'+JSON.stringify(p)));parts.push('\n]}');}
+  const blob=new Blob(parts,{type:'application/json'});
   const r=await mfitSaveFile(blob,'mfit-backup-'+mfitDateKey()+'.json');
   if(r==='cancelled'){if($('backupStatus'))$('backupStatus').textContent='Backup nicht gespeichert. Tippe noch einmal und wähle „In Dateien sichern“.';return;}
-  if($('backupStatus'))$('backupStatus').textContent='Backup erstellt: '+Object.keys(payload.data).length+' Datensätze/Einstellungen gesichert. Bewahre die Datei an einem sicheren Ort auf.';
+  if($('backupStatus'))$('backupStatus').textContent='Backup erstellt: '+Object.keys(payload.data).length+' Datensätze/Einstellungen'+(pics.length?' und '+pics.length+(pics.length===1?' Foto':' Fotos'):'')+' gesichert. Bewahre die Datei an einem sicheren Ort auf.';
  }catch(e){if($('backupStatus'))$('backupStatus').textContent='Backup konnte nicht erstellt werden. Prüfe den verfügbaren Gerätespeicher.';}
 }
 function restoreMfitBackup(event){
  const file=event?.target?.files?.[0];if(!file)return;
  const input=event.target;
- if(file.size>5*1024*1024){if($('backupStatus'))$('backupStatus').textContent='Die Datei ist größer als 5 MB und wurde nicht geöffnet.';input.value='';return;}
+ if(file.size>300*1024*1024){if($('backupStatus'))$('backupStatus').textContent='Die Datei ist größer als 300 MB und wurde nicht geöffnet.';input.value='';return;}
  const reader=new FileReader();
- reader.onload=()=>{
+ reader.onload=async()=>{
   try{
    const payload=JSON.parse(String(reader.result||''));
    if(!payload||payload.app!=='MFit Performance'||payload.formatVersion!==1||!payload.data||typeof payload.data!=='object'||Array.isArray(payload.data))throw new Error('Ungültiges MFit-Backup');
    const entries=mfitValidateDataSnapshot(payload.data);
    if(!confirm('Backup vom '+(payload.exportedAt?new Date(payload.exportedAt).toLocaleString('de-AT'):'unbekannten Datum')+' wiederherstellen? Vorher wird ein Sicherheitsbackup deiner aktuellen Daten erstellt.')){input.value='';return;}
    mfitApplyDataSnapshot(entries,{ownerId:Object.prototype.hasOwnProperty.call(payload,'ownerId')?payload.ownerId:localStorage.getItem(MFIT_CLOUD_OWNER_KEY),saveSafety:true});
+   let lost=0;if(Array.isArray(payload.photos))lost=await (window.mfitPhotos?.unpack(payload.photos)??payload.photos.length);
+   if(lost)alert('Deine Daten sind wieder da. '+lost+' Fotos konnten nicht gespeichert werden, der Speicher ist voll.');
    if($('backupStatus'))$('backupStatus').textContent='Backup sicher wiederhergestellt. Ein Sicherheitsbackup deiner vorherigen Daten liegt lokal bereit. MFit wird neu geladen …';
    setTimeout(()=>location.reload(),500);
   }catch(e){if($('backupStatus'))$('backupStatus').textContent='Backup konnte nicht wiederhergestellt werden: '+e.message+'.';}

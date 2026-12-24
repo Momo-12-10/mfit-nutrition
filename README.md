@@ -111,3 +111,7 @@ Supabase-RLS-Prüfung und Einrichtung: [SUPABASE_SECURITY_SETUP.md](./SUPABASE_S
 
 ## Produktdaten
 `data/produkte.txt`: rund 15.000 Markenprodukte. Contains data from [Open Food Facts](https://world.openfoodfacts.org), made available under the [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Auch die hier gekürzte und bereinigte Fassung steht unter der ODbL 1.0. Der Programmcode ist davon nicht betroffen.
+
+## Freundesgruppe (v259)
+
+Die Bestenliste funktioniert ohne Server per Link. Für den Live-Stand einmal `supabase/friends-setup.sql` im Supabase SQL Editor ausführen. Die App erkennt das von selbst.

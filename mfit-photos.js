@@ -1,4 +1,4 @@
-/* MFit v254: food photos and the fridge. Photos stay in this browser (IndexedDB mfit-photos), they are not part of the backup file.
+/* MFit v254: food photos and the fridge. Photos stay in this browser (IndexedDB mfit-photos), the backup file can carry them since v259.
    New key: mfit_fridge_v254 [ingredient] */
 (function(){
 'use strict';
@@ -11,7 +11,7 @@ const load=()=>run('readonly',s=>s.getAll()).then(l=>list=l.sort((a,b)=>a.id-b.i
 const url=p=>{if(!urls.has(p.id))urls.set(p.id,URL.createObjectURL(new Blob([p.b],{type:'image/jpeg'})));return urls.get(p.id);};
 const row=(k,m)=>(list||[]).filter(p=>p.date===k&&p.meal===m).map(p=>'<button type="button" class="ph-t" data-phv="'+p.id+'" aria-label="Foto ansehen"><img src="'+url(p)+'" alt=""></button>').join('')+'<button type="button" class="ph-add" data-pha="'+k+'|'+m+'">'+CAM+'<span>Foto</span></button>';
 const CAM='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l1.500-2.500h7L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.500"/></svg>';
-const repaint=()=>document.querySelectorAll('.ph-row').forEach(r=>{const [k,m]=r.dataset.ph.split('|');r.innerHTML=row(k,m);});
+const repaint=()=>{tell();document.querySelectorAll('.ph-row').forEach(r=>{const [k,m]=r.dataset.ph.split('|');r.innerHTML=row(k,m);});};
 async function small(file){
  const u=URL.createObjectURL(file);try{const i=new Image();i.src=u;await i.decode();const k=Math.min(1,1100/Math.max(i.naturalWidth,i.naturalHeight)),c=document.createElement('canvas');c.width=Math.max(1,Math.round(i.naturalWidth*k));c.height=Math.max(1,Math.round(i.naturalHeight*k));c.getContext('2d').drawImage(i,0,0,c.width,c.height);const b=await new Promise(r=>c.toBlob(r,'image/jpeg',.8));return await b.arrayBuffer();}finally{URL.revokeObjectURL(u);}
 }
@@ -23,7 +23,7 @@ function view(id){
 }
 async function gallery(){
  try{if(!list)await load();}catch(e){list=[];}const by={};list.forEach(p=>(by[p.date]??=[]).push(p));
- const b=sheet('Foto-Tagebuch',(list.length?Object.keys(by).sort().reverse().map(k=>'<h3>'+parse(k).toLocaleDateString('de-AT',{weekday:'short',day:'numeric',month:'long'})+'</h3><div class="ph-g">'+by[k].map(p=>'<button type="button" data-phv="'+p.id+'" aria-label="Foto ansehen"><img src="'+url(p)+'" alt="" loading="lazy"><small>'+p.meal+'</small></button>').join('')+'</div>').join(''):'<p class="m2-empty">Mach ein Foto von deinem Essen. Du findest den Knopf im Tagebuch bei jeder Mahlzeit.</p>')+'<button type="button" class="m2-block" data-pha="'+todayKey()+'|'+window.mfitFood.meal()+'">'+CAM+'Foto hinzufügen</button><p class="m2-fine">Die Fotos bleiben nur auf diesem Handy. Sie sind nicht im Backup.</p>',{tall:true});
+ const b=sheet('Foto-Tagebuch',(list.length?Object.keys(by).sort().reverse().map(k=>'<h3>'+parse(k).toLocaleDateString('de-AT',{weekday:'short',day:'numeric',month:'long'})+'</h3><div class="ph-g">'+by[k].map(p=>'<button type="button" data-phv="'+p.id+'" aria-label="Foto ansehen"><img src="'+url(p)+'" alt="" loading="lazy"><small>'+p.meal+'</small></button>').join('')+'</div>').join(''):'<p class="m2-empty">Mach ein Foto von deinem Essen. Du findest den Knopf im Tagebuch bei jeder Mahlzeit.</p>')+'<button type="button" class="m2-block" data-pha="'+todayKey()+'|'+window.mfitFood.meal()+'">'+CAM+'Foto hinzufügen</button><p class="m2-fine">Die Fotos bleiben nur auf diesem Handy. Beim Backup in den Einstellungen kannst du sie mitsichern.</p>',{tall:true});
 }
 document.addEventListener('click',e=>{const b=e.target.closest('[data-pha],[data-phv],[data-kf]');if(!b)return;if(b.dataset.pha){const [k,m]=b.dataset.pha.split('|');if(b.closest('.m2-sheet'))closeSheet();add(k,m);}else if(b.dataset.phv)view(b.dataset.phv);else fridge();});
 
@@ -37,7 +37,12 @@ function fridge(){
   b.querySelector('.kf-r').innerHTML=l.map(x=>'<button type="button" class="kf-d" data-r="'+esc(x.r.name)+'"><img src="'+x.r.image+'" alt="" loading="lazy"><span><b>'+esc(x.r.name)+'</b><small class="'+(x.m.length?'':'ok')+'">'+(x.m.length?'Fehlt: '+esc(x.m.slice(0,4).join(', ')):'Alles da!')+'</small><small>'+num(x.r.min)+' Min. · '+num(x.r.p)+' g Protein</small></span></button>').join('')||'<p class="m2-empty">Tippe oben ein paar Zutaten an.</p>';};show();
  b.addEventListener('click',e=>{const q=e.target.closest('button');if(!q)return;if(q.dataset.k){have.has(q.dataset.k)?have.delete(q.dataset.k):have.add(q.dataset.k);write('mfit_fridge_v254',[...have]);show();}else if('more' in q.dataset){more=true;show();}else if(q.dataset.r)window.mfitRecipes.detail(q.dataset.r);});
 }
-window.mfitPhotos={row:(k,m)=>MEALS.includes(m)?'<div class="ph-row" data-ph="'+k+'|'+m+'">'+row(k,m)+'</div>':'',store,gallery,fridge,count:()=>list?.length||0,clear:()=>{try{indexedDB.deleteDatabase('mfit-photos')}catch(e){}}};
+/* backup: photos as text, and back again without doubles */
+const b64=b=>{const u=new Uint8Array(b);let s='';for(let i=0;i<u.length;i+=32768)s+=String.fromCharCode.apply(null,u.subarray(i,i+32768));return btoa(s);};
+const pack=()=>(list||[]).map(p=>({id:p.id,date:p.date,meal:p.meal,b:b64(p.b)}));
+async function unpack(l){let lost=0;for(const p of l.slice(0,5000)){try{if(!Number.isFinite(p.id)||!/^\d{4}-\d{2}-\d{2}$/.test(p.date)||!MEALS.includes(p.meal)||typeof p.b!=='string'||p.b.length>4e6)continue;const s=atob(p.b);if(s.charCodeAt(0)!==255||s.charCodeAt(1)!==216)continue;await run('readwrite',q=>q.put({id:p.id,date:p.date,meal:p.meal,b:Uint8Array.from(s,c=>c.charCodeAt(0)).buffer}));}catch(e){lost++;}}await load().catch(()=>{});return lost;}
+const tell=()=>{const r=document.getElementById('backupPhotosRow'),n=list?.length||0;if(!r)return;r.hidden=!n;document.getElementById('backupPhotosN').textContent=n?'('+n+' · '+num(Math.max(.1,list.reduce((a,p)=>a+p.b.byteLength,0)*1.34/1048576),1)+' MB)':'';};
+window.mfitPhotos={pack,unpack,row:(k,m)=>MEALS.includes(m)?'<div class="ph-row" data-ph="'+k+'|'+m+'">'+row(k,m)+'</div>':'',store,gallery,fridge,count:()=>list?.length||0,clear:()=>{try{indexedDB.deleteDatabase('mfit-photos')}catch(e){}}};
 if('indexedDB' in window)load().then(repaint).catch(()=>{list=[];});
 if(window.mfitSearch?.commands)window.mfitSearch.commands.push(['Foto-Tagebuch','bild essen kamera fotos',gallery,'Ernährung'],['Kühlschrank','zutaten zuhause was kochen reste',fridge,'Ernährung']);
 U.refresh();
