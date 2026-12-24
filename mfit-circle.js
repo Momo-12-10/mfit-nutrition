@@ -35,7 +35,7 @@ const cheers=()=>table().filter(x=>!x.me&&x.r.c[me()]&&x.r.c[me()][1]>=shift(tod
 /* ---------- server ---------- */
 let state='',busy=null,last=0,sent='',timer=0;
 async function call(fn,o){
- let r;try{r=await fetch(API+fn,{method:'POST',headers:{apikey:PUB,'Content-Type':'application/json'},body:JSON.stringify(o),signal:AbortSignal.timeout?.(12000)});}catch(e){throw Error('offline');}
+ if(window.mfitPrivate?.on())throw Error('private');let r;try{r=await fetch(API+fn,{method:'POST',headers:{apikey:PUB,'Content-Type':'application/json'},body:JSON.stringify(o),signal:AbortSignal.timeout?.(12000)});}catch(e){throw Error('offline');}
  if(r.ok)return r.json();let m='';try{m=JSON.stringify(await r.json())}catch(e){}throw Error(r.status===404||/PGRST202/.test(m)?'missing':/mfit_full/.test(m)?'full':/mfit_denied/.test(m)?'denied':'server');
 }
 async function sync(force){
@@ -44,7 +44,7 @@ async function sync(force){
  return busy;
 }
 const soon=()=>{if(!get().code||!active())return;clearTimeout(timer);timer=setTimeout(async()=>{const before=JSON.stringify(get().fr);await sync();if(JSON.stringify(get().fr)!==before){U.refresh();paint();}},1500);};
-const WHY={offline:'Gerade keine Verbindung. Du siehst den letzten Stand.',missing:'Live ist noch nicht eingeschaltet. Bis dahin schickt ihr euch den Stand per Link.',full:'Diese Gruppe ist voll. Es passen 20 Leute hinein.',denied:'Diese Gruppe nimmt deinen Stand nicht an. Verlass sie und tritt neu bei.',server:'Der Server antwortet gerade nicht. Du siehst den letzten Stand.'};
+const WHY={private:'„Nichts senden“ ist an. Deinen Stand schickst du selbst per Link.',offline:'Gerade keine Verbindung. Du siehst den letzten Stand.',missing:'Live ist noch nicht eingeschaltet. Bis dahin schickt ihr euch den Stand per Link.',full:'Diese Gruppe ist voll. Es passen 20 Leute hinein.',denied:'Diese Gruppe nimmt deinen Stand nicht an. Verlass sie und tritt neu bei.',server:'Der Server antwortet gerade nicht. Du siehst den letzten Stand.'};
 
 /* ---------- links ---------- */
 const base=()=>location.origin+location.pathname,enc=o=>btoa(String.fromCharCode(...new TextEncoder().encode(JSON.stringify(o)))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,''),dec=s=>JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0))));

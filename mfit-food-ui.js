@@ -57,6 +57,7 @@ function paint(b){
 }
 function quick(f){const e=toEntry(f,defAmount(f),meal,selectedDate);addEntries([e]);toast(e.name+' eingetragen',{label:'Rückgängig',run:()=>{const i=data.indexOf(e);if(i>=0)removeEntry(i);}});}
 async function searchOnline(b,q){
+ if(window.mfitPrivate?.on())return toast('„Nichts senden“ ist an. Die Online-Suche ist deshalb aus.',{label:'Ändern',run:window.mfitPrivate.open});
  online={busy:true};paint(b);
  try{
   const c=new AbortController(),t=setTimeout(()=>c.abort(),12000),res=await fetch('https://world.openfoodfacts.org/cgi/search.pl?action=process&json=1&search_simple=1&page_size=30&sort_by=unique_scans_n&lc=de&fields=code,product_name,product_name_de,brands,quantity,serving_quantity,nutriments&search_terms='+encodeURIComponent(q),{signal:c.signal});clearTimeout(t);

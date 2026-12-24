@@ -112,7 +112,7 @@ function trainingCard(k){
  if(k!==todayKey())return '';
  const p=planFor(k);
  if(!p||p.rest)return '<section class="m2-train done"><small>Heutiges Training</small><h2>'+(p?'Ruhetag':'Noch kein Plan')+'</h2><p>'+esc(p?p.focus:'Starte ein freies Training oder lege einen Wochenplan an.')+'</p><button type="button" class="secondary" id="mfit197StartWorkout" data-act="empty">'+ico('play')+'Freies Training starten</button></section>';
- return '<section class="m2-train hero"><div><small>Heutiges Training'+(p.optional?' (optional)':'')+'</small><h2>'+esc(p.title)+'</h2><p>'+p.ex.length+' Übungen · ca. '+(window.mfitTrain?.minutes(p.ex)||planMinutes(p))+' Min.</p></div><img src="./img/hero/'+(heroOf(p))+'.webp?v=260" alt="" decoding="async" onerror="this.remove()"><button type="button" id="mfit197StartWorkout" data-act="plan">'+ico('play')+'Training starten</button></section>';
+ return '<section class="m2-train hero"><div><small>Heutiges Training'+(p.optional?' (optional)':'')+'</small><h2>'+esc(p.title)+'</h2><p>'+p.ex.length+' Übungen · ca. '+(window.mfitTrain?.minutes(p.ex)||planMinutes(p))+' Min.</p></div><img src="./img/hero/'+(heroOf(p))+'.webp?v=261" alt="" decoding="async" onerror="this.remove()"><button type="button" id="mfit197StartWorkout" data-act="plan">'+ico('play')+'Training starten</button></section>';
 }
 function renderToday(){
  const el=$('mfit197TodayPanel');if(!el)return;
@@ -290,6 +290,8 @@ function shell(){
  if(act&&!$('m2CoachBtn')){const b=document.createElement('button');b.type='button';b.id='m2CoachBtn';b.className='mfit-header-profile';b.setAttribute('aria-label','Coach öffnen');b.innerHTML=ico('chat');b.onclick=()=>$('mfitFreeCoachFab')?.click();act.prepend(b);
   const s=act.querySelector('.header-settings');if(s){s.innerHTML=ico('gear');s.removeAttribute('aria-controls');s.removeAttribute('aria-expanded');s.setAttribute('aria-label','Einstellungen öffnen');s.title='Einstellungen';s.onclick=()=>window.mfit194Navigate('profile','settings');}}
 }
+/* only main scrolls: jumping to a card must never push the header out of the picture */
+document.addEventListener('scroll',e=>{if(e.target===document.body&&document.body.scrollTop)document.body.scrollTop=0;},true);
 window.mfitAfterNavigate=(m,s)=>{main=m;document.body.dataset.main=m;document.body.dataset.sub=s||'';closeSheet();{const c=$('mfitFreeCoachClose');if(c?.closest('.open'))c.click();}const sc=document.querySelector('main');if(sc){sc.scrollTop=0;sc.classList.remove('m2-enter');void sc.offsetWidth;sc.classList.add('m2-enter');}document.querySelector('.mfit194-subnav button.active')?.scrollIntoView({block:'nearest',inline:'center'});if(m==='training'&&s==='plan')setupPlan();refresh();};
 
 /* ---------- app shell ---------- */
