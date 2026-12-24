@@ -504,3 +504,4 @@ main .m2-chips button[aria-pressed=true]{background:var(--text);color:var(--bg)}
 #mfitCloudAccount #mfitCloudSubmit{background:var(--accent);color:var(--on-accent)}
 .m2-status:empty{display:none!important}
 .m2-sheet .m2-picklist button{display:flex;align-items:center;gap:12px;padding:9px 2px}
+.m2-sheet .m2-picklist button{justify-content:flex-start}

@@ -70,10 +70,14 @@ tri=np.array(tri)
 N=np.zeros_like(X); fn=np.cross(X[tri[:,1]]-X[tri[:,0]],X[tri[:,2]]-X[tri[:,0]])
 for k in range(3): np.add.at(N,tri[:,k],fn)
 N/=np.linalg.norm(N,axis=1)[:,None]+1e-9
-X[mat==2]+=N[mat==2]*.007
+X[mat==2]+=N[mat==2]*.009
 for q,i in enumerate(used):
-    if mat[q]==0 and i not in arm and bot+.35<V[i][1]<top-.75: mat[q]=2
-w=nw[used]; w[w.sum(1)==0,idx['pelvis']]=1; w/=w.sum(1)[:,None]
+    if mat[q]==0 and i not in arm and bot+.25<V[i][1]<top-.25: mat[q]=2
+w=nw[used]
+bi=np.array([q for q in range(len(used)) if mat[q]==0]); si=np.array([q for q in range(len(used)) if mat[q]==2])
+for q in si:   # shorts follow the body underneath exactly
+    d=((X[bi]-X[q])**2).sum(1); k=np.argsort(d)[:4]; g=1/(d[k]+1e-6); w[q]=(w[bi[k]]*g[:,None]).sum(0)/g.sum()
+w[w.sum(1)==0,idx['pelvis']]=1; w/=w.sum(1)[:,None]
 o=np.argsort(-w,1)[:,:4]; ww=np.take_along_axis(w,o,1); ww/=ww.sum(1)[:,None]
 R={n:((h-[0,ymin,0])*scale) for n,h in heads.items()}
 np.savez('body.npz',X=X,N=N,tri=tri,mat=mat,w=w,o=o,ww=ww,names=names,R=np.array([R[n] for n in names]))
