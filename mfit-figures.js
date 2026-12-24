@@ -16,14 +16,14 @@ const RX=[
 ];
 const BYM={'Brust':[1],'Rücken':[8,9],'oberer Rücken':[9],'unterer Rücken':[10],'Schultern':[2],'hintere Schulter':[15],'Bizeps':[3],'Trizeps':[4],'Unterarme':[5],'Bauch':[6],'Rumpf':[6,7],'Beine':[12,13],'Quadrizeps':[12],'Beinrückseite':[13],'Gesäß':[11],'Waden':[14],'Ganzkörper':[1,8,12]};
 const NAMES={1:'Brust',2:'Schultern',3:'Bizeps',4:'Trizeps',5:'Unterarme',6:'Bauch',7:'Seitliche Bauchmuskeln',8:'Breiter Rücken',9:'Oberer Rücken',10:'Unterer Rücken',11:'Gesäß',12:'Vordere Oberschenkel',13:'Hintere Oberschenkel',14:'Waden',15:'Hintere Schulter'};
-const V='?v=253',esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const V='?v=254',esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const find=n=>{const s=String(n||'').toLowerCase();for(const [r,id] of RX)if(r.test(s))return id;return null;};
 const src=(id,f)=>'./img/ex/'+id+'-'+f+'.webp'+V;
 /* Preview button. Two frames fade into each other so the movement is visible without starting 3D. */
 window.mfitFigure=(name,muscle,cls)=>{const id=find(name)||'stand';return '<button type="button" class="m3-fig'+(cls?' '+cls:'')+'" data-fig="'+esc(name)+'" data-figm="'+esc(muscle||'')+'" aria-label="'+esc(name)+' in 3D ansehen"><img src="'+src(id,0)+'" alt="" width="480" height="360" loading="lazy" decoding="async"><img class="b" src="'+src(id,1)+'" alt="" width="480" height="360" loading="lazy" decoding="async"><span>3D</span></button>';};
 window.mfitThumb=name=>'<img class="m3-thumb" src="'+src(find(name)||'stand',1)+'" alt="" width="480" height="360" loading="lazy" decoding="async">';
 let lib=null,buf=null;
-const load=()=>lib||(lib=Promise.all([import('./mfit-3d.js'+V),fetch('./models/mfit-body.bin'+V).then(r=>{if(!r.ok)throw Error('model');return r.arrayBuffer()})]).then(([m,b])=>{buf=b;return m}).catch(e=>{lib=null;throw e}));
+const load=()=>lib||(lib=Promise.all([import('./mfit-3d.js'+V),fetch('./models/mfit-body.bin'+V).then(r=>{if(!r.ok)throw Error('model');return r.arrayBuffer()})]).then(([m,b])=>{buf=b;m.setOutfit?.(window.mfitLook?.()||{});window.mfit3D.ready=true;return m}).catch(e=>{lib=null;throw e}));
 function note(name){const k=String(name).toLowerCase(),sk=window.mfitSkills?.note(k)||window.mfitCircuit?.note?.(k)||window.mfitFootball?.note?.(k)||window.mfitPlan4?.note(k);if(sk)return sk;const e=(window.mfitAllExercises?.()||[]).find(x=>x.name.toLowerCase()===k);if(e?.note)return e.note;for(const d of window.mfitCalisthenicsDays||[])for(const x of d.exercises)if(x[0].toLowerCase()===k)return x[2];return 'Bewege dich kontrolliert, halte die Körperposition stabil und vermeide Schwung.';}
 window.mfit3D={note,load:()=>load().then(m=>({m,buf})),find,NAMES,BYM,src};
 window.mfitOpen3D=function(name,muscle){

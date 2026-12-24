@@ -11,14 +11,16 @@ const matchKey=()=>String((read('mfit_matchday_v1',{})||{}).date||'').slice(0,10
 const sess=k=>{const m=new Map();workoutLogs.filter(x=>x.date===k).forEach(x=>{const id=x.sessionId||'';if(!m.has(id))m.set(id,{id,title:x.sessionTitle||'Training',min:Number(x.minutes)||0,rows:[]});m.get(id).rows.push(x);});return [...m.values()];};
 const long=k=>parse(k).toLocaleDateString('de-AT',{weekday:'long',day:'numeric',month:'long'});
 const evText=e=>(e.time?e.time+' · ':'')+(e.title||TYPES[e.type]);
+/* own note per day: how it felt. New key: mfit_notes_v254 {day:{m:1-5,t:text}} */
+const MOOD=['😫','😕','🙂','😄','🤩'],MT=['Sehr müde','Nicht so gut','Okay','Gut','Super'],notes=()=>{const v=read('mfit_notes_v254',{});return v&&typeof v==='object'&&!Array.isArray(v)?v:{}},setNote=(k,o)=>{const a=notes(),n={...a[k],...o};if(!n.m&&!n.t)delete a[k];else a[k]=n;return write('mfit_notes_v254',a);};
 let month='',sel='';
 function info(k){return {s:workoutLogs.some(x=>x.date===k),e:ends().some(x=>x.date===k),m:events().some(x=>x.date===k)||matchKey()===k};}
 function grid(){
  const f=parse(month+'-01'),y=f.getFullYear(),mo=f.getMonth(),lead=(f.getDay()+6)%7,n=new Date(y,mo+1,0).getDate(),t=todayKey();let days=0,h='';
- const wd=new Set(workoutLogs.map(x=>x.date)),ed=new Set(ends().map(x=>x.date)),ev=new Set([...events().map(x=>x.date),matchKey()]);
+ const wd=new Set(workoutLogs.map(x=>x.date)),ed=new Set(ends().map(x=>x.date)),ev=new Set([...events().map(x=>x.date),matchKey()]),nt=notes();
  for(let i=0;i<lead;i++)h+='<i></i>';
- for(let d=1;d<=n;d++){const k=month+'-'+String(d).padStart(2,'0'),a=wd.has(k),b=ed.has(k),c=ev.has(k);if(a||b)days++;h+='<button type="button" data-cd="'+k+'" aria-pressed="'+(k===sel)+'" class="'+(k===t?'today ':'')+(a?'s ':'')+(k>t?'fut':'')+'" aria-label="'+long(k)+(a?', Krafttraining':'')+(b?', Ausdauer':'')+(c?', Termin':'')+'"><b>'+d+'</b><span>'+(b?'<u class="e"></u>':'')+(c?'<u class="m"></u>':'')+'</span></button>';}
- return '<div class="m2-rowhead"><button type="button" class="m2-icon" data-cm="-1" aria-label="Voriger Monat">'+ico('left')+'</button><h2>'+f.toLocaleDateString('de-AT',{month:'long',year:'numeric'})+'</h2><button type="button" class="m2-icon" data-cm="1" aria-label="Nächster Monat">'+ico('right')+'</button></div><div class="cal-g" role="group" aria-label="Tage"><small>Mo</small><small>Di</small><small>Mi</small><small>Do</small><small>Fr</small><small>Sa</small><small>So</small>'+h+'</div><div class="cal-l"><span><u class="s"></u>Kraft</span><span><u class="e"></u>Ausdauer</span><span><u class="m"></u>Termin</span><b>'+num(days)+' '+(days===1?'Trainingstag':'Trainingstage')+'</b></div>';
+ for(let d=1;d<=n;d++){const k=month+'-'+String(d).padStart(2,'0'),a=wd.has(k),b=ed.has(k),c=ev.has(k);if(a||b)days++;h+='<button type="button" data-cd="'+k+'" aria-pressed="'+(k===sel)+'" class="'+(k===t?'today ':'')+(a?'s ':'')+(k>t?'fut':'')+'" aria-label="'+long(k)+(a?', Krafttraining':'')+(b?', Ausdauer':'')+(c?', Termin':'')+'"><b>'+d+'</b><span>'+(b?'<u class="e"></u>':'')+(c?'<u class="m"></u>':'')+(nt[k]?'<u class="n"></u>':'')+'</span></button>';}
+ return '<div class="m2-rowhead"><button type="button" class="m2-icon" data-cm="-1" aria-label="Voriger Monat">'+ico('left')+'</button><h2>'+f.toLocaleDateString('de-AT',{month:'long',year:'numeric'})+'</h2><button type="button" class="m2-icon" data-cm="1" aria-label="Nächster Monat">'+ico('right')+'</button></div><div class="cal-g" role="group" aria-label="Tage"><small>Mo</small><small>Di</small><small>Mi</small><small>Do</small><small>Fr</small><small>Sa</small><small>So</small>'+h+'</div><div class="cal-l"><span><u class="s"></u>Kraft</span><span><u class="e"></u>Ausdauer</span><span><u class="m"></u>Termin</span><span><u class="n"></u>Notiz</span><b>'+num(days)+' '+(days===1?'Trainingstag':'Trainingstage')+'</b></div>';
 }
 function detail(){
  const k=sel,t=todayKey(),S=sess(k),E=ends().filter(x=>x.date===k),V=events().filter(x=>x.date===k).sort((a,b)=>(a.time||'').localeCompare(b.time||'')),p=k>=t?U.planFor?.(k):null,food=data.filter(x=>x.date===k),rec=recoveryLogs.find(x=>x.date===k);
@@ -31,15 +33,18 @@ function detail(){
  if(!S.length&&p)h+='<p>'+(p.rest?'Geplant: Ruhetag':'Geplant: '+esc(p.title))+'</p>';
  if(!S.length&&!E.length&&!V.length&&!p&&matchKey()!==k)h+='<p>Kein Training eingetragen.</p>';
  if(food.length||rec)h+='<p>'+[food.length?num(food.reduce((a,x)=>a+(+x.kcal||0),0))+' kcal, '+num(food.reduce((a,x)=>a+(+x.protein||0),0))+' g Protein erfasst':'',rec?num(rec.sleep,1)+' Std. Schlaf':''].filter(Boolean).join(' · ')+'</p>';
+ if(k<=t){const n=notes()[k]||{};h+='<section class="cal-n"><h3>Wie war der Tag?</h3><div role="group" aria-label="Wie war der Tag?">'+MOOD.map((e,i)=>'<button type="button" data-nm="'+(i+1)+'" aria-pressed="'+(n.m===i+1)+'" aria-label="'+MT[i]+'">'+e+'</button>').join('')+'</div><textarea id="calNote" rows="2" maxlength="400" placeholder="Notiz, z. B. Training lief super" aria-label="Notiz">'+esc(n.t||'')+'</textarea></section>';}
  h+='<div class="k-act">'+(k<=t?'<button type="button" class="secondary" data-xnew>Training nachtragen</button><button type="button" class="secondary" data-copen>Tag öffnen</button>':'')+'<button type="button" class="secondary'+' t-wide" data-cev>Termin eintragen</button></div>';
  return h;
 }
 function open(k){
  sel=DAY.test(k||'')?k:sel||todayKey();month=sel.slice(0,7);
  const b=sheet('Kalender','<div id="calG"></div><div id="calD"></div>',{tall:true}),show=()=>{$('calG').innerHTML=grid();$('calD').innerHTML=detail();};show();
+ b.addEventListener('change',e=>{if(e.target.id==='calNote'){setNote(sel,{t:e.target.value.trim()});$('calG').innerHTML=grid();toast('Notiz gespeichert');}});
  let x0=null;$('calG').addEventListener('touchstart',e=>x0=e.touches[0].clientX,{passive:true});$('calG').addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-(x0??0);if(x0!==null&&Math.abs(d)>70)go(d<0?1:-1);x0=null;});
  const go=n=>{const f=parse(month+'-01');month=mfitDateKey(new Date(f.getFullYear(),f.getMonth()+n,1)).slice(0,7);$('calG').innerHTML=grid();};
  b.addEventListener('click',ev=>{const q=ev.target.closest('button');if(!q)return;const d=q.dataset;
+  if(d.nm){const v=Number(d.nm),o=notes()[sel]?.m;setNote(sel,{m:o===v?0:v});show();return;}
   if(d.cd){sel=d.cd;show();}else if(d.cm)go(Number(d.cm));
   else if(d.cs)edit(sel,sess(sel)[d.cs]);
   else if('xnew' in d)edit(sel,null);
