@@ -208,3 +208,12 @@ html[data-mbg=polar] #mfit197TodayPanel::before{background:linear-gradient(115de
 @media(prefers-reduced-motion:reduce){.bo-a svg,.bo-a.hit svg,.rc-g,.rc-g .rc-r,.rc-g img,.tr-c.go{animation:none}.tr-r,.bo-h i{transition:none}}:is(html,body).mfit-reduced-motion :is(.bo-a svg,.rc-g,.rc-r,.rc-g img,.tr-c.go){animation:none}
 @media(max-width:350px){.nf-l>div{grid-template-columns:24px minmax(0,1fr) auto 34px;gap:7px}.nf-l .m2-icon{width:34px}main .ks-l b{flex-basis:84px}}
 #mfitNotify .f-chips button{box-shadow:none}
+
+/* ---------- v266: own weekly plan, nothing leaves its box ---------- */
+#fitness .fitness-shortcuts,main .fitness-shortcuts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:12px 0 4px;max-width:none}main .fitness-shortcuts button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;height:auto;min-height:84px;padding:12px 8px;white-space:normal;text-align:center}main .fitness-shortcuts button :is(b,small){display:block;max-width:100%;white-space:normal;overflow-wrap:anywhere;line-height:1.25;text-align:center}main .fitness-shortcuts button b{font-size:15.500px}main .fitness-shortcuts button small{font-size:14px;font-weight:500}main .fitness-shortcuts button span{font-size:19px;line-height:1.1}main .fitness-shortcuts button span:empty{display:none}
+main .workout-planner-hero .workout-hero-cta{margin-top:14px}main .workout-planner-controls{margin:12px 0;padding:16px 14px}main .workout-planner-controls select{width:100%;background-color:var(--surface);border:1px solid var(--line);padding:0 38px 0 14px;min-height:50px;font-size:16px}
+main select,.m2-sheet select{text-overflow:ellipsis}input::placeholder{text-overflow:ellipsis}input:placeholder-shown{text-overflow:ellipsis}
+@media(max-width:390px){main .recipe-filter-grid{grid-template-columns:minmax(0,1fr)!important}}
+.m2-meal>span b{white-space:normal!important;overflow:visible!important}
+main .mfit-exercise-card{min-width:0}main .exercise-detail-toggle{max-width:100%;margin-left:0;margin-right:0;box-sizing:border-box;white-space:normal}
+@media(max-width:350px){main select{padding-left:11px!important;padding-right:30px!important;font-size:15px}main input::placeholder{font-size:15px}}

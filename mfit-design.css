@@ -398,8 +398,11 @@ input.m2-bignum:not([type=checkbox]):not([type=radio]):not([type=range]):not([ty
 .savebar{position:sticky;bottom:calc(-22px - env(safe-area-inset-bottom));margin:0 -20px;padding:4px 20px calc(16px + env(safe-area-inset-bottom));background:var(--surface);border:0;z-index:2}
 .product-suggestions{background:var(--surface2);border:0;border-radius:var(--r-s);overflow:hidden;margin-top:6px}
 .product-suggestions button{background:transparent!important;color:var(--text)!important;text-align:left;width:100%;border-radius:0!important}
-#m2Toast{position:fixed;left:50%;top:calc(14px + env(safe-area-inset-top));z-index:500;transform:translate(-50%,-16px);max-width:calc(100vw - 32px);width:max-content;padding:13px 18px;border-radius:14px;background:var(--text);color:var(--bg);font-weight:650;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s}
-#m2Toast.on{opacity:1;transform:translate(-50%,0)}
+#m2Toast{position:fixed;left:50%;top:calc(14px + env(safe-area-inset-top));z-index:500;transform:translate(-50%,-16px);max-width:calc(100vw - 32px);width:max-content;padding:13px 18px;border-radius:14px;background:transparent;color:var(--bg);font-weight:650;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .2s,transform .2s,visibility 0s .2s}
+/* iPhones colour the status bar after fixed things at the top edge: the bubble paints itself on a layer of its own */
+#m2Toast::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;background:var(--text)}
+#mfitTop{position:fixed;left:0;right:0;top:0;height:max(4px,env(safe-area-inset-top));z-index:39;pointer-events:none;background:var(--bg)}
+#m2Toast.on{opacity:1;visibility:visible;transition-delay:0s;transform:translate(-50%,0)}
 
 /* training hub */
 .m2-tpls{display:grid;grid-template-columns:1fr 1fr;gap:10px}

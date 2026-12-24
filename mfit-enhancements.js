@@ -79,7 +79,7 @@ window.mfitRefreshFoodFavorites=renderFavorites;
  }
  function addFavoriteSearch(){
   const card=$('mfitFoodFavorites');if(!card||$('mfitFavoriteSearch'))return;
-  const input=document.createElement('input');input.type='search';input.id='mfitFavoriteSearch';input.placeholder='Favoriten oder zuletzt verwendete Lebensmittel suchen';input.setAttribute('aria-label','Lebensmittel-Favoriten durchsuchen');
+  const input=document.createElement('input');input.type='search';input.id='mfitFavoriteSearch';input.placeholder='Favoriten suchen';input.setAttribute('aria-label','Lebensmittel-Favoriten durchsuchen');
   const list=$('mfitFoodFavoritesList');if(list)list.insertAdjacentElement('beforebegin',input);
   input.addEventListener('input',()=>{const q=input.value.trim().toLocaleLowerCase();list?.querySelectorAll('.mfit-favorite-row,.mfit-recent-food').forEach(row=>{row.hidden=!!q&&!row.textContent.toLocaleLowerCase().includes(q);});});
  }
