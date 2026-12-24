@@ -73,11 +73,13 @@ function parseDose(name,dose,muscle,hint){
 function activePlan(){
  const pref=localStorage.getItem('mfit_active_plan_v210');
  const own=read('mfit_workout_plan_v79',null),hasOwn=Array.isArray(own?.plan)&&own.plan.length===7;
+ if(pref==='vier')return 'vier';
  if((pref==='own'||!pref)&&hasOwn)return 'own';
  return window.mfitCalisthenicsDays?'cali':hasOwn?'own':null;
 }
 function planFor(k){
  const which=activePlan(),i=(parse(k).getDay()+6)%7;
+ if(which==='vier'&&window.mfitPlan4)return window.mfitPlan4.day(i);
  if(which==='own'){const d=read('mfit_workout_plan_v79',null).plan[i];return d.rest?{rest:true,title:'Ruhetag',focus:d.note||'Erholung'}:{title:d.title,focus:d.method||'',ex:d.exercises.map(e=>({name:e.name,muscle:mapMuscle(e.muscle),sets:Number(e.sets)||3,reps:String(e.reps),unit:'Wdh.',dose:e.sets+' × '+e.reps}))};}
  if(which==='cali'){const d=window.mfitCalisthenicsDays[i];return d.rest?{rest:true,title:'Ruhetag',focus:'Spaziergang und lockere Bewegung sind optional.'}:{title:d.focus,focus:'Calisthenics & Core',optional:!!d.optional,ex:d.exercises.map(x=>parseDose(x[0],x[1],x[3],x[2]))};}
  return null;
@@ -110,7 +112,7 @@ function trainingCard(k){
  if(k!==todayKey())return '';
  const p=planFor(k);
  if(!p||p.rest)return '<section class="m2-train done"><small>Heutiges Training</small><h2>'+(p?'Ruhetag':'Noch kein Plan')+'</h2><p>'+esc(p?p.focus:'Starte ein freies Training oder lege einen Wochenplan an.')+'</p><button type="button" class="secondary" id="mfit197StartWorkout" data-act="empty">'+ico('play')+'Freies Training starten</button></section>';
- return '<section class="m2-train hero"><div><small>Heutiges Training'+(p.optional?' (optional)':'')+'</small><h2 lang="de">'+esc(p.title)+'</h2><p>'+p.ex.length+' Übungen · ca. '+(window.mfitTrain?.minutes(p.ex)||planMinutes(p))+' Min.</p></div><img src="./img/hero/'+(heroOf(p))+'.webp?v=246" alt="" decoding="async" onerror="this.remove()"><button type="button" id="mfit197StartWorkout" data-act="plan">'+ico('play')+'Training starten</button></section>';
+ return '<section class="m2-train hero"><div><small>Heutiges Training'+(p.optional?' (optional)':'')+'</small><h2 lang="de">'+esc(p.title)+'</h2><p>'+p.ex.length+' Übungen · ca. '+(window.mfitTrain?.minutes(p.ex)||planMinutes(p))+' Min.</p></div><img src="./img/hero/'+(heroOf(p))+'.webp?v=247" alt="" decoding="async" onerror="this.remove()"><button type="button" id="mfit197StartWorkout" data-act="plan">'+ico('play')+'Training starten</button></section>';
 }
 function renderToday(){
  const el=$('mfit197TodayPanel');if(!el)return;
@@ -122,7 +124,7 @@ function renderToday(){
  const say=isT&&window.mfitWords?mfitWords.line({day:k,hour:h,match:window.mfitTrain?.match()?.n===0,done:trainedOn(k),goal:done>=goal,rest:!!tp?.rest,never:!lastT,gap:lastT?Math.round((parse(k)-parse(lastT))/864e5):0}):'';
  const tip=($('tip')?.textContent||'').trim()||'Plane heute eine Einheit, die zu deiner Energie und Erholung passt.';
  el.innerHTML='<div class="m2-hello"><div><small>'+parse(k).toLocaleDateString('de-AT',{weekday:'long',day:'numeric',month:'long'})+'</small><h1>'+(isT?greet:'Rückblick')+'</h1>'+(say?'<p class="m2-say">'+esc(say)+'</p>':'')+'</div>'+'<div class="cal-h"><button type="button" class="m2-icon" data-cal="'+k+'" aria-label="Kalender öffnen"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="3"/><path d="M4 10h16M8.500 3v4M15.500 3v4"/></svg></button>'+(st>1?'<span class="m2-streak" title="Tage in Folge erfasst">'+ico('flame')+'<b>'+st+'</b> Tage in Folge</span>':'')+'</div></div>'
- +installCard()+weekStrip(k)+(window.mfitCalendar?.todayCard(k)||'')+(window.mfitMore?.todayExtra(k)||'')
+ +installCard()+weekStrip(k)+(isT&&window.mfitPlan4?.hint()||'')+(window.mfitCalendar?.todayCard(k)||'')+(window.mfitMore?.todayExtra(k)||'')
  +'<div class="m2-cols"><section class="m2-energy"><div class="m2-gaugewrap">'+gauge(kc/goals.kcal)+'<div><b>'+num(Math.abs(left))+'</b><small>'+(left>=0?'kcal übrig':'kcal über dem Ziel')+'</small></div></div><div class="m2-energy-row"><span><b id="mfit197TodayKcal">'+num(kc)+'</b> gegessen</span><span><b>'+num(goals.kcal)+'</b> Tagesziel</span></div>'+macros(rows).replace('data-id="','id="')+(isT?'<button type="button" class="secondary m2-block" data-act="ideas">Was passt noch?</button>':'')+'</section>'
  +'<div class="m2-side">'+trainingCard(k)
  +'<div class="m2-duo"><button type="button" class="m2-tile" data-act="checkin"'+(isT?'':' disabled')+'><small>Bereitschaft</small>'+(rd?'<span class="m2-ringwrap">'+ring(rd.score/100)+'<b>'+rd.score+'</b></span><span class="m2-tile-note">'+rd.label+'</span>':'<span class="m2-ringwrap">'+ring(0)+'<b>–</b></span><span class="m2-tile-note">'+(isT?'Kurz einchecken':'Kein Check-in')+'</span>')+'</button>'
@@ -201,7 +203,7 @@ function renderTraining(){
  const page=$('mfit197-training-workout');if(!page)return;
  let el=$('m2Training');if(!el){el=document.createElement('div');el.id='m2Training';page.prepend(el);}
  const t=todayKey(),p=planFor(t),s=window.mfitSession?.active();
- const hero=s?trainingCard(t).replace('id="mfit197StartWorkout"',''):p&&!p.rest?'<section class="m2-train"><small>Heute im Plan</small><h2>'+esc(p.title)+'</h2><ol class="m2-exlist">'+p.ex.map(e=>'<li>'+mfitFigure(e.name,e.muscle,'xs')+'<span>'+esc(e.name)+'</span><em>'+esc(e.dose.replace(/ je .*/,''))+'</em></li>').join('')+'</ol><button type="button" data-act="plan">'+ico('play')+'Training starten</button></section>':'<section class="m2-train done"><small>Heute im Plan</small><h2>'+(p?'Ruhetag':'Noch kein Plan')+'</h2><p>'+esc(p?p.focus:'Unter „Plan“ legst du deine Woche an.')+'</p></section>';
+ const hero=s?trainingCard(t).replace('id="mfit197StartWorkout"',''):p&&!p.rest?'<section class="m2-train"><small>Heute im Plan</small><h2>'+esc(p.title)+'</h2>'+(p.stretch?'<p class="p4-pre">Davor '+window.mfitCircuit.stretchMin(p.stretch)+' Min. dehnen</p>':'')+'<ol class="m2-exlist">'+p.ex.map(e=>'<li>'+mfitFigure(e.name,e.muscle,'xs')+'<span>'+esc(e.name)+'</span><em>'+esc(e.dose.replace(/ je .*/,''))+'</em></li>').join('')+'</ol><button type="button" data-act="plan">'+ico('play')+'Training starten</button></section>':'<section class="m2-train done"><small>Heute im Plan</small><h2>'+(p?'Ruhetag':'Noch kein Plan')+'</h2><p>'+esc(p?p.focus:'Unter „Plan“ legst du deine Woche an.')+'</p></section>';
  el.innerHTML='<h1 class="m2-pagetitle">Training</h1>'+hero+(s?'':'<button type="button" class="secondary m2-block" data-act="empty">'+ico('plus')+'Freies Training starten</button>')+(s?'':'<div class="m2-chips t-jump" role="group" aria-label="Zum Abschnitt springen">'+[['Meine Vorlagen','Vorlagen'],['Aufwärmen und Dehnen','Dehnen'],['Zirkel und Intervalle','Zirkel'],['Fußball','Fußball'],['Skills','Skills'],['Letzte Einheiten','Verlauf']].map(x=>'<button type="button" data-jump="'+x[0]+'">'+x[1]+'</button>').join('')+'</div>')
  
  +'<div class="m2-rowhead out"><h2>Meine Vorlagen</h2><button type="button" class="m2-link" data-act="newtpl">Neue Vorlage</button></div>'+((window.mfitTrain?.templates()||[]).map(t=>'<section class="m2-sessionrow"><button type="button" class="f-main" data-own="'+t.id+'"><b>'+esc(t.name)+'</b><small>'+t.ex.length+' '+(t.ex.length===1?'Übung':'Übungen')+' · ca. '+window.mfitTrain.minutes(t.ex)+' Min.</small></button><button type="button" class="secondary" data-owned="'+t.id+'">Bearbeiten</button></section>').join('')||'<p class="m2-empty">Bau dir dein eigenes Training oder speichere nach einer Einheit deine Übungen als Vorlage.</p>')+'<div class="m2-rowhead out"><h2>Fertige Vorlagen</h2></div><div class="m2-tpls">'+Object.keys(TEMPLATES).map(n=>'<button type="button" data-tpl="'+n+'"><b>'+n+'</b><small>'+TEMPLATES[n].length+' Übungen</small></button>').join('')+'</div>'
@@ -213,8 +215,9 @@ function setupPlan(){
  let sw=$('m2PlanSwitch');if(!sw){sw=document.createElement('div');sw.id='m2PlanSwitch';page.prepend(sw);sw.addEventListener('click',e=>{const b=e.target.closest('[data-plan]');if(!b)return;if(b.dataset.plan==='own'&&!read('mfit_workout_plan_v79',null)?.plan){localStorage.setItem('mfit_active_plan_v210','own');setupPlan();toast('Erstelle unten zuerst deinen Wochenplan.');return;}localStorage.setItem('mfit_active_plan_v210',b.dataset.plan);refresh();setupPlan();toast('Plan für „Heute“ gewechselt');});}
  if(cal&&cal.parentElement!==page){cal.hidden=false;sw.after(cal);cal.dataset.today='';const btn=cal.querySelector('[data-day="'+['mon','tue','wed','thu','fri','sat','sun'][(new Date().getDay()+6)%7]+'"]');btn?.click();}
  const a=localStorage.getItem('mfit_active_plan_v210')||activePlan();
- sw.innerHTML='<h1 class="m2-pagetitle">Plan</h1><div class="m2-segctl" role="group" aria-label="Aktiver Plan"><button type="button" data-plan="cali" aria-pressed="'+(a==='cali')+'">Calisthenics & Core</button><button type="button" data-plan="own" aria-pressed="'+(a==='own')+'">Eigener Wochenplan</button></div>';
- if(cal)cal.hidden=a==='own';
+ sw.innerHTML='<h1 class="m2-pagetitle">Plan</h1><div class="m2-segctl" role="group" aria-label="Aktiver Plan"><button type="button" data-plan="vier" aria-pressed="'+(a==='vier')+'">4-Tage-Plan</button><button type="button" data-plan="cali" aria-pressed="'+(a==='cali')+'">Calisthenics</button><button type="button" data-plan="own" aria-pressed="'+(a==='own')+'">Eigener</button></div>';
+ if(cal)cal.hidden=a!=='cali';
+ let v4=$('m2Plan4');if(!v4){v4=document.createElement('div');v4.id='m2Plan4';sw.after(v4);}v4.hidden=a!=='vier';if(a==='vier')window.mfitPlan4?.render(v4);else v4.innerHTML='';
  page.querySelectorAll('.mfit197-section').forEach(s=>s.classList.toggle('m2-off',a!=='own'&&!/Kalender/.test(s.querySelector('h3')?.textContent||'')));
 }
 
@@ -305,7 +308,7 @@ const acts={
  water:()=>{addWater(250);closeSheet();toast('250 ml Wasser eingetragen')},checkin:checkinSheet,weight:weightSheet,steps:stepsSheet,endurance:enduranceSheet,
  newtpl:()=>window.mfitTrain.saveTemplate('',[]),ideas:()=>window.mfitFood.ideas(),diary:()=>window.mfit194Navigate('nutrition','diary'),food:()=>openFood(''),scan:()=>{openManual('');setTimeout(()=>window.startBarcode?.(),50)},
  train:()=>{closeSheet();window.mfit194Navigate('training','workout')},coach:()=>{closeSheet();$('mfitFreeCoachFab')?.click()},
- plan:()=>{const p=planFor(todayKey());window.mfitTrain.prestart(p.title,p.ex)},empty:()=>window.mfitSession.start('Freies Training',[]),resume:()=>window.mfitSession.open()
+ plan:()=>{const p=planFor(todayKey());window.mfitTrain.prestart(p.title,p.ex,{stretch:p.stretch})},empty:()=>window.mfitSession.start('Freies Training',[]),resume:()=>window.mfitSession.open()
 };
 document.addEventListener('click',e=>{
  const b=e.target.closest('button');if(!b||!b.closest('.m2-today,#m2Diary,#m2Sheet,#m2Training,#m2Strength,#m2Endurance'))return;const d=b.dataset;

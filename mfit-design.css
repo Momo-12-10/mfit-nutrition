@@ -743,3 +743,16 @@ main .bd-two button.on{box-shadow:inset 0 0 0 2px var(--accent)}.bd-warn{padding
 .m2-sheet .p-grid button{grid-template-columns:minmax(0,1fr);justify-content:stretch}
 .m2-sheet-body input+h3,.m2-sheet-body .m2-block+h3,.m2-sheet-body #pHits+h3{margin-top:22px}.m2-sheet-body .p-sum+h3{margin-top:16px}.m2-sheet-body .id-say{margin:12px 0}.m2-sheet-body>p+.f-chips{margin-top:12px}
 .z-run .lf-km input{background:var(--surface);border:1px solid var(--line);color:var(--text)}
+
+/* v247 4-day plan */
+.p4-days{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:0 0 var(--gap)}main .p4-days button{display:grid;gap:3px;justify-items:start;height:auto;padding:12px 10px;background:var(--surface);color:var(--text);text-align:left;border-radius:16px}main .p4-days button[aria-pressed=true]{background:var(--text);color:var(--bg)}.p4-days small{font-size:13px;color:inherit;opacity:.75;white-space:nowrap}.p4-days b{font:700 18px/1.05 var(--display);white-space:nowrap}
+.p4-card .m2-rowhead{align-items:flex-start}.p4-card .m2-rowhead h2{margin:0}.p4-card .m2-rowhead small{font-size:15px;color:var(--muted)}.p4-card .m2-rowhead>span{white-space:nowrap}
+main .p4-st{display:flex;align-items:center;justify-content:flex-start;gap:12px;width:100%;height:auto;margin:14px 0 6px;padding:10px 14px 10px 10px;background:var(--surface2);color:var(--text);text-align:left;border-radius:16px}.p4-st img{width:76px;height:62px;object-fit:contain;flex:none}.p4-st span{flex:1;min-width:0}.p4-st b,.p4-st small{display:block;line-height:1.3}.p4-st small{font-size:14px;color:var(--muted)}.p4-st>svg{width:20px;height:20px;flex:none}
+.p4-list{list-style:none;margin:0;padding:0}.p4-list li{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}.p4-list li>span{flex:1;min-width:0}.p4-list b,.p4-list small{display:block;line-height:1.35}.p4-list small{font-size:15px;color:var(--muted)}.p4-list em{display:inline-block;margin-top:4px;padding:2px 9px;border-radius:99px;background:var(--accent);color:var(--on-accent);font:700 13px/1.4 var(--body)}.p4-list em.o{background:var(--surface2);color:var(--text)}
+.p4-week,.p4-tips{list-style:none;margin:10px 0 0;padding:0}.p4-week li{display:flex;gap:14px;padding:8px 0;color:var(--muted)}.p4-week li b{width:26px;color:var(--text)}.p4-week li.on span{color:var(--text);font-weight:700}.p4-tips li{padding:8px 0;line-height:1.5;color:var(--muted)}.p4-tips b{color:var(--text)}
+.p4-n{grid-template-columns:1fr 1fr}.p4-hint>b{display:block;font:700 26px/1.05 var(--display);margin:4px 0}.p4-hint p{margin:0;color:var(--muted);line-height:1.45}.p4-hint small{color:var(--muted)}.p4-pre{margin:0 0 6px}
+#m2PlanSwitch .m2-segctl{grid-template-columns:repeat(3,1fr)}
+main .p4-days button b,main .p4-days button small{color:inherit}.p4-days button{min-width:0}.p4-st>svg{fill:none;stroke:currentColor;stroke-width:2.200}
+#m2PlanSwitch .m2-segctl button{padding:8px 2px;hyphens:none;white-space:nowrap}
+@media(max-width:350px){.p4-days{grid-template-columns:1fr 1fr}#m2PlanSwitch .m2-segctl button{font-size:13px}}
+main .p4-days button{grid-template-columns:minmax(0,1fr)}.p4-card .m2-rowhead{justify-content:space-between}.p4-card .m2-rowhead>div{flex:1}.p4-card .m2-rowhead>span{margin-left:auto}

@@ -8,15 +8,15 @@ const id=n=>/pendellauf|sidesteps/i.test(n)?'skater':window.mfit3D?.find(n)||'';
 const JUMP='cmj broad skater pogo sprint',PRESS='bench inclineBench chestPress pushUp inclinePush fly chestPass dips dipHold barDip',HANG='pullUp pulldown activeHang scapPull muscleUp kneeRaise';
 /* movements that load the area; ids belong to the 3D figures */
 const P={
- knie:['Knie','backSquat frontSquat squat gobletSquat boxSquat bulgarian lunge stepUp legPress legExtension legCurl pistol nordic quadStretch '+JUMP],
- schulter:['Schulter',PRESS+' '+HANG+' press lateral reverseFly pike pikePush handstand handstandFree handstandShrug scapPush plankHigh overheadExt armCircle rotThrow ausRow ringRow'],
- ruecken:['Unterer Rücken','deadlift rdl backSquat frontSquat backExtension russianTwist crunch farmer farmerHold torsoTwist rotThrow hamStretch nordic lsit lsitFull lsitOne lsitTuck legPress oneArmRow '+JUMP],
- hand:['Handgelenk',PRESS+' pike pikePush handstand handstandFree handstandShrug scapPush plankHigh birdDog frontSquat curl farmer farmerHold lsit lsitFull lsitOne lsitTuck muscleUp catCow'],
- ellbogen:['Ellbogen',PRESS+' '+HANG+' curl hammer pushdown overheadExt pikePush press ausRow ringRow cableRow oneArmRow chestRow farmer farmerHold'],
- fuss:['Sprunggelenk','calfRaise calfRaiseFloor calfStretch lunge bulgarian stepUp pistol kneeLift '+JUMP],
- huefte:['Hüfte und Leiste','lunge bulgarian pistol stepUp backSquat frontSquat deadlift kneeRaise legSwing kneeLift butterfly hipFlexor nordic lsit lsitFull lsitOne lsitTuck '+JUMP]};
+ knie:['Knie','backSquat frontSquat squat gobletSquat boxSquat bulgarian lunge stepUp legPress legExtension legCurl pistol nordic calfOne deepSquat sideLunge rdlOne quadStretch '+JUMP],
+ schulter:['Schulter',PRESS+' '+HANG+' press lateral reverseFly pike pikePush handstand handstandFree handstandShrug scapPush plankHigh overheadExt armCircle pseudoPush closePush declinePush proneT tuckLever latStretch rotThrow ausRow ringRow'],
+ ruecken:['Unterer Rücken','deadlift rdl backSquat frontSquat backExtension russianTwist crunch farmer farmerHold torsoTwist rotThrow hamStretch nordic lsit lsitFull lsitOne lsitTuck legPress rdlOne revCrunch oneArmRow '+JUMP],
+ hand:['Handgelenk',PRESS+' pike pikePush handstand handstandFree handstandShrug scapPush plankHigh birdDog frontSquat curl farmer farmerHold lsit lsitFull lsitOne lsitTuck muscleUp catCow pseudoPush closePush declinePush threadTwist wristStretch latStretch cobra'],
+ ellbogen:['Ellbogen',PRESS+' '+HANG+' curl hammer pushdown overheadExt pikePush press ausRow ringRow cableRow oneArmRow chestRow farmer farmerHold pseudoPush closePush declinePush tuckLever triStretch'],
+ fuss:['Sprunggelenk','calfRaise calfRaiseFloor calfStretch lunge bulgarian stepUp pistol kneeLift calfOne deepSquat sideLunge '+JUMP],
+ huefte:['Hüfte und Leiste','lunge bulgarian pistol stepUp backSquat frontSquat deadlift kneeRaise legSwing kneeLift butterfly hipFlexor sideLunge deepSquat rdlOne seatedKnee nordic lsit lsitFull lsitOne lsitTuck '+JUMP]};
 const S=Object.fromEntries(Object.entries(P).map(([k,p])=>[k,new Set(p[1].split(' '))]));
-const GEAR=new Set(('backSquat frontSquat gobletSquat legPress legExtension legCurl rdl deadlift hipThrust bench inclineBench chestPress fly chestPass dips dipHold barDip press lateral reverseFly curl hammer pushdown overheadExt cableRow oneArmRow chestRow ausRow ringRow backExtension farmer farmerHold rotThrow fingers nordic lsit lsitFull lsitOne lsitTuck '+HANG).split(' '));
+const GEAR=new Set(('backSquat frontSquat gobletSquat legPress legExtension legCurl rdl deadlift hipThrust bench inclineBench chestPress fly chestPass dips dipHold barDip press lateral reverseFly curl hammer pushdown overheadExt cableRow oneArmRow chestRow ausRow ringRow backExtension farmer farmerHold rotThrow fingers tuckLever scapRow nordic lsit lsitFull lsitOne lsitTuck '+HANG).split(' '));
 /* replacements need no equipment */
 const POOL=[['Kniebeuge (Körpergewicht)','Beine','15'],['Glute Bridge','Gesäß','15'],['Ausfallschritte','Beine','10'],['Bulgarian Split Squat','Beine','8'],['Wadenheben','Waden','15'],['Liegestütze','Brust','10'],['Pike Push-ups','Schultern','8'],['Scapular Push-ups','Schultern','10'],['Bird Dog','Rücken','10'],['Plank','Bauch','30','Sek.'],['Dead Bug','Bauch','10'],['Side Plank','Bauch','25','Sek.'],['Crunches','Bauch','15'],['Tuck Hollow Hold','Bauch','20','Sek.'],['Beckenkippen','Bauch','12'],['Bent Knee March','Bauch','12']];
 const FAM=[['Beine','Gesäß','Waden'],['Brust','Schultern','Trizeps'],['Rücken','Bizeps','Unterarme','Bauch','unterer Rücken']];
