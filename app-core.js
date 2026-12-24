@@ -1,14 +1,14 @@
 const $=id=>document.getElementById(id);
-const defaultThemeColor='#b9c3cf';
-const mfitNeutralThemeColors=['#8f969f','#aeb8c4','#cbd0d6','#f1f2f4'];
+const defaultThemeColor='#a8ee3c';
+const mfitAccentColors={'#a8ee3c':'Lime','#4db8ff':'Blau','#ff8a3d':'Orange','#ff6b8b':'Koralle','#e9edf0':'Silber'};
 function applyThemeColor(color,save=true){
  const requested=String(color||'').toLowerCase();
- const valid=mfitNeutralThemeColors.includes(requested)?requested:defaultThemeColor;
+ const valid=mfitAccentColors[requested]?requested:defaultThemeColor;
  document.documentElement.style.setProperty('--green',valid);
  document.documentElement.style.setProperty('--accent',valid);
+ document.documentElement.dataset.accent=mfitAccentColors[valid].toLowerCase();
  if($('themeColorPicker'))$('themeColorPicker').value=valid;
- const names={'#8f969f':'Graphit','#aeb8c4':'Silber','#cbd0d6':'Hellgrau','#f1f2f4':'Weiß'};
- if($('themeColorName'))$('themeColorName').textContent=names[valid]||'Silber';
+ if($('themeColorName'))$('themeColorName').textContent=mfitAccentColors[valid];
  document.querySelectorAll('.theme-swatch').forEach(b=>b.classList.toggle('selected',b.dataset.color.toLowerCase()===valid));
  if(save)storage.set('mfit_theme_color',valid);
 }
@@ -22,6 +22,18 @@ let mfitMigratedDates=false;data.forEach(e=>{if(!e.date){e.date=mfitDateKey();mf
 let nutritionBase={kcal:0,protein:0,carbs:0,fat:0,fiber:0,sugar:0,addedSugar:0,freeSugar:0,vitc:0,vitd:0,calcium:0,iron:0,magnesium:0,potassium:0,zinc:0,b12:0};
 let water=Number(storage.get('mfit_water')||0);
 let waterQuickEntries=(()=>{try{const v=JSON.parse(storage.get('mfit_water_quick_entries')||'[]');return Array.isArray(v)?v.filter(x=>x&&typeof x==='object'&&Number(x.ml)>0):[]}catch(e){return []}})();
+/* v210: water belongs to one calendar day. Older versions kept adding to the same number forever. */
+function mfitRollWaterDay(){
+ const day=mfitDateKey(),stored=storage.get('mfit_water_day');
+ if(stored===day)return false;
+ const dayOf=x=>{const t=Number(String(x.id).split('-')[0]);return t>1e12?mfitDateKey(new Date(t)):''};
+ const todayQuick=waterQuickEntries.filter(x=>dayOf(x)===day);
+ if(stored){let hist={};try{hist=JSON.parse(storage.get('mfit_water_history')||'{}')||{}}catch(e){}hist[stored]=water;storage.set('mfit_water_history',JSON.stringify(hist));water=0;waterQuickEntries=[];}
+ else if(waterQuickEntries.length){water=todayQuick.reduce((n,x)=>n+Number(x.ml),0)+data.filter(e=>e.date===day).reduce((n,e)=>n+(Number(e.drink)||0),0);waterQuickEntries=todayQuick;}
+ storage.set('mfit_water_day',day);storage.set('mfit_water',String(water));storage.set('mfit_water_quick_entries',JSON.stringify(waterQuickEntries));
+ return true;
+}
+mfitRollWaterDay();
 let stepCount=(()=>{const day=mfitDateKey();return storage.get('mfit_steps_day')===day?(Number(storage.get('mfit_steps'))||0):0})();
 let stepGoal=8000,stepActive=false,stepLastPeak=0,stepBaseline=null,stepMotionHandler=null;
 let weightHistory=(()=>{try{return JSON.parse(storage.get('mfit_weight_history')||'[]')}catch(e){return []}})();
@@ -145,7 +157,7 @@ function stopStepCounter(){if(stepMotionHandler)window.removeEventListener('devi
 function renderWeightHistory(){const el=$('weightHistoryList');if(!el)return;el.innerHTML=weightHistory.length?weightHistory.slice(-7).reverse().map(x=>'<div class="item row"><span>'+new Date(x.date+'T12:00:00').toLocaleDateString('de-AT')+'</span><b>'+Number(x.weight).toFixed(1)+' kg</b></div>').join(''):'Noch keine Gewichtseinträge.'}
 function saveWeightLog(){const w=Number($('weightLogInput').value);if(!w||w<25||w>300){alert('Bitte ein gültiges Gewicht eintragen.');return;}weightHistory.push({date:mfitDateKey(),weight:w});weightHistory=weightHistory.slice(-60);storage.set('mfit_weight_history',JSON.stringify(weightHistory));$('weightLogInput').value='';renderWeightHistory()}
 function showTab(t){['home','track','recipes','shop','fitness','profile','settings'].forEach(x=>{const el=$(x);if(el)el.classList.toggle('hidden',x!==t)});document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.tab===t));if(t==='recipes')renderRecipes();if(t==='fitness')renderFitness();if(t==='settings')window.mfitInitSettings?.()}
-function addFood(){let n=$('foodName').value.trim(),a=Number($('amount').value)||0;if(!n||a<=0)return alert('Bitte Lebensmittel und Menge eintragen.');let entry={date:selectedDate||mfitDateKey(),name:n,amount:a,unit:$('unit').value,meal:$('meal').value,kcal:Number($('kcal').value),protein:Number($('protein').value),carbs:Number($('carbs').value),fat:Number($('fat').value),fiber:Number($('fiber').value),sugar:Number($('sugar')?.value||0),addedSugar:Number($('addedSugar')?.value||0),freeSugar:Number($('addedSugar')?.value||0),drink:Number($('drink').value),vitc:Number($('vitc')?.value||0),vitd:Number($('vitd')?.value||0),calcium:Number($('calcium')?.value||0),iron:Number($('iron')?.value||0),magnesium:Number($('magnesium')?.value||0),potassium:Number($('potassium')?.value||0),zinc:Number($('zinc')?.value||0),b12:Number($('b12')?.value||0)};data.push(entry);water+=entry.drink;['foodName','barcode'].forEach(x=>$(x).value='');$('portionMode').value='whole';$('packSize').value='';save();showTab('home')}
+function addFood(){let n=$('foodName').value.trim(),a=Number($('amount').value)||0;if(!n||a<=0)return alert('Bitte Lebensmittel und Menge eintragen.');let entry={date:selectedDate||mfitDateKey(),name:n,amount:a,unit:$('unit').value,meal:$('meal').value,kcal:Number($('kcal').value),protein:Number($('protein').value),carbs:Number($('carbs').value),fat:Number($('fat').value),fiber:Number($('fiber').value),sugar:Number($('sugar')?.value||0),addedSugar:Number($('addedSugar')?.value||0),freeSugar:Number($('addedSugar')?.value||0),drink:Number($('drink').value),vitc:Number($('vitc')?.value||0),vitd:Number($('vitd')?.value||0),calcium:Number($('calcium')?.value||0),iron:Number($('iron')?.value||0),magnesium:Number($('magnesium')?.value||0),potassium:Number($('potassium')?.value||0),zinc:Number($('zinc')?.value||0),b12:Number($('b12')?.value||0)};data.push(entry);if(entry.date===mfitDateKey())water+=entry.drink;['foodName','barcode'].forEach(x=>$(x).value='');$('portionMode').value='whole';$('packSize').value='';save();showTab('home')}
 function removeWater(n){n=Number(n);if(!Number.isFinite(n)||n<=0)return;water=Math.max(0,water-n);save()}
 function addWater(n){n=Number(n);if(!Number.isFinite(n)||n<=0)return;water+=n;waterQuickEntries.push({id:String(Date.now())+'-'+Math.random().toString(36).slice(2,8),ml:n,time:new Date().toLocaleTimeString('de-AT',{hour:'2-digit',minute:'2-digit'})});waterQuickEntries=waterQuickEntries.slice(-50);storage.set('mfit_water_quick_entries',JSON.stringify(waterQuickEntries));save()}
 function addCustomWater(){const el=$('customWaterAmount'),n=Number(el?.value);if(!Number.isFinite(n)||n<=0||n>5000){alert('Bitte eine Menge zwischen 1 und 5000 ml eingeben.');return;}addWater(n);el.value=''}
@@ -221,7 +233,7 @@ function renderHistory(){
  root.innerHTML=days.map(d=>{const label=mfitParseDate(d.key).toLocaleDateString('de-AT',{weekday:'short',day:'2-digit',month:'2-digit',year:historyMode==='year'?'numeric':undefined});const state=d.entries.length?'<span class="history-status done">✓ Getrackt · '+d.entries.length+' Einträge</span>':'<span class="history-status">– Nicht getrackt</span>';return '<button class="history-day '+(d.key===selectedDate?'selected':'')+'" onclick="openHistoryDay(\''+d.key+'\')"><span class="history-day-main"><b>'+label+'</b>'+state+'</span><span class="history-day-stats">'+(d.entries.length?Math.round(d.totals.kcal)+' kcal · '+d.totals.protein.toFixed(0)+' g Protein':'—')+'</span></button>'}).join('');
  if(historyMode==='day'&&days[0]?.entries.length){root.innerHTML+='<div class="history-entry-list"><b>Einträge an diesem Tag</b>'+days[0].entries.map(e=>'<div class="history-entry"><span>'+esc(e.name)+' <small>'+esc(e.meal||'')+' · '+e.amount+esc(e.unit||'')+'</small></span><b>'+Math.round(Number(e.kcal)||0)+' kcal</b></div>').join('')+'</div>'}
 }
-function removeEntry(i){water=Math.max(0,water-(data[i].drink||0));data.splice(i,1);save()}
+function removeEntry(i){if((data[i].date||mfitDateKey())===mfitDateKey())water=Math.max(0,water-(data[i].drink||0));data.splice(i,1);save()}
 function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function renderPresets(){$('presets').innerHTML=presets.map((x,i)=>`<div class="item row"><div><b>${x.name}</b><div class="muted">${x.kcal} kcal · ${x.protein} g Protein / 100 g bzw. Portion</div></div><button class="smallbtn" onclick="usePreset(${i})">Nutzen</button></div>`).join('')}
 function usePreset(i){let x=presets[i];$('foodName').value=x.name;$('amount').value=x.drink?x.drink:100;$('unit').value=x.drink?'ml':'g';nutritionBase={...nutritionBase,kcal:x.kcal,protein:x.protein,carbs:x.carbs,fat:x.fat,fiber:x.fiber};recalculateNutrition();$('drink').value=x.drink}

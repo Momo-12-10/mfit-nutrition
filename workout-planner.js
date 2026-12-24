@@ -352,6 +352,7 @@ window.mfitAddCustomExercise=function(){const name=$('mfitCustomExerciseName')?.
 window.mfitRenderCustomExercises=function(){const host=$('mfitCustomExerciseList');if(!host)return;const items=readCustomExercises();host.innerHTML=items.length?'<p class="muted">Deine eigenen Übungen findest du auch oben in der Übungsbibliothek.</p>':'';};
 window.mfitLoadCustomExercise=function(i){const e=readCustomExercises()[i];if(e)loadExerciseToTracker(e.name,e.muscle,e.sets,e.reps);};
 
+window.mfitAllExercises=allLibraryExercises;window.mfitExerciseArt=exerciseIllustrationSvg;
 window.generateWorkoutPlan=window.mfitBuildTrainingPlan;
 window.mfitLoadPlanExercise=function(dayIndex,exerciseIndex){
  const d=window.mfitCurrentTrainingPlan?.plan?.[dayIndex],e=d?.exercises?.[exerciseIndex];if(!e)return;

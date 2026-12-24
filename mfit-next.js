@@ -33,7 +33,7 @@ function install(){
  }
  const fitness=$('fitness');
  if(fitness&&!$('mfitTrainingCommand')){
-  const html='<p class="muted">Deine dokumentierte Trainingswoche auf einen Blick.</p><div class="mfit-training-kpis"><div><small>TRAININGSTAGE</small><b id="mfitNextTrainDays">0 / 7</b></div><div><small>ARBEITSSÄTZE</small><b id="mfitNextTrainSets">0</b></div><div><small>VOLUMEN</small><b id="mfitNextTrainVolume">0 kg</b></div></div><div class="mfit-next-chart-title"><b>Trainingsaktivität</b><span>letzte 7 Tage</span></div><div id="mfitNextTrainChart" class="mfit-week-bars" role="img" aria-label="Trainingsaktivität der letzten sieben Tage"></div><p class="mfit-next-note">Nur gespeicherte Einträge werden gezählt. Trainingsvolumen ist ein grober Vergleichswert und zwischen verschiedenen Übungen nur eingeschränkt vergleichbar.</p>';
+  const html='<p class="muted">Deine dokumentierte Trainingswoche auf einen Blick.</p><div class="mfit-training-kpis"><div><small>Trainingstage</small><b id="mfitNextTrainDays">0 / 7</b></div><div><small>Arbeitssätze</small><b id="mfitNextTrainSets">0</b></div><div><small>Volumen</small><b id="mfitNextTrainVolume">0 kg</b></div></div><div class="mfit-next-chart-title"><b>Trainingsaktivität</b><span>letzte 7 Tage</span></div><div id="mfitNextTrainChart" class="mfit-week-bars" role="img" aria-label="Trainingsaktivität der letzten sieben Tage"></div><p class="mfit-next-note">Nur gespeicherte Einträge werden gezählt. Trainingsvolumen ist ein grober Vergleichswert und zwischen verschiedenen Übungen nur eingeschränkt vergleichbar.</p>';
   addCard(fitness,'mfitTrainingCommand','TRAINING COMMAND CENTER','Deine Trainingsübersicht',html,$('mfitTrainingAnalytics')||$('workoutHistoryCard'));
  }
  const homeQuick=$('home');
@@ -48,7 +48,7 @@ function install(){
  const profile=$('profile');
  if(profile&&!$('mfitBodyTrend')){const html='<p class="muted">Dein dokumentierter Gewichtsverlauf. Einzelne Messungen können durch Wasser und Tageszeit schwanken.</p><div id="mfitBodyTrendChart" class="mfit-weight-trend"></div><div id="mfitBodyTrendHint" class="mfit-next-note"></div>';addCard(profile,'mfitBodyTrend','KÖRPERFORTSCHRITT','Gewichtsverlauf',html,$('mfitDataCare'));}
  if(profile&&!$('mfitDataCare')){
-  const html='<p class="muted">Ein kurzer Überblick zu deinen lokal gespeicherten Einträgen.</p><div class="mfit-data-care-grid"><div><small>ERNÄHRUNGSEINTRÄGE</small><b id="mfitDataFoodCount">0</b></div><div><small>TRAININGSEINTRÄGE</small><b id="mfitDataWorkoutCount">0</b></div><div><small>RECOVERY-CHECK-INS</small><b id="mfitDataRecoveryCount">0</b></div></div><p class="mfit-next-note">Diese Anzeige liest deine vorhandenen Daten nur aus. Sie verändert oder löscht nichts.</p>';
+  const html='<p class="muted">Ein kurzer Überblick zu deinen lokal gespeicherten Einträgen.</p><div class="mfit-data-care-grid"><div><small>Ernährungseinträge</small><b id="mfitDataFoodCount">0</b></div><div><small>Trainingseinträge</small><b id="mfitDataWorkoutCount">0</b></div><div><small>Recovery-check-ins</small><b id="mfitDataRecoveryCount">0</b></div></div><p class="mfit-next-note">Diese Anzeige liest deine vorhandenen Daten nur aus. Sie verändert oder löscht nichts.</p>';
   addCard(profile,'mfitDataCare','DATENÜBERBLICK','Deine MFit-Aktivität',html);
  }
 }
@@ -89,7 +89,7 @@ function renderRecoveryTrend(){
  const rows=recoveries().slice().sort((a,b)=>String(b.date||'').localeCompare(String(a.date||''))).slice(0,7);
  if(!rows.length){el.innerHTML='<p class="muted">Noch keine Recovery-Check-ins gespeichert.</p>';return;}
  const avg=k=>rows.reduce((n,x)=>n+(Number(x[k])||0),0)/rows.length;
- el.innerHTML='<div class="mfit-recovery-kpis"><div><small>Ø SCHLAF</small><b>'+avg('sleep').toFixed(1)+' h</b></div><div><small>Ø ENERGIE</small><b>'+avg('energy').toFixed(1)+'/10</b></div><div><small>Ø MUSKELKATER</small><b>'+avg('soreness').toFixed(1)+'/10</b></div></div>'+rows.slice(0,4).map(x=>'<div class="mfit-recovery-row"><span>'+esc(x.date||'')+'</span><span>'+Number(x.sleep||0)+' h Schlaf</span><span>Energie '+Number(x.energy||0)+'/10</span></div>').join('');
+ el.innerHTML='<div class="mfit-recovery-kpis"><div><small>Ø Schlaf</small><b>'+avg('sleep').toFixed(1)+' h</b></div><div><small>Ø Energie</small><b>'+avg('energy').toFixed(1)+'/10</b></div><div><small>Ø Muskelkater</small><b>'+avg('soreness').toFixed(1)+'/10</b></div></div>'+rows.slice(0,4).map(x=>'<div class="mfit-recovery-row"><span>'+esc(x.date||'')+'</span><span>'+Number(x.sleep||0)+' h Schlaf</span><span>Energie '+Number(x.energy||0)+'/10</span></div>').join('');
 }
 function renderBodyTrend(){
  const el=$('mfitBodyTrendChart');if(!el)return;

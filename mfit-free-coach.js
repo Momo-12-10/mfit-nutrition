@@ -4,25 +4,25 @@
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const styles=`
-#mfitFreeCoachFab{position:fixed;right:16px;bottom:calc(88px + env(safe-area-inset-bottom));z-index:9998;border:1px solid #68717d;background:#171c24;color:#f4f6f8;border-radius:999px;padding:13px 17px;box-shadow:0 8px 28px #0008;font-weight:750}
-#mfitFreeCoach{position:fixed;z-index:9999;right:12px;bottom:calc(148px + env(safe-area-inset-bottom));width:min(420px,calc(100vw - 24px));height:min(620px,calc(100dvh - 180px));background:#10151c;color:#f2f4f7;border:1px solid #414a56;border-radius:20px;box-shadow:0 18px 60px #000b;display:none;overflow:hidden;grid-template-rows:auto 1fr auto}
+#mfitFreeCoachFab{position:fixed;right:16px;bottom:calc(88px + env(safe-area-inset-bottom));z-index:9998;border:0;background:var(--surface2);color:var(--text);border-radius:999px;padding:13px 17px;font-weight:750}
+#mfitFreeCoach{position:fixed;z-index:9999;right:12px;bottom:calc(148px + env(safe-area-inset-bottom));width:min(420px,calc(100vw - 24px));height:min(620px,calc(100dvh - 180px));background:var(--surface2);color:var(--text);border:0;border-radius:20px;display:none;overflow:hidden;grid-template-rows:auto 1fr auto}
 #mfitFreeCoach.open{display:grid}
-#mfitFreeCoach header{padding:14px 16px;background:#1a2029;border-bottom:1px solid #343d49;display:flex;align-items:center;justify-content:space-between}
-#mfitFreeCoach header h2{margin:0;font-size:16px;color:#fff}
-#mfitFreeCoach header small{display:block;color:#aab3bf;font-size:11px;margin-top:3px}
-#mfitFreeCoachClose{background:transparent;color:#fff;border:1px solid #46515e;padding:5px 10px}
+#mfitFreeCoach header{padding:14px 16px;background:var(--surface2);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}
+#mfitFreeCoach header h2{margin:0;font-size:16px;color:var(--text)}
+#mfitFreeCoach header small{display:block;color:var(--muted);font-size:13px;margin-top:3px}
+#mfitFreeCoachClose{background:transparent;color:var(--text);border:0;padding:5px 10px}
 #mfitFreeCoachLog{padding:14px;overflow:auto;display:flex;flex-direction:column;gap:10px}
 .mfit-free-msg{max-width:90%;padding:10px 12px;border-radius:14px;white-space:pre-wrap;line-height:1.45;font-size:14px}
-.mfit-free-msg.bot{align-self:flex-start;background:#202833;border:1px solid #343e4a}
-.mfit-free-msg.user{align-self:flex-end;background:#e4e8ed;color:#111820}
-#mfitFreeCoachForm{display:flex;gap:8px;padding:11px;border-top:1px solid #343d49;background:#151b23}
-#mfitFreeCoachInput{min-width:0;flex:1;background:#0b1016;color:#fff;border:1px solid #46515e;border-radius:12px;padding:12px;font:inherit}
-#mfitFreeCoachForm button{background:#e1e6ec;color:#111820;border-radius:12px;padding:10px 14px}
+.mfit-free-msg.bot{align-self:flex-start;background:var(--surface2);border:0}
+.mfit-free-msg.user{align-self:flex-end;background:var(--surface2);color:var(--text)}
+#mfitFreeCoachForm{display:flex;gap:8px;padding:11px;border-top:1px solid var(--line);background:var(--surface2)}
+#mfitFreeCoachInput{min-width:0;flex:1;background:var(--surface2);color:var(--text);border:1px solid #46515e;border-radius:12px;padding:12px;font:inherit}
+#mfitFreeCoachForm button{background:var(--surface2);color:var(--text);border-radius:12px;padding:10px 14px}
 .mfit-free-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
-.mfit-free-chips button{background:#171e27;color:#e8edf3;border:1px solid #46515e;border-radius:999px;padding:7px 10px;font-size:12px}
+.mfit-free-chips button{background:var(--surface2);color:var(--text);border:0;border-radius:999px;padding:7px 10px;font-size:13px}
 @media(max-width:480px){#mfitFreeCoach{right:8px;bottom:calc(142px + env(safe-area-inset-bottom));width:calc(100vw - 16px);height:min(68dvh,600px)}}
 `;
-const style=document.createElement('style');style.textContent=styles;document.head.appendChild(style);
+const style=document.createElement('style');style.textContent='@layer legacy{'+styles+'}';document.head.appendChild(style);
 const fab=document.createElement('button');fab.id='mfitFreeCoachFab';fab.type='button';fab.textContent='✦ MFit Coach';fab.setAttribute('aria-expanded','false');
 const panel=document.createElement('section');panel.id='mfitFreeCoach';panel.setAttribute('aria-label','MFit Free Coach');
 panel.innerHTML='<header><div><h2>✦ MFit Free Coach</h2><small>Kostenlos · direkt auf diesem Gerät</small></div><button id="mfitFreeCoachClose" type="button" aria-label="Chat schließen">Schließen</button></header><div id="mfitFreeCoachLog" aria-live="polite"></div><form id="mfitFreeCoachForm"><input id="mfitFreeCoachInput" autocomplete="off" placeholder="Frag mich oder gib einen Befehl …" aria-label="Nachricht"><button type="submit">Senden</button></form>';

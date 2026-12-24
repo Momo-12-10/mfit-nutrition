@@ -78,3 +78,13 @@ Supabase-RLS-Prüfung und Einrichtung: [SUPABASE_SECURITY_SETUP.md](./SUPABASE_S
 - Keine bestehenden MFit-Datenschlüssel werden bei diesem Update zurückgesetzt.
 
 **Prüfstatus:** JavaScript-Syntax aller sieben neuen Module sowie der zentralen App-Skripte wurde geprüft; das PWA-Manifest ist valides JSON. Ein echter Browser-/iPhone-Funktionstest und die rechtliche Prüfung der Entwürfe stehen noch aus.
+
+
+## Version 210: neues App-Design
+
+- Neue Startseite „Heute“ mit Wochenleiste, Kalorien-Anzeige, Makros, Trainingskarte, Bereitschaft, Wasser und Mahlzeiten.
+- Trainingsmodus im Vollbild (`mfit-session.js`): Satz-Tabelle mit Werten vom letzten Mal, Pausentimer, Zusammenfassung mit Bestleistungen.
+- Plus-Taste für schnelle Einträge, Ausdauer-Einheiten, Kraftverlauf und 12-Wochen-Aktivität (`mfit-app.js`).
+- Ein Designsystem: `mfit-design.css` bestimmt das Aussehen, ältere Layoutregeln liegen in `mfit-base.css` in `@layer legacy`. Schrift: Sofia Sans (OFL), lokal eingebunden.
+- Behoben: Wasser wird täglich zurückgesetzt, Einstellungen sowie Rezepte und Einkauf öffnen richtig, der Calisthenics-Plan ist wieder sichtbar.
+- Neue Speicherschlüssel: `mfit_session_v210`, `mfit_active_plan_v210`, `mfit_endurance_v210`, `mfit_water_day`, `mfit_water_history`. Bestehende Daten bleiben erhalten.

@@ -1,19 +1,11 @@
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const read = p => fs.readFileSync(p, 'utf8');
-const css = read('styles.css');
-const overlay = read('mfit-v195.css');
-const design = read('mfit-v198.css');
-const expected = ['styles.css','mfit-monochrome-v155.css','mfit-v165.css','mfit-v181.css','mfit-v191.css','mfit-v192.css','mfit-v193.css','mfit-v194.css'];
-let cursor = -1;
-for (const name of expected) {
-  const next = css.indexOf('Rebuilt from ' + name);
-  assert.ok(next > cursor, 'CSS rebuild order is incorrect at ' + name);
-  cursor = next;
-}
+const css = read('mfit-base.css');
+const design = read('mfit-design.css');
+assert.ok(css.includes('@layer legacy{'), 'older rules must stay inside the legacy layer');
 assert.ok(css.includes('.mfit165-card'), 'v165 styles missing');
 assert.ok(css.includes('.mfit194-nav'), 'v194 navigation styles missing');
-assert.ok(overlay.includes('MFit v195'), 'v195 overlay stylesheet must remain separate');
 function checkCssSyntax(source, name) {
   const stack = [];
   let quote = null, escaped = false, comment = false, line = 1;
@@ -40,25 +32,23 @@ function checkCssSyntax(source, name) {
   assert.equal(quote, null, name + ' has an unclosed string');
   assert.equal(stack.length, 0, name + ' has unclosed CSS blocks or delimiters: ' + JSON.stringify(stack.slice(-5)));
 }
-for (const [name, source] of [['styles.css', css], ['mfit-v195.css', overlay], ['mfit-v198.css', design]]) checkCssSyntax(source, name);
+for (const [name, source] of [['mfit-base.css', css], ['mfit-design.css', design]]) checkCssSyntax(source, name);
 const html = read('index.html');
-assert.match(html, /meta name="mfit-version" content="200"/);
-assert.match(html, /styles\.css\?v=200/);
-assert.match(html, /mfit-v195\.css\?v=200/);
-assert.match(html, /mfit-v198\.css\?v=200/);
-assert.ok(html.indexOf('mfit-v198.css?v=200') > html.indexOf('mfit-v195.css?v=200'), 'v198 design layer must load after the monochrome base');
-assert.match(design, /--radius-card:14px/);
-assert.ok(design.includes('@media(max-width:360px)'), '360px layout rules must exist');
-assert.doesNotMatch(design, /#65d58b|#1d3023|#203326/i, 'v198 design must not reintroduce bright green surfaces');
+assert.match(html, /meta name="mfit-version" content="210"/);
+assert.match(html, /mfit-base\.css\?v=210/);
+assert.match(html, /mfit-design\.css\?v=210/);
+assert.match(html, /mfit-design\.css\?v=210/);
+assert.ok(html.indexOf('mfit-design.css?v=210') > html.indexOf('mfit-base.css?v=210'), 'design system must load after the base layer');
+assert.ok(design.includes('@media(max-width:350px)'), 'small-screen layout rules must exist');
 const js = read('mfit-v195.js');
 assert.match(js, /el\.type==='hidden'\|\|!el\.isConnected/, 'ensureLabel must ignore disconnected elements');
 const sw = read('sw.js');
-assert.match(sw, /mfit-performance-v200/, 'Service-worker cache must be bumped');
+assert.match(sw, /mfit-performance-v210/, 'Service-worker cache must be bumped');
 const app = read('app.js');
-assert.equal(app.split("serviceWorker.register('./sw.js?v=200'").length-1,2,'Both service-worker registration paths must use v200');
+assert.equal(app.split("serviceWorker.register('./sw.js?v=210'").length-1,2,'Both service-worker registration paths must use v200');
 for(const page of ['privacy.html','impressum.html','nutzungsbedingungen.html']){
  const legal=read(page);
- assert.match(legal,/meta name="mfit-version" content="200"/,page+' version must match app');
- assert.ok(legal.includes('mfit-v198.css?v=200'),page+' must use the current design layer');
+ assert.match(legal,/meta name="mfit-version" content="210"/,page+' version must match app');
+ assert.ok(legal.includes('mfit-design.css?v=210'),page+' must use the current design layer');
 }
-console.log('PASS: v200 app version with v198 design CSS syntax/order, monochrome responsive design, exercise-library DOM guard, version and cache checks.');
+console.log('PASS: v210 CSS syntax, layer order, disconnected-node guard, version and cache checks.');
