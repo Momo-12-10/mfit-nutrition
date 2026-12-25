@@ -23,6 +23,6 @@ Gearbeitet wird im Zweig `sprache/xx` (von `main` aus). Nach `main` kommt nur ei
      "of":"de","row":" seguidos","join":{" und ":" y "," oder ":" o "," mit ":" con "},
      "plural":{"Übung":{"one":"ejercicio","other":"ejercicios"}}}
 
-`extra` (freiwillig) enthält ganze deutsche Texte mit eigener Übersetzung, etwa `"4-Tage-Plan"`, wenn die Wortstellung anders ist, und die Sätze des Coachs. `{}` steht für einen eingesetzten Wert. Was der Coach auf Spanisch versteht, steht in `mfit-free-coach.js` (`spanish`), auf Französisch in `french`. Rezepttexte: `mfit-rtext.js` (`esLine`, `frLine`). Mitteilungen: `DONE` und `PUSH` in `sw.js`.
+`extra` (freiwillig) enthält ganze deutsche Texte mit eigener Übersetzung, etwa `"4-Tage-Plan"`, wenn die Wortstellung anders ist, und die Sätze des Coachs. `{}` steht für einen eingesetzten Wert. Was der Coach auf Spanisch versteht, steht in `mfit-free-coach.js` (`spanish`), auf Französisch in `french`, auf Türkisch in `turkish`. Rezepttexte: `mfit-rtext.js` (`esLine`, `frLine`, `trLine`). Mitteilungen: `DONE` und `PUSH` in `sw.js`.
 
 `rtl: true` für Sprachen von rechts nach links. Für Arabisch die Locale `ar-u-nu-latn` nehmen, damit Zahlen lesbar und rechenbar bleiben.
