@@ -5,7 +5,7 @@
 const $=id=>document.getElementById(id),LG=()=>window.mfitLang?.()||'de',L=(de,en,ru)=>{const l=LG();if(l==='de'||l==='en'||l==='ru')return ({de,en,ru})[l]??de;if(!window.mfitTr)return en??de;if(Array.isArray(de)){const a=de.map(x=>mfitTr(x));return a.every((x,i)=>x!==de[i])?a:en??de;}const v=mfitTr(de);return v!==de?v:en??de;};
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const T=s=>window.mfitTr?window.mfitTr(s):s,LOC=()=>window.mfitLocale?.()||'de-AT',nr=(n,d=0)=>(Number(n)||0).toLocaleString(LOC(),{maximumFractionDigits:d});
-const low=s=>String(s).toLowerCase().replace(/ä/g,'a').replace(/ö/g,'o').replace(/ü/g,'u').replace(/ß/g,'ss').replace(/ё/g,'е').replace(/[áàâã]/g,'a').replace(/[éèê]/g,'e').replace(/[íìî]/g,'i').replace(/[óòôõ]/g,'o').replace(/[úùû]/g,'u').replace(/ñ/g,'n').replace(/ç/g,'c').replace(/œ/g,'oe').replace(/ï/g,'i').replace(/ë/g,'e').replace(/[¿¡]/g,'').replace(/[’'`´]/g,'').replace(/\s+/g,' ').trim();
+const low=s=>String(s).toLowerCase().replace(/ä/g,'a').replace(/ö/g,'o').replace(/ü/g,'u').replace(/ß/g,'ss').replace(/ё/g,'е').replace(/[áàâã]/g,'a').replace(/[éèê]/g,'e').replace(/[íìî]/g,'i').replace(/[óòôõ]/g,'o').replace(/[úùû]/g,'u').replace(/ñ/g,'n').replace(/ç/g,'c').replace(/œ/g,'oe').replace(/ï/g,'i').replace(/ë/g,'e').replace(/ş/g,'s').replace(/ğ/g,'g').replace(/ı/g,'i').replace(/\u0307/g,'').replace(/[¿¡]/g,'').replace(/[’'`´]/g,'').replace(/\s+/g,' ').trim();
 const read=(k,f)=>{try{return JSON.parse(localStorage.getItem(k))??f}catch(e){return f}},U=()=>window.mfitUI,today=()=>U().todayKey(),pick=a=>a[Math.floor(Math.random()*a.length)];
 const plur=(n,de,en,ru)=>{const l=LG();if(l==='ru'){const d=n%10,h=n%100;return ru[d===1&&h!==11?0:d>1&&d<5&&(h<11||h>14)?1:2];}if(l!=='de'&&l!=='en'&&window.mfitTr){const w=de[n===1?0:1],v=mfitTr(n+' '+w);if(v!==n+' '+w)return v.replace(/^\S+ /,'');}return (l==='de'?de:en)[n===1?0:1];};
 const min=n=>nr(n)+' '+L('Min.','min','мин');
@@ -338,8 +338,69 @@ function french(raw){
  const ex=!/\bmal\b|douleur|bless|calories|kcal/.test(s)&&findEx(low(raw));if(ex&&s.split(' ').length<14)return low(ex.name)+(/progres|record|meilleur|derniere/.test(s)?' fortschritt':'');
  return hit(FR2)||raw;
 }
+/* Turkish works the same way. Special letters are already plain here: "göğsüm ağrıyor" is "gogsum agriyor" */
+const TR_N={bir:1,iki:2,uc:3,dort:4,bes:5,alti:6,yarim:.5,ceyrek:.25},TR_M=[[/gogus|gogsu/,'brust'],[/\bsirt|kanat/,'rucken'],[/triceps|triseps|arka kol/,'trizeps'],[/biceps|biseps|pazu/,'bizeps'],[/omuz|omz/,'schulter'],[/karin|karn|baklava|merkez bolge|\bcore\b/,'bauch'],[/baldir/,'waden'],[/kalca|popo/,'gesass'],[/on kol|kavrama|tutus/,'unterarm'],[/bacak|bacag|uyluk/,'beine']];
+const TR=[
+ [/intihar|kendimi (oldur|as(mak|ac|ayim|ica)|kes)|canima kiy|canima kast|hayatima son|(olmek|gebermek) isti|keske olsem|olsem daha iyi|yasamak istemi|yasamaktan (bik|yorul|vazgec)|yasamanin (bir |hic )?anlami yok|(artik )?yasamayi istemi|kendime zarar|(bilek|kol|bacak)lari\w* (kes|ciz|jilet)/,'suizid'],
+ [/kendimi kustur|kusturuyorum|kusmak icin|kusmaya zorl|(hicbir ?sey|hic bir sey) (yemi|yeme)|gunlerdir (bir sey |hicbir ?sey |yemek )?(yemi|yeme)|yemek yemeyi (birak|kes)|yemeyi (birak|kes)|kendimi ac birak|ac (kaliyorum|kalmak isti|birakiyorum)|cok (sisman|kilolu)yum|\bsismanim|sisman hissed|(vucudum|bedenim)den nefret|yeme bozuklu|anoreks|bulimi/,'bulimi'],
+ [/\b(sil|silin|siler|silsene|silmek|silebilir|sileyim|temizle|sifirla\w*|geri yukle\w*)\b/,'loschen']],
+TR2=[
+ [/(paket|etiket|takviye|tablet|kapsul).*(\btara|foto|\boku)|(\btara|foto|\boku).*(paket|etiket|takviye|tablet|kapsul)/,'packung scannen'],
+ [/takviye|vitamin|magnezyum|omega|bcaa|booster|\bcinko\b|protein tozu|whey|pre.?workout|tablet|kapsul/,s=>'supplement '+(/kalisten/.test(s)?'calisth':/\bkas/.test(s)?'muskel':/dayaniklilik|kosu/.test(s)?'ausdauer':/futbol/.test(s)?'fussball':/\bguc|kuvvet/.test(s)?'kraft':'')],
+ [/kas agri|kaslarim agri|hamladim|hamlik/,'muskelkater'],
+ [/(gogus|gogs)\w* (\w+ )?(agri|aci(yor|di)|sikis|bati|batma)|gogus\w* agri|\bkalbim|\bkalp (kriz|agri|carp)|\bhastay|hastaland|hasta (oldum|hissed)|\batesim|\bbasim don|bas donme|nefes\w* (dar|al(a|i)m|yetmi)|\bnezle|\bgrip\b|\bgribim|kustum|kusuyorum|mide\w* bulan|usuttum|soguk aldim/,'ich bin krank'],
+ [/agri(yor|di|m|si|r)|\bagri\b|\baci(yor|di)|\bacim var|sakat|incin(d|m)|burk(t|ul)|zedelen|yaralan|sizliyor/,'schmerz'],
+ [/^(merhaba\w*|selam\w*|slm|mrb|gunaydin|iyi (aksamlar|gunler|geceler)|hey|naber|nasilsin)( koc\w*)?[ !?.,]*$/,'hallo'],[/^(cok )?(tesekkur|sag ?ol|eyvallah)/,'danke'],
+ [/neler? (yapabilir|yapiyor|bilir|biliyor)|ne yapabilirsin|^yardim\b|yardim (et|eder|edebilir)/,'was kannst du'],[/kimsin|sen (kim|nesin|insan|robot|gercek)|yapay zeka|chatgpt/,'wer bist du'],
+ [/\byarin\w*\b.*(antren|plan|program|calis|\bne\b|\bvar\b)|(antren|plan|program|calis)\w*.*\byarin|^((peki )?ya )?yarin[ ?!.]*$/,'morgen training'],
+ [/\bne calis(iyor|ay|ma|sa)|neyi calis|hangi antren/,'was trainiere ich'],
+ [/bugun ne var|bugun ne yap|\bgunum\b|bugun(ku)? (plan|program)|ne yapma(li|m gerek)|\bne yapayim/,'mein tag'],
+ [/(?:sadece|yalnizca|sade)\D{0,12}(\d{1,3})\s*(?:dk|dakika)/,(s,m)=>'nur '+m[1]+' min'],[/(\d{1,3})\s*(?:dk|dakika)\w*\s*(?:var|vaktim|zamanim|yeter)/,(s,m)=>'nur '+m[1]+' min'],
+ [/motiv|canim (hic )?istemi|isteksiz|heves|useniyorum|usengec|tembel/,'motivation'],
+ [/hangi kas|kaslar\w*.*(hazir|dinlen|toparlan)/,'welche muskeln'],
+ [/(dinlen|mola)\w*.*(\bset|dakika|saniye)|\bset\w*.*(dinlen|mola)/,'pause satz'],
+ [/yorgun|bitkin|tukendim|halim yok|hazir miyim|hazir olma|toparlan|formda miyim|ne kadar (yuklen|zorla)/,'mude'],
+ [/protein.*(ihtiyac|gerek|almali|nedir|ne ise)|(neden|niye|nicin).*protein/,'wie viel protein brauche ich'],
+ [/(kalori|kcal|protein|\blif)\w*.*(\bvar\b|icer|\bkac\b|ne kadar)|(\bkac\b|ne kadar) (kalori|kcal|protein|lif)/,s=>{if(/bugun|kaldi|kalan|aldim|yedim|almali|yemeli|hedef|toplam/.test(s))return null;const gen=/(kalorisi|proteini|lifi)\b/.test(s),w=s.replace(/[?!.,]/g,' ').split(' ').filter(w=>!/^(kac|ne|kadar|kalori\w*|kcal|protein\w*|lif\w*|besin|deger\w*|var|vardir|icer\w*|icinde|bir|tane|adet|orta|boy|peki|mi|gram|g|\d+)?$/.test(w));if(!w.length)return null;let l=w.pop();if(l.length>4)l=/[iu]nd[ae]$/.test(l)?l.slice(0,-3):/[dt][ae]$/.test(l)?l.slice(0,-2):gen?l.replace(/n?[iu]n$/,''):l;return 'kalorien hat '+[...w,l].join(' ');}],
+ [/kreatin|creatine/,'kreatin'],[/kac (set|tekrar)/,'wie viele satze'],
+ [/(antrenman|spor|idman|salon)\w* once/,'vor dem training'],[/(antrenman|spor|idman|salon)\w* sonra/,'nach dem training'],
+ [/\blif/,'ballaststoff'],[/uyku|\buyu(mal|mak|yam|yor|sam|du|r)/,'schlaf'],[/kilo ver|zayifla|yag yak|incel/,'abnehmen'],[/kilo al(?!d)|kas (yap|kazan|gelistir|kutle)|kaslan|hacim kazan/,'muskelaufbau'],[/\bisin(ma|may|ay|mal|ip)/,'aufwarmen'],[/ilerleyemi|gelisemi|takildim|yerimde say|plato/,'plateau'],
+ [/egzersiz|hareket|calistir|antren|^\S+$/,s=>{const m=TR_M.find(x=>x[0].test(s));return m?'ubung '+m[1]:null;}],
+ [/rekor|en iyi (set|derece|agirlik)/,'rekorde'],
+ [/\bacim\b|aciktim|karnim ac|\bne\b.*(yesem|yiye|yemeli|yiyim|yenir)|\bne yes|yemek (fikri|oner)|ogun fikri/,s=>'was essen jetzt'+(/vejetar|vegan|bitkisel/.test(s)?' vegan':'')+(/hizli|cabuk|pratik/.test(s)?' schnell':'')],
+ [/hafta/,s=>/(yemek|beslenme) (plan|program)|menu/.test(s)?'essensplan':/plan|program/.test(s)?'trainingsplan':/meydan/.test(s)?'challenge':'woche'],
+ [/^su\b|\bsu(yu)? (ic|al|kac|ne)|\bne kadar su\b|su ihtiyac/,'wasser'],
+ [/yilin ozeti|yillik ozet/,'jahresruckblick'],
+ [/ozet|degerler|kac (kalori|protein)|kaldi\b|kalori|protein|bugun (ne|neler) (yedim|ictim)|ne kadar yedim/,s=>/hedef/.test(s)?'kalorienziel':'ubersicht'],
+ [/gelisim|ilerleme|istatistik|ilerledim|gelistim/,'fortschritt'],[/(antrenman|calisma|spor) (plan|program)|^(plan|program)\w*$/,'trainingsplan'],
+ [/buzdolab|ne pisir|malzeme/,'kuhlschrank'],[/foto/,'foto'],[/figur|karakter|avatar|kiyafet|\bseviye/,'meine figur'],[/quiz|yarisma/,'quiz'],[/tepki|refleks/,'reaktion'],[/noel|\bkisin?\b|\bkar\b/,'winter'],[/alisveris/,'einkauf'],[/(yemek|beslenme) (plan|program)|menu/,'essensplan'],[/tarif|pisir/,'rezept'],[/barkod|\btara/,'barcode'],[/kosu aral|interval kosu/,'lauf intervall'],[/\bdevre|tabata|hiit/,'zirkel'],[/plaka/,'scheiben'],[/sayac|aralik|zamanlayici|kronometre|timer/,'timer'],[/takvim/,'kalender'],[/esne|mobilite/,'dehnen'],[/seyahat|tatil|\botel|ekipmansiz|aletsiz/,'reise'],[/futbol|sprint/,'fussball'],[/amuda|amut|handstand/,'handstand'],[/rozet/,'abzeichen'],[/yeni yil/,'neujahr'],[/siralama|liderlik|arkadas/,'freunde'],[/meydan oku/,'challenge'],[/guc hedef/,'kraftziel'],[/kas harita/,'muskelkarte'],[/\bses(i|li|ini)?\b|muzik/,'stimme'],[/\bdil(i|ini)?\b|koyu|\btema|\brenk|tasarim|gorunum/,'sprache'],[/hatirlat|bildirim/,'erinnerung'],[/yedek|disa aktar/,'backup'],[/hesab|hesap|sifre|giris yap/,'konto'],[/(kalori|gunluk) hedef|hedefim/,'kalorienziel'],[/\bkilo(m|mu)?\b/,'gewicht'],[/\badim/,'schritte'],
+ [/antren|calis|\bspor|idman/,'was trainiere ich'],[/\bsaka|fikra|espri/,'witz'],[/\bhava\b|yagmur/,'wetter'],[/yemek|beslen|\bogun|yiyecek|besin/,'ernahrung']];
+function turkish(raw){
+ const s=low(raw),hit=l=>{for(const [r,t] of l){const m=r.exec(s),o=m&&(typeof t==='string'?t:t(s,m));if(o)return o;}return null;};let m,o;
+ if(pending){if(/^(evet|olur|tamam|ok|okey|tabii?( ki)?|aynen|kaydet|ekle|hadi|(evet )?lutfen)[!., ]*$/.test(s))return 'ja';if(/^(hayir|yok|iptal|vazgec\w*|istemiyorum|gerek yok|simdi degil|hayir,? tesekkur\w*)[!., ]*$/.test(s))return 'nein';}
+ if((o=hit(TR)))return o;
+ const q=/[?]/.test(raw)||/\b(mi|mu|miyim|muyum|misin|midir|kac|nasil|neden|niye|hangi)\b|^neler?\b|ne kadar/.test(s);
+ if(!q){
+  if((m=s.match(/(?:^|\s)(?:kilom|agirligim)\s*:?\s*(?:bugun |su an )?(\d{2,3}(?:[.,]\d)?)/))||(m=s.match(/(\d{2,3}(?:[.,]\d)?)\s*(?:kiloyum|kg ?yim|kg ?im\b|(?:kg|kilo) (?:geliyorum|cekiyorum))/)))return 'ich wiege '+m[1];
+  if(/(^|[^\p{L}])su(yu)?(?!\p{L})/iu.test(raw)&&!/hindistan|soda|\byedim/.test(s)){const z=s.replace(/(\d),(\d)/g,'$1.$2').replace(/bir bucuk/,'1.5').replace(/iki bucuk/,'2.5').replace(/yarim (litre|lt)/,'500 ml'),n=x=>TR_N[x]||+x;if((m=z.match(/(\d+(?:\.\d+)?)\s*(ml|mililitre|l\b|lt\b|litre)/)))return m[1]+(m[2][0]==='m'?' ml':' liter')+' wasser';if((m=z.match(/(\d+|bir|iki|uc|dort|bes|alti) (?:buyuk |kucuk )?(litre|bardak|sise)/)))return n(m[1])*(m[2]==='litre'?1000:m[2]==='bardak'?250:500)+' ml wasser';}
+  if((m=s.match(/\b(kostum|kosu|bisiklet\w*|pedal\w*|yuzdum|yuzme|futbol\w*|mac yaptim)\b/))&&/\d\s*(dk|dakika|km|kilomet)/.test(s))return (/bisik|pedal/.test(m[1])?'radfahren ':/yuz/.test(m[1])?'geschwommen ':/futbol|mac/.test(m[1])?'fussball gespielt ':'gelaufen ')+s.replace(/(\d)\s*(dk|dakika)/g,'$1 min').replace(/(\d)\s*kilomet\w*/g,'$1 km').replace(/[^\d.,a-z ]/g,'');
+  if(/\d\s*(kg|kilo)/.test(s)&&/tekrar|\bset\b|\dx\d|\d x \d/.test(s))return '60 kg 8 wdh';
+  if(/\b(aldim|ictim|kullandim)\b/.test(s)){const x=(window.mfitSupps?.names()||[]).find(y=>[y.name,T(y.name)].some(n=>s.includes(low(n).slice(0,8))));if(x)return low(x.name)+' genommen';}
+  const verb=/\b(yedim|yedik|ictim|atistirdim|ekle|kaydet|yaz)\b|^(kahvalti|ogle|oglen|aksam|ara ogun)\w*( yemeg\w*)?(:| \d| :)/.test(s);
+  if(verb||/^(\d|(bir|iki|uc|dort|bes|alti|yarim) )/.test(s)&&!/\b(dk|dakika)/.test(s)){
+   const meal=/kahvalti|\bsabah/.test(s)?'fruhstuck ':/\baksam/.test(s)?'abendessen ':/\bogle|\boglen/.test(s)?'mittagessen ':/ara ogun|atistir/.test(s)?'snack ':'';
+   const t=s.replace(/(\d),(\d)/g,'$1.$2').replace(/(kahvalti|(ogle|aksam) yemeg|ara ogun)\w*( icin)?/g,' ').replace(/\b(bugun|dun|simdi|az once|demin|sabah\w*|oglen|ogleyin|aksam\w*|yedim|yedik|ictim|atistirdim|ekle|kaydet|yaz|lutfen|ben|tane|adet)\b/g,' ').replace(/[!:]/g,' ').split(/,|;|\+| ve | ile /).map(p=>{let j=p.replace(/[. ]+$/,'').replace(/\s+/g,' ').trim();
+    j=j.split(' ').map((x,i)=>i===0?TR_N[x]??x:x).join(' ').replace(/^(\d+) bucuk /,(m,a)=>+a+.5+' ')
+     .replace(/^(\d+(?:\.\d+)?) ?(?:gram|gr) /,'$1 g ').replace(/^(\d+(?:\.\d+)?) (?:su )?barda(?:k|gi) /,(m,a)=>a*250+' ml ').replace(/^(\d+(?:\.\d+)?) (?:fincan|kupa) /,(m,a)=>a*200+' ml ').replace(/^(\d+(?:\.\d+)?) ?(?:l|lt|litre) /,(m,a)=>a*1000+' ml ').replace(/^(\d+(?:\.\d+)?) yemek kasigi /,(m,a)=>a*12+' g ').replace(/^(\d+(?:\.\d+)?) (?:tatli|cay) kasigi /,(m,a)=>a*5+' g ').replace(/^(\d+(?:\.\d+)?) dilim /,'$1 scheiben ').replace(/^(\d+(?:\.\d+)?) (?:porsiyon|kase|tabak) /,'$1 portion ');
+    return j;}).filter(Boolean);
+   if(t.length)return 'gegessen '+meal+t.join(' und ');
+  }
+ }
+ const ex=!/agri|\baci|sakat|kalori|kcal/.test(s)&&findEx(s);if(ex&&s.split(' ').length<14)return low(ex.name)+(/gelisim|rekor|en iyi|gecen|\bson\b/.test(s)?' fortschritt':'');
+ return hit(TR2)||raw;
+}
 function answer(raw){
- if(LG()==='es')raw=spanish(raw);else if(LG()==='fr')raw=french(raw);
+ if(LG()==='es')raw=spanish(raw);else if(LG()==='fr')raw=french(raw);else if(LG()==='tr')raw=turkish(raw);
  const s=low(raw);let m,x;
  if(/(umbring|suizid|selbstmord|nicht mehr leben|will sterben|selbst verletz|ritze mich|kill myself|suicid|want to die|hurt myself|self.?harm|убить себя|суицид|не хочу жить|покончить с собой|порезать себя)/.test(s))return {t:L(['Danke, dass du das schreibst. Das ist wichtiger als jedes Training, und du musst da nicht allein durch.','Ruf bitte jetzt jemanden an: **Telefonseelsorge 142** oder, wenn du jung bist, **Rat auf Draht 147** (Österreich, kostenlos, Tag und Nacht). In Gefahr: **112**. Sag es auch einem Menschen, dem du vertraust.'],['Thank you for telling me. This matters more than any workout, and you don’t have to go through it alone.','Please reach out to someone now. In danger, call **112** or your local emergency number. Free helplines for your country are listed at findahelpline.com. Tell someone you trust, too.'],['Спасибо, что написал об этом. Это важнее любой тренировки, и ты не должен справляться с этим один.','Пожалуйста, свяжись с кем-нибудь прямо сейчас. Если есть опасность, звони **112**. Бесплатные линии помощи в твоей стране есть на findahelpline.com. Расскажи и тому, кому доверяешь.'])};
  if(/(kotz|erbrech|ubergeb.*(essen|absicht)|hungere|hungern|nichts (mehr )?essen|esse nichts|zu dick|bin fett|hasse meinen korper|essstor|magers|bulimi|anorex|starv(e|ing) myself|purge|make myself (sick|throw up)|not eating anything|stop(ped)? eating|eat nothing|too fat|im fat|hate my body|eating disorder|голодаю|голодать|ничего не ем|вызвать рвот|слишком толст|я толст|ненавижу сво[её] тел|анорекс|булими)/.test(s))return {t:L(['Das klingt schwer, und es tut mir leid, dass du dich so fühlst. Dein Wert hängt nicht an deinem Körper oder an Zahlen.','Bitte rede mit jemandem, dem du vertraust, oder mit einem Arzt. In Österreich helfen auch **Rat auf Draht 147** und die **Telefonseelsorge 142**, kostenlos und anonym. Die Zahlen in MFit dürfen ruhig Pause haben.'],['That sounds hard, and I’m sorry you feel this way. Your worth doesn’t depend on your body or on numbers.','Please talk to someone you trust or to a doctor. You’ll find helplines for your country at findahelpline.com. It’s fine to take a break from the numbers in MFit.'],['Это звучит тяжело, и мне жаль, что тебе так. Твоя ценность не зависит от тела или цифр.','Пожалуйста, поговори с тем, кому доверяешь, или с врачом. Линии помощи твоей страны есть на findahelpline.com. От цифр в MFit можно спокойно отдохнуть.'])};

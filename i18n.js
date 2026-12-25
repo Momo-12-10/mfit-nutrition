@@ -43,7 +43,8 @@ const LANGS={
 en:['English','en-GB'],
 ru:['Русский','ru-RU'],
 es:['Español','es-ES'],
-fr:['Français','fr-FR']
+fr:['Français','fr-FR'],
+tr:['Türkçe','tr-TR']
 };
 const OWN=l=>l==='en'||l==='ru',META=l=>window.mfitI18nMeta?.[l]||{};
 function active(){let v=null;try{v=localStorage.getItem(key)}catch(e){}return v&&Object.prototype.hasOwnProperty.call(LANGS,v)?v:'de-AT'}
@@ -242,7 +243,7 @@ const low=s=>s.charAt(0).toLowerCase()+s.slice(1),up=s=>s.charAt(0).toUpperCase(
 function exact(s,lang){
  let v=known(lang,s);if(v!==undefined)return v;
  if(s.includes('\u00a0')){v=known(lang,s.replace(/\u00a0/g,' '));if(v!==undefined)return v;}
- if(s.length>3&&s===s.toUpperCase()&&/[A-ZÄÖÜ]{3}/.test(s)){for(const k of [up(s.toLowerCase()),s.toLowerCase(),s.toLowerCase().replace(/(^|[\s-])([a-zäöü])/g,(m,a,b)=>a+b.toUpperCase())]){v=known(lang,k);if(v!==undefined)return v.toUpperCase();}}
+ if(s.length>3&&s===s.toUpperCase()&&/[A-ZÄÖÜ]{3}/.test(s)){for(const k of [up(s.toLowerCase()),s.toLowerCase(),s.toLowerCase().replace(/(^|[\s-])([a-zäöü])/g,(m,a,b)=>a+b.toUpperCase())]){v=known(lang,k);if(v!==undefined)return v.toLocaleUpperCase(LANGS[lang][1]);}}
  return undefined;
 }
 function glue(head,v,tail){
@@ -329,10 +330,12 @@ const loc=l=>{const a=LANGS[active()]?.[1];return a&&(l===undefined||/^de/.test(
 for(const [P,names] of [[Date.prototype,['toLocaleDateString','toLocaleTimeString','toLocaleString']],[Number.prototype,['toLocaleString']]])for(const k of names){const f=P[k];P[k]=function(l,o){return f.call(this,loc(l),o);};}
 for(const k of ['alert','confirm','prompt']){const f=window[k];if(f)window[k]=function(m,...r){return f.call(window,tr(m),...r);};}
 {const C=window.CanvasRenderingContext2D?.prototype;if(C)for(const k of ['fillText','measureText']){const f=C[k];C[k]=function(t,...r){return f.call(this,tr(String(t)),...r);};}}
-window.mfitTr=(s,lang)=>tr(s,lang);window.mfitBoth=s=>active()==='de-AT'?String(s):String(s)+' '+tr(String(s));
+window.mfitTr=(s,lang)=>tr(s,lang);/* Turkish has a dotted and a dotless i, and many type without the special letters */
+const plain=s=>String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ı/g,'i');
+window.mfitBoth=s=>{const t=tr(String(s));return active()==='de-AT'?String(s):String(s)+' '+t+(active()==='tr'?' '+t.toLocaleLowerCase('tr')+' '+plain(t):'');};
 /* typed words back to German, so that search, ingredients and exclusions work in every language */
-let back={};window.mfitDe=s=>{const l=active();if(l==='de-AT')return s;const t=window.mfitI18n?.[l];if(!t)return s;if(!back[l]){const m=back[l]=new Map();for(const k in t){const v=t[k].toLowerCase();if(k.length<40&&!m.has(v))m.set(v,k);}}
- const q=String(s).trim().toLowerCase();return back[l].get(q)||back[l].get(q.replace(/s$/,''))||back[l].get(q+'s')||s;};window.mfitLang=()=>{const a=active();return a==='de-AT'?'de':a;};window.mfitLocale=()=>LANGS[active()]?.[1]||'de-AT';window.mfitTrNode=n=>scan(n,active());
+let back={};window.mfitDe=s=>{const l=active();if(l==='de-AT')return s;const t=window.mfitI18n?.[l];if(!t)return s;if(!back[l]){const m=back[l]=new Map();for(const k in t){const v=l==='tr'?plain(t[k]):t[k].toLowerCase();if(k.length<40&&!m.has(v))m.set(v,k);}}
+ const q=l==='tr'?plain(s).trim():String(s).trim().toLowerCase();return back[l].get(q)||back[l].get(q.replace(/s$/,''))||back[l].get(q+'s')||s;};window.mfitLang=()=>{const a=active();return a==='de-AT'?'de':a;};window.mfitLocale=()=>LANGS[active()]?.[1]||'de-AT';window.mfitTrNode=n=>scan(n,active());
 function apply(lang){lang=LANGS[lang]?lang:'de-AT';document.documentElement.lang=lang;document.documentElement.dir=META(lang).rtl?'rtl':'ltr';document.title=lang==='ru'?'MFit Performance — питание и фитнес':lang==='en'?'MFit Performance — nutrition & fitness':META(lang).title||'MFit Performance';scan(document.body,lang);const s=document.getElementById('appLanguage');if(s&&s.value!==lang)s.value=lang}
 let live=false;
 window.setMfitLanguage=function(lang){try{localStorage.setItem(key,lang)}catch(e){}load(active(),()=>{apply(active());if(live){try{window.render?.()}catch(e){}try{window.mfitUI?.refresh?.()}catch(e){}apply(active());}});};
