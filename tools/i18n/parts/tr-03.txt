@@ -375,7 +375,7 @@
 1175	Arka omuz
 1176	Back extension
 1177	Bel sehpası
-1178	Bel
+1178	Alt sırt
 1179	Chest press
 1180	Makine
 1181	Incline bench press

@@ -1,0 +1,400 @@
+3201	Dönüm noktaları
+3202	günlük rapor
+3203	Beslenme haftası
+3204	Mobilite sayacı
+3205	Kendi haftalık planını oluştur
+3206	Basit set girişi
+3207	Egzersiz kitaplığı
+3208	Güç gidişatı ve rekorlar
+3209	Kardiyo ve antrenman yükün, kaydedince burada görünür.
+3210	Kayıt yaptıkça burası dolar.
+3211	MFIT HAZIRLIK
+3212	Genel
+3213	Sporunu seç ve programı başlat.
+3214	Isınma bitti
+3215	Süre doldu. Sonraki adım için “Sonraki”ne dokun.
+3216	Hafifçe yürü veya koş ve yavaşça hızlan
+3217	Kalça, ayak bileği, üst sırt ve omuzları kontrollü hareket ettir
+3218	Hafif squat, lunge ve merkez bölge çalışması
+3219	Koşu alıştırmaları ve yön değiştirme
+3220	Topuk kalçaya, yüksek diz ve yumuşak yön değiştirmeler
+3221	Spora özel
+3222	Giderek hızlanan kısa sprintler ve topla temaslar
+3223	Hafif ısınma setleri
+3224	Çok hafif başla ve adım adım artır
+3225	Harekete özel
+3226	Adım adım hızlan ama henüz sprint atma
+3227	MFIT YÜK TAKİBİ
+3228	Ne kadar süre çalıştığını ve ne kadar zor geldiğini kaydet (RPE 1–10): 1 = çok kolay, 10 = tüm gücünle. Antrenman yükü = dakika × RPE. Kaba bir yol göstericidir, tıbbi bir ölçüm değildir.
+3229	RPE (1–10)
+3230	Haftalık yük: {} puan
+3231	yük puanı
+3232	dk × RPE {} =
+3233	Henüz antrenman yok.
+3234	Hipertrofi antrenmanı
+3235	Klasik çalışma setleri
+3236	Kontrollü tekrarlar
+3237	Son set sınırına yakın ama hâlâ iyi formla
+3238	Zorlayıcı setler, iyi form ve kademeli ilerlemeyle kas yap.
+3239	Kuvvette devamlılık antrenmanı
+3240	Devre antrenmanı
+3241	Uyumlu kas grupları için süpersetler
+3242	Eşit tempo, kısa dinlenme
+3243	Hafif ila orta ağırlıkla daha uzun setler. İyi form ve akıcı hareket hızdan daha önemlidir.
+3244	Maksimum kuvvet antrenmanı
+3245	Az sayıda temiz tekrar
+3246	Setler arasında uzun dinlenme
+3247	Formun sağlamsa küçük artışlar
+3248	Kontrollü ve yeterli toparlanmayla kuvvet çalışması. 1RM testi veya zorlama tekrar yok.
+3249	Reaktif kuvvet antrenmanı
+3250	Kısa zıplama serileri
+3251	Fırlatma ve itme varyasyonları
+3252	Seriler arasında tam dinlenme
+3253	Kısa, patlayıcı hareketler, sessiz ve dengeli inişler. Zıplamaların alçalır veya inişin kötüleşirse hemen dur.
+3254	Başlangıç antrenmanı
+3255	Tekniği hafif dirençle öğren
+3256	Tüm vücut temelleri
+3257	Yükü adım adım artır
+3258	Başlangıç: hareketleri öğren, kontrol et ve yükü azar azar ekle.
+3259	Karma antrenman
+3260	Kas yapma ve temel kuvvet karışımı
+3261	Hafta içinde çeşitlilik
+3262	Toparlanmanı planla
+3263	Dengeli bir karışım. Her antrenmanın kendi odağı var, böylece her şeyi aynı anda zorlamazsın.
+3264	Incline dambıl press
+3265	Goblet squat
+3266	Dambıl
+3267	Oturarak leg curl
+3268	Halter / vücut ağırlığı
+3269	Lat pulldown veya destekli barfiks
+3270	Makine / dambıl
+3271	Hip hinge / Romanian deadlift
+3272	Countermovement jump
+3273	Dengeli inişli durarak uzun atlama
+3274	Alçak pogo / ayak bileği zıplaması
+3275	Sağlık topuyla göğüs pası
+3276	Sağlık topu
+3277	Sağlık topuyla dönerek fırlatma
+3278	Yüksek yüzeyde patlayıcı şınav
+3279	Başlangıç dönemi
+3280	Tekniğini ve düzenini oturt.
+3281	Gelişim dönemi
+3282	Toparlanmana uygun şekilde yavaşça artır.
+3283	Düzenli check-in
+3284	Her 6–8 haftada bir gelişimini, motivasyonunu ve nasıl başa çıktığını gözden geçir, gerekirse planı ayarla.
+3285	Tekniğini sağlamlaştır ve doğru ağırlığı bul.
+3286	Dikkatlice tekrar veya set ekle.
+3287	Gelişimini karşılaştır ve ayarlanmış bir planla devam et.
+3288	ay
+3289	İyi teknikle bir temel oluştur.
+3290	Yavaş yavaş daha fazlasını yap.
+3291	Odağı değiştir ve gelişimini kontrol et.
+3292	Yükü sabit tut, iyi dinlen ve yeniden planla.
+3293	Tekniğini, düzenini ve dinlenmeni oturt.
+3294	Yükü yavaşça artır ve egzersizlerini çeşitlendir.
+3295	Gelişimine bak ve sonraki antrenman dönemini planla.
+3296	Plan gösterilemedi.
+3297	Antrenman planı oluşturulamadı.
+3298	Lütfen seçimlerini kontrol et ve tekrar dene. Kayıtlı antrenman verilerin güvende.
+3299	MFit antrenman planı
+3300	Belirtilmedi
+3301	Dinlenme ve hafif hareket.
+3302	Antrenmanını toparlanmana göre planla.
+3303	Kas yapma
+3304	Güçlen
+3305	Kuvvette devamlılık
+3306	Atletizm ve patlayıcılık
+3307	Genel kondisyon
+3308	Antrenman dönemlerini göster
+3309	Dizi / çapraz bağı koru
+3310	günlük antrenman planı
+3311	Planı kaydet
+3312	Yeni varyasyon
+3313	Ne kadar ve ne kadar sıkı çalıştığını, zaten yaptığın spora ve toparlanmana göre ayarla.
+3314	Ayaklar yaklaşık omuz genişliğinde, parmak uçları hafif dışa. Kalça ve dizlerini kontrollü bük, dizler ayak parmaklarınla aynı hizada. Topuklar yerde kalır. Sadece dengeli olduğun kadar in.
+3315	Dambılı göğsüne yakın tut. Karnını sık, kontrollü in ve tüm ayağınla iterek kalk.
+3316	Halterle squat
+3317	üst sırt
+3318	Barı güvenle yerleştir, karnını sık ve kontrol edebildiğin derinliğe kadar çömel. Hafif ağırlıkla ve iyi bir gözetimle öğren.
+3319	Front squat
+3320	Barı omuzlarının önüne yerleştir ve çapraz kollarla tut. Dirseklerin yüksekte, gövden dik kalsın.
+3321	Box squat
+3322	Vücut ağırlığı / halter
+3323	Uygun bir kutuya kontrollü şekilde otur, kısa süre bekle ve sallanmadan kalk.
+3324	Vücut ağırlığı / dambıl
+3325	Arka ayak yüksek bir yerde, ön bacak sabit, kontrollü in. İki tarafı da çalıştır.
+3326	Yeterince büyük bir adım at, gövdeni sabit tut ve kontrollü in. Ön dizin ayak parmaklarını izlesin.
+3327	Step-up
+3328	Alçak ve sağlam bir şeyin üzerine çık. Üstteki bacağınla it, arka ayağınla zıplama.
+3329	Sırtın pedde kalsın, dizlerini kontrollü bük ve bir anda kilitleme.
+3330	Pedi ayarla, sonra dizlerini kontrollü düzelt ve bük.
+3331	Kalçan koltukta kalsın ve pedi kontrollü şekilde aşağı çek.
+3332	Halter / dambıl
+3333	Dizlerini hafifçe bük, kalçanı geriye it ve ağırlığı vücuduna yakın tut. Sırt nötr.
+3334	Deadlift
+3335	Ağırlık vücuduna yakın, sırt nötr, karın sıkı. Kontrollü kalk. Tekniği önce hafif ağırlıkla öğren.
+3336	Kürek kemikleri sehpada, çene hafif içeride. Belini fazla çukurlaştırmadan kalçanı yukarı it.
+3337	Sırt üstü uzan, ayaklar yere tam bassın ve kalçanı gövdenle aynı hizaya gelene kadar kaldır.
+3338	Ayakta baldır kaldırma
+3339	Makine / vücut ağırlığı
+3340	Parmak uçlarına yüksel, kısa süre tut ve topuklarını kontrollü indir.
+3341	Kürek kemikleri sıkı, ayaklar yere sağlam bassın. Ağırlığı kontrollü şekilde göğsüne indir ve sektirmeden it.
+3342	Sehpayı hafif eğime ayarla, dambılları kontrollü indir ve göğsünün üzerinde yukarı it.
+3343	Koltuğu ve kolları ayarla, kürek kemiklerini sabit tut ve eşit şekilde it.
+3344	Vücudunu tek çizgide tut, eller yaklaşık omuzların altında. Göğsünü kontrollü indir ve yeri it.
+3345	Dirseklerini hafif bükülü tut ve kollarını önünde bir yay çizerek birleştir.
+3346	Göğsünü kaldır ve barı önünden üst göğsüne doğru çek.
+3347	Barfiks barı
+3348	Kontrollü bir asılmadan sallanmadan yukarı çek. Gerekirse destek kullan.
+3349	Göğsün pedde kalsın, dirseklerini geriye çek ve kürek kemiklerini kontrollü oynat.
+3350	Dik otur, tutacağı karnına çek ve gövdeni geriye savurma.
+3351	Bir elinle destek al, sırtını sabit tut ve dambılı kalçana çek.
+3352	Karnını sık ve belini çukurlaştırmadan dambılları başının üzerine it.
+3353	Kollarını hafif bükülü şekilde omuz hizasına kadar yanlara kaldır. Sallanma.
+3354	Reverse fly
+3355	Gövden sabit öne eğil ve kollarını kontrollü şekilde yanlara aç.
+3356	Dirseklerini vücuduna yakın tut ve sallanmadan bük.
+3357	Avuç içleri birbirine bakar, dirsekler sabit, kontrollü bük.
+3358	Dirseklerini yanında tut ve ön kollarını kontrollü şekilde aşağı it.
+3359	Dambıl / kablo
+3360	Üst kollarını başının yanında sabit tut, sonra dirseklerini kontrollü bük ve aç.
+3361	Ön kollar yerde, vücut tek çizgide, karın ve kalça sıkı. Kalçanın düşmesine izin verme.
+3362	Karnını sık ve kürek kemiklerini yerden hafifçe kaldır. Boynundan çekme.
+3363	Pelvisini yukarı kıvır ve dizlerini fazla sallanmadan kaldır.
+3364	Russian twist
+3365	yan karın kasları
+3366	Vücut ağırlığı / sağlık topu
+3367	Dik ve sabit otur, gövdeni kontrollü döndür ve belinden ani hareket yapma.
+3368	Back extension
+3369	Kalçan pedde sabit, gövdeni kontrollü hareket ettir ve aşırı geriye gitme.
+3370	Farmer's walk
+3371	Trapez
+3372	Ağırlıkları yanlarında taşı, dik yürü ve karnını sıkı tut.
+3373	Sadece güvenle zıplayıp inebiliyorsan. Patlayıcı zıpla, sessiz ve dengeli in.
+3374	Patlayıcı zıpla ve iki ayağının üzerine dengeli in.
+3375	Topu göğsünden patlayıcı şekilde ileri fırlat ve kontrollü yakala.
+3376	Uyluk önü
+3377	Quadriceps femoris
+3378	İç bacak
+3379	Adduktor grubu
+3380	Orta göğüs
+3381	Alt göğüs
+3382	Trapez kası
+3383	Romboid kaslar
+3384	Ön omuz
+3385	Yan omuz
+3386	Karın ve merkez bölge
+3387	Rectus abdominis (six-pack)
+3388	eğimli sehpa
+3389	Kas seç
+3390	Anatomik kas görünümü, ön ve arka
+3391	Ana kas
+3392	ARKA GÖRÜNÜM
+3393	Ön ve arka görünüm, seçilen kaslar renkli
+3394	Egzersiz çizimi
+3395	Ağırlığı kontrollü hareket ettir, sabit kal ve sallanma. Güvenle yapabileceğin bir varyasyon seç.
+3396	KAS ATLASI
+3397	En çok çalışan kaslar
+3398	Orijinal MFit çizimi
+3399	basitleştirilmiş
+3400	Kas haritası hangi kasların çalıştığını kabaca gösterir. Öğrenmene yardımcı olur ama tıbbi bir ölçüm değildir.
+3401	Egzersizi kaydet
+3402	Antrenman planına ekle
+3403	Uygun egzersiz yok. Başka bir kas grubu dene veya aramanı değiştir.
+3404	Egzersiz seçildi: {}. Formuna uygun bir ağırlık gir.
+3405	Önce 7 günlük planını oluştur. Sonra egzersizi doğrudan ekleyebilirsin.
+3406	Lütfen önce bir egzersiz adı gir.
+3407	Egzersiz kaydedildi ve ilk antrenman gününe eklendi.
+3408	Egzersiz kaydedildi. Bir antrenman gününe eklemek için plan oluştur.
+3409	Kendi egzersizlerini kitaplığın en üstünde de bulursun.
+3410	Seçildi
+3411	set × {} tekrar. Formunu koruyabileceğin bir ağırlık seç.
+3412	Antrenman planın bu cihaza kaydedildi.
+3413	Plan bu cihaza kaydedilemedi.
+3414	Kayıtlı planın yüklenemedi.
+3415	Uygulamadaki diğer her şey yolunda. Yeni bir antrenman haftası oluşturman yeterli.
+3416	MFit logosu
+3417	Profili aç
+3418	Profilim
+3419	Menüyü aç
+3420	Menü
+3421	Menüyü kapat
+3422	Tanıtım, üç adım
+3423	ör. futbol, salon, yüzme
+3424	Son yedi günde beslenme ve antrenman aktivitesi
+3425	Son yedi günün takibi
+3426	ör. skyr, yulaf, Coke Zero
+3427	Ürün önerileri
+3428	EAN-13 / EAN
+3429	paketten
+3430	ör. tavuk, orman meyvesi, makarna …
+3431	ör. mantar, soğan, zeytin
+3432	Fitness hızlı erişimi
+3433	Anatomik kas görünümü, ön ve arka
+3434	ör. squat, bench press, row
+3435	ör. squat veya step-up
+3436	Giriş yap veya hesap oluştur
+3437	ör. futbol, salon
+3438	Vurgu rengi
+3439	İsteğe bağlı
+3440	BESLENME
+3441	ANTRENMAN
+3442	GELİŞİM
+3443	MFIT HIZLI MENÜ
+3444	Menün
+3445	Uygulama ayarları
+3446	Görünüm, kullanım, gizlilik ve fazlası
+3447	Kişisel bilgiler ve hedefler
+3448	Sürüm
+3449	BAŞLAMADAN ÖNCE
+3450	Kısa onay
+3451	MFit'i kullanmadan önce lütfen bilgileri aç ve iki maddeyi de onayla.
+3452	Kullanım koşulları
+3453	Gizlilik politikası
+3454	Yasal bilgiler
+3455	Kullanım koşullarını kabul ediyorum.
+3456	Gizlilik politikasını okudum.
+3457	Not
+3458	Yasal metinler hâlâ taslaktır, yasal bilgiler ve gizlilik politikası örnek veriler içerir. Uygulama herkese açık kullanılmadan önce bilgiler değiştirilmeli ve metinler bir avukat tarafından kontrol edilmelidir.
+3459	Onayla ve MFit'i aç
+3460	Kabul etmezsen MFit'i kullanamazsın. İsteğe bağlı bulut depolama için ayrı verilen onay bundan etkilenmez.
+3461	Çevrimdışısın. Bu cihazdaki her şey çalışmaya devam eder. İnternet araması şimdilik sınırlı.
+3462	ADIM 1 /
+3463	HOŞ GELDİN
+3464	Daha iyiye giden yerin.
+3465	MFit yemeği, antrenmanı ve toparlanmayı bir araya getirir. Ne gireceğine sen karar verirsin.
+3466	Yiyecekleri, öğünleri ve besinleri kaydet.
+3467	Antrenmanları, setleri, ağırlıkları ve gelişimi takip et.
+3468	Genel bakış
+3469	Gidişatını ve durumunu gör.
+3470	Tanıtımı atla
+3471	ADIM 2 /
+3472	PROFİLİN
+3473	Bu bilgiler isteğe bağlıdır. Sonra profilinde değiştirebilirsin. Tahminler tıbbi tavsiye değildir.
+3474	Yağsız kütle kazan
+3475	Kiloyu koru / vücudu şekillendir
+3476	Yağ yak
+3477	Kas yap / kilo al
+3478	Az hareket
+3479	Spor dalları
+3480	ADIM 3 /
+3481	Bu cihazda
+3482	Kayıtların önce bu tarayıcıda saklanır.
+3483	Bulut isteğe bağlı
+3484	Bulut yedeği sadece giriş yapıp kendin başlatırsan alınır.
+3485	Bunu istediğin zaman değiştirebilirsin
+3486	Profilini, hedeflerini ve ayarlarını sonra menüde bulursun. Verilerini dışa aktarabilirsin.
+3487	Kalori ve besin değerleri tahmindir. Uygulama profil olmadan da çalışır.
+3488	MFit'i başlat
+3489	Profilsiz başla
+3490	Takip geçmişi
+3491	Her güne bak ve geriye git.
+3492	/ 1 gün kaydedildi
+3493	Gelişimin
+3494	Takip
+3495	kayıtlı gün
+3496	Son 7 günün
+3497	Beslenme kaydedildi
+3498	Henüz veri yok
+3499	Kilo geçmişi profilde
+3500	Uyku, enerji ve kas ağrısı
+3501	Verilerin kaydedince burada görünür.
+3502	Detayları gör ↗
+3503	MFIT AKILLI BAKIŞ
+3504	Koçun
+3505	Kendi kayıtlarına dayalı ipuçları.
+3506	Kayıtların bu cihazda kalır.
+3507	Antrenmanı aç ↗
+3508	GÜN
+3509	Her kayıt kendini daha iyi tanımana yardımcı olur.
+3510	SEÇİLEN GÜN
+3511	KALORİ
+3512	Günlük hedef: 2.800 kcal
+3513	Hedef: 150 g
+3514	ADIM
+3515	Günlük hedef: 8.000 adım
+3516	MFit adımları ancak sen izin verince sayar.
+3517	Bugünkü şeker
+3518	İlave şeker (tahmin)
+3519	Serbest şekerler, bal/meyve suyu dahil (tahmin)
+3520	Doğal şeker (hesaplanan)
+3521	Öneri: 50 g altı serbest/ilave şeker
+3522	g, 2.000 kcal için kaba bir yol göstericidir, kişisel sınırın değildir. 25 g altı serbest şeker idealdir. Bütün meyvedeki ve sade sütteki şeker ilave şeker sayılmaz, ama bal ve meyve suyu serbest şeker sayılır. Ürün verileri değişebilir.
+3523	Antrenmandan önce: 1–3 saat önce sana iyi gelen, karbonhidratlı ve biraz proteinli bir şey ye.
+3524	C vitamini
+3525	D vitamini
+3526	Kalsiyum
+3527	Demir
+3528	Magnezyum
+3529	Potasyum
+3530	Çinko
+3531	Sadece kaydettiklerin toplanır.
+3532	Henüz su kaydı yok.
+3533	Yiyecek veya içecek
+3534	Miktarının besin değerleri
+3535	Kalori (kcal)
+3536	Protein (g)
+3537	Karbonhidrat (g)
+3538	Yağ (g)
+3539	Lif, şeker ve içecek miktarı
+3540	Lif (g)
+3541	Toplam şeker (g)
+3542	İlave şeker (g)
+3543	C vitamini (mg)
+3544	D vitamini (µg)
+3545	Kalsiyum (mg)
+3546	Demir (mg)
+3547	Magnezyum (mg)
+3548	Potasyum (mg)
+3549	Çinko (mg)
+3550	B12 vitamini (µg)
+3551	Barkod ve paket boyutu
+3552	Barkod (EAN)
+3553	Hatırla
+3554	Ürün verileri varsa Open Food Facts'ten gelir ve eksik olabilir. Şüphen varsa pakete güven.
+3555	MFIT YEMEK STÜDYOSU
+3556	Kendi ürününü ekle
+3557	Ürünler
+3558	Yaygın paket boyutları için yaklaşık fiyatlar. Marketini seç, MFit alışverişinin tutarını tahmin etsin. Bunlar güncel fiyat değildir. İndirimler, markalar ve paket boyutları değişir.
+3559	Toplam, yaklaşık fiyatlara dayanır.
+3560	günlük beslenme planı
+3561	Dengeli ve pratik
+3562	Daha az yağlı
+3563	Daha yüksek enerji ve yağ
+3564	Bütçe dostu
+3565	daha büyük öğünler
+3566	seçmek için dokun
+3567	Süt ürünleri / süt proteini
+3568	Laktoz (süt şekeri)
+3569	Gluten / çölyak hastalığı
+3570	Soya
+3571	Balık
+3572	Deniz ürünleri
+3573	Genel olarak et
+3574	Tavuk / hindi
+3575	Fruktozu yüksek malzemeler
+3576	Histamini yüksek malzemeler
+3577	FODMAP'i yüksek malzemeler
+3578	Önemli: bu, yemek planları için genel bir filtredir, tıbbi bir diyet değildir. Diyabetin, çölyak hastalığın, alerjin ya da histamin veya FODMAP sorunun varsa uygulama güvenliği garanti edemez. Lütfen yemeğin ve karbonhidratların hakkında bir doktorla veya diyetisyenle konuş.
+3579	MFIT ANTRENMAN LABI
+3580	Senin antrenmanın. Net bir plan.
+3581	Haftalık planını oluştur, doğru egzersizleri bul ve gelişimini takip et.
+3582	Haftalık plan oluştur
+3583	Haftalık planı gör
+3584	Kendi egzersizini kaydet
+3585	Geçmişi gör
+3586	Hangi antrenman türünü istersin?
+3587	Dayanıklı beden
+3588	Güç gelişimi
+3589	Patlayıcılık
+3590	Başlangıç ve alışma
+3591	Karma
+3592	her şeyden biraz
+3593	Neye ulaşmak istersin?
+3594	Daha çok kas yap
+3595	Kuvvette devamlılığı geliştir
+3596	Daha atletik ve patlayıcı ol
+3597	Her yönden daha formda ol
+3598	Kendine ne kadar süre vermek istersin?
+3599	Mantıklı olan en kısa sürede
+3600	Haftalık kuvvet antrenmanı

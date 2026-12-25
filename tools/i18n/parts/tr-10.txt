@@ -1,0 +1,400 @@
+3601	Antrenman bölümü
+3602	Üst vücut / alt vücut
+3603	İtiş / çekiş / bacak
+3604	Ekipman
+3605	Spor salonu
+3606	Makine ve kablo
+3607	7 günlük planımı oluştur
+3608	Antrenman notu
+3609	7 günlük plan yedi zorlu gün demek değildir. Dinlenme günleri bilerek vardır. Adım adım artır ve formunu koru. Tek tekrar maksimumunu yalnız başına deneme, zıplama egzersizlerini de sadece güvenle inebiliyorsan ve yanında yol gösteren biri varsa yap.
+3610	EGZERSİZ KİTAPLIĞI
+3611	Egzersizleri keşfet
+3612	Bir egzersiz seç, kasa göre gez veya kendininkini kaydet.
+3613	KAS GRUBU SEÇ
+3614	Önce vücut bölgesini, sonra tek tek kasları seç.
+3615	Kendi egzersizini oluştur
+3616	Egzersiz adı
+3617	Ana kas grubu
+3618	Karın / merkez bölge
+3619	Direnç lastiği
+3620	Egzersizi kaydet
+3621	Tüm resimler ve 3D modeller MFit için hazırlandı.
+3622	İlk egzersizini seçmek için bir plana dokun.
+3623	Üst
+3624	Şablonlar bir başlangıçtır. İstediğin gibi değiştir.
+3625	Set, son 7 gün
+3626	Son ağırlıkların ve kişisel rekorların.
+3627	Son 7 gündeki setlerin.
+3628	Uykunu ve ne kadar dinlenmiş hissettiğini kaydet. Yol göstericidir, tıbbi bir değerlendirme değil.
+3629	Antrenmandan önce (yaklaşık 1–3 saat): sindirimi kolay karbonhidrat ve biraz protein. Sonrasında: proteinli ve karbonhidratlı normal bir öğün. Zamanı ve miktarı açlığına, ne kadar çalıştığına ve sana iyi gelene göre ayarla.
+3630	MFIT KONTROL MERKEZİ
+3631	En önemli ayarlar tek yerde.
+3632	Kullanım ve geri bildirim
+3633	Sayaç bitince titret
+3634	Telefonun ve tarayıcın destekliyorsa dinlenmen bitince MFit kısaca titreşir.
+3635	Daha az hareket
+3636	Uygulamada daha az animasyon.
+3637	Daha yüksek kontrast
+3638	Daha güçlü kontrast, daha kolay okunur.
+3639	Daha büyük yazı
+3640	Uygulamadaki ana metinleri büyütür.
+3641	Ayarların bu cihaza kaydedilir.
+3642	MFIT SİSTEM
+3643	Uygulama durumu ve yükleme
+3644	MFit'i web uygulaması olarak kullan, kontrol et ve güncelle.
+3645	Bağlantı
+3646	Kontrol ediliyor …
+3647	Çevrimdışı mod
+3648	Yükleme
+3649	Tarayıcı uygulaması
+3650	Sistem kontrolünü yenile
+3651	MFit tarayıcında çalışır. Uygulama gibi kullanmak için tarayıcı menüsünden sayfayı ana ekranına ekle.
+3652	Sistem kontrolü yükleniyor …
+3653	Yükleme tarayıcına ve cihazına bağlıdır. MFit, GitHub Pages üzerinde bir web uygulamasıdır, App Store veya Google Play uygulaması değildir.
+3654	Veriler ve kontrol
+3655	Bu cihazda neyin kayıtlı olduğunu ve nasıl yedekleneceğini gör.
+3656	Yerel depolama
+3657	Veri modeli
+3658	Bu cihaz
+3659	Depolamayı kontrol et
+3660	Tüm yerel MFit verilerini sil
+3661	Silmeden önce bir yedek indir. Bu, sadece bu cihazda bu tarayıcıdaki MFit verilerini siler. Elle bulut yedeği yapılan bir MFit hesabı var ama otomatik eşitleme yok.
+3662	MFit Performance hakkında
+3663	Web uygulaması
+3664	MFit, yükleyebileceğin bir web sitesidir (PWA), henüz App Store veya Google Play uygulaması değildir.
+3665	Ürün verileri
+3666	Veri kaynağı:
+3667	lisansı:
+3668	Verilerin
+3669	Profilin, yemeklerin, antrenmanın ve gelişimin bu tarayıcıda saklanır. Elle bulut yedeği yapılan bir MFit hesabı var ama otomatik eşitleme yok.
+3670	Dış bağlantılar
+3671	Ürün araması, barkodları ve arama kelimelerini Open Food Facts'e gönderebilir. Barkod tarayıcı uygulamanın içindedir. Tarif resimleri başka sunuculardan yüklenebilir.
+3672	MFIT KİŞİSEL
+3673	Profilin
+3674	Kişisel bilgilerin, hedeflerin ve kendi gelişimin.
+3675	MFIT BULUT
+3676	MFit hesabın
+3677	Özel bulut hesabında da yedek tutmak için giriş yap.
+3678	E-posta adresi
+3679	Şifre
+3680	Şifreni mi unuttun?
+3681	Sağlık verileri için açık rıza
+3682	MFit'e girdiğim sağlık verilerinin (ör. kilo, beslenme, antrenman, toparlanma ve şikâyetler) uygulama işlevleri için işlenmesini ve ancak ben kendim başlattıktan sonra Supabase hesabıma kaydedilmesini gönüllü ve açık olarak kabul ediyorum. Bu rızayı ileriye dönük olarak geri alabilirim.
+3683	MFit bulutun
+3684	Buluta yedekle
+3685	Buluttan yükle
+3686	Çıkış yap
+3687	MFit hesabını kalıcı olarak sil
+3688	Supabase hesabını ve bulut yedeğini kaldırır. Bu cihazdaki veriler şimdilik kalır. Bu işlem geri alınamaz.
+3689	Hesabı ve bulut verilerini sil
+3690	Eşitleme şimdilik bilerek elle yapılır. Geri yükleme bu cihazdaki MFit verilerinin yerine geçer, gerekiyorsa önce yedek al.
+3691	Yağsız kütle, yavaş kas kazanımı
+3692	Kas ve güç
+3693	Kiloyu koru
+3694	Vücudu şekillendirme, güç ve vücut yapısı
+3695	Spor performansı ve toparlanma
+3696	Dayanıklılık ve enerji
+3697	Güç odağı
+3698	Kilo al / kas yap
+3699	Kilo yönetimi (sadece yaşına uygun uzman desteğiyle)
+3700	Bilgilerini gir ve yaklaşık ihtiyacını hesapla.
+3701	Koyu Performance
+3702	Açık Performance
+3703	Telefonumla aynı
+3704	AKILLI CHECK-IN
+3705	O saate kadar istediğinden az içtiysen sana hatırlatır.
+3706	O öğünü henüz kaydetmediysen sana hatırlatır.
+3707	Şu anki kilo (kg)
+3708	Tartının göstermediği değişiklikleri takip et.
+3709	Bel (cm)
+3710	Göğüs (cm)
+3711	Üst kol (cm)
+3712	Uyluk (cm)
+3713	Ölçümü kaydet
+3714	Son ölçümler
+3715	CSV indir
+3716	İpucu: benzer koşullarda ölç. Tek tek değerler iner çıkar ve tek başına sağlığın veya kondisyonun hakkında bir şey söylemez.
+3717	GİZLİLİK MERKEZİ
+3718	MFit verilerini gör ve kontrol et.
+3719	Verilerin bu tarayıcıda veya giriş yapıp kendin yedeklersen özel Supabase hesabında saklanabilir.
+3720	MFit hesabı ve bulut
+3721	Giriş, Supabase Authentication üzerinden yapılır. Bulut yedekleri sadece sen başlatınca gönderilir. Eşitleme şimdilik elle yapılır.
+3722	Dış hizmetler
+3723	Bir barkod aradığında numara Open Food Facts'e gönderilir. Tarif resimleri başka sunuculardan yüklenebilir.
+3724	Kontrolün
+3725	Verilerini dosya olarak kaydedebilir, bu cihazda geri yükleyebilir veya MFit'in burada sakladığı her şeyi silebilirsin.
+3726	Yerel MFit verilerini sil
+3727	MFit kayıtlarını ve ayarlarını bu tarayıcıdan kaldırır. Daha önce dışa aktardığın yedekler bundan etkilenmez.
+3728	Not: bu, uygulamanın şu anda verileri nasıl işlediğine dair teknik bir özettir, hukuki danışmanlık veya eksiksiz bir gizlilik politikası değildir.
+3729	Son güvenlik yedeğini geri yükle
+3730	Yedek; yemek, su, antrenman, profil ve alışveriş kayıtlarını içerir. Bir sunucuya gönderilmez.
+3731	Elma
+3732	Armut
+3733	Muz
+3734	Portakal
+3735	Mandalina
+3736	Klementin
+3737	Greyfurt
+3738	Limon
+3739	Pomelo
+3740	Kivi
+3741	Sarı kivi
+3742	Çilek
+3743	Ahududu
+3744	Böğürtlen
+3745	Yaban mersini
+3746	Kırmızı frenk üzümü
+3747	Siyah frenk üzümü
+3748	Bektaşi üzümü
+3749	Kırmızı yaban mersini, taze
+3750	Üzüm
+3751	Kiraz
+3752	Vişne
+3753	Mürdüm eriği
+3754	Kayısı
+3755	Şeftali
+3756	Nektarin
+3757	Mango
+3758	Papaya
+3759	Ananas
+3760	Karpuz
+3761	Bal kavunu
+3762	Kantalup kavunu
+3763	Nar taneleri
+3764	Taze incir
+3765	Çarkıfelek meyvesi
+3766	Liçi
+3767	Trabzon hurması
+3768	Ejder meyvesi
+3769	Altın çilek
+3770	Guava
+3771	Avokado
+3772	Ravent
+3773	Ayva
+3774	Elma püresi, şekersiz
+3775	Elma püresi, şekerli
+3776	Kayısı kompostosu
+3777	Karışık orman meyvesi, dondurulmuş
+3778	Ananas, konserve
+3779	Şeftali, konserve
+3780	Kuru üzüm
+3781	Kuru hurma
+3782	Medjool hurması
+3783	Kuru incir
+3784	Kuru kayısı
+3785	Kuru erik
+3786	Kurutulmuş kızılcık (cranberry), şekerli
+3787	Kuru mango
+3788	Kuru elma halkaları
+3789	Muz cipsi
+3790	Goji berry
+3791	Domates
+3792	Kiraz domates
+3793	Salatalık
+3794	Kırmızı biber
+3795	Sarı biber
+3796	Yeşil biber
+3797	Havuç
+3798	Brokoli
+3799	Romanesco
+3800	Kabak
+3801	Patlıcan
+3802	Taze ıspanak
+3803	Yaprak ıspanak, dondurulmuş
+3804	Kremalı ıspanak
+3805	Pazı
+3806	Kara lahana (kale)
+3807	Beyaz lahana
+3808	Kırmızı lahana
+3809	Kırmızı lahana, pişmiş
+3810	Lahana turşusu (Sauerkraut)
+3811	Çin lahanası
+3812	Pak choi
+3813	Brüksel lahanası
+3814	Alabaş
+3815	Rezene
+3816	Kereviz sapı
+3817	Kök kereviz
+3818	Pırasa
+3819	Soğan
+3820	Kırmızı soğan
+3821	Taze soğan
+3822	Sarımsak
+3823	Zencefil
+3824	Marul
+3825	Göbek marul
+3826	Kuzu marulu
+3827	Roka
+3828	Endivyen
+3829	Radicchio
+3830	Bebek ıspanak
+3831	Turp
+3832	Beyaz turp
+3833	Pancar
+3834	Pancar, pişmiş
+3835	Hokkaido kabağı
+3836	Balkabağı (butternut)
+3837	Beyaz kuşkonmaz
+3838	Yeşil kuşkonmaz
+3839	Taze fasulye
+3840	Yeşil bezelye
+3841	Şeker bezelyesi
+3842	Koçan mısır
+3843	Mısır, konserve
+3844	Kültür mantarı
+3845	Porçini mantarı
+3846	Sarı mantar (chanterelle)
+3847	İstiridye mantarı
+3848	Shiitake
+3849	Enginar
+3850	Enginar kalbi, marine
+3851	Yaban havucu
+3852	Maydanoz kökü
+3853	Tatlı patates
+3854	Bamya
+3855	Soya filizi
+3856	Bambu filizi
+3857	Salatalık turşusu
+3858	Yeşil zeytin
+3859	Siyah zeytin
+3860	Yağda kurutulmuş domates
+3861	Kapari
+3862	Kimchi
+3863	Çorbalık sebze
+3864	Karışık sebze, dondurulmuş
+3865	Wok sebzesi, dondurulmuş
+3866	Maydanoz
+3867	Frenk soğanı
+3868	Taze yaban turpu
+3869	Acı biber
+3870	Patates, çiğ
+3871	Maydanozlu patates
+3872	Kızarmış patates
+3873	Tavada patates
+3874	Patates kızartması
+3875	Fırında patates kızartması
+3876	Tatlı patates kızartması
+3877	Elma dilim patates
+3878	Patates kroket
+3879	Patates mücveri
+3880	Soslu patates salatası
+3881	Mayonezli patates salatası
+3882	Patates graten
+3883	Fırında patates
+3884	Gnocchi
+3885	Gnocchi, kızarmış
+3886	Basmati pirinci, pişmiş
+3887	Yasemin pirinci, pişmiş
+3888	Esmer pirinç, pişmiş
+3889	Pirinç, çiğ
+3890	Basmati pirinci, çiğ
+3891	Esmer pirinç, çiğ
+3892	Yabani pirinç, pişmiş
+3893	Risotto
+3894	Sütlaç, pişmiş
+3895	Yumurtalı kızarmış pirinç
+3896	Suşi pirinci, pişmiş
+3897	Makarna, çiğ
+3898	Tam buğday makarna, pişmiş
+3899	Tam buğday makarna, çiğ
+3900	Yumurtalı erişte, pişmiş
+3901	Kavuzlu buğday makarnası, pişmiş
+3902	Pirinç eriştesi, pişmiş
+3903	Cam erişte, pişmiş
+3904	Mie eriştesi, pişmiş
+3905	Mercimek makarnası, pişmiş
+3906	Nohut makarnası, pişmiş
+3907	Peynirli tortellini, pişmiş
+3908	Etli tortellini, pişmiş
+3909	Ispanaklı ravioli
+3910	Spätzle, pişmiş
+3911	Avusturya hamur topları (Nockerl)
+3912	Patates eriştesi (Schupfnudel)
+3913	Ekmek köftesi (Knödel)
+3914	Patates köftesi (Knödel)
+3915	Peçete Knödel
+3916	Bacon'lı Knödel
+3917	Ispanaklı Knödel
+3918	Peynirli yassı Knödel
+3919	Kuskus, pişmiş
+3920	Kuskus, çiğ
+3921	Bulgur, pişmiş
+3922	Bulgur, çiğ
+3923	Kinoa, pişmiş
+3924	Kinoa, çiğ
+3925	Darı, pişmiş
+3926	Darı, çiğ
+3927	Karabuğday, pişmiş
+3928	Amarant, pişmiş
+3929	Polenta, pişmiş
+3930	Polenta, çiğ
+3931	Arpa, pişmiş
+3932	Yeşil kavuzlu buğday, pişmiş
+3933	Ebly buğdayı, pişmiş
+3934	Buğday unu
+3935	Tam buğday unu
+3936	Kavuzlu buğday unu
+3937	Çavdar unu
+3938	Badem unu, yağı alınmış
+3939	Hindistan cevizi unu
+3940	Mısır nişastası
+3941	Galeta unu
+3942	İrmik
+3943	Yulaf kepeği
+3944	Buğday kepeği
+3945	Buğday özü
+3946	Yulaf ezmesi
+3947	Hazır ince yulaf
+3948	Sütlü yulaf lapası
+3949	Sulu yulaf lapası
+3950	Yoğurtlu gece yulafı
+3951	Muzlu yulaf lapası
+3952	Müsli, şekersiz
+3953	Meyveli müsli
+3954	Çikolatalı müsli
+3955	Çıtır müsli
+3956	Proteinli müsli
+3957	Granola
+3958	Mısır gevreği
+3959	Şekerli mısır gevreği
+3960	Çikolatalı pirinç patlağı
+3961	Çikolatalı gevrek topları
+3962	Tarçınlı gevrek
+3963	Tam buğday yastıkları
+3964	Tam buğday gevreği
+3965	Kavuzlu buğday patlağı
+3966	Patlamış pirinç
+3967	Yoğurtlu Bircher müsli
+3968	Pankek
+3969	Proteinli pankek
+3970	Waffle
+3971	Krep, sade
+3972	Reçelli krep
+3973	Yumurtalı ekmek (French toast)
+3974	Açaí kasesi
+3975	Smoothie kasesi
+3976	Sütlü chia puding
+3977	Beyaz küçük ekmek
+3978	Kaiser ekmeği
+3979	El yapımı küçük ekmek
+3980	Kornspitz ekmeği
+3981	Haşhaşlı küçük ekmek
+3982	Haşhaşlı örgü ekmek
+3983	Tuzlu çubuk ekmek
+3984	Kabak çekirdekli küçük ekmek
+3985	Baget
+3986	Ciabatta
+3987	Pita ekmeği
+3988	Naan
+3989	Focaccia
+3990	Buğday çavdar ekmeği
+3991	Kara ekmek
+3992	Köy ekmeği
+3993	Çavdar ekmeği
+3994	Ekşi mayalı ekmek
+3995	Tam buğday ekmeği
+3996	Tam kavuzlu buğday ekmeği
+3997	Kabak çekirdekli ekmek
+3998	Cevizli ekmek
+3999	Kuruyemişli ekmek
+4000	Pumpernickel

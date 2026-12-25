@@ -1,0 +1,500 @@
+4501	Pirinç salatası
+4502	Hamburger
+4503	Çizburger
+4504	Duble çizburger
+4505	Tavuk burger
+4506	Sebze burger
+4507	Sosisli sandviç
+4508	Bosna sosisli ekmek
+4509	Ekmek arası döner
+4510	Dürüm döner
+4511	Porsiyon döner
+4512	Ekmek arası falafel
+4513	Patates kızartmalı döner kutusu
+4514	Kulüp sandviç
+4515	Ton balıklı sandviç
+4516	Jambonlu peynirli tost
+4517	Tavuklu dürüm
+4518	Cips
+4519	Light cips
+4520	Mercimek cipsi
+4521	Tortilla cipsi
+4522	Fıstıklı mısır çerezi
+4523	Tuzlu çubuk kraker
+4524	kraker
+4525	Tuzlu patlamış mısır
+4526	Tatlı patlamış mısır
+4527	Yağsız patlamış mısır
+4528	Wasabili bezelye
+4529	Sebze cipsi
+4530	Deniz yosunu çerezi
+4531	Sütlü çikolata
+4532	Bitter çikolata %70
+4533	Çikolata %85
+4534	Beyaz çikolata
+4535	Fındıklı çikolata
+4536	Karamelli çikolata bar
+4537	Fıstıklı çikolata bar
+4538	Çikolatalı gofret
+4539	Hindistan cevizli bar
+4540	Napoliten gofret
+4541	Ayıcık jelibon
+4542	Meyan kökü şekeri
+4543	Marshmallow
+4544	Akide şekeri
+4545	Tereyağlı bisküvi
+4546	Tam buğday bisküvi
+4547	Çikolatalı bisküvi
+4548	Yulaflı bisküvi
+4549	Kakaolu sandviç bisküvi
+4550	Çikolatalı kurabiye
+4551	Brownie
+4552	Çikolatalı muffin
+4553	Yaban mersinli muffin
+4554	Glazürlü donut
+4555	Mozaik kek
+4556	Cheesecake
+4557	Quark'lı pasta
+4558	Havuçlu kek
+4559	Elmalı kek
+4560	Meyveli kek
+4561	Kara Orman pastası
+4562	Tiramisu
+4563	Panna cotta
+4564	Çikolatalı mousse
+4565	Muzlu ekmek
+4566	Muzlu dilim pasta
+4567	Punç keki
+4568	Çikolatalı muz
+4569	Baklava
+4570	Müsli bar
+4571	Kuruyemişli bar
+4572	Hurmalı kuruyemişli bar
+4573	Whey protein tozu
+4574	Whey izolat tozu
+4575	Kazein tozu
+4576	Vegan protein tozu
+4577	Bezelye proteini tozu
+4578	Suyla protein shake
+4579	%1,5 sütle protein shake
+4580	Proteinli içecek, hazır
+4581	Protein bar
+4582	Protein bar, az şekerli
+4583	Proteinli cips
+4584	Proteinli kurabiye
+4585	Kilo aldırıcı toz (gainer)
+4586	Maltodekstrin
+4587	Enerji jeli
+4588	Enerji bar
+4589	Kreatin monohidrat
+4590	Maden suyu
+4591	Çay, şekersiz
+4592	Meyve çayı, şekersiz
+4593	Şekerli çay
+4594	Sade kahve
+4595	Espresso
+4596	Sütlü americano
+4597	Cappuccino
+4598	Viyana melange kahvesi
+4599	Latte macchiato
+4600	Flat white
+4601	Vanilyalı dondurmalı buzlu kahve
+4602	Kap kahve içeceği
+4603	Sıcak çikolata
+4604	Chai latte
+4605	Matcha latte
+4606	Kola
+4607	Kola Zero
+4608	Diyet kola
+4609	Portakallı gazoz
+4610	Portakallı gazoz, şekersiz
+4611	Limonlu gazoz
+4612	Bitkisel gazoz
+4613	Bitkisel gazoz, şekersiz
+4614	Tonik
+4615	Bitter lemon
+4616	Şeftalili buzlu çay
+4617	Limonlu buzlu çay
+4618	Buzlu çay, şekersiz
+4619	Enerji içeceği, şekersiz
+4620	Elma suyu
+4621	Sodalı elma suyu
+4622	Portakal suyu
+4623	Multivitamin suyu
+4624	Üzüm suyu
+4625	Domates suyu
+4626	Havuç suyu
+4627	Frenk üzümü nektarı
+4628	Kayısı nektarı
+4629	Sulu mürver suyu
+4630	Hindistan cevizi suyu
+4631	Kırmızı meyveli smoothie
+4632	Mangolu smoothie
+4633	Yeşil smoothie
+4634	Vanilyalı milkshake
+4635	Çikolatalı milkshake
+4636	Kombucha
+4637	Şurup, 1:7 sulandırılmış
+4638	Alkolsüz bira
+4639	Malt içeceği
+4640	Milka Alpine Milk
+4641	Milka bütün fındıklı
+4642	Lila Pause çilekli
+4643	Toblerone sütlü
+4644	Ritter Sport Alpine Milk
+4645	Ritter Sport nugalı
+4646	Ritter Sport bütün fındıklı
+4647	Ritter Sport marzipan
+4648	Ritter Sport yoğurtlu
+4649	Lindt Lindor sütlü
+4650	Lindt Excellence %70
+4651	Lindt Excellence %85
+4652	Lindt Altın Tavşan sütlü
+4653	Kinder bar
+4654	Kinder Chocolate
+4655	Kinder Sürpriz
+4656	Nimm2 şeker
+4657	Werther's Original şeker
+4658	Corny müsli bar çikolatalı
+4659	Corny Big fıstıklı çikolatalı
+4660	Nussini bar
+4661	Knoppers NutBar
+4662	Oreo bisküvi
+4663	Leibniz tereyağlı bisküvi
+4664	Manner Napoliten gofret
+4665	Manner Napoliten tam buğday
+4666	Manner limonlu gofret
+4667	Casali romlu hindistan cevizli
+4668	Casali çikolatalı muz
+4669	Mozart topu
+4670	Mirabell Mozart topu
+4671	Bensdorp sütlü çikolata
+4672	Bobby bar
+4673	Heindl çikolatalı kestane
+4674	Niemetz çikolatalı marshmallow
+4675	Manner Tortenecken gofret
+4676	Haribo Altın Ayıcık
+4677	Haribo ekşi çubuk
+4678	Haribo meyan köklü rulo
+4679	Trolli ekşi ateş böceği
+4680	Katjes yeşil kulaklı tavşan
+4681	Maoam çiğnenebilir şeker
+4682	Fritt çiğnenebilir şerit
+4683	Chupa Chups lolipop
+4684	Patlamış mısır, tuzlu
+4685	Mikrodalga patlamış mısır, tereyağlı
+4686	Pamuk şeker
+4687	Şekerli kavrulmuş badem
+4688	Kelly's klasik cips
+4689	Kelly's paprikalı cips
+4690	Soletti tuzlu çubuk
+4691	Funny-frisch Macar usulü cips
+4692	Funny-frisch tuzlu cips
+4693	Funny-frisch fıstıklı çerez
+4694	Cheetos peynirli
+4695	Çikolatalı pirinç patlağı
+4696	Yer fıstığı, kavrulmuş ve tuzlu
+4697	Wasabili fıstık
+4698	Mini salami
+4699	Magnum bademli
+4700	Magnum çift karamelli
+4701	Cornetto çilekli
+4702	Twister buzlu dondurma
+4703	Capri buzlu dondurma
+4704	Kinder Bueno dondurma
+4705	Snickers dondurma
+4706	Oreo dondurmalı sandviç
+4707	Top sütlü dondurma
+4708	Top meyveli dondurma
+4709	Krem şantili buzlu kahve
+4710	McDonald's patates kızartması
+4711	McToast jambonlu peynirli
+4712	McDonald's elmalı turta
+4713	Döner kebap
+4714	Dürüm döner
+4715	Lahmacun
+4716	Peynirli pide
+4717	Leberkäse ekmek arası
+4718	Soslu köri sosisi
+4719	Restoran pizzası Margherita
+4720	Restoran pizzası salamili
+4721	Restoran pizzası prosciutto
+4722	Sütlü bubble tea
+4723	Şekerli churros
+4724	Çikolata kaplı donut
+4725	Dr. Oetker Ristorante ton balıklı
+4726	Iglo balık kroket
+4727	Iglo kremalı ıspanak
+4728	Bolonez soslu lazanya, dondurulmuş
+4729	Patates kroket, dondurulmuş
+4730	Elma dilim patates, dondurulmuş
+4731	Çin böreği, dondurulmuş
+4732	Domates soslu ravioli, konserve
+4733	Yum Yum hazır erişte, hazırlanmış
+4734	Cup Noodles, hazırlanmış
+4735	Mayalı hamur topu, dondurulmuş
+4736	Kayısılı Knödel, dondurulmuş
+4737	Kaiserschmarrn, hazır
+4738	Elmalı strudel, dondurulmuş
+4739	Quark'lı strudel, dondurulmuş
+4740	Peynirli Spätzle, hazır
+4741	Rauch buzlu çay şeftalili
+4742	Barebells bar
+4743	Corny protein bar
+4744	Ehrmann High Protein puding
+4745	Milbona High Protein puding
+4746	Yüksek proteinli yoğurt
+4747	Yüksek proteinli sütlaç
+4748	Proteinli cips, paket
+4749	diş
+4750	dilim
+4751	top
+4752	çay kaşığı
+4753	yemek kaşığı
+4754	tabak
+4755	kase
+4756	shake
+4757	fincan
+4758	bar
+4759	kare
+4760	sıra
+4761	üçgen
+4762	parça
+4763	şeker
+4764	bisküvi
+4765	3 gofret
+4766	draje
+4767	şerit
+4768	lolipop
+4769	Orta
+4770	15 cm
+4771	büyük boy
+4772	poşet
+4773	Kuru meyve
+4774	Ekmek ve hamur işleri
+4775	Süt ve yoğurt
+4776	Kümes hayvanları
+4777	Dana ve süt danası
+4778	Domuz ve av eti
+4779	Sosis ve jambon
+4780	Balık ve deniz ürünleri
+4781	Baklagil ve soya
+4782	Bitkisel süt ve alternatifler
+4783	Kuruyemiş ve tohumlar
+4784	Sürülebilir ve tatlandırıcı
+4785	Yağlar
+4786	Soslar ve dipler
+4787	Avusturya mutfağı
+4788	Yemekler
+4789	Fast food ve atıştırmalık
+4790	Tatlılar
+4791	Sporcu besinleri
+4792	İçecekler
+4793	Çikolata ve barlar
+4794	Avusturya tatlıları
+4795	Cips ve atıştırmalık
+4796	Dondurma
+4797	Fast food
+4798	Dondurulmuş ve hazır yemek
+4799	Gazoz ve enerji içeceği
+4800	Protein ve fitness
+4801	Uyku da antrenmandır.
+4802	Kaslar yatakta büyür. İyi geceler!
+4803	Şu an yapabileceğin en iyi set: ışıkları kapat.
+4804	Yarın o enerji lazım olacak. Hadi yatağa.
+4805	Bitti. Bunu senden kimse alamaz.
+4806	Bugün işini yaptın. Şimdi iyi ye ve dinlen.
+4807	Harika iş. En zoru başlamaktı.
+4808	Bugünlük tamam. Vücudun şimdiden yenileniyor.
+4809	Güzel iş. Yarın hissedersin.
+4810	Dinlenme planın bir parçası.
+4811	Bugün yıkmak için değil, yenilenmek için.
+4812	Rahat ol. Yarın daha çok gücün olur.
+4813	Dinlenme günü: yürüyüş, uyku ve iyi yemek.
+4814	Bugün önemli. Antrenmanına güven.
+4815	Maç günü. Berrak kafa, dinç bacaklar.
+4816	Isın, nefes al, göster kendini.
+4817	Seni görmek güzel. Küçük başlamak yeter.
+4818	Yeni bir başlangıç mı? Tam günü.
+4819	Sadece bir set. Sonrasına bakarız.
+4820	Sıfırdan başlamıyorsun.
+4821	Her profesyonelin bir ilk günü vardı.
+4822	Bugün birinci gün. Unutma.
+4823	Hafif başla. Önemli olan başlaman.
+4824	Haftalık hedef tamam. Bundan sonrası ekstra.
+4825	Hafta cepte. Tadını çıkar.
+4826	Hedefe ulaşıldı. Formdasın.
+4827	Gün senin. Hadi, al onu.
+4828	Önce su, sonra dünya.
+4829	Erkencisin. Bugün güzel bir gün olacak.
+4830	Kalkmak ilk setindi.
+4831	Yirmi dakika, sıfır dakikadan iyidir.
+4832	Telefonun bekleyebilir. Dambıl bekleyemez.
+4833	İyi form, yeni ağırlıktır.
+4834	Geçen seferden bir tekrar fazla. Hepsi bu.
+4835	Motivasyon yaparken gelir.
+4836	Canının istemesi gerekmez. Sadece başla.
+4837	Güç sıradan günlerde kazanılır.
+4838	Bugün, yarın gurur duyacağın bir şey yap.
+4839	Mükemmel an yok. Sadece bu an var.
+4840	Bugün terle, yarın gülümse.
+4841	Vazgeçmemek senin süper gücün.
+4842	Ayakkabılarını giy. Gerisi gelir.
+4843	Bir tur daha mı? Kısası da sayılır.
+4844	Gün henüz bitmedi.
+4845	On dakika esne, akşam kurtulsun.
+4846	Güçlü akşam, derin uyku.
+4847	Dünkü senden bir antrenman öndesin.
+4848	Zordu ve sen başardın.
+4849	Bir şeyler iç, bir şeyler ye, gurur duy.
+4850	Bir antrenman daha cepte.
+4851	İstikrar işte böyle görünür.
+4852	Gelecekteki sen teşekkür ediyor.
+4853	kcal
+4854	g
+4855	kg
+4856	mg
+4857	µg
+4858	ml
+4859	km
+4860	cm
+4861	saat
+4862	km/sa
+4863	m
+4864	saat
+4865	t
+4866	x
+4867	Ocak
+4868	Şubat
+4869	Mart
+4870	Nisan
+4871	Mayıs
+4872	Haziran
+4873	Temmuz
+4874	Ağustos
+4875	Eylül
+4876	Ekim
+4877	Kasım
+4878	Aralık
+4879	{} / {}
+4880	{} / {} g
+4881	{} / {} kcal
+4882	{} – {}
+4883	Kaldır: {}
+4884	Kaydet: {}
+4885	{} kaydedildi
+4886	Gör: {}
+4887	3D olarak gör: {}
+4888	{} fazla
+4889	{} az
+4890	daha fazla
+4891	daha az
+4892	Planla: {}
+4893	{} planlandı
+4894	{} kaydedildi
+4895	Başlat: {}
+4896	{} tamam
+4897	{} açık
+4898	şu tarihten beri:
+4899	{}, başlangıç: {}
+4900	{} kg, başlangıç: {}
+4901	{} · bugün
+4902	bugün
+4903	çalıştırıldı
+4904	planlandı
+4905	Seviye {} / {}
+4906	Seviye {}
+4907	Değiştirmek için dokun
+4908	Son değişiklik
+4909	Gösterilen ölçümlerdeki değişim
+4910	Gidişat: {} → {} kg
+4911	bir haftada {} / {} kas grubu
+4912	– ile –
+4913	ör.
+4914	GEÇMİŞ
+4915	TOPARLANMA HEDEFİ
+4916	FORMDA
+4917	BİREYSEL
+4918	GİZLİ
+4919	Gizli
+4920	isteğe bağlı
+4921	Performans
+4922	Senin {}
+4923	Ayın özeti: {}
+4924	Siyah fasulye
+4925	Un
+4926	Spagetti
+4927	Tavuk
+4928	Triceps surae
+4929	Gluteus maximus
+4930	English
+4931	Rusça
+4932	Bel_cm
+4933	Gogus_cm
+4934	Ust_kol_cm
+4935	Uyluk_cm
+4936	Kalori_kcal
+4937	Protein_g
+4938	Karbonhidrat_g
+4939	Yag_g
+4940	Antrenman_hacmi_kg
+4941	Değer 1
+4942	Değer 2
+4943	yüksek protein
+4944	yüksek lif
+4945	vejetaryen
+4946	vegan
+4947	hızlı
+4948	Ürün bulundu: {}. {}{} Lütfen etiketi kontrol et.
+4949	{} / {} gün kaydedildi
+4950	{} / 250 XP, sonraki seviye: {}{} · antrenman 30 XP · beslenme 5 XP · check-in 10 XP
+4951	Gidişat: {} → {} {}
+4952	yenen
+4953	{} / {} set tamam
+4954	Korunan: {}
+4955	/ 10
+4956	MFit'te aç veya orada “Kodu yapıştır” altına yapıştır:
+4957	bitti
+4958	Sıra {} / {}
+4959	Seviye {} tamam
+4960	Seviye {} / {} tamam
+4961	, sonra {}
+4962	sonra
+4963	{} kg kaldırıldı
+4964	kaldırıldı
+4965	Güçlü bir {} için!
+4966	{} kaldırıldı
+4967	{} eklendi
+4968	şununla: {}
+4969	ve
+4970	{} planlandı: {}
+4971	Oluştur: “{}”
+4972	Dönem: {} – {}
+4973	Dinlenme {}
+4974	{} yemek kaydı ({} günde) ve {} antrenman günü var. Kaydı olmayan günler sıfır sayılmaz.
+4975	{} adım elle eklendi.
+4976	Tüm alt vücut
+4977	Tüm göğüs
+4978	Tüm sırt
+4979	Tüm omuz
+4980	Tüm kol
+4981	Tüm karın ve merkez
+4982	hf
+4983	l
+4984	Asist
+4985	Önce
+4986	Ön uyluk
+4987	Arka omuz
+4988	El bilekleri
+4989	sn
+4990	Yedek dosyası seç
+4991	Hemen ekle: {}
+4992	Ses ve müzik
+4993	Müzik ve ses
+4994	Antrenmanda koç sesi
+4995	Nasıl çalışıyorsun?
+4996	Hangi ses?
+4997	Doğal ses
+4998	Telefonun sesi
+4999	Müzikle
+5000	Telefon kilitli
