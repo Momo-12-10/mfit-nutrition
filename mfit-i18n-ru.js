@@ -6042,5 +6042,7 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.ru={
 "Deine Daten werden ausgewertet …":"Твои данные анализируются…",
 "Trage Ernährung, Training und Regeneration ein.":"Записывай питание, тренировки и восстановление.",
 "Deine gespeicherten Tagesrichtwerte:":"Твои сохранённые цели на день:",
-"Dein Tag & Schnellzugriff":"Твой день и быстрый доступ"
+"Dein Tag & Schnellzugriff":"Твой день и быстрый доступ",
+"Eigenmarken nach Laden":"Марки магазинов",
+"Die Produktliste lädt noch. Tippe gleich noch einmal.":"Список продуктов ещё загружается. Нажми ещё раз через момент."
 };

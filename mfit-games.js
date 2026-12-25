@@ -6,7 +6,7 @@ const U=window.mfitUI,{sheet,closeSheet,toast,ico,esc,num,todayKey}=U,parse=mfit
 const read=(k,f)=>{try{return JSON.parse(localStorage.getItem(k))??f}catch(e){return f}},obj=k=>{const v=read(k,{});return v&&typeof v==='object'&&!Array.isArray(v)?v:{}},write=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){toast('Speicher voll. Bitte zuerst ein Backup erstellen.');return false}};
 const calm=()=>matchMedia('(prefers-reduced-motion:reduce)').matches||document.documentElement.classList.contains('mfit-reduced-motion'),X=()=>window.mfitDuel.kinds,busy=()=>window.mfitSession?.active()||window.mfitCircuit?.active?.();
 let ac=null;const sound=()=>{try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();ac.resume();}catch(e){}},beep=(f=880,d=.09)=>{try{const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime;o.frequency.value=f;g.gain.setValueAtTime(.2,t);g.gain.exponentialRampToValueAtTime(.001,t+d);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+d);}catch(e){}};
-const speak=t=>{try{const s=speechSynthesis,u=new SpeechSynthesisUtterance(String(t));u.lang={en:'en-GB',ru:'ru-RU'}[window.mfitLang?.()]||'de-DE';u.rate=1.25;s.cancel();setTimeout(()=>s.speak(u),20);}catch(e){}};
+const speak=t=>{try{const s=speechSynthesis,u=new SpeechSynthesisUtterance(String(t));u.lang=window.mfitLang?.()==='de'?'de-DE':window.mfitLocale?.()||'de-DE';u.rate=1.25;s.cancel();setTimeout(()=>s.speak(u),20);}catch(e){}};
 let wake=null;const awake=async v=>{try{if(v)wake=await navigator.wakeLock?.request('screen');else{wake?.release();wake=null;}}catch(e){}};
 
 /* ---------- counter ---------- */

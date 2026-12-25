@@ -23,5 +23,9 @@ function search(q,limit=25){
  return hits(w.map(x=>x.length<4?x:words.includes(x)?x:words.find(y=>near(x,y))||x),limit);
 }
 function byCode(c){if(!list)return null;if(!codes){codes=new Map();list.forEach(f=>f.code&&codes.set(f.code.replace(/^0+/,''),f));}return codes.get(String(c).replace(/^0+/,''))||null;}
-window.mfitProducts={load,search,byCode,ready:()=>!!list,count:()=>list?.length||0,BRANDS:['Milka','Haribo','Lindt','Kinder','Manner','Pringles','Lorenz','Katjes','Coca-Cola','Rauch','Spar','Milbona','Ehrmann','Müller','Landliebe','Alnatura','Knorr','Heinz','Barilla','Philadelphia','Schärdinger','Exquisa']};
+/* own brands of the big shops in Austria: brand name -> shop */
+const SHOPS={Billa:/\bclever\b|\bbilla\b|ja!? ?nat(ü|u)rlich/i,Spar:/\bs-?budget\b|\bspar\b|natur\*?pur/i,Hofer:/\bmilfina\b|\bhofer\b|zur(ü|u)ck zum ursprung/i,Lidl:/\bmilbona\b|\blidl\b|\bpilos\b|\bcombino\b/i,Penny:/\bpenny\b/i};
+/* things from Austria first, then by name */
+function byShop(s,limit=80){if(!list||!SHOPS[s])return [];return list.filter(f=>SHOPS[s].test(f.brand)).sort((a,b)=>b.at-a.at||a.name.localeCompare(b.name,'de')).slice(0,limit);}
+window.mfitProducts={byShop,SHOPS:Object.keys(SHOPS),load,search,byCode,ready:()=>!!list,count:()=>list?.length||0,BRANDS:['Milka','Haribo','Lindt','Kinder','Manner','Pringles','Lorenz','Katjes','Coca-Cola','Rauch','Spar','Milbona','Ehrmann','Müller','Landliebe','Alnatura','Knorr','Heinz','Barilla','Philadelphia','Schärdinger','Exquisa']};
 })();

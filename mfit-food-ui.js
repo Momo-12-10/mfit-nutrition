@@ -32,6 +32,7 @@ function open(m){
   else if('fplate' in d)window.mfitPlate.choose({keep:true,meal});
   else if('fmanual' in d){const n=inp.value.trim();U.openManual(meal);if(n)$('foodName').value=n;}
   else if(d.fcat){inp.value='';tab='all';rows=F.list.filter(f=>f.cat===d.fcat);b.querySelector('#fList').innerHTML='<button type="button" class="m2-link" data-ft="all">Alle Kategorien</button><h3>'+esc(d.fcat)+'</h3>'+list(rows);}
+  else if(d.fshop){inp.value='';online=null;tab='all';rows=P().byShop(d.fshop);b.querySelector('#fList').innerHTML='<button type="button" class="m2-link" data-ft="all">Alle Kategorien</button><h3 translate="no">'+esc(d.fshop)+'</h3>'+(list(rows)||'<p class="m2-empty">Die Produktliste lädt noch. Tippe gleich noch einmal.</p>')+'<p class="m2-fine">Daten: Open Food Facts (ODbL), Stand 2021. Die Verpackung gilt.</p>';}
   else if(d.fbrand){inp.value=d.fbrand;online=null;paint(b);b.querySelector('#fList').scrollIntoView({block:'nearest'});}
   else if(d.fadd){const f=rows[d.fadd];quick(f);t.innerHTML=ico('check');t.classList.add('ok');}
   else if(d.fopen){portion(rows[d.fopen]);}
@@ -53,7 +54,7 @@ function paint(b){
  if(tab==='recent'){rows=recents();el.innerHTML=list(rows)||'<p class="m2-empty">Was du einträgst, erscheint hier. Beim nächsten Mal reicht ein Tipp.</p>';}
  else if(tab==='fav'){rows=favs();el.innerHTML=list(rows)||'<p class="m2-empty">Tippe bei einem Lebensmittel auf den Stern, dann findest du es hier.</p>';}
  else if(tab==='meals'){const m=meals();el.innerHTML=m.map((x,i)=>'<div class="f-row"><button type="button" class="f-main" data-fmeal="'+i+'"><b>'+esc(x.name)+'</b><small>'+x.items.length+' Lebensmittel · '+num(x.items.reduce((s,e)=>s+(Number(e.kcal)||0),0))+' kcal</small></button><button type="button" class="m2-icon ghost" data-fmealdel="'+i+'" aria-label="'+esc(x.name)+' löschen">'+ico('trash')+'</button></div>').join('')||'<p class="m2-empty">Speichere im Tagebuch eine Mahlzeit, die du öfter isst. Dann trägst du sie hier komplett mit einem Tipp ein.</p>';}
- else el.innerHTML=(P()?'<h3>Beliebte Marken</h3><div class="f-chips f-brands">'+P().BRANDS.map(x=>'<button type="button" data-fbrand="'+esc(x)+'">'+esc(x)+'</button>').join('')+'</div><h3>Kategorien</h3>':'')+'<div class="f-cats">'+F.cats.map(c=>'<button type="button" data-fcat="'+esc(c)+'">'+esc(c)+'</button>').join('')+'</div>';
+ else el.innerHTML=(P()?'<h3>Eigenmarken nach Laden</h3><div class="f-chips f-brands" translate="no">'+P().SHOPS.map(x=>'<button type="button" data-fshop="'+x+'">'+x+'</button>').join('')+'</div><h3>Beliebte Marken</h3><div class="f-chips f-brands">'+P().BRANDS.map(x=>'<button type="button" data-fbrand="'+esc(x)+'">'+esc(x)+'</button>').join('')+'</div><h3>Kategorien</h3>':'')+'<div class="f-cats">'+F.cats.map(c=>'<button type="button" data-fcat="'+esc(c)+'">'+esc(c)+'</button>').join('')+'</div>';
 }
 function quick(f){const e=toEntry(f,defAmount(f),meal,selectedDate);addEntries([e]);toast(e.name+' eingetragen',{label:'Rückgängig',run:()=>{const i=data.indexOf(e);if(i>=0)removeEntry(i);}});}
 async function searchOnline(b,q){

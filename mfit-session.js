@@ -52,7 +52,7 @@ function say(t,test){
 }
 function phone(t,test){
  if(!test&&!opt().voice||!('speechSynthesis' in window))return;const S=speechSynthesis;clearTimeout(sayTimer);t=window.mfitTr?.(t)??t;
- const go=retry=>{try{const u=uttr=new SpeechSynthesisUtterance(t),v=retry?null:voice();u.lang=v?v.lang.replace('_','-'):{de:'de-DE',en:'en-GB',ru:'ru-RU'}[LG()];if(v)u.voice=v;u.rate=1;u.volume=1;let on=false;u.onstart=()=>{on=heard=true;failed=0;test?.(true);};u.onend=()=>{if(uttr===u)uttr=null;};
+ const go=retry=>{try{const u=uttr=new SpeechSynthesisUtterance(t),v=retry?null:voice();u.lang=v?v.lang.replace('_','-'):({de:'de-DE',en:'en-GB',ru:'ru-RU'}[LG()]||window.mfitLocale?.()||LG());if(v)u.voice=v;u.rate=1;u.volume=1;let on=false;u.onstart=()=>{on=heard=true;failed=0;test?.(true);};u.onend=()=>{if(uttr===u)uttr=null;};
   S.resume();S.speak(u);
   sayTimer=setTimeout(()=>{if(on||uttr!==u&&uttr)return;S.cancel();if(!retry)sayTimer=setTimeout(()=>go(true),120);else{failed++;if(test)test(false);else if(failed===2&&!heard)toast('Die Stimme bleibt stumm. Prüfe Lautstärke und Stummschalter.');}},1500);}catch(e){test?.(false);}};
  if(S.speaking||S.pending){S.cancel();sayTimer=setTimeout(()=>go(false),120);}else go(false);

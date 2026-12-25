@@ -6045,5 +6045,7 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.en={
 "Die GPX-Datei ist beschädigt oder kein gültiges XML.":"The GPX file is damaged or isn't valid XML.",
 "gespeichert. Die Datei selbst wurde nicht hochgeladen.":"saved. The file itself wasn't uploaded.",
 "Dieses Push-Abo darf von diesem Gerät nicht entfernt werden.":"This device isn't authorized to remove this push subscription.",
-"Keine gespeicherten Trainingseinträge oder Wettkämpfe.":"No saved workout entries or competitions."
+"Keine gespeicherten Trainingseinträge oder Wettkämpfe.":"No saved workout entries or competitions.",
+"Eigenmarken nach Laden":"Store brands by shop",
+"Die Produktliste lädt noch. Tippe gleich noch einmal.":"The product list is still loading. Tap again in a moment."
 };

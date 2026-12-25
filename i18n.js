@@ -38,7 +38,13 @@ Object.assign(dictionaries.ru,{"Dein Tag auf einen Blick":"Ваш день вк�
 const originalText=new WeakMap(),originalAttrs=new WeakMap();
 const key='mfit_language';
 window.dictionaries=dictionaries;
-function active(){const v=localStorage.getItem(key)||'de-AT';return v==='en'||v==='ru'?v:'de-AT'}
+/* v272: every language of the app. A new one needs a line here and its file mfit-i18n-xx.js; tools/i18n/build.cjs adds both, and only when it is complete. */
+const LANGS={
+en:['English','en-GB'],
+ru:['Русский','ru-RU']
+};
+const OWN=l=>l==='en'||l==='ru',META=l=>window.mfitI18nMeta?.[l]||{};
+function active(){let v=null;try{v=localStorage.getItem(key)}catch(e){}return v&&Object.prototype.hasOwnProperty.call(LANGS,v)?v:'de-AT'}
 
 Object.assign(dictionaries.en,{
  "Push-Mitteilungen aktivieren":"Enable push notifications",
@@ -220,10 +226,10 @@ Object.assign(dictionaries.ru,{
 /* month and weekday names are already in the right language */
 let cal={},ready={},cache={},patterns={},phrase={};
 const LETTER=/[A-Za-zÄÖÜäöüß]/,HEAD=/^(?:[\s\d·:,.;–\-+×%&/()„“"!?|>→←✓＋✕★☆●−↗↓≈<=*#’'…]|Ø(?= ))+/,TAIL=/(?:[\s\d·:,;–\-+×/()„“”"|>→←&✓✕★●−↗↓%!?.…*’']|)+$/;
-const known=(lang,s)=>{const a=window.mfitI18n?.[lang];if(a&&Object.prototype.hasOwnProperty.call(a,s))return a[s];const b=dictionaries[lang];return b&&Object.prototype.hasOwnProperty.call(b,s)?b[s]:undefined;};
+const known=(lang,s)=>{const a=window.mfitI18n?.[lang];if(a&&Object.prototype.hasOwnProperty.call(a,s))return a[s];const b=dictionaries[lang];if(b&&Object.prototype.hasOwnProperty.call(b,s))return b[s];return OWN(lang)?undefined:known('en',s);};
 function prepare(lang){
- if(ready[lang])return;ready[lang]=1;const all={...dictionaries[lang],...(window.mfitI18n?.[lang]||{})};cache[lang]=new Map();
- if(!cal[lang]){cal[lang]=new Set();for(let i=0;i<12;i++)for(const o of [{month:'long'},{month:'short'},{day:'numeric',month:'long'},{day:'numeric',month:'short'},{weekday:'long'},{weekday:'short'}]){const t=new Date(2026,o.weekday?0:i,1+i).toLocaleDateString(lang==='en'?'en-GB':'ru-RU',o);(t.match(/[A-Za-zА-яё]+/g)||[]).forEach(x=>cal[lang].add(x.toLowerCase()));}}
+ if(ready[lang])return;ready[lang]=1;const all={...(OWN(lang)?{}:{...dictionaries.en,...(window.mfitI18n?.en||{})}),...dictionaries[lang],...(window.mfitI18n?.[lang]||{})};cache[lang]=new Map();
+ if(!cal[lang]){cal[lang]=new Set();for(let i=0;i<12;i++)for(const o of [{month:'long'},{month:'short'},{day:'numeric',month:'long'},{day:'numeric',month:'short'},{weekday:'long'},{weekday:'short'}]){const t=new Date(2026,o.weekday?0:i,1+i).toLocaleDateString(LANGS[lang][1],o);(t.match(/\p{L}+/gu)||[]).forEach(x=>cal[lang].add(x.toLowerCase()));}}
  const esc=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
  patterns[lang]=Object.keys(all).filter(k=>/\{\d?\}/.test(k)&&LETTER.test(k.replace(/\{\d?\}/g,''))).map(k=>{const lit=k.replace(/\{\d?\}/g,'');return {re:new RegExp('^'+k.split(/\{\d?\}/).map(esc).join('([\\s\\S]*?)')+'$'),out:all[k],w:lit.length,lit:k.split(/\{\d?\}/).reduce((a,b)=>b.length>a.length?b:a,'')};}).sort((a,b)=>b.w-a.w);
  /* phrases sorted by their first word: a quick look-up instead of one huge expression */
@@ -246,13 +252,14 @@ function glue(head,v,tail){
 const PL={Übung:'exercise,exercises|упражнение,упражнения,упражнений',Training:'workout,workouts|тренировка,тренировки,тренировок',Einheit:'session,sessions|тренировка,тренировки,тренировок',Tag:'day,days|день,дня,дней',Satz:'set,sets|подход,подхода,подходов',Woche:'week,weeks|неделя,недели,недель',Minute:'minute,minutes|минута,минуты,минут',Sekunde:'second,seconds|секунда,секунды,секунд',Stunde:'hour,hours|час,часа,часов',Runde:'round,rounds|круг,круга,кругов',Eintrag:'entry,entries|запись,записи,записей',Mahlzeit:'meal,meals|приём пищи,приёма пищи,приёмов пищи',Portion:'portion,portions|порция,порции,порций',Wiederholung:'rep,reps|повторение,повторения,повторений',Trainingstag:'training day,training days|день тренировок,дня тренировок,дней тренировок',Monat:'month,months|месяц,месяца,месяцев',Schritt:'step,steps|шаг,шага,шагов',Punkt:'point,points|балл,балла,баллов',Produkt:'product,products|продукт,продукта,продуктов',Lebensmittel:'food,foods|продукт,продукта,продуктов',Rezept:'recipe,recipes|рецепт,рецепта,рецептов',Zutat:'ingredient,ingredients|продукт,продукта,продуктов',Idee:'idea,ideas|идея,идеи,идей',Kraftziel:'strength goal,strength goals|силовая цель,силовые цели,силовых целей',Trainingseintrag:'training entry,training entries|запись тренировок,записи тренировок,записей тренировок',Muskelgruppe:'muscle group,muscle groups|группа мышц,группы мышц,групп мышц',Spiel:'match,matches|матч,матча,матчей',Messung:'measurement,measurements|замер,замера,замеров',Stufe:'level,levels|уровень,уровня,уровней',Kapitel:'chapter,chapters|глава,главы,глав',Person:'person,people|человек,человека,человек',Abzeichen:'badge,badges|награда,награды,наград','Check-in':'check-in,check-ins|отметка,отметки,отметок',Mission:'mission,missions|миссия,миссии,миссий'},
  PLU={Übungen:'Übung',Trainings:'Training',Einheiten:'Einheit',Trainingseinheiten:'Einheit',Tage:'Tag',Tagen:'Tag',Sätze:'Satz',Sätzen:'Satz',Wochen:'Woche',Minuten:'Minute',Sekunden:'Sekunde',Stunden:'Stunde',Runden:'Runde',Einträge:'Eintrag',Einträgen:'Eintrag',Mahlzeiten:'Mahlzeit',Portionen:'Portion',Wiederholungen:'Wiederholung',Trainingstage:'Trainingstag',Monate:'Monat',Schritte:'Schritt',Punkte:'Punkt',Produkte:'Produkt',Rezepte:'Rezept',Zutaten:'Zutat',Ideen:'Idee',IDEEN:'Idee',Kraftziele:'Kraftziel',Trainingseinträge:'Trainingseintrag',Muskelgruppen:'Muskelgruppe',Spiele:'Spiel',Messungen:'Messung',Stufen:'Stufe',Personen:'Person','Check-ins':'Check-in',Missionen:'Mission'};
 function count(num,noun,lang,all){
+ if(!OWN(lang)){const f=META(lang).plural?.[PLU[noun]||noun],x=Number(num.replace(/[\s\u00a0\u202f]/g,'').replace(',','.'));if(!f)return count(num,noun,'en',all);return f[new Intl.PluralRules(lang).select(x)]??f.other;}
  const f=PL[PLU[noun]||noun]?.split('|')[lang==='en'?0:1].split(',');if(!f)return;const n=Number(num.replace(/[\s\u00a0\u202f]/g,'').replace(',','.'));
  if(lang==='en')return n===1?f[0]:f[1];if(all)return f[2];if(!Number.isInteger(n))return f[1];
  const d=n%10,h=n%100;return d===1&&h!==11?f[0]:d>1&&d<5&&(h<12||h>14)?f[1]:f[2];
 }
 function edges(s,lang){
  const q=s.match(/^([^A-Za-zÄÖÜäöüß\d]*)(\d[\d.,\u00a0\u202f]*)( von \d+)? ([A-ZÄÖÜ][A-Za-zäöüß-]+)( in Folge)?([.!:]?)$/);
- if(q){const w=count(q[3]?q[3].slice(5):q[2],q[4],lang,!!q[3]);if(w)return q[1]+q[2]+(q[3]?q[3].replace('von',lang==='en'?'of':'из'):'')+' '+w+(q[5]?lang==='en'?' in a row':' подряд':'')+q[6];}
+ if(q){const w=count(q[3]?q[3].slice(5):q[2],q[4],lang,!!q[3]);if(w)return q[1]+q[2]+(q[3]?q[3].replace('von',META(lang).of||(lang==='ru'?'из':'of')):'')+' '+w+(q[5]?META(lang).row||(lang==='ru'?' подряд':' in a row'):'')+q[6];}
  let v=exact(s,lang);if(v!==undefined)return v;
  const h=(s.match(HEAD)||[''])[0],a=s.slice(h.length);if(!LETTER.test(a))return s;
  if(h){v=exact(a,lang);if(v!==undefined)return glue(h,v,'');}
@@ -275,7 +282,7 @@ function work(s,lang,depth){
  const q=s.match(/^([\d.,–×x ]*\d) ?(kg|g|mg|µg|ml|l|km|cm|m|Stück|EL|TL|Scheiben?|Dosen?|Packung(?:en)?|Min\.|Sek\.|Wdh\.|kcal) (?=\S)([\s\S]+)$/);if(q)return q[1]+' '+(exact(q[2],lang)??q[2])+' '+(lang==='ru'?low(work(q[3],lang,depth+1)):work(q[3],lang,depth+1));
  const h=(s.match(HEAD)||[''])[0];if(h&&(v=pattern(s.slice(h.length),lang,depth))!==undefined)return glue(h,v,'');
  for(let i=0;i<CUT.length;i++){const p=CUT[i]?s.split(CUT[i]):s.replace(/([.!?…]) +(?=[^a-zäöü\s])/g,'$1\u0001 \u0001').split('\u0001');if(p.length<3)continue;
-  const join=i===7?{' und ':lang==='en'?' and ':' и ',' oder ':lang==='en'?' or ':' или ',' mit ':lang==='en'?' with ':' с '}:null;
+  const join=i===7?META(lang).join||(lang==='ru'?{' und ':' и ',' oder ':' или ',' mit ':' с '}:{' und ':' and ',' oder ':' or ',' mit ':' with '}):null;
   if(join&&!p.filter((x,j)=>j%2===0).every(x=>!LETTER.test(x)||solved(x,lang)))continue;
   return p.map((x,j)=>j%2?(join?join[x]:x):work(x,lang,depth+1)).join('');}
  /* known words inside an unknown text: only when almost everything is covered, never a mix of two languages */
@@ -285,9 +292,9 @@ function work(s,lang,depth){
  out+=s.slice(i);const count=x=>(x.match(/[A-Za-zÄÖÜäöüß]/g)||[]).length;
  return count(left)<=count(s)*.12?out:s;
 }
-const solved=(s,lang)=>{s=s.trim();return (s.match(/[A-Za-zА-яё]+/g)||[]).every(x=>cal[lang]?.has(x.toLowerCase()))||edges(s,lang)!==undefined||pattern(s,lang,6)!==undefined||s.split(/, | · | (?:und|oder|mit) /).every((x,i,a)=>a.length>1&&edges(x,lang)!==undefined);};
+const solved=(s,lang)=>{s=s.trim();return (s.match(/\p{L}+/gu)||[]).every(x=>cal[lang]?.has(x.toLowerCase()))||edges(s,lang)!==undefined||pattern(s,lang,6)!==undefined||s.split(/, | · | (?:und|oder|mit) /).every((x,i,a)=>a.length>1&&edges(x,lang)!==undefined);};
 function tr(value,lang){
- if(typeof value==='string'&&value.length>9&&value.includes('20'))value=value.replace(/(^|[^\d-])(20\d\d)-(\d\d)-(\d\d)(?![\dT-])/g,(m,p,y,mo,d)=>p+(active()==='en'?d+'/'+mo+'/'+y:d+'.'+mo+'.'+y));
+ if(typeof value==='string'&&value.length>9&&value.includes('20'))value=value.replace(/(^|[^\d-])(20\d\d)-(\d\d)-(\d\d)(?![\dT-])/g,(m,p,y,mo,d)=>p+(META(active()).date||(active()==='en'?'d/m/y':'d.m.y')).replace(/[dmy]/g,c=>({d,m:mo,y})[c]));
  lang=lang||active();if(lang==='de-AT'||!value||typeof value!=='string'||!LETTER.test(value))return value;
  prepare(lang);const c=cache[lang];let v=c.get(value);if(v===undefined){v=work(value,lang,0);if(c.size>6000)c.clear();c.set(value,v);}
  return v;
@@ -313,23 +320,23 @@ function scan(root,lang){
 /* language files are only loaded when they are needed */
 const file=lang=>(document.currentScript?.src||[...document.scripts].map(s=>s.src).find(s=>/\/i18n\.js/.test(s))||'./i18n.js').replace('i18n.js','mfit-i18n-'+lang+'.js');
 const here=file('XX');
-function load(lang,done){if(lang==='de-AT'||window.mfitI18n?.[lang])return done();const s=document.createElement('script');s.src=here.replace('XX',lang);s.onload=()=>{ready={};done();};s.onerror=()=>done();document.head.append(s);}
-if(active()!=='de-AT'&&document.readyState==='loading')document.write('<script src="'+here.replace('XX',active())+'"><\/script>');
+function load(lang,done){if(lang==='de-AT'||window.mfitI18n?.[lang])return done();if(!OWN(lang)&&!window.mfitI18n?.en)return load('en',()=>window.mfitI18n?.en?load(lang,done):done());const s=document.createElement('script');s.src=here.replace('XX',lang);s.onload=()=>{ready={};done();};s.onerror=()=>done();document.head.append(s);}
+if(active()!=='de-AT'&&document.readyState==='loading')for(const l of OWN(active())?[active()]:['en',active()])document.write('<script src="'+here.replace('XX',l)+'"><\/script>');
 /* dates and numbers follow the language */
-const LOC={en:'en-GB',ru:'ru-RU'},loc=l=>{const a=LOC[active()];return a&&(l===undefined||/^de/.test(String(l)))?a:l;};
+const loc=l=>{const a=LANGS[active()]?.[1];return a&&(l===undefined||/^de/.test(String(l)))?a:l;};
 for(const [P,names] of [[Date.prototype,['toLocaleDateString','toLocaleTimeString','toLocaleString']],[Number.prototype,['toLocaleString']]])for(const k of names){const f=P[k];P[k]=function(l,o){return f.call(this,loc(l),o);};}
 for(const k of ['alert','confirm','prompt']){const f=window[k];if(f)window[k]=function(m,...r){return f.call(window,tr(m),...r);};}
 {const C=window.CanvasRenderingContext2D?.prototype;if(C)for(const k of ['fillText','measureText']){const f=C[k];C[k]=function(t,...r){return f.call(this,tr(String(t)),...r);};}}
 window.mfitTr=(s,lang)=>tr(s,lang);window.mfitBoth=s=>active()==='de-AT'?String(s):String(s)+' '+tr(String(s));
 /* typed words back to German, so that search, ingredients and exclusions work in every language */
 let back={};window.mfitDe=s=>{const l=active();if(l==='de-AT')return s;const t=window.mfitI18n?.[l];if(!t)return s;if(!back[l]){const m=back[l]=new Map();for(const k in t){const v=t[k].toLowerCase();if(k.length<40&&!m.has(v))m.set(v,k);}}
- const q=String(s).trim().toLowerCase();return back[l].get(q)||back[l].get(q.replace(/s$/,''))||back[l].get(q+'s')||s;};window.mfitLang=()=>{const a=active();return a==='de-AT'?'de':a;};window.mfitTrNode=n=>scan(n,active());
-function apply(lang){lang=lang==='en'||lang==='ru'?lang:'de-AT';document.documentElement.lang=lang;document.title=lang==='ru'?'MFit Performance — питание и фитнес':lang==='en'?'MFit Performance — nutrition & fitness':'MFit Performance';scan(document.body,lang);const s=document.getElementById('appLanguage');if(s&&s.value!==lang)s.value=lang}
+ const q=String(s).trim().toLowerCase();return back[l].get(q)||back[l].get(q.replace(/s$/,''))||back[l].get(q+'s')||s;};window.mfitLang=()=>{const a=active();return a==='de-AT'?'de':a;};window.mfitLocale=()=>LANGS[active()]?.[1]||'de-AT';window.mfitTrNode=n=>scan(n,active());
+function apply(lang){lang=LANGS[lang]?lang:'de-AT';document.documentElement.lang=lang;document.documentElement.dir=META(lang).rtl?'rtl':'ltr';document.title=lang==='ru'?'MFit Performance — питание и фитнес':lang==='en'?'MFit Performance — nutrition & fitness':META(lang).title||'MFit Performance';scan(document.body,lang);const s=document.getElementById('appLanguage');if(s&&s.value!==lang)s.value=lang}
 let live=false;
 window.setMfitLanguage=function(lang){try{localStorage.setItem(key,lang)}catch(e){}load(active(),()=>{apply(active());if(live){try{window.render?.()}catch(e){}try{window.mfitUI?.refresh?.()}catch(e){}apply(active());}});};
 document.addEventListener('DOMContentLoaded',function(){
  ready={}; /* all files have added their words now */
- const s=document.getElementById('appLanguage');if(s){s.value=active();s.addEventListener('change',()=>{/* a fresh start in the new language, back on the same page */try{localStorage.setItem(key,s.value);sessionStorage.setItem('mfit_after_language','1')}catch(e){}load(active(),()=>location.reload());})}
+ const s=document.getElementById('appLanguage');if(s){for(const l in LANGS)if(![...s.options].some(o=>o.value===l)){const o=new Option(LANGS[l][0],l);o.setAttribute('translate','no');s.add(o);}s.value=active();s.addEventListener('change',()=>{/* a fresh start in the new language, back on the same page */try{localStorage.setItem(key,s.value);sessionStorage.setItem('mfit_after_language','1')}catch(e){}load(active(),()=>location.reload());})}
  load(active(),()=>apply(active()));
  const observer=new MutationObserver(records=>{const lang=active();for(const r of records){if(r.type==='characterData')text(r.target,lang);else if(r.type==='attributes')attr(r.target,r.attributeName,lang);else for(const node of r.addedNodes)if(node.nodeType===1||node.nodeType===3)scan(node,lang)}});
  observer.observe(document.body,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:ATTR});

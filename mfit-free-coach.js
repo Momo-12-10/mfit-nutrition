@@ -2,12 +2,12 @@
    Nothing is saved without a tap on the confirm button. Answers are written in German, English and Russian here. */
 (function(){
 'use strict';
-const $=id=>document.getElementById(id),LG=()=>window.mfitLang?.()||'de',L=(de,en,ru)=>({de,en,ru})[LG()]??de;
+const $=id=>document.getElementById(id),LG=()=>window.mfitLang?.()||'de',L=(de,en,ru)=>{const l=LG();if(l==='de'||l==='en'||l==='ru')return ({de,en,ru})[l]??de;const v=typeof de==='string'&&window.mfitTr?mfitTr(de):de;return v!==de?v:en??de;};
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const T=s=>window.mfitTr?window.mfitTr(s):s,LOC=()=>({de:'de-AT',en:'en-GB',ru:'ru-RU'})[LG()],nr=(n,d=0)=>(Number(n)||0).toLocaleString(LOC(),{maximumFractionDigits:d});
+const T=s=>window.mfitTr?window.mfitTr(s):s,LOC=()=>window.mfitLocale?.()||'de-AT',nr=(n,d=0)=>(Number(n)||0).toLocaleString(LOC(),{maximumFractionDigits:d});
 const low=s=>String(s).toLowerCase().replace(/ä/g,'a').replace(/ö/g,'o').replace(/ü/g,'u').replace(/ß/g,'ss').replace(/ё/g,'е').replace(/[’'`´]/g,'').replace(/\s+/g,' ').trim();
 const read=(k,f)=>{try{return JSON.parse(localStorage.getItem(k))??f}catch(e){return f}},U=()=>window.mfitUI,today=()=>U().todayKey(),pick=a=>a[Math.floor(Math.random()*a.length)];
-const plur=(n,de,en,ru)=>{const l=LG();if(l==='ru'){const d=n%10,h=n%100;return ru[d===1&&h!==11?0:d>1&&d<5&&(h<11||h>14)?1:2];}return (l==='en'?en:de)[n===1?0:1];};
+const plur=(n,de,en,ru)=>{const l=LG();if(l==='ru'){const d=n%10,h=n%100;return ru[d===1&&h!==11?0:d>1&&d<5&&(h<11||h>14)?1:2];}return (l==='de'?de:en)[n===1?0:1];};
 const min=n=>nr(n)+' '+L('Min.','min','мин');
 
 /* ---------- window ---------- */
