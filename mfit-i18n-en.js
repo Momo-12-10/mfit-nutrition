@@ -6048,5 +6048,7 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.en={
 "Keine gespeicherten Trainingseinträge oder Wettkämpfe.":"No saved workout entries or competitions.",
 "Eigenmarken nach Laden":"Store brands by shop",
 "Die Produktliste lädt noch. Tippe gleich noch einmal.":"The product list is still loading. Tap again in a moment.",
-"Billa, Spar, Hofer, Lidl und Penny: Du findest sie beim Eintragen unter „Alle“.":"Billa, Spar, Hofer, Lidl and Penny: find them under “All” when you log food."
+"Billa, Spar, Hofer, Lidl und Penny: Du findest sie beim Eintragen unter „Alle“.":"Billa, Spar, Hofer, Lidl and Penny: find them under “All” when you log food.",
+"Neue 3D-Figuren":"New 3D figures",
+"Echte Haut, Frisur, Sportschuhe und klarere Muskeln, bei jeder Übung.":"Real skin, hair, trainers and clearer muscles, in every exercise."
 };

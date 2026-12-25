@@ -6045,5 +6045,7 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.ru={
 "Dein Tag & Schnellzugriff":"Твой день и быстрый доступ",
 "Eigenmarken nach Laden":"Марки магазинов",
 "Die Produktliste lädt noch. Tippe gleich noch einmal.":"Список продуктов ещё загружается. Нажми ещё раз через момент.",
-"Billa, Spar, Hofer, Lidl und Penny: Du findest sie beim Eintragen unter „Alle“.":"Billa, Spar, Hofer, Lidl и Penny: ищи их в разделе «Все», когда записываешь еду."
+"Billa, Spar, Hofer, Lidl und Penny: Du findest sie beim Eintragen unter „Alle“.":"Billa, Spar, Hofer, Lidl и Penny: ищи их в разделе «Все», когда записываешь еду.",
+"Neue 3D-Figuren":"Новые 3D-фигуры",
+"Echte Haut, Frisur, Sportschuhe und klarere Muskeln, bei jeder Übung.":"Живая кожа, причёска, кроссовки и более чёткие мышцы в каждом упражнении."
 };
