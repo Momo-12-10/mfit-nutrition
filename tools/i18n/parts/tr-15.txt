@@ -590,3 +590,22 @@
 6490	Tüm uygulama Türkçe konuşuyor. Ayarlardan değiştirebilirsin.
 6491	Gerçek bir atlet
 6492	Atletik bir vücut ve hiçbir tekrar birbirinin aynısı değil, tıpkı bir insanda olduğu gibi.
+6493	Giriş yapınca her şey geri gelir
+6494	E-postanla giriş yapınca MFit kayıtlı verilerini kendiliğinden yükler.
+6495	Zaten hesabım var
+6496	E-postanla giriş yap, kayıtlı verilerin geri gelsin. Yeni kayıtlarını buradan hesabına kaydedersin.
+6497	Geri yükleme, bu cihazdaki MFit verilerinin yerine geçer. Gerekirse önce yerel bir yedek al.
+6498	Kayıtlı verilerin burada
+6499	Hesabında şu tarihli bir yedek var: {}.
+6500	Bu telefonda da zaten kayıtlar var.
+6501	Yüklersen yedek, bu telefondaki kayıtların yerine geçer. MFit önce onların güvenlik kopyasını saklar.
+6502	Kayıtlı verileri yükle
+6503	Bu telefondakileri koru
+6504	Giriş yapıldı. Bu hesapta henüz yedek yok.
+6505	Giriş yapıldı. Bu telefonda hiçbir şey değişmedi. Kayıtlı verilerini istediğin zaman buradan yükleyebilirsin.
+6506	Verilerin geri geldi. MFit yeniden başlatılıyor …
+6507	Buluttaki yedek boş. Bu telefondaki kayıtların olduğu gibi kalır.
+6508	Giriş yapıldı. Bu telefonda buluttakinden daha fazla kayıt var. Güvende olmaları için “Buluta yedekle” düğmesine dokun.
+6509	Dur, bulutta daha fazlası var
+6510	İçinde bu telefondakinden çok daha fazlası var. Şimdi yedeklersen o yedek silinir.
+6511	Yine de değiştir

@@ -400,3 +400,22 @@
 6490	Toda la app habla turco. Puedes cambiar el idioma en los ajustes.
 6491	Un auténtico atleta
 6492	Cuerpo atlético, y ninguna repetición es exactamente igual, como en una persona.
+6493	Al entrar, todo vuelve
+6494	Cuando entras con tu correo, MFit carga solo tus datos guardados.
+6495	Ya tengo una cuenta
+6496	Entra con tu correo y tus datos guardados vuelven. Aquí guardas las entradas nuevas en tu cuenta.
+6497	Al restaurar se reemplazan los datos de MFit de este dispositivo. Si lo necesitas, haz antes una copia local.
+6498	Tus datos guardados están aquí
+6499	En tu cuenta hay una copia del {}.
+6500	En este móvil también hay ya entradas.
+6501	Si la cargas, la copia reemplaza las entradas de este móvil. Antes, MFit guarda una copia de seguridad de ellas.
+6502	Cargar datos guardados
+6503	Conservar las de este móvil
+6504	Sesión iniciada. Esta cuenta aún no tiene copia.
+6505	Sesión iniciada. No se ha cambiado nada en este móvil. Puedes cargar aquí tus datos guardados cuando quieras.
+6506	Tus datos han vuelto. MFit se está reiniciando …
+6507	La copia en la nube está vacía. Las entradas de este móvil se quedan como están.
+6508	Sesión iniciada. En este móvil hay más entradas que en la nube. Toca «Guardar en la nube» para protegerlas.
+6509	Espera, en la nube hay más
+6510	Contiene mucho más que este móvil. Si guardas ahora, se perderá.
+6511	Reemplazar igualmente

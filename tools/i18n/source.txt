@@ -6490,3 +6490,22 @@
 6490	The whole app speaks Turkish. You can switch in the settings.
 6491	A real athlete	Ein echter Athlet
 6492	An athletic body, and no two reps are exactly the same, just like a person.
+6493	Signing in brings everything back
+6494	After you sign in with your email, MFit loads your saved data by itself.
+6495	I already have an account	Ich habe schon ein Konto
+6496	Sign in with your email and your saved data comes back. Save new entries to your account here.
+6497	Restoring replaces the MFit data on this device. Make a local backup first if you need one.
+6498	Your saved data is here	Dein alter Stand ist da
+6499	Your account has a backup from {}.
+6500	This phone already has entries too.
+6501	If you load it, the backup replaces the entries on this phone. MFit keeps a safety copy of them first.
+6502	Load saved data	Alten Stand laden
+6503	Keep this phone's entries	Einträge auf diesem Handy behalten
+6504	Signed in. This account has no backup yet.
+6505	Signed in. Nothing was changed on this phone. You can load your saved data here at any time.
+6506	Your saved data is back. MFit is restarting …
+6507	The backup in the cloud is empty. Your entries on this phone stay as they are.
+6508	Signed in. This phone has more entries than the cloud. Tap “Back up to the cloud” to keep them safe.
+6509	Wait, the cloud has more	Halt, in der Cloud ist mehr
+6510	It has much more in it than this phone. If you back up now, it will be gone.
+6511	Replace anyway	Trotzdem ersetzen

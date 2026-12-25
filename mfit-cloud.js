@@ -1,4 +1,4 @@
-/* MFit Cloud v113 — single client, account guard and safe restore */
+/* MFit Cloud v281 — single client, account guard, safe restore; signing in brings the saved state back */
 (function(){
  'use strict';
  const URL='https://pxakmojxstpkmfuldxlx.supabase.co';
@@ -37,24 +37,50 @@
  const german=t=>(DE.find(x=>x[0].test(t))||[0,t])[1];
  async function run(fn){if(busy)return;lock(true);say('Einen Moment …');try{await fn()}catch(e){say(german(e&&e.message?e.message:String(e)))}finally{lock(false);if(byId('mfitCloudStatus')?.textContent==='Einen Moment …')say('')}}
  function snapshot(){return window.mfitCaptureLocalData?window.mfitCaptureLocalData():(()=>{const d={};for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k&&k.startsWith('mfit_'))d[k]=localStorage.getItem(k)}return d})()}
- function apply(payload){
-  if(typeof window.mfitApplyDataSnapshot!=='function')throw new Error('Sichere Wiederherstellung ist nicht verfügbar. Bitte aktualisiere die App.');
-  window.mfitApplyDataSnapshot(payload,{ownerId:user.id,saveSafety:true});
- }
  window.mfitCloudSignUp=()=>run(async()=>{
   const {email,password}=credentials();if(!email||password.length<8)throw Error('Bitte E-Mail und Passwort mit mindestens 8 Zeichen eingeben.');
   const consent=byId('mfitHealthConsent')?.checked===true;
   if(!consent)throw Error('Bitte lies die Datenschutzerklärung und bestätige ausdrücklich die optionale Verarbeitung deiner Gesundheitsdaten.');
   const consentRecord={version:'1.0',acceptedAt:new Date().toISOString(),purpose:'Ausdrückliche Einwilligung zur Verarbeitung und optionalen Cloud-Speicherung der von dir eingetragenen Gesundheitsdaten nach Art. 9 Abs. 2 lit. a DSGVO.'};
   const {data,error}=await client().auth.signUp({email,password,options:{emailRedirectTo:location.origin+location.pathname,data:{mfit_health_data_consent:consentRecord}}});
-  if(error)throw error;if(data.session)show(data.session);
+  if(error)throw error;
+  /* Supabase answers a known address with a user without identities and sends no mail */
+  if(!data.session&&data.user&&Array.isArray(data.user.identities)&&!data.user.identities.length)throw Error('Für diese E-Mail gibt es schon ein Konto. Melde dich an.');
+  if(data.session)show(data.session);
   say(data.session?'Konto erstellt und angemeldet.':'Bitte bestätige den Link in deiner E-Mail. Danach kannst du dich anmelden.');
  });
  window.mfitCloudSignIn=()=>run(async()=>{
   const {email,password}=credentials();if(!email||!password)throw Error('Bitte E-Mail-Adresse und Passwort eingeben.');
   const {data,error}=await client().auth.signInWithPassword({email,password});if(error)throw error;
-  show(data.session);if(owner()&&owner()!==data.session.user.id)say('Angemeldet, aber lokale Daten gehören einem anderen Konto. Ein Cloud-Upload ist gesperrt, bis du das passende Backup wiederherstellst.');
+  show(data.session);await bringBack(password);
  });
+ /* ---------- the old state comes back after signing in ---------- */
+ const REAL=['entries','workout_logs','endurance_v210','weight_history','profile','body_measurements','recovery_logs','recovery_pro','templates_v231','own_recipes_v270','saved_meals_v230','custom_exercises_v80','gpx_sessions_v181','workload_logs_v1','symptom_diary_v1','matches_v242','notes_v254','events_v237','active_plan_v210','program_v267','water_history','cycle_v263','shop_items','meal_plan_v240','pantry_v230','session_v210','live_draft'];
+ const filled=d=>REAL.some(k=>{let v;try{v=JSON.parse(d['mfit_'+k]||'null')}catch(e){return true}return !!v&&(typeof v!=='object'||Object.values(v).some(x=>x!==null&&x!==''&&!(typeof x==='object'&&!Object.keys(x).length)));});
+ const day=t=>t?new Date(t).toLocaleDateString('de-AT',{day:'numeric',month:'long',year:'numeric'}):'';
+ /* two answers and a cross; the cross changes nothing */
+ const choose=(title,html,yes,no)=>new Promise(ok=>{const U=window.mfitUI,b=U.sheet(title,html+'<button type="button" class="m2-block" data-yes>'+yes+'</button><button type="button" class="secondary m2-block" data-no>'+no+'</button>');let done=false;const fin=v=>{if(done)return;done=true;clearInterval(t);U.closeSheet();ok(v);},t=setInterval(()=>{if(!b.isConnected&&!done){done=true;clearInterval(t);ok('');}},200);b.querySelector('[data-yes]').onclick=()=>fin('yes');b.querySelector('[data-no]').onclick=()=>fin('no');});
+ const fullRow=async()=>{const {data,error}=await client().from('mfit_user_data').select('data,updated_at').eq('user_id',user.id).maybeSingle();if(error)throw error;if(data?.data&&(typeof data.data!=='object'||Array.isArray(data.data)))throw Error('Das Cloud-Backup ist ungültig.');return data?.data?data:null;};
+ async function load(row,password){
+  const payload=await window.mfitVault.open(user,row.data,password),was=snapshot();
+  if(filled(was)&&!filled(payload))throw Error('Die Sicherung in der Cloud ist leer. Deine Einträge auf diesem Handy bleiben, wie sie sind.');
+  let kept=null;try{kept=localStorage.getItem('__mfit_safety_backup_v1')}catch(e){}
+  /* an empty phone must not push an older safety copy with real entries out */
+  window.mfitApplyDataSnapshot(payload,{ownerId:user.id,saveSafety:filled(was)||!kept});
+  remember(row.updated_at||'',0);say('Dein alter Stand ist wieder da. MFit wird neu gestartet …');setTimeout(()=>location.reload(),700);
+ }
+ async function bringBack(password){
+  const row=await fullRow(),other=owner()&&owner()!==user.id;
+  if(!row){say(other?'Angemeldet, aber lokale Daten gehören einem anderen Konto. Ein Cloud-Upload ist gesperrt, bis du das passende Backup wiederherstellst.':'Angemeldet. In diesem Konto liegt noch keine Sicherung.');return;}
+  if(!filled(snapshot()))return load(row,password);
+  const l=last();if(!other&&l&&Date.parse(l.t)===Date.parse(row.updated_at))return;
+  if(!other&&cloudSize(row.data)<JSON.stringify(snapshot()).length*.5){say('Angemeldet. Auf diesem Handy sind mehr Einträge als in der Cloud. Tippe auf „Lokale Daten in Cloud sichern“, damit sie sicher sind.');return;}
+  const a=await choose('Dein alter Stand ist da','<p>In deinem Konto liegt eine Sicherung vom '+day(row.updated_at)+'.</p><p>Auf diesem Handy sind auch schon Einträge.</p><p class="m2-fine">Wenn du lädst, ersetzt die Sicherung die Einträge auf diesem Handy. MFit hebt sie vorher als Sicherheitskopie auf.</p>','Alten Stand laden','Einträge auf diesem Handy behalten');
+  if(a==='yes')return load(row,password);
+  say('Angemeldet. Auf diesem Handy wurde nichts geändert. Den alten Stand kannst du hier jederzeit laden.');
+ }
+ /* a nearly empty phone must not replace a full copy by accident */
+ const cloudSize=d=>d.__mfit_box?.c?Math.floor(d.__mfit_box.c.length*.75):JSON.stringify(d).length;
  window.mfitCloudSaveNewPassword=()=>run(async()=>{
   if(!recoveryMode)throw Error('Bitte öffne zuerst den Link aus der Passwort-E-Mail.');
   const password=byId('mfitCloudNewPassword')?.value||'';
@@ -106,8 +132,12 @@
   const data=snapshot();if(!Object.keys(data).length)throw Error('Es wurden keine lokalen MFit-Daten gefunden.');
   data.__mfit_health_data_consent={version:'1.0',acceptedAt:new Date().toISOString(),purpose:'Ausdrückliche Einwilligung nach Art. 9 Abs. 2 lit. a DSGVO für die von dir ausgewählten Gesundheitsdaten.'};
   if(!window.mfitVault)throw Error('Die Verschlüsselung wurde nicht geladen. Bitte die App neu öffnen. Es wurde nichts gesendet.');
-  const {data:row,error:readError}=await client().from('mfit_user_data').select('enc:data->__mfit_enc').eq('user_id',user.id).maybeSingle();if(readError)throw readError;
-  const count=Object.keys(data).length,sealed=await window.mfitVault.seal(user,data,row?.enc||null,fresh===true);
+  const row=await fullRow();
+  if(row&&(!filled(data)||JSON.stringify(data).length<cloudSize(row.data)*.5)){
+   const a=await choose('Halt, in der Cloud ist mehr','<p>In deinem Konto liegt eine Sicherung vom '+day(row.updated_at)+'.</p><p>Sie enthält viel mehr als dieses Handy. Wenn du jetzt sicherst, ist sie weg.</p>','Alten Stand laden','Trotzdem ersetzen');
+   if(a==='yes')return load(row);if(a!=='no')throw Error('Abgebrochen. Es wurde nichts geändert.');
+  }
+  const count=Object.keys(data).length,sealed=await window.mfitVault.seal(user,data,row?.data.__mfit_enc||null,fresh===true);
   await put(sealed,JSON.stringify(data).length);vaultButton();
   try{localStorage.setItem(OWNER_KEY,user.id)}catch(e){say('Cloud-Backup gespeichert. Die lokale Kontozuordnung konnte nicht gespeichert werden; bestätige sie beim nächsten Upload erneut.');return}
   say('Verschlüsselt in der Cloud gespeichert ('+count+' lokale Datensätze/Einstellungen). Die lokalen Daten sind diesem Konto zugeordnet.');
@@ -129,13 +159,8 @@
  window.mfitCloudDownload=()=>run(async()=>{
   if(!user)throw Error('Bitte zuerst anmelden.');
   if(!confirm('Cloud-Daten dieses Kontos auf dieses Gerät laden? Die aktuellen lokalen MFit-Daten werden ersetzt. Vorher wird automatisch ein Sicherheitsbackup erstellt.'))return;
-  const {data,error}=await client().from('mfit_user_data').select('data,updated_at').eq('user_id',user.id).maybeSingle();
-  if(error)throw error;if(!data||!data.data)throw Error('Noch kein Cloud-Backup für dieses Konto vorhanden.');
-  if(typeof data.data!=='object'||Array.isArray(data.data))throw Error('Das Cloud-Backup ist ungültig.');
-  apply(await window.mfitVault.open(user,data.data));
-  remember(data.updated_at||'',0);
-  say('Cloud-Backup vom '+(data.updated_at?new Date(data.updated_at).toLocaleString('de-AT'):'unbekannten Datum')+' sicher geladen. MFit wird neu gestartet …');
-  setTimeout(()=>location.reload(),700);
+  const row=await fullRow();if(!row)throw Error('Noch kein Cloud-Backup für dieses Konto vorhanden.');
+  await load(row);
  });
  async function init(){try{const {data,error}=await client().auth.getSession();if(error)throw error;show(data.session);setTimeout(()=>autoRun(),9000)}catch(e){say('Cloud momentan nicht verfügbar: '+e.message)}}
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();

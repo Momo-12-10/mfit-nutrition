@@ -11,3 +11,22 @@
 6490	Toute l’appli parle turc. Tu peux changer la langue dans les réglages.
 6491	Un vrai athlète
 6492	Un corps athlétique, et aucune répétition n'est exactement la même, comme chez un humain.
+6493	La connexion ramène tout
+6494	Quand tu te connectes avec ton e-mail, MFit charge tout seul tes données enregistrées.
+6495	J’ai déjà un compte
+6496	Connecte-toi avec ton e-mail et tes données enregistrées reviennent. Ici, tu enregistres les nouvelles entrées dans ton compte.
+6497	La restauration remplace les données MFit de cet appareil. Si besoin, fais d’abord une sauvegarde locale.
+6498	Tes données enregistrées sont là
+6499	Ton compte contient une sauvegarde du {}.
+6500	Ce téléphone contient aussi déjà des entrées.
+6501	Si tu la charges, la sauvegarde remplace les entrées de ce téléphone. MFit en garde d’abord une copie de sécurité.
+6502	Charger les données
+6503	Garder celles du téléphone
+6504	Connecté. Ce compte n’a pas encore de sauvegarde.
+6505	Connecté. Rien n’a changé sur ce téléphone. Tu peux charger tes données enregistrées ici à tout moment.
+6506	Tes données sont de retour. MFit redémarre …
+6507	La sauvegarde dans le cloud est vide. Les entrées de ce téléphone restent telles quelles.
+6508	Connecté. Ce téléphone contient plus d’entrées que le cloud. Touche « Sauvegarder dans le cloud » pour les protéger.
+6509	Attends, le cloud en contient plus
+6510	Elle contient bien plus que ce téléphone. Si tu sauvegardes maintenant, elle sera perdue.
+6511	Remplacer quand même

@@ -42,11 +42,12 @@ async function seal(user,data,cloudEnc,fresh,quiet){
  if(new TextDecoder().decode(await unlockBytes(key,b,ad))!==text)throw Error('Die Verschlüsselung konnte nicht geprüft werden. Es wurde nichts gesendet.');
  return {payload:{__mfit_enc:k.e,__mfit_box:b},done:()=>keep(k)};
 }
-async function open(user,payload){
+async function open(user,payload,guess){
  if(!isSealed(payload))return payload;const e=payload.__mfit_enc;if(!okEnc(e)||!payload.__mfit_box?.c)throw Error('Das Cloud-Backup ist ungültig.');
  const read=async k=>JSON.parse(new TextDecoder().decode(await unlockBytes(await box(un(k.k)),payload.__mfit_box,aad(user.id,e.kid))));
  const l=local(user.id);if(l&&l.kid===e.kid)try{return await read(l);}catch(x){}
- const k=await unlock(user,e,false);let d;try{d=await read(k);}catch(x){throw Error('Das Cloud-Backup ist beschädigt.');}keep({...k,e});return d;
+ /* many people use one password for both; then nothing has to be asked */
+ const k=(guess&&await unwrap(user.id,e,guess))||await unlock(user,e,false);let d;try{d=await read(k);}catch(x){throw Error('Das Cloud-Backup ist beschädigt.');}keep({...k,e});return d;
 }
 window.mfitVault={seal,open,isSealed,has:uid=>!!local(uid)};
 })();
