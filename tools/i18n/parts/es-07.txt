@@ -1,0 +1,460 @@
+2601	Casera o de restaurante
+2602	Carne
+2603	Hamburguesa de ternera
+2604	Ingredientes
+2605	Cebolla frita
+2606	Guarnición
+2607	Wrap rápido
+2608	Pan plano
+2609	Relleno
+2610	Con lo que tengas
+2611	Extra
+2612	Picatostes
+2613	Aliño
+2614	Una entera, de unos 30 cm
+2615	Masa
+2616	Masa de pizza
+2617	Bol de muesli
+2618	Desayuno o snack
+2619	Crujiente
+2620	Sándwich
+2621	Pan, panecillo o tostada
+2622	Para untar
+2623	¿Qué va primero? Toca ingredientes y MFit hace las cuentas.
+2624	Buscar ingrediente
+2625	Buscar otro ingrediente
+2626	¿Algo más?
+2627	Tu plato
+2628	Volver a la sugerencia
+2629	Son raciones habituales. En un restaurante puede ser más o menos.
+2630	elige uno
+2631	Carbos
+2632	Toca un ingrediente arriba.
+2633	kcal por
+2634	Wrap integral
+2635	Fideos de cristal
+2636	Ensalada verde
+2637	Proteína whey en polvo
+2638	Salsa picante
+2639	Dátiles
+2640	Skyr con plátano y frutos secos
+2641	Quark con frutos rojos y miel
+2642	Avena con leche y manzana
+2643	Yogur griego con granola
+2644	Pan con crema de cacahuete y plátano
+2645	Tortitas de arroz con crema de cacahuete
+2646	Plátano y almendras
+2647	Batido de whey con leche
+2648	Batido con plátano y avena
+2649	Pudin alto en proteína
+2650	Manzana y queso
+2651	Dátiles y frutos secos
+2652	Pan integral con queso cottage
+2653	Pan con jamón de pavo y queso
+2654	Dos huevos y un panecillo
+2655	Wrap con atún y maíz
+2656	Hummus con zanahoria y pan
+2657	Tomate, mozzarella y pan
+2658	Ensalada de garbanzos con feta
+2659	Ensalada de atún y alubias
+2660	Arroz con pollo y verduras
+2661	Pasta con salsa de tomate y parmesano
+2662	Pan con salmón ahumado
+2663	Cintura
+2664	Brazo
+2665	Muslo
+2666	Revisa los valores introducidos.
+2667	Introduce al menos una medida corporal.
+2668	Medida guardada. Las anteriores siguen ahí.
+2669	Aún no hay medidas corporales guardadas.
+2670	Medición
+2671	Tras unos cuantos registros, MFit puede mostrar tus medias reales.
+2672	Resumen de proteína
+2673	Tomas {} g de media los días que registras.
+2674	Intenta repartir la proteína a lo largo del día.
+2675	Compáralo con tu objetivo y con el hambre que tienes.
+2676	Ritmo de entreno
+2677	Has entrenado {} de 7 días. Deja también espacio suficiente para recuperarte.
+2678	Registrar entreno
+2679	Registra ejercicios, series, repeticiones y pesos para ver tu progreso.
+2680	Último check-in: {} h de sueño, energía {}/10 y agujetas {}/10. Úsalo como guía, no como valoración médica.
+2681	Añadir recuperación
+2682	Un check-in rápido de sueño, energía y agujetas hace más útiles tus datos.
+2683	registros de nutrición guardados
+2684	Tu siguiente paso
+2685	COACH INTELIGENTE MFIT
+2686	Consejos según tus registros. No es un diagnóstico médico.
+2687	Todo se calcula en tu dispositivo.
+2688	Tu informe semanal
+2689	DÍAS DE INFORME
+2690	Tus números semanales aparecen tras los primeros registros.
+2691	Resumen de recuperación
+2692	CONTROL DE RECUPERACIÓN
+2693	Registra con regularidad sueño, energía y agujetas.
+2694	Ningún check-in en los últimos siete días. Uno rápido te ayuda a ver cambios.
+2695	Tus últimos registros indican que quizá necesites más recuperación. Guíate por cómo te sientes y afloja si hace falta.
+2696	Tus números te dan una visión general. Observa sueño, energía y agujetas durante varias semanas.
+2697	Registros de comida en {} días y {} días de entreno. Los días sin registros no cuentan como cero.
+2698	Aún no hay datos para el informe semanal.
+2699	Registra una comida para que MFit pueda mostrarte tu semana.
+2700	Vigila la proteína
+2701	Tomas {} g de media los días que registras. Mira si tu objetivo es realista.
+2702	Nutrición registrada
+2703	Tomas {} g de proteína de media en {} días registrados.
+2704	días de entreno en los últimos siete días. Planifica la recuperación con el mismo cuidado que el entreno.
+2705	Añadir entreno
+2706	Si has entrenado, regístralo para que tu informe esté completo.
+2707	Piensa en la recuperación
+2708	Tu último check-in indica que te vendría bien recuperar. Entrena según cómo te sientas.
+2709	Los check-ins regulares de sueño, energía y agujetas hacen más útil tu informe.
+2710	check-ins de recuperación analizados.
+2711	Patatas cocidas
+2712	Arroz cocido
+2713	Pasta cocida
+2714	Lentejas cocidas
+2715	Pechuga de pavo cocinada
+2716	Judías pintas cocidas
+2717	BASE RÁPIDA DE ALIMENTOS
+2718	Alimentos austriacos
+2719	Selección rápida con valores medios aproximados por 100 g. Guíate siempre por la etiqueta.
+2720	g de proteína / 100 g
+2721	Exportar informe semanal en CSV ↓
+2722	Plantilla cargada. Ajusta la cantidad y la comida, y luego toca «Guardar registro».
+2723	Registros de alimentos
+2724	Deja descongelar los frutos rojos o caliéntalos un momento.
+2725	Pon el skyr en un bol y remueve hasta que quede fino.
+2726	Reparte por encima frutos rojos, avena y semillas de chía.
+2727	Añade un chorrito de miel.
+2728	Cuece el arroz según el paquete.
+2729	Sazona el pollo y fríelo por ambos lados hasta que no quede rosado por dentro.
+2730	Cuece el brócoli al vapor 5 minutos y corta el pimiento en tiras.
+2731	Corta el pollo en lonchas y sírvelo todo sobre el arroz.
+2732	Cuece las lentejas hasta que estén tiernas, según el paquete.
+2733	Corta el tofu en dados, fríelo en aceite hasta que esté crujiente y sácalo.
+2734	Fríe la zanahoria y el pimiento en la sartén 5 minutos.
+2735	Añade lentejas y espinacas, sazona e incorpora el tofu.
+2736	Corta el pollo en tiras, sazónalo y cocínalo bien.
+2737	Machaca el aguacate y mézclalo con yogur.
+2738	Calienta un momento el wrap y úntalo con la crema.
+2739	Añade ensalada, tomate y pollo, enrolla bien apretado y corta por la mitad.
+2740	Tritura quark, huevos y avena y deja reposar 5 minutos.
+2741	Fríe tortitas pequeñas a fuego medio y dales la vuelta a los 2 minutos.
+2742	Sirve con frutos rojos y sirope de arce.
+2743	Fríe el calabacín y el tomate en aceite 6 minutos.
+2744	Sazona el salmón y fríelo de 3 a 4 minutos por cada lado.
+2745	Rocía con limón y sirve.
+2746	Sazona el pollo con pimentón y comino y cocínalo bien.
+2747	Enjuaga las alubias y el maíz y corta los tomates por la mitad.
+2748	Sírvelo todo sobre el arroz y añade aguacate.
+2749	Cuece el arroz y deja que se enfríe un poco.
+2750	Cuece el edamame en agua caliente 3 minutos.
+2751	Corta en rodajas el pepino y el aguacate.
+2752	Sírvelo todo con el salmón sobre el arroz y termina con salsa de soja y sésamo.
+2753	Bate y sazona los huevos.
+2754	Cuaja los huevos en aceite a fuego medio y dobla la tortilla.
+2755	Corta la ensalada, los tomates y el pepino.
+2756	Tuesta el pan y sírvelo todo junto.
+2757	Mezcla harina, huevo y leche hasta que quede fino y deja reposar 5 minutos.
+2758	Fríe tortitas pequeñas en un poco de mantequilla y dales la vuelta una vez.
+2759	Apílalas y sírvelas con yogur y frutos rojos.
+2760	Cuece los espaguetis según el paquete.
+2761	Pocha la cebolla en aceite, añade el tomate y cuece a fuego lento 10 minutos.
+2762	Sazona con sal, pimienta y albahaca.
+2763	Mezcla con los espaguetis y pon parmesano por encima.
+2764	Fríe el ajo un momento en aceite, añade las gambas 3 minutos y sácalas.
+2765	Pon el tomate en la sartén y cuece a fuego lento 6 minutos.
+2766	Incorpora la pasta y las gambas.
+2767	Cuece las patatas en trozos pequeños 15 minutos.
+2768	Añade el brócoli y los espárragos los últimos 5 minutos.
+2769	Fríe el salmón en aceite de 3 a 4 minutos por cada lado.
+2770	Mezcla el queso crema con un poco del agua de cocción, sazona y añádelo.
+2771	Sazona el pollo, cocínalo bien y córtalo en lonchas.
+2772	Corta la ensalada, los tomates y el pepino y aliña con aceite y vinagre.
+2773	Sírvelo todo en un bol.
+2774	Cuece la pasta según el paquete.
+2775	Corta los tomates por la mitad y cocínalos en aceite 5 minutos.
+2776	Añade las aceitunas y la pasta.
+2777	Sirve con parmesano y hierbas.
+2778	Sazona el pollo y cocínalo bien.
+2779	Cuece al vapor brócoli, zanahoria y edamame 5 minutos.
+2780	Sírvelo todo sobre el arroz y sazona con salsa de soja.
+2781	Receta MFit
+2782	Fruta y verdura
+2783	Carne y pescado
+2784	Refrigerados
+2785	Congelados
+2786	Pan y cereales
+2787	Conservas
+2788	aprox. {} €
+2789	En el carro
+2790	Tu lista está vacía. Añade productos o tómalos de las recetas y de tu plan de comidas.
+2791	Lista copiada
+2792	ingredientes en la lista de la compra
+2793	Mi plan de comidas
+2794	Llenar la semana
+2795	Hacer la compra
+2796	raciones
+2797	Otra cosa
+2798	Planificar comida
+2799	comidas planificadas
+2800	Tu semana ya está llena
+2801	Menos raciones
+2802	Más raciones
+2803	Ingredientes
+2804	Preparación
+2805	A la lista de la compra
+2806	Valores por ración, calculados con los ingredientes. El arroz y la pasta se pesan en seco.
+2807	Añadir al plan
+2808	Quitado del plan
+2809	planificado para {}
+2810	Me lo he comido
+2811	Planifica primero una comida.
+2812	ingredientes en la lista
+2813	Plan de comidas
+2814	Registrar agua
+2815	Medidas corporales
+2816	Registrar pasos
+2817	Mi rutina de estiramientos
+2818	Aprender el pino
+2819	Aprender la dominada
+2820	Aprender el muscle-up
+2821	Aprender el L-sit
+2822	Programas de fútbol
+2823	Registrar carrera o cardio
+2824	Progreso de fuerza
+2825	Mapa muscular
+2826	Crear copia
+2827	Cambiar objetivo diario
+2828	Cuenta e inicio de sesión
+2829	Coach
+2830	Ayuda
+2831	Funciones
+2832	Entrenos anteriores
+2833	Buscar
+2834	Ejercicio, alimento o función
+2835	Buscar en MFit
+2836	Popular
+2837	No se ha encontrado nada para «{}». Prueba con una palabra más corta.
+2838	PLANIFICADOR DE TEMPORADA MFIT
+2839	Fin
+2840	No se ha podido guardar el borrador.
+2841	La última vez hiciste todas las series con {} kg.
+2842	La última vez hiciste todas las series.
+2843	La voz no suena. Revisa el volumen y el interruptor de silencio.
+2844	Hola, soy tu coach. ¡Vamos!
+2845	serie de calentamiento
+2846	kilos
+2847	coma
+2848	Ya hay un entreno en marcha.
+2849	Abrir
+2850	Minimizar entreno
+2851	Opciones de
+2852	descansa solo tras
+2853	Superserie
+2854	los {} ejercicios
+2855	ambos ejercicios
+2856	Sugerencia
+2857	Solo si mantienes buena técnica.
+2858	Cómo se hace
+2859	Quitar la última
+2860	Añade tu primer ejercicio. MFit te mostrará lo que hiciste la última vez.
+2861	Seguimos.
+2862	Fin del descanso
+2863	Introduce primero {}.
+2864	un valor
+2865	Sigue sin parar.
+2866	Descanso, {} segundos. Siguiente
+2867	Genial. Todas las series hechas.
+2868	Tu navegador no puede hablar.
+2869	Voz del coach desactivada
+2870	Serie de calentamiento: no cuenta
+2871	Serie normal
+2872	¿Descartar este entreno? Tus series no se guardarán.
+2873	Entreno descartado
+2874	Ya entrenados
+2875	Buscar ejercicio o músculo
+2876	Buscar ejercicio
+2877	No hay alternativas en la lista. Busca un ejercicio arriba.
+2878	p. ej., asiento en 4
+2879	Quitar
+2880	Deshacer superserie
+2881	Superserie con
+2882	Superserie: alterna y luego descansa
+2883	Superserie deshecha
+2884	¿incluidas las series ya hechas?
+2885	Cambiado por
+2886	Alternativas a
+2887	Marca primero al menos una serie.
+2888	Terminar entreno
+2889	Nueva mejor marca
+2890	más que la última vez
+2891	{} sin guardar.
+2892	serie abierta queda
+2893	series abiertas quedan
+2894	No se ha podido guardar. Tu entreno sigue ahí como borrador.
+2895	Pino libre
+2896	Manos a la anchura de los hombros, cadera alta, cabeza entre los brazos. Empuja el suelo.
+2897	Sube los pies por la pared hasta que el cuerpo quede casi recto. Costillas adentro, glúteos apretados.
+2898	La misma posición, pero aguanta más. Manos lo más cerca posible de la pared.
+2899	Encogimientos en pino
+2900	Mantén los brazos rectos. Lleva los hombros hacia las orejas y suelta despacio.
+2901	Pecho hacia la pared y separa un pie cada vez. Te equilibras con los dedos.
+2902	Sube con un impulso suave y aguanta. Practica primero a girar de lado para poder salir con seguridad.
+2903	Suspensión activa
+2904	Cuélgate de la barra y lleva los hombros hacia abajo.
+2905	Mantén los brazos rectos. Solo los omóplatos bajan.
+2906	Cuerpo rígido como una tabla. Lleva el pecho a la barra.
+2907	Dominadas negativas
+2908	Sube con un paso o un salto y baja en 5 segundos.
+2909	Empieza colgado y quieto y pasa la barbilla por encima de la barra. Sin balanceo.
+2910	Cada repetición completa: desde colgado del todo hasta pasar la barbilla por encima de la barra.
+2911	Muscle-up
+2912	Esta es la base. Sigue cuando puedas hacer 8 buenas dominadas.
+2913	Mantén los hombros bajos y baja solo hasta donde te siente bien.
+2914	Tira tan rápido como puedas hasta que el pecho llegue a la barra. Descansos largos.
+2915	Fondos en barra recta
+2916	Sostente sobre una barra recta. Inclínate un poco hacia delante. Las piernas te equilibran.
+2917	Muscle-ups negativos
+2918	Empieza arriba y baja despacio por la transición hasta quedar colgado.
+2919	Tira con explosividad, con la cadera cerca de la barra, y pasa rápido el pecho por encima.
+2920	L-sit
+2921	Apoyo con brazos rectos
+2922	Brazos bloqueados, hombros lejos de las orejas.
+2923	L-sit recogido
+2924	Lleva las rodillas al pecho y aguanta. Mantén la espalda lo más recta posible.
+2925	una pierna recta
+2926	Estira una pierna y mantén la otra recogida. Cambia de lado.
+2927	Las dos piernas rectas a la altura de la cadera. Empújate hacia arriba.
+2928	Rodillas rectas, puntas estiradas.
+2929	Los treinta segundos enteros. Sigue respirando.
+2930	s aguantando
+2931	repetición limpia
+2932	rep. limpias
+2933	Practica descansado y con el cuerpo caliente. Para si te duele el hombro, el codo o la muñeca.
+2934	tu mejor serie
+2935	Según tus registros, ya has logrado este objetivo.
+2936	Deshacer el último nivel
+2937	hecho. ¡Genial!
+2938	practicar
+2939	D: figura con los músculos que has entrenado. Desliza para girarla.
+2940	Series que cuentan. Los músculos que solo ayudan cuentan la mitad.
+2941	Apenas entrenado: {}.
+2942	Tras tu próximo entreno verás qué músculos han trabajado.
+2943	p. ej., un entreno, un movimiento
+2944	BIENESTAR MFIT
+2945	Cuello
+2946	Músculo
+2947	Si algo duele mucho, aparece de golpe, no se va o empeora, o si apenas puedes moverte, ve al médico. En una emergencia, llama al número de emergencias.
+2948	¿Borrar este registro?
+2949	Hoy es día de partido
+2950	Mañana es día de partido
+2951	Día de partido en 2 días
+2952	Todo (unos {} min)
+2953	se omite
+2954	La mitad de las series de pierna, sin saltos.
+2955	Tu check-in ha sido bajo. Hoy basta con la mitad de las series.
+2956	La mitad de las series
+2957	Calentar primero
+2958	minutos con figura y voz
+2959	Tren inferior
+2960	Unos 3 minutos con figura y voz
+2961	Mi entreno
+2962	Editar plantilla
+2963	p. ej., tren superior
+2964	Repeticiones o duración
+2965	Añade tus primeros ejercicios.
+2966	Plantilla borrada
+2967	Plantilla guardada
+2968	Aspecto y manejo
+2969	Diseño, idioma y comportamiento de la app
+2970	Recordatorios para beber y comer
+2971	Privacidad y datos
+2972	Privacidad, copia y almacenamiento
+2973	Acerca de MFit
+2974	Instalación, estado y versión
+2975	Volver a Ajustes
+2976	Almacenamiento casi lleno. Exporta antes una copia.
+2977	Bol de skyr
+2978	Skyr, frutos rojos y avena
+2979	Proteína + carbohidratos
+2980	Pollo, arroz y verduras
+2981	Tostada con huevo
+2982	Huevos, tostada integral y pepino
+2983	Proteína + carbohidratos + grasa
+2984	Quark con plátano
+2985	Quark desnatado, plátano y crema de frutos secos
+2986	Wrap de lentejas
+2987	Lentejas, wrap y verduras
+2988	Proteína vegetal + carbohidratos
+2989	● Entreno en marcha desde
+2990	ENTRENO PRO
+2991	Entreno en vivo
+2992	Empieza un entreno y añade cada serie. Sigue ahí aunque recargues la página.
+2993	Aún no hay ejercicios añadidos.
+2994	segundos fijados
+2995	RÉCORDS PERSONALES
+2996	Mejores marcas y fuerza
+2997	Tus pesos más altos, el 1RM estimado y cómo han cambiado.
+2998	Progreso de fuerza en
+2999	Elige un ejercicio que hayas entrenado al menos dos días.
+3000	ANÁLISIS CORPORAL
+3001	Cuerpo y progreso
+3002	Peso y medidas: la tendencia, no los días sueltos.
+3003	Último peso
+3004	Última cintura
+3005	Mediciones
+3006	Abrir medidas corporales
+3007	Exportar datos
+3008	El peso corporal sube y baja, y es normal. Mídete solo si te ayuda y te sienta bien.
+3009	RECUPERACIÓN PRO
+3010	Recuperación y carga
+3011	p. ej., mucho fútbol, día largo de clase…
+3012	Una nota rápida sobre el estrés y cómo te sientes, además de sueño, energía y agujetas.
+3013	Estrés (1–10)
+3014	Cómo te sientes (1–10)
+3015	NUTRICIÓN PRO
+3016	¿Qué encaja aún hoy?
+3017	Una guía según los registros de hoy y tus objetivos. No tienes que clavarlo todo.
+3018	Tu hambre, tu entreno y cómo te sientes cuentan más que cualquier número suelto.
+3019	COMPRA INTELIGENTE
+3020	Todos tus productos e ingredientes están en una sola lista de la compra. Los registros Pro antiguos también están ahí.
+3021	TU PANEL
+3022	Personalizar inicio
+3023	Muestra u oculta secciones de tu página de inicio. Tu elección se guarda en este dispositivo.
+3024	Puedes recuperar cualquier sección cuando quieras.
+3025	RENDIMIENTO MENSUAL
+3026	Informe mensual
+3027	Exporta tus datos de nutrición, entreno y recuperación en un archivo CSV.
+3028	Exportar informe mensual
+3029	Guardar todos los datos Pro
+3030	El archivo se crea directamente en tu dispositivo.
+3031	No se ha podido guardar. Tu entreno sigue ahí como borrador. Comprueba el almacenamiento.
+3032	minutos. Tus series están en tu historial de entrenos.
+3033	Se acabó el descanso. ¿Listo para la siguiente serie?
+3034	Descansando…
+3035	Temporizador en pausa
+3036	segundos fijados.
+3037	Para {} necesitas al menos dos días distintos con pesos.
+3038	este ejercicio
+3039	1RM estimado {} kg
+3040	Tendencia de fuerza de {} en kilogramos
+3041	Peso de entreno
+3042	1RM estimado
+3043	la mejor serie de cada día
+3044	Mejor peso: {} kg
+3045	kg ({} × {})
+3046	Aún no hay mejores marcas. Registra algunos ejercicios.
+3047	Todas tus mejores marcas en un solo lugar. Compara solo el mismo ejercicio hecho con la misma buena técnica.
+3048	Aún no hay pesos para un gráfico de fuerza.
+3049	{}: tu último peso es mayor que el anterior. Mantén una buena técnica.
+3050	Último ejercicio: {}. Compara peso y repeticiones durante varios entrenos y sube solo cuando tu técnica sea sólida.
+3051	Tu historial aparece tras tu primer entreno.
+3052	Aún no hay pesos. Puedes añadir tu peso en el perfil.
+3053	Introduce valores entre 1 y 10.
+3054	Último check-in: estrés
+3055	Cómo te sientes
+3056	Aún no hay check-in adicional.
+3057	Estrés
+3058	de tu objetivo
+3059	Registrado hoy
+3060	Idea para tu próxima comida

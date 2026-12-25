@@ -1,0 +1,430 @@
+1721	Mantén el cuerpo alineado y baja con control.
+1722	Remo en anillas
+1723	Mantén el cuerpo recto, lleva las anillas al pecho y vuelve despacio.
+1724	Al soltar el aire, bascula suavemente la pelvis y presiona la zona lumbar contra el suelo.
+1725	Baja despacio el talón y vuelve. Solo mientras la espalda siga estable.
+1726	Rodillas dobladas, levanta un poco los hombros. La zona lumbar sigue en el suelo. Termina la serie cuando pierdas el control.
+1727	Extensión de dedos con banda
+1728	Ponte una banda ligera alrededor de las yemas. Abre los dedos despacio contra ella y vuelve con control. No tiene que quemar.
+1729	Técnica y movilidad suaves
+1730	Hazlo suave y no canses los hombros.
+1731	Preparación del L-sit
+1732	Apóyate con los pies en el suelo o en un escalón. No encojas los hombros.
+1733	Movilidad de muñecas y hombros
+1734	Movimiento suave y sin dolor. No fuerces las posiciones finales.
+1735	Movimiento suave
+1736	Un paseo o algo de movilidad ligera. Sin trabajo de fuerza extra.
+1737	No hace falta entrenar fuerza ni skills. Un paseo o algo de movimiento suave es opcional.
+1738	Nivel
+1739	aguanta 3 segundos cada una
+1740	Túmbate boca arriba con las rodillas dobladas. Al soltar el aire, bascula suavemente la pelvis para acercar la zona lumbar al suelo. Sigue respirando.
+1741	Túmbate boca arriba, levanta despacio un pie unos centímetros y vuelve a apoyarlo. Pelvis y espalda quietas.
+1742	Piernas a noventa grados. Baja despacio un talón al suelo y vuelve. Solo mientras la espalda siga estable.
+1743	segundos
+1744	Rodillas dobladas, hombros algo separados del suelo, zona lumbar abajo. Sigue respirando. Más adelante, estira una pierna y luego las dos.
+1745	Registrar en el entreno
+1746	Hecho
+1747	Marcar como hecho
+1748	Reiniciar este día
+1749	Piernas + core
+1750	aprox. 40–55 minutos
+1751	Calentamiento
+1752	minutos
+1753	caminando o en bici con calma, luego 10 sentadillas suaves, 8 bisagras de cadera sin peso y 10 elevaciones de gemelos.
+1754	segundos en ejercicios de pierna, 45–60 segundos en core. Primero piernas, luego bird dog, plancha lateral y dead bug. Mantén el control y termina cada serie con unas 2 buenas repeticiones en reserva. Para si duele.
+1755	Hoy toca recuperar. No tienes que ponerte al día con nada.
+1756	Agarre y fuerza de manos
+1757	Objetivo: agarrar y colgarte más tiempo. Mantén el control y no sigas hasta que falle el agarre.
+1758	Si aún no puedes colgarte mucho, apoya los pies en un cajón y usa toda la ayuda que necesites. Suma 2–5 segundos cuando las dos series salgan firmes.
+1759	Farmer hold / paseo del granjero
+1760	Mancuernas ligeras, de pie y erguido, muñecas rectas, hombros quietos. Elige un peso que puedas dejar con seguridad.
+1761	Extensión de dedos
+1762	Abre los dedos contra una banda ligera. Así entrenas los músculos opuestos al agarre.
+1763	Descansa 60–90 segundos entre series de agarre. Para si te duele el hombro, el codo o la muñeca. No fuerces suspensiones largas ni a un brazo.
+1764	Elegir día de entreno
+1765	TU PLAN DE ENTRENO PERSONAL
+1766	Mejora técnica, tensión corporal y fuerza paso a paso.
+1767	Sesiones principales
+1768	Enfoque en core
+1769	Técnica de pino
+1770	Esta semana: {} de {} ejercicios hechos
+1771	Progresión de core
+1772	tu nivel actual
+1773	Empiezas en el nivel 1. Sube solo cuando tengas control total y no tengas que hacer trampa.
+1774	Nivel actual
+1775	Regla técnica importante
+1776	En el hollow hold, acorta el movimiento o termina la serie en cuanto se despegue la zona lumbar. No aguantes la respiración. Haz el pino solo si puedes bajar con seguridad y no te duelen los hombros, el cuello ni las muñecas. No hagas fondos mientras tus hombros no estén estables.
+1777	Plan de calistenia y core
+1778	Cargando plan de entreno…
+1779	Por tiempo, con descansos cortos
+1780	Una tarea nueva cada minuto
+1781	Todas las rondas posibles
+1782	Hollow hold
+1783	Cuerpo entero sin material
+1784	Corto e intenso
+1785	Sentadillas con salto
+1786	EMOM de fuerza
+1787	Piernas y core
+1788	Clásico
+1789	Círculos grandes y lentos. Cambia de sentido a la mitad.
+1790	Gira desde el centro, la cadera sigue mirando al frente.
+1791	Balanceos sueltos adelante y atrás. Agárrate si te tambaleas.
+1792	Rodillas a la altura de la cadera, torso erguido.
+1793	Despacio y solo tan abajo como te siente bien.
+1794	Da un paso largo y baja despacio la rodilla de atrás.
+1795	Muévete con la respiración: redondea la espalda y luego arquéala suavemente.
+1796	Brazos rectos. Solo se mueven los omóplatos.
+1797	Saltitos elásticos desde los tobillos.
+1798	Lleva la cadera muy atrás, rodillas sueltas. Sin rebotes.
+1799	Lleva el talón al glúteo, con la rodilla hacia abajo.
+1800	Aprieta los glúteos y empuja suavemente la cadera hacia delante.
+1801	El talón de atrás sigue en el suelo, rodilla recta.
+1802	Abre bien los brazos, hombros bajos, respira despacio.
+1803	Siéntate sobre los talones, brazos largos, apoya la frente abajo.
+1804	Junta las plantas y deja que las rodillas caigan solas.
+1805	La cadera sigue en el suelo. Sube solo hasta donde le guste a tu espalda.
+1806	Manos en un banco, cadera sobre las rodillas. Deja bajar el pecho despacio.
+1807	Lleva suavemente el brazo por delante del pecho. Mantén el hombro bajo.
+1808	Mano detrás de la cabeza, lleva suavemente el codo hacia el centro.
+1809	A cuatro patas, abre un brazo hacia el techo y sigue la mano con la mirada.
+1810	Espalda contra la pared. Sube los brazos despacio y junta los omóplatos al bajar.
+1811	Palmas en el suelo, lleva el peso despacio hacia delante.
+1812	Talones en el suelo. Empuja suavemente las rodillas hacia fuera con los codos.
+1813	Despacio de lado a lado, la otra pierna sigue recta.
+1814	Pon un tobillo sobre la otra rodilla y acerca el muslo hacia ti.
+1815	Estirar tren superior
+1816	Antes de los días de tren superior
+1817	Círculos de brazos
+1818	Gato-vaca
+1819	Rotación torácica
+1820	Estirar dorsales
+1821	Estirar pecho
+1822	Estirar hombro posterior
+1823	Estirar tríceps
+1824	Estirar muñecas
+1825	Cobra
+1826	Postura del niño
+1827	Ángeles en la pared
+1828	Estirar tren inferior
+1829	Antes de los días de tren inferior
+1830	Balanceo de piernas
+1831	Sentadilla profunda
+1832	Estirar flexores de cadera
+1833	Zancada lateral
+1834	Estirar isquiotibiales
+1835	Estirar cuádriceps
+1836	Mariposa
+1837	Estirar glúteos
+1838	Estirar gemelos
+1839	Giros de torso
+1840	Calentamiento de fútbol
+1841	Piernas y tobillos
+1842	Elevación de rodillas de pie
+1843	Saltos pogo
+1844	Estiramiento final
+1845	Después de entrenar
+1846	Soltar la espalda
+1847	Tras mucho tiempo sentado
+1848	Rutina de noche
+1849	Tranquila, antes de dormir
+1850	Editar rutina
+1851	Rutina propia
+1852	p. ej., después del fútbol
+1853	Tu rutina
+1854	Borrar rutina
+1855	más corto
+1856	más largo
+1857	subir
+1858	Toca arriba los ejercicios que quieras.
+1859	Hasta 15 ejercicios.
+1860	añadido
+1861	Rutina borrada
+1862	Mi rutina
+1863	Termina primero tu entreno actual.
+1864	Tu propia rutina
+1865	La figura muestra cada movimiento y el coach lo anuncia.
+1866	Voz del coach activada
+1867	Probar voz
+1868	Debes notar un estiramiento, nunca dolor.
+1869	Intervalos de carrera
+1870	La voz te dice cuándo correr rápido y cuándo ir suave
+1871	Resistencia de partido
+1872	Rápido
+1873	Trote suave
+1874	Potencia de sprint
+1875	Sprint
+1876	Principiante
+1877	Minutos de ritmo
+1878	Ligero
+1879	un minuto
+1880	minuto
+1881	Carrera de calentamiento
+1882	Carrera de calentamiento. {}, con calma.
+1883	Tan suave que puedas hablar.
+1884	Última ronda.
+1885	Vuelta a la calma
+1886	Muy bien. Ahora, trote suave para acabar.
+1887	Respira despacio y deja que bajen las pulsaciones.
+1888	Deja la pantalla encendida, por ejemplo en un brazalete.
+1889	Estás cuidando: {}. Correr rápido carga esa zona, así que hoy mejor sáltatelo.
+1890	Calentamiento y vuelta a la calma
+1891	Intervalos propios
+1892	¿Se oye?
+1893	La voz funciona. Si no la oyes, sube el volumen y revisa el interruptor de silencio lateral.
+1894	Tu móvil no reproduce la voz ahora mismo. Cierra MFit por completo y vuelve a abrirla. Los pitidos y el temporizador siguen funcionando.
+1895	Activo (s)
+1896	Carga
+1897	Añade al menos un ejercicio.
+1898	Hasta 12 ejercicios.
+1899	Prepárate
+1900	Ronda {} de
+1901	Ronda
+1902	Voz del coach
+1903	Terminar
+1904	Descanso, ahora viene
+1905	rep., luego descansa hasta el próximo minuto
+1906	Siguiente
+1907	Ronda hecha ({})
+1908	Empezar ya
+1909	Quitar ronda
+1910	Saltar
+1911	Allá vamos.
+1912	Primer ejercicio
+1913	Descanso. Siguiente
+1914	Ya.
+1915	Cambia de lado.
+1916	Cambia de lado
+1917	Quedan diez segundos.
+1918	Enseguida seguimos.
+1919	La voz del coach está activada.
+1920	Ronda {} hecha.
+1921	Hecho. ¡Gran carrera!
+1922	Kilómetros (opcional)
+1923	No guardar
+1924	¿Ya has terminado?
+1925	¡Hecho!
+1926	Seguir corriendo
+1927	¿Salir sin guardar esta carrera?
+1928	Revisa la distancia.
+1929	Carrera guardada: {} min
+1930	Ya estás listo. Ahora va en serio.
+1931	Terminado. Bien hecho.
+1932	Listo para entrenar
+1933	min hechos
+1934	Hecho. ¡Muy bien!
+1935	en {} min
+1936	Sumar otra ronda
+1937	¿Salir sin guardar este entreno?
+1938	No se ha podido cargar la nube. Comprueba tu internet y recarga la página.
+1939	Sesión iniciada
+1940	Cuidado: los datos de este dispositivo pertenecen a otra cuenta. No los guardes aquí. Restaura primero la copia en la nube correcta.
+1941	Sesión iniciada. Antes de la primera subida, confirma que los datos de este dispositivo son tuyos.
+1942	Has iniciado sesión como {}. Los datos de este dispositivo están vinculados a esta cuenta.
+1943	Usuario de MFit
+1944	El correo o la contraseña no son correctos.
+1945	Confirma primero el enlace de tu correo.
+1946	Este correo ya tiene una cuenta. Inicia sesión.
+1947	Demasiados intentos. Espera unos minutos.
+1948	No se puede conectar con el servidor. Comprueba tu internet e inténtalo de nuevo.
+1949	Esta dirección de correo no es válida.
+1950	La contraseña es demasiado débil.
+1951	Un momento…
+1952	La restauración segura no está disponible. Actualiza la app.
+1953	Introduce un correo y una contraseña de al menos 8 caracteres.
+1954	Lee la política de privacidad y confirma expresamente el tratamiento opcional de tus datos de salud.
+1955	Consentimiento expreso para el tratamiento y el almacenamiento opcional en la nube de los datos de salud que introduzcas, según el art. 9(2)(a) del RGPD.
+1956	Cuenta creada y sesión iniciada.
+1957	Confirma el enlace de tu correo. Después podrás iniciar sesión.
+1958	Introduce tu correo y tu contraseña.
+1959	Sesión iniciada, pero los datos de este dispositivo pertenecen a otra cuenta. Las subidas están bloqueadas hasta que restaures la copia correcta.
+1960	Introduce primero tu correo.
+1961	Si esta dirección tiene una cuenta, te hemos enviado un enlace para restablecer la contraseña.
+1962	Inicia sesión primero.
+1963	Antes de subir a la nube, tienes que aceptar expresamente el tratamiento de tus datos de salud.
+1964	Subida bloqueada: los datos de este dispositivo pertenecen a otra cuenta. Restaura primero la copia en la nube de esta cuenta.
+1965	Los datos de este dispositivo aún no están vinculados a ninguna cuenta. ¿Vincularlos a {} y guardarlos allí?
+1966	No hay datos de MFit en este dispositivo.
+1967	Consentimiento expreso según el art. 9(2)(a) del RGPD para los datos de salud que has elegido.
+1968	Copia en la nube guardada, pero no se ha podido guardar el vínculo con tu cuenta. Confírmalo de nuevo la próxima vez.
+1969	Copia en la nube guardada ({} elementos). Los datos de este dispositivo están vinculados a esta cuenta.
+1970	ATENCIÓN: esto borra para siempre tu cuenta MFit y la copia en la nube. Los datos de este dispositivo se conservan. ¿Continuar?
+1971	Para confirmar, escribe LÖSCHEN exactamente así.
+1972	Cancelado. No ha cambiado nada.
+1973	No podemos asegurar que la cuenta se haya borrado.
+1974	Tu cuenta MFit y tus datos en la nube se han borrado. Los datos de este dispositivo siguen aquí.
+1975	¿Cargar los datos en la nube de esta cuenta en este dispositivo? Reemplazan los datos de MFit de aquí. MFit hace antes una copia de seguridad.
+1976	Esta cuenta aún no tiene copia en la nube.
+1977	La copia en la nube no es válida.
+1978	Copia en la nube del {} cargada. MFit se está reiniciando…
+1979	La nube no está disponible ahora
+1980	Introduce primero el nombre de un alimento.
+1981	No se ha podido guardar. Comprueba el almacenamiento.
+1982	quitar de favoritos
+1983	Aún no hay favoritos guardados.
+1984	Favoritos guardados
+1985	Aún no hay registros anteriores.
+1986	TU REGISTRO RÁPIDO
+1987	Alimentos favoritos
+1988	Guarda como plantillas los alimentos que más usas y añádelos más rápido.
+1989	Navegación principal
+1990	TUS DATOS
+1991	Informes y copia
+1992	Consulta tus registros o guárdalos.
+1993	Informe mensual en CSV
+1994	Copia de datos en JSON
+1995	El informe mensual no está disponible ahora mismo.
+1996	La copia no está disponible ahora mismo.
+1997	Buscar favoritos o alimentos recientes
+1998	Buscar alimentos favoritos
+1999	Gestionar secciones
+2000	Cerrar todo
+2001	Abrir todo
+2002	Abrir sección
+2003	Cerrar sección
+2004	EQUILIBRIO MUSCULAR
+2005	Tus series de los últimos 7 días. Es un resumen, no una norma.
+2006	ASISTENTE INTELIGENTE MFIT
+2007	Asistente de nutrición
+2008	Pregunta sobre los registros de hoy. Las respuestas salen de tus propios datos y de reglas sencillas, no de una IA externa.
+2009	¿Qué quieres saber?
+2010	¿Cómo va mi proteína hoy?
+2011	¿Qué podría comer ahora?
+2012	¿Qué me va bien después de entrenar?
+2013	¿Es equilibrada mi comida de hoy?
+2014	¿Qué debo saber sobre las bebidas?
+2015	Ver respuesta
+2016	Elige una pregunta y toca «Ver respuesta».
+2017	Esto no es consejo médico, y no hay reglas automáticas de calorías ni de dietas.
+2018	HISTORIAL DE ESCANEO
+2019	Productos escaneados hace poco
+2020	Los últimos códigos de barras que has escaneado en este dispositivo. Toca uno para usar su nombre.
+2021	Borrar historial de escaneo
+2022	Tus hitos de entreno
+2023	Las insignias premian estar activo, nunca comer menos ni pesar menos.
+2024	series en los últimos 7 días. Un músculo que no has entrenado no está «descuidado». Recuperar también cuenta.
+2025	Aún no hay series en los últimos 7 días.
+2026	Hoy llevas {} g de proteína.{} Si aún tienes hambre, skyr, quark, huevos, alubias o una comida normal con proteína son buenas opciones.
+2027	Tu objetivo es de {} g.
+2028	Aún no has puesto un objetivo de proteína.
+2029	Prueba un bol de skyr con plátano y avena, una tostada con huevo o un bol de arroz con pollo o tofu y verduras. Elige lo que te guste y vaya con tu hambre.
+2030	Después de entrenar va bien una comida normal con carbohidratos y proteína, p. ej., arroz con huevo, pollo o tofu, o quark o skyr con fruta y pan. Bebe cuando tengas sed y descansa.
+2031	Hoy has registrado unas {} kcal, {} g de proteína, {} g de carbohidratos y {} g de grasa. Es tan completo como lo que hayas introducido.
+2032	Normalmente basta con agua. En entrenos largos o con mucho sudor pueden ayudar más líquido y electrolitos. Guíate por la sed, el tiempo y el esfuerzo. Las bebidas energéticas no sustituyen ni el agua ni el sueño.
+2033	Aún no hay escaneos guardados.
+2034	Último escaneo elegido. Revisa los valores y la ración.
+2035	¿Borrar el historial de escaneo local?
+2036	Introduce un código de barras de 8 a 14 dígitos.
+2037	Primer registro
+2038	Al menos un entreno registrado
+2039	Diez entrenos registrados
+2040	Cincuenta series registradas
+2041	Constancia
+2042	Entreno en siete días o más
+2043	Registro empezado
+2044	Comida registrada en cinco días o más
+2045	Oblicuos
+2046	Espalda alta
+2047	ver en 3D
+2048	Muévete con control, mantente estable y no te balancees.
+2049	D: modelo {}. Desliza para girarlo.
+2050	Desliza para girar
+2051	Cómo se hace
+2052	Añadir al entreno actual
+2053	Empezar un entreno con este ejercicio
+2054	Músculos principales
+2055	También trabajan
+2056	Reproducir
+2057	D no está disponible ahora
+2058	borrado
+2059	Buscar alimento
+2060	Lista
+2061	Prepara tu kebab, bol, hamburguesa y más
+2062	Introducir a mano
+2063	Recientes
+2064	Favoritos
+2065	Todas las categorías
+2066	añadir directamente
+2067	Productos de marca
+2068	Datos: Open Food Facts (ODbL), de 2021. Guíate siempre por el envase.
+2069	Encontrado en internet
+2070	Fuente: Open Food Facts. Compáralo con el envase.
+2071	No se han encontrado productos de marca.
+2072	Buscando productos de marca…
+2073	Buscar más en internet
+2074	Buscar «{}» en internet
+2075	No está en la lista. Busca en internet o introdúcelo a mano.
+2076	Lo que registres aparece aquí. La próxima vez será solo un toque.
+2077	Toca la estrella de un alimento y aparecerá aquí.
+2078	Guarda en tu diario una comida que repites. Luego podrás registrarla aquí con un toque.
+2079	Marcas populares
+2080	Categorías
+2081	ración
+2082	No tienes conexión. Los productos de marca necesitan internet.
+2083	La búsqueda de productos no responde. Inténtalo en un minuto o escanea el código de barras.
+2084	Editar registro
+2085	Menos
+2086	Más
+2087	Guardar cambios
+2088	★ Favorito
+2089	☆ A favoritos
+2090	Introduce una cantidad.
+2091	Registro actualizado
+2092	copiado de ayer
+2093	Guardar comida
+2094	p. ej., mi desayuno
+2095	Introduce un nombre.
+2096	Guardado. Lo encontrarás en «Comidas».
+2097	p. ej., huevos, arroz, quark
+2098	Se hace rápido
+2099	Crea tu propio plato
+2100	Platos para cocinar
+2101	¿Qué tienes en casa? (opcional)
+2102	Tu hambre importa más que el número. Si necesitas más después de entrenar, come más.
+2103	Para llevar
+2104	kcal hasta el objetivo
+2105	de proteína hasta el objetivo
+2106	Casi has llegado a tu objetivo. Si aún tienes hambre, come algo igualmente.
+2107	Sobre todo te falta proteína. Estas ideas te ayudan.
+2108	Esto encaja bien con lo que te queda hoy.
+2109	Ver las {} ideas
+2110	usa tus ingredientes
+2111	Aceleración
+2112	Los primeros 10 metros
+2113	Sprint 10 m
+2114	Esprinta a tope, con el cuerpo algo inclinado hacia delante. Descansa del todo entre carreras.
+2115	Sprint 20 m
+2116	Sal a tope desde parado. Para cuando notes que vas más lento.
+2117	Salto de longitud sin carrera
+2118	Salta con fuerza y cae suave sobre los dos pies.
+2119	Contacto rápido con el suelo, rodillas casi rectas.
+2120	Cambio de dirección
+2121	Frenar y arrancar de nuevo
+2122	Saltos de patinador
+2123	Salta de lado y aguanta la caída un momento. Rodilla sobre el pie.
+2124	Carrera de ida y vuelta
+2125	metros a un lado, 10 de vuelta, 5 al centro. Baja el cuerpo antes de girar.
+2126	Pasos laterales 10 m
+2127	Mantente bajo y no cruces los pies.
+2128	Cuerpo en línea, por lado.
+2129	Piernas resistentes
+2130	Protege isquiotibiales e ingle
+2131	Curl nórdico
+2132	Baja despacio y frena con las manos. Empieza con pocas, porque dan agujetas.
+2133	Por pierna. Mantén el pie delantero bien apoyado.
+2134	Por lado. Presiona hacia abajo con la pierna de arriba.
+2135	Aguanta un momento arriba y baja despacio.
+2136	s rápido, 15 suave
+2137	Diario de partidos
+2138	Test de sprint
+2139	Partidos
+2140	Registrar partido
+2141	Portería
+2142	goles
+2143	asistencia
+2144	Goles, minutos, notas
+2145	Cronométrate
+2146	Mejor tiempo en {} m
+2147	o 30 metros
+2148	Desde el 1 de julio
+2149	Después de cada partido, anota cómo ha ido. Verás en qué mejoras.
+2150	La próxima vez
