@@ -280,6 +280,8 @@ const CUT=[/(\n+)/,/( · | \| | • )/,null,/( – | → |: )/,/( \()/,/(; |, )/
 function work(s,lang,depth){
  if(depth>8||!LETTER.test(s))return s;
  const o=s.match(/^(\s*)([\s\S]*?)(\s*)$/);if(o[1]||o[3]){const k=known(lang,s);return k!==undefined?k:o[1]+work(o[2],lang,depth+1)+o[3];}
+ /* a date that was written before the language was changed */
+ const dt=s.match(/^(\d{1,2})\. (Jän|Jan|Feb|März|Apr|Mai|Juni|Juli|Aug|Sep|Okt|Nov|Dez)\.?$/);if(dt)return new Date(2026,Math.max(0,['Jän','Feb','März','Apr','Mai','Juni','Juli','Aug','Sep','Okt','Nov','Dez'].indexOf(dt[2])),+dt[1]).toLocaleDateString(LANGS[lang][1],{day:'numeric',month:'short'});
  let v=edges(s,lang);if(v!==undefined)return v;
  v=pattern(s,lang,depth);if(v!==undefined)return v;
  const q=s.match(/^([\d.,–×x ]*\d) ?(kg|g|mg|µg|ml|l|km|cm|m|Stück|EL|TL|Scheiben?|Dosen?|Packung(?:en)?|Min\.|Sek\.|Wdh\.|kcal) (?=\S)([\s\S]+)$/);if(q)return q[1]+' '+(exact(q[2],lang)??q[2])+' '+(lang==='ru'?low(work(q[3],lang,depth+1)):work(q[3],lang,depth+1));
