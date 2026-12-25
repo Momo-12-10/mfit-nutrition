@@ -6061,5 +6061,7 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.en={
 "Bei schlechtem Internet oder vollem Handy lädt die App jetzt von selbst neu.":"With slow internet or a full phone, the app now reloads by itself.",
 "Dieser Browser speichert nichts. Öffne MFit in Safari oder Chrome, nicht im privaten Modus.":"This browser saves nothing. Open MFit in Safari or Chrome, not in private mode.",
 "Bewegt sich wie ein Mensch":"Moves like a real person",
-"Die Figuren atmen, blinzeln und heben echt: langsam ablassen, kräftig hochdrücken.":"The figures breathe, blink and lift for real: lower slowly, push up strongly."
+"Die Figuren atmen, blinzeln und heben echt: langsam ablassen, kräftig hochdrücken.":"The figures breathe, blink and lift for real: lower slowly, push up strongly.",
+"Jetzt auch auf Türkisch":"Now in Turkish too",
+"Die ganze App spricht Türkisch. Umstellen kannst du sie in den Einstellungen.":"The whole app speaks Turkish. You can switch in the settings."
 };

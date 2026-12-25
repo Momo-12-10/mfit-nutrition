@@ -190,7 +190,7 @@
 1390	Son yedi günde antrenman hacmi
 1391	Antrenmanlarından antrenman yükü ve kişisel rekorlar.
 1392	Antrenmanlar
-1393	Çalışma setleri
+1393	Çalışma seti
 1394	Hacim
 1395	Antrenman hacmi
 1396	Hacim = set × tekrar × ağırlık. Ne kadar yaptığını kabaca gösterir. Makineler ve vücut ağırlığı egzersizleri zor karşılaştırılır.

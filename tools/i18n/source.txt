@@ -6486,3 +6486,5 @@
 6486	This browser saves nothing. Open MFit in Safari or Chrome, not in private mode.
 6487	Moves like a real person	Bewegt sich wie ein Mensch
 6488	The figures breathe, blink and lift for real: lower slowly, push up strongly.
+6489	Now in Turkish too	Jetzt auch auf Türkisch
+6490	The whole app speaks Turkish. You can switch in the settings.

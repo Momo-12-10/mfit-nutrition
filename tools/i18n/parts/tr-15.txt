@@ -584,3 +584,7 @@
 6484	MFit daha güvenilir başlıyor
 6485	İnternet yavaşsa veya telefon doluysa uygulama artık kendiliğinden yeniden yüklenir.
 6486	Bu tarayıcı hiçbir şey kaydetmiyor. MFit'i gizli modda değil, Safari veya Chrome'da aç.
+6487	Gerçek bir insan gibi hareket ediyor
+6488	Figürler nefes alıyor, göz kırpıyor ve gerçekten kaldırıyor: yavaş in, güçlü it.
+6489	Artık Türkçe de var
+6490	Tüm uygulama Türkçe konuşuyor. Ayarlardan değiştirebilirsin.

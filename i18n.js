@@ -279,7 +279,7 @@ function pattern(s,lang,depth){
 const CUT=[/(\n+)/,/( · | \| | • )/,null,/( – | → |: )/,/( \()/,/(; |, )/,/( \+ | \/ | & | × )/,/( und | oder | mit )/];
 function work(s,lang,depth){
  if(depth>8||!LETTER.test(s))return s;
- const o=s.match(/^(\s*)([\s\S]*?)(\s*)$/);if(o[1]||o[3])return o[1]+work(o[2],lang,depth+1)+o[3];
+ const o=s.match(/^(\s*)([\s\S]*?)(\s*)$/);if(o[1]||o[3]){const k=known(lang,s);return k!==undefined?k:o[1]+work(o[2],lang,depth+1)+o[3];}
  let v=edges(s,lang);if(v!==undefined)return v;
  v=pattern(s,lang,depth);if(v!==undefined)return v;
  const q=s.match(/^([\d.,–×x ]*\d) ?(kg|g|mg|µg|ml|l|km|cm|m|Stück|EL|TL|Scheiben?|Dosen?|Packung(?:en)?|Min\.|Sek\.|Wdh\.|kcal) (?=\S)([\s\S]+)$/);if(q)return q[1]+' '+(exact(q[2],lang)??q[2])+' '+(lang==='ru'?low(work(q[3],lang,depth+1)):work(q[3],lang,depth+1));
@@ -332,7 +332,7 @@ for(const k of ['alert','confirm','prompt']){const f=window[k];if(f)window[k]=fu
 {const C=window.CanvasRenderingContext2D?.prototype;if(C)for(const k of ['fillText','measureText']){const f=C[k];C[k]=function(t,...r){return f.call(this,tr(String(t)),...r);};}}
 window.mfitTr=(s,lang)=>tr(s,lang);/* Turkish has a dotted and a dotless i, and many type without the special letters */
 const plain=s=>String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ı/g,'i');
-window.mfitBoth=s=>{const t=tr(String(s));return active()==='de-AT'?String(s):String(s)+' '+t+(active()==='tr'?' '+t.toLocaleLowerCase('tr')+' '+plain(t):'');};
+window.mfitBoth=s=>{const t=tr(String(s));return active()==='de-AT'?String(s):String(s)+' '+t+(active()==='tr'?' '+t.toLocaleLowerCase('tr')+' '+t.toLocaleLowerCase('tr').replace(/ı/g,'i')+' '+plain(t):'');};
 /* typed words back to German, so that search, ingredients and exclusions work in every language */
 let back={};window.mfitDe=s=>{const l=active();if(l==='de-AT')return s;const t=window.mfitI18n?.[l];if(!t)return s;if(!back[l]){const m=back[l]=new Map();for(const k in t){const v=l==='tr'?plain(t[k]):t[k].toLowerCase();if(k.length<40&&!m.has(v))m.set(v,k);}}
  const q=l==='tr'?plain(s).trim():String(s).trim().toLowerCase();return back[l].get(q)||back[l].get(q.replace(/s$/,''))||back[l].get(q+'s')||s;};window.mfitLang=()=>{const a=active();return a==='de-AT'?'de':a;};window.mfitLocale=()=>LANGS[active()]?.[1]||'de-AT';window.mfitTrNode=n=>scan(n,active());

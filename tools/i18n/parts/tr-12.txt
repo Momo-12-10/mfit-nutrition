@@ -413,13 +413,13 @@
 4913	ör.
 4914	GEÇMİŞ
 4915	TOPARLANMA HEDEFİ
-4916	FORMDA
+4916	FIT
 4917	BİREYSEL
 4918	GİZLİ
 4919	Gizli
 4920	isteğe bağlı
 4921	Performans
-4922	Senin {}
+4922	{} özetin
 4923	Ayın özeti: {}
 4924	Siyah fasulye
 4925	Un
@@ -427,7 +427,7 @@
 4927	Tavuk
 4928	Triceps surae
 4929	Gluteus maximus
-4930	English
+4930	İngilizce
 4931	Rusça
 4932	Bel_cm
 4933	Gogus_cm

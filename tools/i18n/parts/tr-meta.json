@@ -26,8 +26,8 @@
   "Protein baut Muskeln auf und repariert sie. Für Leute, die trainieren, nennen Fachgesellschaften meist 1,4 bis 2 g pro kg Körpergewicht am Tag, gut verteilt auf die Mahlzeiten.": "Protein kasları yapar ve onarır. Antrenman yapanlar için uzman kuruluşlar genelde günde vücut ağırlığının kilosu başına 1,4 ila 2 g önerir, öğünlere iyi dağıtılmış olarak.",
   "Dein Ziel in MFit: **{} g**.": "MFit'teki hedefin: **{} g**.",
   "Heute sind es {} von {} g Ballaststoffen. Viel davon steckt in Vollkornbrot, Haferflocken, Linsen, Beeren und Gemüse. Steigere dich langsam und trink genug dazu.": "Bugünkü lifin: {} / {} g. Tam buğday ekmeği, yulaf, mercimek, orman meyveleri ve sebzede bol bulunur. Yavaşça artır ve yeterince iç.",
-  "Heute steht **{}** an, etwa {} Bereit?": "Bugün sırada **{}** var, yaklaşık {} Hazır mısın?",
-  "Heute: **{}**, etwa {}": "Bugün: **{}**, yaklaşık {}",
+  "Heute steht **{}** an, etwa {} Bereit?": "Bugün sırada **{}** var, yaklaşık {}. Hazır mısın?",
+  "Heute: **{}**, etwa {}": "Bugün: **{}**, yaklaşık {}.",
   "Gespeichert: {} kg. Wichtig ist nur der Verlauf über Wochen, nicht der einzelne Tag.": "Kaydedildi: {} kg. Önemli olan tek bir gün değil, haftalar içindeki gidişat.",
   "**{} kg** für heute speichern?": "Bugün için **{} kg** kaydedeyim mi?",
   "**{} ml Wasser** eintragen?": "**{} ml su** ekleyeyim mi?",
@@ -53,8 +53,6 @@
   "Kurze Tour": "Kısa tur",
   "Jetzt auch auf Französisch": "Artık Fransızca da var",
   "Die ganze App spricht Französisch. Umstellen kannst du sie in den Einstellungen.": "Tüm uygulama Fransızca konuşuyor. Ayarlardan değiştirebilirsin.",
-  "Jetzt auch auf Türkisch": "Artık Türkçe de var",
-  "Die ganze App spricht Türkisch. Umstellen kannst du sie in den Einstellungen.": "Tüm uygulama Türkçe konuşuyor. Ayarlardan değiştirebilirsin.",
   "1 Tag eingetragen": "1 gün kayıtlı",
   "{} Tage eingetragen": "{} gün kayıtlı",
   "noch offen": "henüz kazanılmadı",
@@ -113,7 +111,14 @@
   "8-TAGE-REPORT": "8 GÜNLÜK RAPOR",
   "8-Tage-Trainingsplan": "8 günlük antrenman planı",
   "8-Tage-Ernährungsplan": "8 günlük beslenme planı",
-  "8-Tage Calisthenics": "8 günlük kalistenik"
+  "8-Tage Calisthenics": "8 günlük kalistenik",
+  "Mein {}": "{} özetim",
+  "Pause erst nach allen {} Übungen": "{} egzersizin hepsinden sonra dinlen",
+  "Pause erst nach beiden Übungen": "iki egzersizden sonra dinlen",
+  "Das war dein {}": "{} böyle geçti",
+  "Geschafft am {}": "Kazanıldı: {}",
+  "{} Einträge für {}": "{} kayıt: {}",
+  "{} Eintrag für {}": "{} kayıt: {}"
  },
  "plural": {
   "Übung": {

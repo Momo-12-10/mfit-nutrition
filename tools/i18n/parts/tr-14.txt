@@ -274,7 +274,7 @@
 5724	Kayıt kontrolü saati
 5725	Hatırlatıcı ekle
 5726	Deneme mesajı gönder
-5727	Zaten bir şey kaydettiysen mesaj sana sadece kısa bir aferin der. Bunu telefonun kendisi kontrol eder. Sunucu sadece saatleri bilir.
+5727	Zaten bir şey kaydettiysen mesaj sana sadece kısa bir aferin gösterir. Bunu telefonun kendisi kontrol eder. Sunucu sadece saatleri bilir.
 5728	Bu olmadı.
 5729	Bildirimleri kapatıp yeniden aç.
 5730	Yolda. Birazdan gelir.

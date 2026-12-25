@@ -423,7 +423,7 @@
 5423	Ben varım
 5424	Bugünlük tamam
 5425	Tüm günleri gör
-5426	30'unun da hepsi tamam. Yıla ne güzel bir başlangıç!
+5426	30'u da tamam. Yıla ne güzel bir başlangıç!
 5427	Sonraki meydan okuma 1 Ocak'ta başlıyor.
 5428	Şu an bir yerini koruyorsun. Ağrıtan her şeyi atla ve onun yerine yürüyüşe çık.
 5429	İşaretlemek için bir güne dokun. Kaçırdığın günleri telafi edebilirsin. 24 günden itibaren rozeti alırsın.

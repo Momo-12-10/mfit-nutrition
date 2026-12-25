@@ -362,7 +362,7 @@
 3562	Daha az yağlı
 3563	Daha yüksek enerji ve yağ
 3564	Bütçe dostu
-3565	daha büyük öğünler
+3565	daha büyük öğün
 3566	seçmek için dokun
 3567	Süt ürünleri / süt proteini
 3568	Laktoz (süt şekeri)

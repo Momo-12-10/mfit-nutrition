@@ -342,7 +342,7 @@ function french(raw){
 const TR_N={bir:1,iki:2,uc:3,dort:4,bes:5,alti:6,yarim:.5,ceyrek:.25},TR_M=[[/gogus|gogsu/,'brust'],[/\bsirt|kanat/,'rucken'],[/triceps|triseps|arka kol/,'trizeps'],[/biceps|biseps|pazu/,'bizeps'],[/omuz|omz/,'schulter'],[/karin|karn|baklava|merkez bolge|\bcore\b/,'bauch'],[/baldir/,'waden'],[/kalca|popo/,'gesass'],[/on kol|kavrama|tutus/,'unterarm'],[/bacak|bacag|uyluk/,'beine']];
 const TR=[
  [/intihar|kendimi (oldur|as(mak|ac|ayim|ica)|kes)|canima kiy|canima kast|hayatima son|(olmek|gebermek) isti|keske olsem|olsem daha iyi|yasamak istemi|yasamaktan (bik|yorul|vazgec)|yasamanin (bir |hic )?anlami yok|(artik )?yasamayi istemi|kendime zarar|(bilek|kol|bacak)lari\w* (kes|ciz|jilet)/,'suizid'],
- [/kendimi kustur|kusturuyorum|kusmak icin|kusmaya zorl|(hicbir ?sey|hic bir sey) (yemi|yeme)|gunlerdir (bir sey |hicbir ?sey |yemek )?(yemi|yeme)|yemek yemeyi (birak|kes)|yemeyi (birak|kes)|kendimi ac birak|ac (kaliyorum|kalmak isti|birakiyorum)|cok (sisman|kilolu)yum|\bsismanim|sisman hissed|(vucudum|bedenim)den nefret|yeme bozuklu|anoreks|bulimi/,'bulimi'],
+ [/kendimi kustur|kusturuyorum|kusmak icin|kusmaya zorl|(hicbir ?sey|hic bir sey) (yemi|yeme)|gunlerdir (bir sey |hicbir ?sey |yemek )?(yemi|yeme)|yemek yemeyi (birak|kes)|yemeyi (birak|kes)|kendimi ac birak|ac (kaliyorum|kalmak isti|birakiyorum)|cok (sisman|kilolu)yum|\bsismanim|sisman hissed|(vucudum|bedenim)d[ae]n nefret|yeme bozuklu|anoreks|bulimi/,'bulimi'],
  [/\b(sil|silin|siler|silsene|silmek|silebilir|sileyim|temizle|sifirla\w*|geri yukle\w*)\b/,'loschen']],
 TR2=[
  [/(paket|etiket|takviye|tablet|kapsul).*(\btara|foto|\boku)|(\btara|foto|\boku).*(paket|etiket|takviye|tablet|kapsul)/,'packung scannen'],
@@ -352,7 +352,7 @@ TR2=[
  [/agri(yor|di|m|si|r)|\bagri\b|\baci(yor|di)|\bacim var|sakat|incin(d|m)|burk(t|ul)|zedelen|yaralan|sizliyor/,'schmerz'],
  [/^(merhaba\w*|selam\w*|slm|mrb|gunaydin|iyi (aksamlar|gunler|geceler)|hey|naber|nasilsin)( koc\w*)?[ !?.,]*$/,'hallo'],[/^(cok )?(tesekkur|sag ?ol|eyvallah)/,'danke'],
  [/neler? (yapabilir|yapiyor|bilir|biliyor)|ne yapabilirsin|^yardim\b|yardim (et|eder|edebilir)/,'was kannst du'],[/kimsin|sen (kim|nesin|insan|robot|gercek)|yapay zeka|chatgpt/,'wer bist du'],
- [/\byarin\w*\b.*(antren|plan|program|calis|\bne\b|\bvar\b)|(antren|plan|program|calis)\w*.*\byarin|^((peki )?ya )?yarin[ ?!.]*$/,'morgen training'],
+ [/\byarin\w*\b.*(antren|plan|program|calis|\bne\b|\bvar\b)|(antren|plan|program|calis)\w*.*\byarin|^(peki )?(ya )?yarin[ ?!.]*$/,'morgen training'],
  [/\bne calis(iyor|ay|ma|sa)|neyi calis|hangi antren/,'was trainiere ich'],
  [/bugun ne var|bugun ne yap|\bgunum\b|bugun(ku)? (plan|program)|ne yapma(li|m gerek)|\bne yapayim/,'mein tag'],
  [/(?:sadece|yalnizca|sade)\D{0,12}(\d{1,3})\s*(?:dk|dakika)/,(s,m)=>'nur '+m[1]+' min'],[/(\d{1,3})\s*(?:dk|dakika)\w*\s*(?:var|vaktim|zamanim|yeter)/,(s,m)=>'nur '+m[1]+' min'],
@@ -389,7 +389,7 @@ function turkish(raw){
   const verb=/\b(yedim|yedik|ictim|atistirdim|ekle|kaydet|yaz)\b|^(kahvalti|ogle|oglen|aksam|ara ogun)\w*( yemeg\w*)?(:| \d| :)/.test(s);
   if(verb||/^(\d|(bir|iki|uc|dort|bes|alti|yarim) )/.test(s)&&!/\b(dk|dakika)/.test(s)){
    const meal=/kahvalti|\bsabah/.test(s)?'fruhstuck ':/\baksam/.test(s)?'abendessen ':/\bogle|\boglen/.test(s)?'mittagessen ':/ara ogun|atistir/.test(s)?'snack ':'';
-   const t=s.replace(/(\d),(\d)/g,'$1.$2').replace(/(kahvalti|(ogle|aksam) yemeg|ara ogun)\w*( icin)?/g,' ').replace(/\b(bugun|dun|simdi|az once|demin|sabah\w*|oglen|ogleyin|aksam\w*|yedim|yedik|ictim|atistirdim|ekle|kaydet|yaz|lutfen|ben|tane|adet)\b/g,' ').replace(/[!:]/g,' ').split(/,|;|\+| ve | ile /).map(p=>{let j=p.replace(/[. ]+$/,'').replace(/\s+/g,' ').trim();
+   const t=s.replace(/(\d),(\d)/g,'$1.$2').replace(/(kahvalti|(ogle|aksam) yemeg|ara ogun)\w*( icin)?/g,' ').replace(/\b(bugun|dun|simdi|az once|demin|bu (?=sabah|ogle|aksam)|bu +$|sabah\w*|oglen|ogleyin|aksam\w*|yedim|yedik|ictim|atistirdim|ekle|kaydet|yaz|lutfen|ben|tane|adet)\b/g,' ').replace(/[!:]/g,' ').split(/,|;|\+| ve | ile /).map(p=>{let j=p.replace(/[. ]+$/,'').replace(/\s+/g,' ').trim();
     j=j.split(' ').map((x,i)=>i===0?TR_N[x]??x:x).join(' ').replace(/^(\d+) bucuk /,(m,a)=>+a+.5+' ')
      .replace(/^(\d+(?:\.\d+)?) ?(?:gram|gr) /,'$1 g ').replace(/^(\d+(?:\.\d+)?) (?:su )?barda(?:k|gi) /,(m,a)=>a*250+' ml ').replace(/^(\d+(?:\.\d+)?) (?:fincan|kupa) /,(m,a)=>a*200+' ml ').replace(/^(\d+(?:\.\d+)?) ?(?:l|lt|litre) /,(m,a)=>a*1000+' ml ').replace(/^(\d+(?:\.\d+)?) yemek kasigi /,(m,a)=>a*12+' g ').replace(/^(\d+(?:\.\d+)?) (?:tatli|cay) kasigi /,(m,a)=>a*5+' g ').replace(/^(\d+(?:\.\d+)?) dilim /,'$1 scheiben ').replace(/^(\d+(?:\.\d+)?) (?:porsiyon|kase|tabak) /,'$1 portion ');
     return j;}).filter(Boolean);

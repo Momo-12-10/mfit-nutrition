@@ -362,7 +362,7 @@
 2362	Kayıt yok
 2363	Yeni rekorlar
 2364	Yılın özeti
-2365	Senin
+2365	Yılın:
 2366	Ayın özeti
 2367	küçük bir araba
 2368	bir fil
@@ -381,7 +381,7 @@
 2381	yeni rozet
 2382	yeni rozet
 2383	İşte senin
-2384	Benim
+2384	Yılım:
 2385	Resmi paylaş
 2386	Tekrar izle
 2387	Bu sayfayı paylaş

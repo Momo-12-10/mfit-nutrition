@@ -6058,5 +6058,7 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.ru={
 "Bei schlechtem Internet oder vollem Handy lädt die App jetzt von selbst neu.":"При медленном интернете или заполненной памяти приложение само загрузится снова.",
 "Dieser Browser speichert nichts. Öffne MFit in Safari oder Chrome, nicht im privaten Modus.":"Этот браузер ничего не сохраняет. Открой MFit в Safari или Chrome, не в приватном режиме.",
 "Bewegt sich wie ein Mensch":"Движется как человек",
-"Die Figuren atmen, blinzeln und heben echt: langsam ablassen, kräftig hochdrücken.":"Фигуры дышат, моргают и поднимают по-настоящему: медленно вниз, мощно вверх."
+"Die Figuren atmen, blinzeln und heben echt: langsam ablassen, kräftig hochdrücken.":"Фигуры дышат, моргают и поднимают по-настоящему: медленно вниз, мощно вверх.",
+"Jetzt auch auf Türkisch":"Теперь и на турецком",
+"Die ganze App spricht Türkisch. Umstellen kannst du sie in den Einstellungen.":"Всё приложение доступно на турецком. Язык можно сменить в настройках."
 };

@@ -393,7 +393,7 @@
 4393	Lahanalı makarna
 4394	Jambonlu makarna
 4395	Tirol tavası (Gröstl)
-4396	Dana ciğer yahnisi (akciğer, Beuschel)
+4396	Dana akciğer yahnisi (Beuschel)
 4397	Biber dolması
 4398	Köfte
 4399	Lahana sarması
