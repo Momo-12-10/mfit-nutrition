@@ -31,7 +31,7 @@ assert.match(html,/mfit-base\.css\?v=275/);
 assert.match(sw,/mfit-performance-v275/);
 assert.match(sw,/\.\/mfit-v193\.js/);
 assert.match(sw,/\.\/mfit-design\.css/);
-assert.match(manifest,/v=274/);
+assert.match(manifest,/v=275/);
 assert.match(i18n,/Dein Tag & Schnellzugriff/);
 assert.match(i18n,/Kalender & Trainingsplanung/);
 assert.match(css,/\.mfit193-merged-card/);

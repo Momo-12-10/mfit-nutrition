@@ -6726,5 +6726,6 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.fr={
 "Jetzt auch auf Französisch":"Maintenant aussi en français",
 "Die ganze App spricht Französisch. Umstellen kannst du sie in den Einstellungen.":"Toute l’appli parle français. Tu peux changer la langue dans les réglages.",
 "1 Tag eingetragen":"1 jour noté",
-"{} Tage eingetragen":"{} jours notés"
+"{} Tage eingetragen":"{} jours notés",
+"noch offen":"pas encore gagné"
 };
