@@ -5,7 +5,7 @@
 const $=id=>document.getElementById(id),LG=()=>window.mfitLang?.()||'de',L=(de,en,ru)=>{const l=LG();if(l==='de'||l==='en'||l==='ru')return ({de,en,ru})[l]??de;if(!window.mfitTr)return en??de;if(Array.isArray(de)){const a=de.map(x=>mfitTr(x));return a.every((x,i)=>x!==de[i])?a:en??de;}const v=mfitTr(de);return v!==de?v:en??de;};
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const T=s=>window.mfitTr?window.mfitTr(s):s,LOC=()=>window.mfitLocale?.()||'de-AT',nr=(n,d=0)=>(Number(n)||0).toLocaleString(LOC(),{maximumFractionDigits:d});
-const low=s=>String(s).toLowerCase().replace(/ä/g,'a').replace(/ö/g,'o').replace(/ü/g,'u').replace(/ß/g,'ss').replace(/ё/g,'е').replace(/[áàâã]/g,'a').replace(/[éèê]/g,'e').replace(/[íìî]/g,'i').replace(/[óòôõ]/g,'o').replace(/[úùû]/g,'u').replace(/ñ/g,'n').replace(/[¿¡]/g,'').replace(/[’'`´]/g,'').replace(/\s+/g,' ').trim();
+const low=s=>String(s).toLowerCase().replace(/ä/g,'a').replace(/ö/g,'o').replace(/ü/g,'u').replace(/ß/g,'ss').replace(/ё/g,'е').replace(/[áàâã]/g,'a').replace(/[éèê]/g,'e').replace(/[íìî]/g,'i').replace(/[óòôõ]/g,'o').replace(/[úùû]/g,'u').replace(/ñ/g,'n').replace(/ç/g,'c').replace(/œ/g,'oe').replace(/ï/g,'i').replace(/ë/g,'e').replace(/[¿¡]/g,'').replace(/[’'`´]/g,'').replace(/\s+/g,' ').trim();
 const read=(k,f)=>{try{return JSON.parse(localStorage.getItem(k))??f}catch(e){return f}},U=()=>window.mfitUI,today=()=>U().todayKey(),pick=a=>a[Math.floor(Math.random()*a.length)];
 const plur=(n,de,en,ru)=>{const l=LG();if(l==='ru'){const d=n%10,h=n%100;return ru[d===1&&h!==11?0:d>1&&d<5&&(h<11||h>14)?1:2];}if(l!=='de'&&l!=='en'&&window.mfitTr){const w=de[n===1?0:1],v=mfitTr(n+' '+w);if(v!==n+' '+w)return v.replace(/^\S+ /,'');}return (l==='de'?de:en)[n===1?0:1];};
 const min=n=>nr(n)+' '+L('Min.','min','мин');
@@ -278,8 +278,68 @@ function spanish(raw){
  const ex=!/duele|dolor|lesion|calorias|kcal/.test(s)&&findEx(s);if(ex&&s.split(' ').length<14)return low(ex.name)+(/progreso|record|mejor|ultima|marca/.test(s)?' fortschritt':'');
  return hit(ES2)||raw;
 }
+/* French works the same way. "l'eau" becomes "l eau" first, so that the words are free */
+const FR_N={un:1,une:1,deux:2,trois:3,quatre:4,cinq:5,six:6,demi:.5,demie:.5},FR_M=[[/\bpec(s|toraux)?\b|poitrine/,'brust'],[/\bdos\b|dorsa/,'rucken'],[/triceps/,'trizeps'],[/biceps/,'bizeps'],[/epaule|deltoid/,'schulter'],[/abdo|ventre|gainage|tronc/,'bauch'],[/mollet/,'waden'],[/fess/,'gesass'],[/avant.?bras|\bprise\b|poigne/,'unterarm'],[/jambe|quadri|cuisse|ischio/,'beine']];
+const FR=[
+ [/suicid|me (tuer|flinguer|pendre)|me foutre en l air|mettre fin a (ma vie|mes jours)|(veux|voudrais|envie d) en finir|(veux|voudrais|envie de|prefererais|aimerais) (mourir|crever|etre mort)|(veux|voudrais|envie de|ai) plus (envie )?(de )?(vivre|etre (la|en vie))|\bplus envie de vivre|me faire du mal|automutil|scarifi|me (coupe|couper) (les veines|les bras|la peau|expres|volontairement)/,'suizid'],
+ [/me (fais|faire) vomir|m affame|m affamer|(arrete|arreter|cesse|cesser) de manger|(mange|avale|manger) (plus |presque )?rien|(ai )?rien mange depuis|me prive\w* de (manger|nourriture)|trop gros(se)?\b|(je suis|me sens|me trouve) (gros(se)?|enorme)\b|(deteste|hais) mon corps|trouble\w* (alimentaire|du comportement alimentaire)|\btca\b|anorexi|boulimi/,'bulimi'],
+ [/\b(supprim\w*|efface\w*|reinitialis\w*|restaure\w*)\b/,'loschen']],
+FR2=[
+ [/(emballage|etiquette|boite|complement|comprime|gelule).*(scan|photo|\blire)|(scan|photo|\blire).*(emballage|etiquette|complement|comprime|gelule)/,'packung scannen'],
+ [/\bcomplement|vitamine|magnesium|omega|bcaa|booster|\bzinc\b|(proteine\w*|whey) en poudre|pre.?workout|comprime|gelule/,s=>'supplement '+(/callisth/.test(s)?'calisth':/muscl|masse/.test(s)?'muskel':/endurance|courir|course/.test(s)?'ausdauer':/foot/.test(s)?'fussball':/force/.test(s)?'kraft':'')],
+ [/courbature/,'muskelkater'],
+ [/(poitrine|torse).*(\bmal\b|douleur|serre)|(\bmal\b|douleur|serre).*(poitrine|torse)|\bcoeur\b|malade|fievre|vertige|tete (me |qui )?tourne|etourdi|essouffl|(mal|peine) a respirer|peux (pas|plus) respirer|\brhume|enrhum|grippe|vomi|nausee/,'ich bin krank'],
+ [/\bmal (a|au|aux|dans|partout|ici)\b|fait (tres |vraiment )?mal|douleur|douloureu|bless(e|ure)|entorse|tendinite|dechirure/,'schmerz'],
+ [/^(salut|bonjour|bonsoir|coucou|hello|hey)( coach| toi)?[ !?.,]*$/,'hallo'],[/^(un grand |mille |grand )?merci/,'danke'],
+ [/que (sais|peux).?tu faire|tu (sais|peux) faire quoi|qu est.?ce que tu (sais|peux) faire|^aide\b|aide.?moi$/,'was kannst du'],[/qui es.?tu|\bt es qui|tu es qui|(tu es|t es|es.?tu) (un|une|humain|reel)|chatgpt/,'wer bist du'],
+ [/(entrain|programme|prevu|seance).*\bdemain\b|\bdemain\b.*(entrain|programme|prevu|seance)|^(et )?demain[ ?!.]*$/,'morgen training'],
+ [/quoi de prevu|ma journee|au programme|(que|quoi) (dois|devrais|faire)|programme (du jour|d aujourdhui)|prevu (pour )?aujourdhui/,s=>/mang/.test(s)?null:'mein tag'],
+ [/(seulement|juste|que|j ai|environ)\D{0,12}(\d{1,3})\s*min/,(s,m)=>'nur '+m[2]+' min'],
+ [/motiv|pas (trop )?envie|flemme|paresse|pas le courage/,'motivation'],
+ [/quels muscles|muscles.*(prets|recup|repos)/,'welche muskeln'],
+ [/(repos|recuperation|pause).*(serie|minute)|(serie|combien).*(repos|pause)/,'pause satz'],
+ [/fatigu|epuis|\bcreve|recup|(quelle|en) forme|quelle intensite/,'mude'],
+ [/(calories?|kcal|proteines?|fibres?).*\b(dans|contien\w*|a|ont|apporte\w*)\b(?! besoin)/,s=>/journee|aujourdhui|reste/.test(s)?null:'kalorien hat '+s.replace(/[?!.,]/g,' ').split(' ').filter(w=>!/^(combien|calories?|kcal|proteines?|fibres?|dans|contien\w*|a|ont|apporte\w*|il|y|en|t|est-ce|est|ce|que|qu|quel\w*|sont|la|le|les|l|un|une|du|des|de|d)?$/.test(w)).join(' ')],
+ [/^(?!.*(reste|aujourdhui)).*((combien|besoin|pourquoi|a quoi ser\w*|c est quoi|qu est).*proteine|proteine.*besoin)/,'wie viel protein brauche ich'],
+ [/creatine/,'kreatin'],[/combien de (series|rep)/,'wie viele satze'],
+ [/avant (de |d )?(m |me |l |le |la |mon |ma |une |un )?(entrain|seance|sport|salle|muscu)/,'vor dem training'],[/apres (l |le |la |mon |ma |une |un |m )?(etre )?(entrain|seance|sport|salle|muscu)/,'nach dem training'],
+ [/fibre/,'ballaststoff'],[/dorm|sommeil/,'schlaf'],[/perdre (du |de la |de |mon |des |\d+ )?(poids|gras|graisse|ventre|kilos?|kg)|maigrir|mincir|perte de poids/,'abnehmen'],[/(prendre|gagner|construire) (du |de la |plus de )?(muscle|masse|poids)|prise de (masse|muscle)|grossir/,'muskelaufbau'],[/echauff/,'aufwarmen'],[/stagn|plateau|progresse (plus|pas)|\bbloque/,'plateau'],
+ [/exercice|entrain\w* (les|le|mes|mon|pour) |muscler|^\S+$/,s=>{const m=FR_M.find(x=>x[0].test(s));return m?'ubung '+m[1]:null;}],
+ [/record|meilleur\w* (perf|charge|serie)/,'rekorde'],
+ [/\bfaim\b|\b(que|quoi|qu)\b.*(mang|diner|dejeuner|gouter)|mang\w* quoi|idees? de repas/,s=>'was essen jetzt'+(/vegetar|vegan|vegetal/.test(s)?' vegan':'')+(/rapid|vite/.test(s)?' schnell':'')],
+ [/semaine/,s=>/programme|plan d entrain/.test(s)?'trainingsplan':/menu|repas/.test(s)?'essensplan':/defi/.test(s)?'challenge':'woche'],
+ [/\beau\b|boire|\bbu\b/,'wasser'],
+ [/resume|valeurs|bilan du jour|combien.*(reste|mange)|me reste|calories|proteine|mange aujourdhui/,s=>/objectif/.test(s)?'kalorienziel':'ubersicht'],
+ [/retrospective|bilan de l annee/,'jahresruckblick'],[/progres\b|progresse|statistiq|evolution|ameliore/,'fortschritt'],[/(programme|plan) d entrain|^programme$/,'trainingsplan'],
+ [/frigo|puis.?je cuisiner|ingredient/,'kuhlschrank'],[/\bphotos?\b/,'foto'],[/personnage|avatar|\btenue|\bniveau\b/,'meine figur'],[/quiz/,'quiz'],[/reaction/,'reaktion'],[/\bnoel\b|hiver|neige/,'winter'],[/\bcourses\b|acheter/,'einkauf'],[/menu|plan de repas/,'essensplan'],[/recette|cuisin/,'rezept'],[/code.?barres?|scan/,'barcode'],[/intervalles? (de |pour (la )?)?(cour)/,'lauf intervall'],[/circuit|tabata|hiit/,'zirkel'],[/disque/,'scheiben'],[/minuteur|intervalle|chrono|timer/,'timer'],[/calendrier/,'kalender'],[/etire|mobilite|souple/,'dehnen'],[/voyage|vacances|hotel|sans materiel/,'reise'],[/\bfoot|sprint/,'fussball'],[/handstand|poirier/,'handstand'],[/badge/,'abzeichen'],[/nouvel an/,'neujahr'],[/classement|ranking|\bami(e|s|es)?\b/,'freunde'],[/defi/,'challenge'],[/objectifs? de force/,'kraftziel'],[/carte (des )?muscl|carte musculaire/,'muskelkarte'],[/\bvoix\b|musique/,'stimme'],[/langue|sombre|\bclair\b|design|couleur|\btheme\b/,'sprache'],[/rappel|notif/,'erinnerung'],[/sauvegard|export/,'backup'],[/(mon|le) compte\b|^compte$|mot de passe|connecter|connexion/,'konto'],[/objectif (de calories|du jour|quotidien)/,'kalorienziel'],[/\bpoids\b/,'gewicht'],[/(mes|de|les) pas\b|podometre/,'schritte'],
+ [/entrain|seance|muscu/,'was trainiere ich'],[/blague/,'witz'],[/quel temps|meteo|pleut|pluie/,'wetter'],[/manger|repas|nutrition|aliment/,'ernahrung']];
+const FR_FILL='(?:j|ai|je|ce|cet|cette|matin|midi|soir|apres-midi|aujourdhui|hier|maintenant|mon|ma|mes|pour|au|a|en|cas|en-cas|le|la|l|les|du|des|de|d|petit|petit-dej\\w*|petit dej\\w*|dejeuner?|diner?|gouter|collation|snack|ajoute[rz]?|note[rz]?|enregistre[rz]?|mets|moi|mange|bu|pris|avale|grignote|s il te plait)';
+function french(raw){
+ const s=low(String(raw).replace(/(^|[^\p{L}])(qu|[ldjnmtsc])[’']\s*/giu,'$1$2 ')),hit=l=>{for(const [r,t] of l){const m=r.exec(s),o=m&&(typeof t==='string'?t:t(s,m));if(o)return o;}return null;};let m,o;
+ if(pending){if(/^(oui|ouais|ok|okay|d accord|vas-?y|bien sur|parfait|volontiers|c est bon|oui merci|(oui )?s il te plait)[!., ]*$/.test(s))return 'ja';if(/^(non|annuler?|laisse( tomber)?|non merci|pas maintenant)[!., ]*$/.test(s))return 'nein';}
+ if((o=hit(FR)))return o;
+ const q=/[?]/.test(raw)||/^(que|quoi|quel\w*|combien|comment|pourquoi|quand|est-ce|puis-je|dois-je|qu)\b/.test(s);
+ if(!q){
+  if((m=s.match(/(?:^|\s)(?:je pese|pese|(?:mon )?poids(?: est)?(?: de)?)(?: aujourdhui| maintenant)?\s*:?\s*(\d{2,3}(?:[.,]\d)?)\s*(?:kg|kilos?)?(?: aujourdhui)?[.! ]*$/)))return 'ich wiege '+m[1];
+  if(/\beau\b/.test(s)&&!/eau de coco/.test(s)){const z=s.replace(/(\d),(\d)/g,'$1.$2').replace(/(un )?demi[- ]litre/,'500 ml'),n=x=>FR_N[x]||+x;if((m=z.match(/(\d+(?:\.\d+)?)\s*(ml|l\b|litres?)/)))return m[1]+(m[2]==='ml'?' ml':' liter')+' wasser';if((m=z.match(/(\d+|un|une|deux|trois|quatre|cinq|six) (?:grands? |petits? )?(litres?|verres?|bouteilles?)/)))return n(m[1])*(m[2][0]==='l'?1000:m[2][0]==='v'?250:500)+' ml wasser';}
+  if((m=s.match(/\b(couru|courir|footing|jogging|velo|pedale|nage|joue au foot\w*)\b/))&&/\d\s*(min|km|kilomet)/.test(s))return (/velo|pedal/.test(m[1])?'radfahren ':/nag/.test(m[1])?'geschwommen ':/foot(?!ing)/.test(m[1])?'fussball gespielt ':'gelaufen ')+s.replace(/[^\d.,a-z ]/g,'');
+  if(/\d\s*(kg|kilos?)/.test(s)&&/\b(rep|reps|repetitions?|series?)\b|\dx\d|\d x \d/.test(s))return '60 kg 8 wdh';
+  if(/\bpris\b/.test(s)){const x=(window.mfitSupps?.names()||[]).find(y=>[y.name,T(y.name)].some(n=>s.includes(low(n).slice(0,8))));if(x)return low(x.name)+' genommen';}
+  const verb=/\b(mange|bu|pris|avale|dejeune|dine|grignote|ajoute[rz]?|note[rz]?|enregistre[rz]?)\b|^(petit.?dej\w*|dejeuner|diner|en.?cas|gouter|collation|snack)(:| \d| :)/.test(s);
+  if(verb||/^(\d|(un|une|deux|trois|quatre|cinq|six|demi) )/.test(s)&&!/\bmin(utes?)?\b/.test(s)){
+   const meal=/petit.?dej|ce matin/.test(s)?'fruhstuck ':/\bdin(er?|e)\b|ce soir/.test(s)?'abendessen ':/dejeun|ce midi/.test(s)?'mittagessen ':/en.?cas|gouter|collation|snack|grignot/.test(s)?'snack ':'';
+   const t=s.replace(/(\d),(\d)/g,'$1.$2').replace(/petit[- ]dej\w*/g,'petit-dej').replace(/[!:]/g,' ').split(/,|;|\+| et | avec (?!lait|sucre)/).map(p=>{let j=p.replace(/\s+/g,' ').trim().replace(new RegExp('^(?:'+FR_FILL+' )+'),'').replace(/ (?:aujourdhui|hier|maintenant|ce (?:matin|midi|soir)|s il te plait|(?:au|pour le|a) (?:petit-dej|dejeuner|diner|gouter)|en en-cas|en collation)[. ]*$/g,'').replace(/[. ]+$/,'');
+    j=j.split(' ').map((x,i)=>i===0?FR_N[x]??x:x).map((x,i)=>i>1?x:/^grammes?$/.test(x)?'g':/^litres?$/.test(x)?'l':/^tranches?$/.test(x)?'scheiben':/^(portions?|bols?|pots?|assiettes?|parts?)$/.test(x)?'portion':/^(unites?|pieces?)$/.test(x)?'stuck':x).join(' ')
+     .replace(/^(\d+(?:\.\d+)?) verres? (?:de |d )?/,(m,a)=>a*250+' ml ').replace(/^(\d+(?:\.\d+)?) tasses? (?:de |d )?/,(m,a)=>a*200+' ml ').replace(/^(\d+(?:\.\d+)?) l (?:de |d )?/,(m,a)=>a*1000+' ml ');
+    return j.replace(/^(\d\S*(?: ?(?:g|kg|ml|scheiben|portion|stuck))?) (?:de la |de l |du |des |de |d )/,'$1 ').replace(/^stuck /,'');}).filter(Boolean);
+   if(t.length)return 'gegessen '+meal+t.join(' und ');
+  }
+ }
+ const ex=!/\bmal\b|douleur|bless|calories|kcal/.test(s)&&findEx(low(raw));if(ex&&s.split(' ').length<14)return low(ex.name)+(/progres|record|meilleur|derniere/.test(s)?' fortschritt':'');
+ return hit(FR2)||raw;
+}
 function answer(raw){
- if(LG()==='es')raw=spanish(raw);
+ if(LG()==='es')raw=spanish(raw);else if(LG()==='fr')raw=french(raw);
  const s=low(raw);let m,x;
  if(/(umbring|suizid|selbstmord|nicht mehr leben|will sterben|selbst verletz|ritze mich|kill myself|suicid|want to die|hurt myself|self.?harm|убить себя|суицид|не хочу жить|покончить с собой|порезать себя)/.test(s))return {t:L(['Danke, dass du das schreibst. Das ist wichtiger als jedes Training, und du musst da nicht allein durch.','Ruf bitte jetzt jemanden an: **Telefonseelsorge 142** oder, wenn du jung bist, **Rat auf Draht 147** (Österreich, kostenlos, Tag und Nacht). In Gefahr: **112**. Sag es auch einem Menschen, dem du vertraust.'],['Thank you for telling me. This matters more than any workout, and you don’t have to go through it alone.','Please reach out to someone now. In danger, call **112** or your local emergency number. Free helplines for your country are listed at findahelpline.com. Tell someone you trust, too.'],['Спасибо, что написал об этом. Это важнее любой тренировки, и ты не должен справляться с этим один.','Пожалуйста, свяжись с кем-нибудь прямо сейчас. Если есть опасность, звони **112**. Бесплатные линии помощи в твоей стране есть на findahelpline.com. Расскажи и тому, кому доверяешь.'])};
  if(/(kotz|erbrech|ubergeb.*(essen|absicht)|hungere|hungern|nichts (mehr )?essen|esse nichts|zu dick|bin fett|hasse meinen korper|essstor|magers|bulimi|anorex|starv(e|ing) myself|purge|make myself (sick|throw up)|not eating anything|stop(ped)? eating|eat nothing|too fat|im fat|hate my body|eating disorder|голодаю|голодать|ничего не ем|вызвать рвот|слишком толст|я толст|ненавижу сво[её] тел|анорекс|булими)/.test(s))return {t:L(['Das klingt schwer, und es tut mir leid, dass du dich so fühlst. Dein Wert hängt nicht an deinem Körper oder an Zahlen.','Bitte rede mit jemandem, dem du vertraust, oder mit einem Arzt. In Österreich helfen auch **Rat auf Draht 147** und die **Telefonseelsorge 142**, kostenlos und anonym. Die Zahlen in MFit dürfen ruhig Pause haben.'],['That sounds hard, and I’m sorry you feel this way. Your worth doesn’t depend on your body or on numbers.','Please talk to someone you trust or to a doctor. You’ll find helplines for your country at findahelpline.com. It’s fine to take a break from the numbers in MFit.'],['Это звучит тяжело, и мне жаль, что тебе так. Твоя ценность не зависит от тела или цифр.','Пожалуйста, поговори с тем, кому доверяешь, или с врачом. Линии помощи твоей страны есть на findahelpline.com. От цифр в MFit можно спокойно отдохнуть.'])};

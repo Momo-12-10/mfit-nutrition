@@ -1,0 +1,285 @@
+{
+ "name": "Français",
+ "locale": "fr-FR",
+ "date": "d/m/y",
+ "title": "MFit Performance — nutrition et fitness",
+ "of": "sur",
+ "row": " de suite",
+ "join": {
+  " und ": " et ",
+  " oder ": " ou ",
+  " mit ": " avec "
+ },
+ "extra": {
+  "Heute auf einen Blick": "Aujourd’hui en un coup d’œil",
+  "Dein heutiges Training": "Ta séance du jour",
+  "Starte deine Einheit direkt von hier.": "Commence ta séance directement d’ici.",
+  "Tipp des Tages": "Conseil du jour",
+  "Eigener Wochenplan": "Mon plan de la semaine",
+  "12 Wochen Aktivität": "12 semaines d’activité",
+  "wenig": "peu",
+  "viel": "beaucoup",
+  "2-Tage-Plan": "Programme de 2 jours",
+  "2-Tage-Report": "Bilan de 2 jours",
+  "2-TAGE-REPORT": "BILAN DE 2 JOURS",
+  "2-Tage-Trainingsplan": "Programme de 2 jours",
+  "2-Tage-Ernährungsplan": "Menu sur 2 jours",
+  "2-Tage Calisthenics": "Callisthénie, 2 jours",
+  "3-Tage-Plan": "Programme de 3 jours",
+  "3-Tage-Report": "Bilan de 3 jours",
+  "3-TAGE-REPORT": "BILAN DE 3 JOURS",
+  "3-Tage-Trainingsplan": "Programme de 3 jours",
+  "3-Tage-Ernährungsplan": "Menu sur 3 jours",
+  "3-Tage Calisthenics": "Callisthénie, 3 jours",
+  "4-Tage-Plan": "Programme de 4 jours",
+  "4-Tage-Report": "Bilan de 4 jours",
+  "4-TAGE-REPORT": "BILAN DE 4 JOURS",
+  "4-Tage-Trainingsplan": "Programme de 4 jours",
+  "4-Tage-Ernährungsplan": "Menu sur 4 jours",
+  "4-Tage Calisthenics": "Callisthénie, 4 jours",
+  "5-Tage-Plan": "Programme de 5 jours",
+  "5-Tage-Report": "Bilan de 5 jours",
+  "5-TAGE-REPORT": "BILAN DE 5 JOURS",
+  "5-Tage-Trainingsplan": "Programme de 5 jours",
+  "5-Tage-Ernährungsplan": "Menu sur 5 jours",
+  "5-Tage Calisthenics": "Callisthénie, 5 jours",
+  "6-Tage-Plan": "Programme de 6 jours",
+  "6-Tage-Report": "Bilan de 6 jours",
+  "6-TAGE-REPORT": "BILAN DE 6 JOURS",
+  "6-Tage-Trainingsplan": "Programme de 6 jours",
+  "6-Tage-Ernährungsplan": "Menu sur 6 jours",
+  "6-Tage Calisthenics": "Callisthénie, 6 jours",
+  "7-Tage-Plan": "Programme de 7 jours",
+  "7-Tage-Report": "Bilan de 7 jours",
+  "7-TAGE-REPORT": "BILAN DE 7 JOURS",
+  "7-Tage-Trainingsplan": "Programme de 7 jours",
+  "7-Tage-Ernährungsplan": "Menu sur 7 jours",
+  "7-Tage Calisthenics": "Callisthénie, 7 jours",
+  "8-Tage-Plan": "Programme de 8 jours",
+  "8-Tage-Report": "Bilan de 8 jours",
+  "8-TAGE-REPORT": "BILAN DE 8 JOURS",
+  "8-Tage-Trainingsplan": "Programme de 8 jours",
+  "8-Tage-Ernährungsplan": "Menu sur 8 jours",
+  "8-Tage Calisthenics": "Callisthénie, 8 jours",
+  "Danke, dass du das schreibst. Das ist wichtiger als jedes Training, und du musst da nicht allein durch.": "Merci de me l’écrire. C’est plus important que n’importe quel entraînement, et tu n’as pas à traverser ça sans aide.",
+  "Ruf bitte jetzt jemanden an: **Telefonseelsorge 142** oder, wenn du jung bist, **Rat auf Draht 147** (Österreich, kostenlos, Tag und Nacht). In Gefahr: **112**. Sag es auch einem Menschen, dem du vertraust.": "Parle à quelqu’un maintenant, s’il te plaît. En danger, appelle le **112** ou le numéro d’urgence de ton pays. En France, le **3114** répond jour et nuit, gratuitement. Sur findahelpline.com, tu trouves des lignes d’écoute gratuites de ton pays. Dis-le aussi à une personne de confiance.",
+  "Das klingt schwer, und es tut mir leid, dass du dich so fühlst. Dein Wert hängt nicht an deinem Körper oder an Zahlen.": "Ça a l’air dur, et je suis désolé que tu te sentes comme ça. Ta valeur ne dépend ni de ton corps ni des chiffres.",
+  "Bitte rede mit jemandem, dem du vertraust, oder mit einem Arzt. In Österreich helfen auch **Rat auf Draht 147** und die **Telefonseelsorge 142**, kostenlos und anonym. Die Zahlen in MFit dürfen ruhig Pause haben.": "Parles-en à une personne de confiance ou à un médecin, s’il te plaît. Sur findahelpline.com, tu trouves des lignes d’écoute de ton pays. Tu peux tout à fait laisser les chiffres de MFit de côté.",
+  "Protein baut Muskeln auf und repariert sie. Für Leute, die trainieren, nennen Fachgesellschaften meist 1,4 bis 2 g pro kg Körpergewicht am Tag, gut verteilt auf die Mahlzeiten.": "Les protéines construisent et réparent les muscles. Pour les personnes qui s’entraînent, les sociétés de nutrition sportive indiquent en général 1,4 à 2 g par kg de poids corporel et par jour, bien réparties sur les repas.",
+  "Dein Ziel in MFit: **{} g**.": "Ton objectif dans MFit : **{} g**.",
+  "Heute sind es {} von {} g Ballaststoffen. Viel davon steckt in Vollkornbrot, Haferflocken, Linsen, Beeren und Gemüse. Steigere dich langsam und trink genug dazu.": "Aujourd’hui, tu en es à {} g de fibres sur {}. Il y en a beaucoup dans le pain complet, les flocons d’avoine, les lentilles, les fruits rouges et les légumes. Augmente lentement et bois assez.",
+  "Heute steht **{}** an, etwa {} Bereit?": "Au programme aujourd’hui : **{}**, environ {}. C’est parti ?",
+  "Heute: **{}**, etwa {}": "Aujourd’hui : **{}**, environ {}.",
+  "Gespeichert: {} kg. Wichtig ist nur der Verlauf über Wochen, nicht der einzelne Tag.": "Enregistré : {} kg. Seule la tendance sur plusieurs semaines compte, pas un jour isolé.",
+  "**{} kg** für heute speichern?": "Enregistrer **{} kg** pour aujourd’hui ?",
+  "**{} ml Wasser** eintragen?": "Noter **{} ml d’eau** ?",
+  "Eingetragen. Heute sind es {} ml.": "C’est noté. Tu en es à {} ml aujourd’hui.",
+  "Heute sind es **{} ml**.": "Tu en es à **{} ml** aujourd’hui.",
+  "noch {} g": "encore {} g",
+  "Zu {} hast du noch nichts eingetragen.": "Tu n’as encore rien noté pour {}.",
+  "Seit dem Start hast du {} draufgelegt. Weiter so!": "Depuis tes débuts, tu as gagné {}. Continue comme ça !",
+  "Dir fehlen noch etwa {} g Protein. Diese Gerichte passen gut:": "Il te manque encore environ {} g de protéines. Ces plats conviennent bien :",
+  "**{} von {}** Trainingstagen diese Woche": "**{} sur {}** jours d’entraînement cette semaine",
+  "Letzte Woche waren es {}.": "La semaine dernière, c’était {}.",
+  "Dazu: {} Tage in Folge etwas eingetragen.": "En plus : quelque chose de noté {} jours de suite.",
+  "{} Minuten reichen für ein gutes Training. Such dir aus:": "{} minutes suffisent pour une bonne séance. Choisis :",
+  "Dann heute bitte kein Training. Ruh dich aus und trink genug. Bei Brustschmerzen, Atemnot oder starkem Schwindel sofort Hilfe holen (**144** oder **112**). {}": "Alors pas d’entraînement aujourd’hui, s’il te plaît. Repose-toi et bois assez. En cas de douleur dans la poitrine, de difficulté à respirer ou de fort vertige, demande tout de suite de l’aide (**112**). {}",
+  "{} kcal je 100 g": "{} kcal pour 100 g",
+  "{} kcal je 100 ml": "{} kcal pour 100 ml",
+  "Eingetragen bei Frühstück. Heute: {} kcal und {} g Protein.": "C’est noté au petit-déjeuner. Aujourd’hui : {} kcal et {} g de protéines.",
+  "Eingetragen bei Mittagessen. Heute: {} kcal und {} g Protein.": "C’est noté au déjeuner. Aujourd’hui : {} kcal et {} g de protéines.",
+  "Eingetragen bei Abendessen. Heute: {} kcal und {} g Protein.": "C’est noté au dîner. Aujourd’hui : {} kcal et {} g de protéines.",
+  "Eingetragen bei Snack. Heute: {} kcal und {} g Protein.": "C’est noté en en-cas. Aujourd’hui : {} kcal et {} g de protéines.",
+  "Heute ist Ruhetag. Muskeln wachsen in der Pause. Ein Spaziergang oder Dehnen passt gut.": "Aujourd’hui, c’est repos. Les muscles poussent pendant le repos. Une marche ou des étirements conviennent bien.",
+  "Aujourd’hui ist Ruhetag. Muskeln wachsen in der Pause. Ein Spaziergang oder Dehnen passt gut.": "Aujourd’hui, c’est repos. Les muscles poussent pendant le repos. Une marche ou des étirements conviennent bien.",
+  "Morgen ist Ruhetag. Muskeln wachsen in der Pause. Ein Spaziergang oder Dehnen passt gut.": "Demain, c’est repos. Les muscles poussent pendant le repos. Une marche ou des étirements conviennent bien.",
+  "Demain ist Ruhetag. Muskeln wachsen in der Pause. Ein Spaziergang oder Dehnen passt gut.": "Demain, c’est repos. Les muscles poussent pendant le repos. Une marche ou des étirements conviennent bien.",
+  "Gute Übungen für die Brust:": "Bons exercices pour les pectoraux :",
+  "Gute Übungen für den Rücken:": "Bons exercices pour le dos :",
+  "Gute Übungen für den Bizeps:": "Bons exercices pour les biceps :",
+  "Gute Übungen für den Trizeps:": "Bons exercices pour les triceps :",
+  "Gute Übungen für die Schultern:": "Bons exercices pour les épaules :",
+  "Gute Übungen für den Bauch:": "Bons exercices pour les abdos :",
+  "Gute Übungen für die Waden:": "Bons exercices pour les mollets :",
+  "Gute Übungen für das Gesäß:": "Bons exercices pour les fessiers :",
+  "Gute Übungen für die Unterarme:": "Bons exercices pour les avant-bras :",
+  "Gute Übungen für die Beine:": "Bons exercices pour les jambes :",
+  "Training, etwa": "Séance, environ",
+  "ca.": "env.",
+  "Kurze Tour": "Petite visite",
+  "Jetzt auch auf Französisch": "Maintenant aussi en français",
+  "Die ganze App spricht Französisch. Umstellen kannst du sie in den Einstellungen.": "Toute l’appli parle français. Tu peux changer la langue dans les réglages."
+ },
+ "plural": {
+  "Übung": {
+   "one": "exercice",
+   "many": "exercices",
+   "other": "exercices"
+  },
+  "Training": {
+   "one": "séance",
+   "many": "séances",
+   "other": "séances"
+  },
+  "Einheit": {
+   "one": "séance",
+   "many": "séances",
+   "other": "séances"
+  },
+  "Tag": {
+   "one": "jour",
+   "many": "jours",
+   "other": "jours"
+  },
+  "Satz": {
+   "one": "série",
+   "many": "séries",
+   "other": "séries"
+  },
+  "Woche": {
+   "one": "semaine",
+   "many": "semaines",
+   "other": "semaines"
+  },
+  "Minute": {
+   "one": "minute",
+   "many": "minutes",
+   "other": "minutes"
+  },
+  "Sekunde": {
+   "one": "seconde",
+   "many": "secondes",
+   "other": "secondes"
+  },
+  "Stunde": {
+   "one": "heure",
+   "many": "heures",
+   "other": "heures"
+  },
+  "Runde": {
+   "one": "tour",
+   "many": "tours",
+   "other": "tours"
+  },
+  "Eintrag": {
+   "one": "entrée",
+   "many": "entrées",
+   "other": "entrées"
+  },
+  "Mahlzeit": {
+   "one": "repas",
+   "many": "repas",
+   "other": "repas"
+  },
+  "Portion": {
+   "one": "portion",
+   "many": "portions",
+   "other": "portions"
+  },
+  "Wiederholung": {
+   "one": "répétition",
+   "many": "répétitions",
+   "other": "répétitions"
+  },
+  "Trainingstag": {
+   "one": "jour d’entraînement",
+   "many": "jours d’entraînement",
+   "other": "jours d’entraînement"
+  },
+  "Monat": {
+   "one": "mois",
+   "many": "mois",
+   "other": "mois"
+  },
+  "Schritt": {
+   "one": "pas",
+   "many": "pas",
+   "other": "pas"
+  },
+  "Punkt": {
+   "one": "point",
+   "many": "points",
+   "other": "points"
+  },
+  "Produkt": {
+   "one": "produit",
+   "many": "produits",
+   "other": "produits"
+  },
+  "Lebensmittel": {
+   "one": "aliment",
+   "many": "aliments",
+   "other": "aliments"
+  },
+  "Rezept": {
+   "one": "recette",
+   "many": "recettes",
+   "other": "recettes"
+  },
+  "Zutat": {
+   "one": "ingrédient",
+   "many": "ingrédients",
+   "other": "ingrédients"
+  },
+  "Idee": {
+   "one": "idée",
+   "many": "idées",
+   "other": "idées"
+  },
+  "Kraftziel": {
+   "one": "objectif de force",
+   "many": "objectifs de force",
+   "other": "objectifs de force"
+  },
+  "Trainingseintrag": {
+   "one": "séance notée",
+   "many": "séances notées",
+   "other": "séances notées"
+  },
+  "Muskelgruppe": {
+   "one": "groupe musculaire",
+   "many": "groupes musculaires",
+   "other": "groupes musculaires"
+  },
+  "Spiel": {
+   "one": "match",
+   "many": "matchs",
+   "other": "matchs"
+  },
+  "Messung": {
+   "one": "mesure",
+   "many": "mesures",
+   "other": "mesures"
+  },
+  "Stufe": {
+   "one": "niveau",
+   "many": "niveaux",
+   "other": "niveaux"
+  },
+  "Kapitel": {
+   "one": "chapitre",
+   "many": "chapitres",
+   "other": "chapitres"
+  },
+  "Person": {
+   "one": "personne",
+   "many": "personnes",
+   "other": "personnes"
+  },
+  "Abzeichen": {
+   "one": "badge",
+   "many": "badges",
+   "other": "badges"
+  },
+  "Check-in": {
+   "one": "check-in",
+   "many": "check-ins",
+   "other": "check-ins"
+  },
+  "Mission": {
+   "one": "mission",
+   "many": "missions",
+   "other": "missions"
+  }
+ }
+}

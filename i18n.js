@@ -42,7 +42,8 @@ window.dictionaries=dictionaries;
 const LANGS={
 en:['English','en-GB'],
 ru:['Русский','ru-RU'],
-es:['Español','es-ES']
+es:['Español','es-ES'],
+fr:['Français','fr-FR']
 };
 const OWN=l=>l==='en'||l==='ru',META=l=>window.mfitI18nMeta?.[l]||{};
 function active(){let v=null;try{v=localStorage.getItem(key)}catch(e){}return v&&Object.prototype.hasOwnProperty.call(LANGS,v)?v:'de-AT'}

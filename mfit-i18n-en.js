@@ -6051,6 +6051,8 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.en={
 "Billa, Spar, Hofer, Lidl und Penny: Du findest sie beim Eintragen unter „Alle“.":"Billa, Spar, Hofer, Lidl and Penny: find them under “All” when you log food.",
 "Jetzt auch auf Spanisch":"Now in Spanish too",
 "Die ganze App spricht Spanisch. Umstellen kannst du sie in den Einstellungen.":"The whole app speaks Spanish. You can switch in the settings.",
+"Jetzt auch auf Französisch":"Now in French too",
+"Die ganze App spricht Französisch. Umstellen kannst du sie in den Einstellungen.":"The whole app speaks French. You can switch in the settings.",
 "Neue 3D-Figuren":"New 3D figures",
 "Natürliche Haut, Frisur, Sportschuhe und klarere Muskeln, bei jeder Übung.":"Natural skin, hair, trainers and clearer muscles, in every exercise."
 };
