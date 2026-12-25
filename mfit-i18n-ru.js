@@ -6049,5 +6049,7 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.ru={
 "Jetzt auch auf Spanisch":"Теперь и на испанском",
 "Die ganze App spricht Spanisch. Umstellen kannst du sie in den Einstellungen.":"Всё приложение доступно на испанском. Язык можно сменить в настройках.",
 "Neue 3D-Figuren":"Новые 3D-фигуры",
-"Natürliche Haut, Frisur, Sportschuhe und klarere Muskeln, bei jeder Übung.":"Живая кожа, причёска, кроссовки и более чёткие мышцы в каждом упражнении."
+"Natürliche Haut, Frisur, Sportschuhe und klarere Muskeln, bei jeder Übung.":"Живая кожа, причёска, кроссовки и более чёткие мышцы в каждом упражнении.",
+"Figuren noch schöner":"Фигуры стали ещё лучше",
+"Neue Frisur, weichere Muskelfarben und genauere Haltung, zum Beispiel bei der Seitstütze.":"Новая причёска, более мягкие цвета мышц и точная техника, например в боковой планке."
 };

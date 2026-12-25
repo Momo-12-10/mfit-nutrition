@@ -6629,6 +6629,8 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.es={
 "Die ganze App spricht Spanisch. Umstellen kannst du sie in den Einstellungen.":"Toda la app habla español. Puedes cambiar el idioma en los ajustes.",
 "Neue 3D-Figuren":"Nuevas figuras 3D",
 "Natürliche Haut, Frisur, Sportschuhe und klarere Muskeln, bei jeder Übung.":"Piel natural, peinado, zapatillas y músculos más claros, en cada ejercicio.",
+"Figuren noch schöner":"Figuras aún mejores",
+"Neue Frisur, weichere Muskelfarben und genauere Haltung, zum Beispiel bei der Seitstütze.":"Nuevo peinado, colores musculares más suaves y una postura más precisa, por ejemplo en la plancha lateral.",
 "Heute auf einen Blick":"Hoy de un vistazo",
 "Dein heutiges Training":"Tu entreno de hoy",
 "Starte deine Einheit direkt von hier.":"Empieza tu sesión directamente desde aquí.",
