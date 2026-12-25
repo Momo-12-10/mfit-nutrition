@@ -1,0 +1,450 @@
+401	No se han podido eliminar de forma segura la suscripción push o los datos locales. Comprueba tu conexión e inténtalo de nuevo. No se ha borrado ningún dato local.
+402	RESUMEN DE ENTRENOS
+403	Calendario mensual
+404	Tus días de entreno y competiciones, las fases de tu plan de temporada y los días de descanso que has marcado.
+405	Mes anterior
+406	Mes siguiente
+407	Día de descanso
+408	Fase de temporada
+409	No hay entrenos ni competiciones guardados.
+410	Quitar día de descanso
+411	Marcar como día de descanso
+412	RENDIMIENTO EN CARRERA
+413	Mejores carreras
+414	Tus mejores resultados de las actividades GPX importadas. MFit compara actividades completas y no se inventa tiempos parciales.
+415	ACTIVIDAD MÁS LARGA
+416	MEJOR RITMO
+417	MENOR TIEMPO TOTAL
+418	ACTIVIDADES
+419	Aún no hay actividades GPX guardadas.
+420	Importa primero un archivo GPX de carrera en la sección Importar GPX.
+421	EQUIPAMIENTO
+422	Control del equipamiento
+423	Controla los kilómetros de tus zapatillas o tu bici. MFit te recuerda que las revises, pero no puede saber lo gastadas que están.
+424	Nombre
+425	Tipo
+426	Zapatilla de correr
+427	Bicicleta
+428	Otros
+429	Recordarme revisar tras (km)
+430	Añadir equipamiento
+431	Equipamiento
+432	Distancia recorrida
+433	Registrar kilómetros
+434	Añade primero equipamiento
+435	Toca revisión: mira el estado y el ajuste.
+436	A los
+437	km, recuérdame revisarlo.
+438	Aún no hay equipamiento guardado.
+439	OPCIONAL · 4 SEMANAS
+440	Reto de 4 semanas
+441	Ponte objetivos de entreno y movilidad que puedas cumplir de verdad. Los días de descanso forman parte. Sin objetivos de peso ni de calorías.
+442	Entrenos por semana
+443	Sesiones de movilidad por semana
+444	Tus días fijos de descanso
+445	Empezar reto / guardar objetivos
+446	Movilidad hecha hoy
+447	Aún no has empezado ningún reto. Tus entrenos se quedan como están.
+448	Días de descanso:
+449	ninguno elegido
+450	Solo cuentan los entrenos guardados y tus marcas de movilidad. Puedes pausar o cambiar tus objetivos cuando quieras.
+451	RESUMEN PARA COMPARTIR
+452	Informe para el entrenador
+453	Elige qué incluye el informe. Los datos de salud quedan fuera salvo que los añadas.
+454	Elegir contenido
+455	Carreras GPX
+456	Registros de nutrición
+457	Datos de salud (opcional)
+458	Los datos de salud son delicados. Actívalo solo si de verdad quieres compartirlos.
+459	Periodo desde
+460	Periodo hasta
+461	Preparar informe
+462	Elige un periodo válido.
+463	Elige al menos una categoría de datos.
+464	El navegador ha bloqueado la ventana del informe. Permite las ventanas emergentes para MFit e inténtalo de nuevo.
+465	El informe está listo en una ventana nueva. Elige allí Imprimir y Guardar como PDF.
+466	ACCESIBILIDAD
+467	Comprobar la accesibilidad
+468	El tamaño del texto y el contraste están en Manejo y respuesta. Esta es una lista corta para teclados y lectores de pantalla.
+469	Usa Tab y Mayús+Tab para moverte por botones, campos y navegación.
+470	El contorno del foco debe verse siempre; Intro o Espacio activan los botones.
+471	Los campos de formulario necesitan etiquetas visibles; los mensajes de error deben ser claros.
+472	Los lectores de pantalla deben anunciar los mensajes de estado y los resultados dinámicos.
+473	iPhone: activa VoiceOver y prueba la navegación y el calendario.
+474	Android: activa TalkBack y prueba la navegación y el calendario.
+475	Los ajustes Texto más grande, Aumentar contraste y Reducir movimiento siguen disponibles.
+476	Abrir ajustes de accesibilidad
+477	Activar avisos de voz (inicio, pausa, últimos 3 segundos)
+478	Intervalos de trabajo y descanso con rondas, sonido, vibración y avisos de voz opcionales.
+479	TU ESPACIO PERSONAL DE RENDIMIENTO
+480	NUTRICIÓN · ENTRENO · PROGRESO
+481	IDEA DEL DÍA
+482	RESUMEN DE MFIT PERFORMANCE
+483	TU RESUMEN SEMANAL
+484	TU ENFOQUE DE ENTRENO
+485	TU SEMANA
+486	Plan de entreno de 7 días
+487	Elige un día de la semana para ver los ejercicios y detalles.
+488	Días de entreno
+489	Día de descanso: tus músculos y tu sistema nervioso se recuperan
+490	Recuperación, movimiento suave o un paseo
+491	Puedes cambiar tus ajustes y crear una semana nueva cuando quieras.
+492	Puedes cambiar tus ajustes cuando quieras.
+493	Elige todo lo que corresponda. Si tienes alergias, revisa siempre la lista de ingredientes y las posibles trazas.
+494	Una semana variada a tu gusto.
+495	Entreno, comida y recuperación de un vistazo.
+496	Los pasos pequeños cuentan
+497	Analizando tus datos…
+498	Registra comida, entreno y recuperación.
+499	Aún no hay grupos musculares registrados.
+500	Tus objetivos diarios guardados:
+501	sin objetivo de calorías
+502	sin objetivo de proteína
+503	Tu día y acceso rápido
+504	Calorías y macros de hoy
+505	Informe semanal y mensual
+506	Coach y consejos de nutrición
+507	Alimentos y comidas favoritas
+508	Análisis de entrenos
+509	Recuperación y check-in
+510	Cuerpo y peso
+511	Objetivos, niveles e hitos
+512	Apariencia y diseño de la app
+513	Datos, privacidad y copia
+514	Temporizadores
+515	Calendario y plan de entreno
+516	Objetivo de sueño
+517	Tu propio objetivo de sueño para acompañar tus check-ins.
+518	Objetivo de sueño por noche (horas)
+519	Guardar objetivo de sueño
+520	Sueño medio en tus últimos check-ins
+521	Aún no hay datos de sueño
+522	El RPE (escala de esfuerzo percibido) describe lo dura que te resulta la sesión: 1 = muy fácil, 10 = esfuerzo máximo.
+523	Para entenderte, tu móvil convierte tu voz en texto. Según el móvil, esto se hace en servidores de Apple o de Google. MFit no guarda ninguna grabación.
+524	Entendido, vamos
+525	Prefiero escribir
+526	El micrófono no funciona aquí ahora mismo. Toca el campo de texto y usa el micrófono de tu teclado, eso siempre funciona.
+527	Te escucho…
+528	Pregúntame algo…
+529	Hablar
+530	Mi día
+531	¿Qué toca hoy?
+532	Entreno de hoy
+533	¿Qué entreno hoy?
+534	¿Qué como ahora?
+535	¿Qué debería comer ahora?
+536	¿Cómo va mi semana?
+537	p. ej., 2 huevos y 100 g de arroz
+538	Motivación
+539	¡Motívame!
+540	¿Qué sabes hacer?
+541	¡Buenos días!
+542	¡Hola!
+543	¡Buenas noches!
+544	Tu entreno sigue en marcha: 
+545	series.
+546	Continuar
+547	Ahora mismo, dormir es el mejor entreno. ¿Qué necesitas?
+548	El entreno de hoy está hecho, ¡muy bien! Ahora tocan comida, agua y sueño.
+549	Pregúntame sobre entreno, comida o tu progreso. También puedo registrar cosas por ti, como «2 huevos y 100 g de arroz».
+550	Ya está quitado.
+551	¿Qué cambio? Tócalo.
+552	¿Lo registro?
+553	No encontrado: 
+554	Deshecho.
+555	¡Muy bien! Ya he puesto los números, solo tienes que guardar.
+556	Lo mejor es registrar las series en tu entreno, así tu progreso y tus récords son correctos.
+557	Ir al entreno
+558	Añadir entreno pasado
+559	está marcado como hecho hoy.
+560	– ¿lo marco como hecho hoy?
+561	Marcar
+562	Última vez: 
+563	Muévete despacio y con control. Para si duele.
+564	Ver en 3D
+565	Mi progreso
+566	Mejor: 
+567	 (máximo estimado)
+568	Ahora está un poco estancado, y es normal. Una repetición más, descansos algo más largos y dormir lo suficiente suelen ayudar.
+569	Tus series más fuertes:
+570	Aún no hay récords con peso. Anota tus pesos la próxima vez y aparecerán aquí.
+571	Esto no sustituye a un médico.
+572	Hoy aún no has registrado nada. Dime qué has tomado, por ejemplo: «He comido skyr y un plátano».
+573	Así va tu día:
+574	Si aún tienes hambre, come sin problema. Por ejemplo:
+575	La proteína va bien. Come lo que te apetezca:
+576	 g de proteína
+577	Ideas rápidas
+578	Montar un plato
+579	Aún no tienes plan. Te enseño dónde elegir uno.
+580	Elegir plan
+581	¿Mañana?
+582	unos 
+583	Hoy ya has entrenado. No tienes que hacer más.
+584	Tu check-in de hoy ha sido bajo. Con la mitad de las series basta.
+585	Estirar primero
+586	Seguir entreno
+587	Hecho por hoy
+588	Entreno, unos 
+589	10 minutos de estiramientos van bien
+590	¿Cómo te sientes hoy?
+591	ml hasta ahora
+592	250 ml de agua
+593	Este es tu día. Toca algo para empezar.
+594	¡Objetivo semanal cumplido! Todo lo demás es extra.
+595	Tienes tiempo de sobra.
+596	Cada día desde hoy y llegas justo.
+597	Esta semana va justa. No pasa nada, cada entreno cuenta.
+598	Ver progreso
+599	Mis récords
+600	Haz un check-in rápido y te digo con qué intensidad entrenar hoy.
+601	Preparación: 
+602	Has descansado bien. Hoy puedes apretar.
+603	Entrena como siempre y escucha a tu cuerpo.
+604	Tómatelo con calma hoy: la mitad de las series, estirar o un paseo.
+605	No hace falta que tengas ganas. Solo tienes que empezar. A los cinco minutos casi siempre es más fácil.
+606	Haz una sola serie. Si después quieres parar, puedes.
+607	Un entreno corto es mejor que uno perfecto que nunca llega.
+608	Piensa en cómo te sentirás después. Por eso lo haces.
+609	Las agujetas son normales, sobre todo tras ejercicios nuevos, y suelen irse en 2 a 4 días. Ayudan el movimiento suave, dormir y comer lo suficiente. Mientras tanto, entrena otros músculos.
+610	Estirar suave
+611	La creatina está bien estudiada y puede ayudar un poco en series cortas e intensas. Pero no la necesitas. Si tienes menos de 18 años, problemas de riñón o tomas medicación, habla antes con un médico. Entrenar, comer y dormir aportan mucho más.
+612	En ejercicios pesados, de 2 a 3 minutos; en los más ligeros, de 60 a 90 segundos. Si aún te falta el aire, espera un poco más.
+613	Como guía: de 3 a 4 series por ejercicio y unas 10 series por músculo a la semana. Para ganar músculo, haz de 6 a 15 repeticiones y para cuando te queden de 1 a 3 en reserva.
+614	De 1 a 3 horas antes, come algo normal con carbohidratos y un poco de proteína, como arroz con pollo. Justo antes, basta con un plátano.
+615	Toma algo con proteína y carbohidratos en las horas siguientes y bebe lo suficiente. No tiene que ser un batido y no hay ninguna prisa de 30 minutos.
+616	Ideas para comer
+617	Los adultos necesitan entre 7 y 9 horas, los adolescentes entre 8 y 10. Lo que más ayuda: horarios fijos, una habitación oscura y dejar el móvil.
+618	Registrar sueño
+619	Lo que mejor funciona son los hábitos pequeños: entrena con regularidad, muévete mucho, come suficiente proteína y verdura, duerme bien. No pases hambre, te quita fuerza y músculo. Si tienes menos de 18 años o quieres cambiar mucho, habla con un médico o dietista.
+620	Tres cosas: haz un poco más cada semana (una repetición más o algo más de peso), entrena cada músculo unas dos veces por semana, y come y duerme lo suficiente. Después solo hace falta paciencia.
+621	Mi plan
+622	Con 5 minutos basta: muévete, suelta las articulaciones y haz una o dos series ligeras del primer ejercicio.
+623	Empezar calentamiento
+624	Primero repeticiones, luego peso: cuando todas las series lleguen al tope del rango, da el siguiente paso pequeño. Si llevas semanas estancado, haz una semana más suave.
+625	Sin problema, no registro nada.
+626	Por seguridad, no borro nada desde el chat. Puedes quitar registros sueltos en el diario o el calendario. Haz una copia de seguridad antes de algo mayor.
+627	Haz una foto de la tabla del envase y calculo la cantidad.
+628	Ver detalles
+629	Como tienes una enfermedad, un embarazo o tomas medicación, pregunta antes a un médico o farmacéutico.
+630	Primero dime en los consejos si tienes 18 años. Luego te enseño lo que encaja.
+631	Con menos de 18 años no necesitas suplementos para tu objetivo. Bastan una buena comida, entrenar y dormir. Si aun así quieres tomar algo, habla con tus padres y con un médico.
+632	Lo más importante para 
+633	Lo siento. Dile a MFit dónde te duele y cambiará los ejercicios que cargan esa zona. Si es fuerte, está hinchado o no mejora en unos días, ve al médico.
+634	Elegir la zona
+635	¡De nada! Y ahora, a por ello.
+636	Cuando quieras.
+637	Esto es lo que puedo hacer:
+638	«2 huevos y 100 g de arroz», «500 ml de agua», «peso 74,5»
+639	Tu día y tu semana
+640	«¿Qué toca hoy?»
+641	«¿Cuántas calorías tiene un plátano?»
+642	¿Cuántas calorías tiene un plátano?
+643	«Ejercicios de bíceps», «¿Cómo hago dominadas?»
+644	Ejercicios de bíceps
+645	«Mis récords»
+646	Soy el MFit Coach: un programa con reglas fijas, no una gran IA. Por eso soy gratis, funciono sin conexión y tus datos se quedan en tu móvil.
+647	Mi plan, más corto
+648	Listo: 
+649	Hoy te vendría bien descansar.
+650	Aún recuperándose: 
+651	Más o menos esto. ¿Lo registro?
+652	Ver otros
+653	Bebe cuando tengas sed, y más si entrenas o hace calor. A mucha gente le van bien unos 2 litros al día.
+654	Añadir 250 ml
+655	Este es tu plan semanal. Puedes usar el plan de 4 días, calistenia o crear el tuyo.
+656	Abrir plan
+657	Por aquí:
+658	Dime qué has comido o abre la lista.
+659	¿Por qué se quedó la mancuerna en casa? Ya cargaba con bastante peso.
+660	¿Mi burpee favorito? El último.
+661	Eso no lo puedo consultar. Pero entrenar en casa siempre funciona.
+662	¿Te refieres a uno de estos?
+663	No lo he entendido. Prueba a preguntar:
+664	Ejercicios de espalda
+665	¿Cuánta proteína necesito?
+666	Hoy es día de descanso. Diez minutos de estiramientos sientan bien.
+667	Tu check-in es bajo, así que tómatelo con calma.
+668	Aún cansado: 
+669	Un entreno más y cumples tu objetivo semanal.
+670	Tu consejo de la mañana
+671	Entreno hecho
+672	Día de descanso bien aprovechado.
+673	Hoy sin entreno. Mañana será otro día.
+674	 g de proteína y 
+675	 ml de agua hasta ahora.
+676	Mañana: 
+677	día de descanso.
+678	Tu día en resumen
+679	Lima
+680	Azul
+681	Coral
+682	Plata
+683	Quark desnatado
+684	Huevo
+685	Pechuga de pollo
+686	Bol de skyr y frutos rojos
+687	Skyr, frutos rojos, avena y semillas de chía
+688	Bol de pollo y arroz
+689	Pollo, arroz, brócoli y pimiento
+690	Sartén de lentejas y tofu
+691	Tofu, lentejas, espinacas y verduras
+692	Wrap de pollo y aguacate
+693	Wrap integral con pollo, aguacate y ensalada
+694	Tortitas esponjosas con frutos rojos
+695	Plato de salmón y arroz
+696	Salmón con arroz y verduras mediterráneas
+697	Bol burrito de pollo
+698	Arroz, pollo picante, maíz, alubias, tomate y aguacate.
+699	Poke bowl de salmón
+700	Salmón con arroz, aguacate, pepino, edamame y sésamo.
+701	Tortilla con ensalada y tostada
+702	Tortilla ligera con ensalada fresca y tostada crujiente.
+703	Tortitas con frutos rojos
+704	Tortitas esponjosas con frutos rojos frescos y un poco de yogur.
+705	Espaguetis con salsa de tomate
+706	Pasta con una intensa salsa de tomate, hierbas y parmesano.
+707	Pasta con gambas
+708	Espaguetis con gambas, ajo y salsa de tomate picante.
+709	Salmón cremoso con verduras
+710	Salmón tierno con verduras verdes y salsa cremosa.
+711	Bol de pollo, arroz y ensalada
+712	Pollo a la parrilla sobre arroz con ensalada crujiente y tomate.
+713	Pasta mediterránea con parmesano
+714	Una pasta contundente con salsa, hierbas frescas y parmesano.
+715	Power bowl de pollo y arroz
+716	Bol de arroz con pollo, verduras y salsa picante.
+717	Introduce un código de barras válido de 8–14 dígitos.
+718	Buscando el producto {}…
+719	Producto no encontrado
+720	Error de red
+721	La base de datos no tiene nombre para este producto
+722	Envase de {} {} encontrado, envase entero elegido.
+723	Falta el tamaño del envase. Ponlo una vez y MFit lo recordará.
+724	Valores nutricionales añadidos.
+725	No hay valores nutricionales.
+726	No hay datos completos de este código. Revisa los dígitos o introduce los valores tú mismo. ({})
+727	Introduce primero un código de barras válido y el tamaño del envase en g o ml.
+728	Tamaño guardado. MFit lo usará la próxima vez que escanees este producto.
+729	Este navegador no puede usar la cámara. Escribe el código de barras.
+730	Mantén todo el código a la vista
+731	Mueve la cámara despacio sobre el código y mantenla quieta hasta que se vea nítido.
+732	Encender luz
+733	Cerrar escáner
+734	Apagar luz
+735	Esta cámara o este navegador no puede encender la luz.
+736	No se ha podido cargar el escáner
+737	Código encontrado: {}. Cargando producto…
+738	No se ha podido iniciar el escáner
+739	de-AT
+740	Objetivo diario: {} pasos
+741	Pasos añadidos a mano.
+742	Este navegador no tiene sensor de movimiento. Introduce tus pasos a mano.
+743	No se ha permitido el acceso al movimiento.
+744	El contador de pasos está en marcha. Deja MFit abierta y el iPhone en el bolsillo.
+745	Parar contador de pasos
+746	Contador de pasos parado
+747	Contador de pasos en pausa.
+748	Aún no hay registros de peso.
+749	Introduce un peso válido.
+750	Introduce un alimento y una cantidad.
+751	Introduce una cantidad entre 1 y 5000 ml.
+752	Borrar registro
+753	Aún no hay registros de agua. Cada registro aparecerá aquí.
+754	Objetivo diario: {} kcal
+755	restantes
+756	Objetivo: {} g
+757	Guía: menos de {} g de azúcar libre o añadido
+758	cuanto menos, mejor
+759	g de proteína
+760	Aún no hay registros de este día.
+761	días
+762	Registros
+763	Una semana entera registrada. ¡Genial!
+764	Aún nada registrado esta semana. Empieza con tu próxima comida.
+765	de 7 días registrados. No tiene que ser perfecto.
+766	de {} días registrados
+767	‹ Día
+768	‹ Semana
+769	‹ Mes
+770	‹ Año
+771	Día ›
+772	Semana ›
+773	Mes ›
+774	Año ›
+775	Registrado
+776	Sin registrar
+777	Registros de este día
+778	g de proteína / 100 g o ración
+779	Usar
+780	♥ Favoritos
+781	IDEAS
+782	IDEA DE COMIDA MFIT
+783	Quitar favorito
+784	Guardar como favorito
+785	No se han encontrado recetas
+786	Cambia tu búsqueda o prueba otro filtro.
+787	Quitar filtros
+788	Bol de skyr con proteína
+789	Remueve el skyr hasta que quede cremoso y añade frutos rojos y lo que te guste por encima.
+790	min
+791	Dulce
+792	Tortitas de plátano
+793	Machaca el plátano y mézclalo con huevo y, si quieres, avena. Fríe por tandas en una sartén antiadherente.
+794	Huevos revueltos con verduras
+795	Corta y fríe las verduras. Bate los huevos, añádelos y deja que cuajen.
+796	Salado
+797	Sartén de pollo y arroz
+798	Cuece el arroz. Cocina bien el pollo, fríe las verduras y mézclalo todo con el arroz.
+799	Pasta con atún
+800	Cuece la pasta. Escurre el atún y mézclalo con las verduras y un poco del agua de la pasta.
+801	Sartén de lentejas y tomate
+802	Fríe la cebolla y las verduras, añade lentejas y tomate y cocina hasta que las lentejas estén tiernas. Las lentejas precocidas necesitan menos tiempo.
+803	Bol de patata y quark
+804	Cuece o asa las patatas. Mezcla el quark con un poco de yogur y hierbas y sírvelo con ellas.
+805	Sartén de tofu y verduras
+806	Corta el tofu en dados y fríelo hasta que se dore. Añade las verduras, cocínalas al dente y sazona con salsa de soja si quieres.
+807	Curry de garbanzos
+808	Fríe la cebolla, añade garbanzos y verduras. Cuece a fuego lento con tomate o leche de coco y sazona.
+809	saciante
+810	Tostada de aguacate y huevo
+811	Tuesta el pan, machaca el aguacate y úntalo encima. Añade un huevo frito o cocido si quieres.
+812	Bol de cuscús y verduras
+813	Hidrata el cuscús con agua caliente. Corta las verduras en dados, mézclalas y añade feta o garbanzos si quieres.
+814	Gachas de avena
+815	Cuece la avena brevemente con leche o agua, removiendo. Añade fruta y skyr por encima si quieres.
+816	Pan con tomate y mozzarella
+817	Pon tomate y mozzarella sobre el pan, sazona y hornéalo un momento si quieres.
+818	Bol de salmón y arroz
+819	Cuece el arroz. Cocina bien el salmón y sírvelo sobre el arroz con verduras.
+820	Escribe primero tus ingredientes, por ejemplo: huevos, arroz, skyr, tomates.
+821	Aún no hay receta que encaje. Prueba con ingredientes sencillos separados por comas, p. ej., «huevos, arroz, tomates».
+822	ideas de recetas que encajan
+823	Ordenadas por lo que ya tienes
+824	Tienes
+825	Aún falta
+826	¡Tienes todo lo importante!
+827	Introduce una edad, una altura y un peso válidos.
+828	Tus objetivos aproximados
+829	Para mantener: {} kcal/día
+830	Objetivo: {} kcal/día
+831	Proteína: {} g/día
+832	Pasos: unos {} al día
+833	Metabolismo basal (estimado): {} kcal
+834	Tienes menos de 18 años, así que tu cuerpo aún está creciendo. Por eso MFit no pone un déficit de calorías para «perder grasa». Si te preocupa tu peso, habla con un médico o un dietista deportivo.
+835	Son estimaciones para empezar, no reglas exactas. Ajústalas poco a poco según tu energía, tu rendimiento y la tendencia a largo plazo.
+836	Perfil y objetivos guardados.
+837	Unos pocos datos para empezar.
+838	Tú tienes el control.
+839	Skyr de mango
+840	Quark
+841	Yogur griego
+842	Yogur natural
+843	Pudin proteico
+844	Yogur proteico
+845	Queso cottage
+846	Leche
+847	Bebida de avena
+848	Cacao
+849	Huevos
+850	Pechuga de pavo

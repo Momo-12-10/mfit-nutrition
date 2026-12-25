@@ -6,6 +6,7 @@
 const fs=require('fs'),path=require('path'),vm=require('vm'),root=path.join(__dirname,'../..'),P=(...x)=>path.join(__dirname,...x);
 const read=f=>fs.readFileSync(f,'utf8'),[cmd,lang]=process.argv.slice(2);
 const flat=s=>s.replace(/\\/g,'\\\\').replace(/\n/g,'\\n').replace(/\t/g,'\\t'),back=s=>s.replace(/\\(.)/g,(m,c)=>c==='n'?'\n':c==='t'?'\t':c);
+const edge=(e,v)=>(e.match(/^\s*/)[0])+v.trim()+(e.trim()?e.match(/\s*$/)[0]:"");
 const holes=s=>(s.match(/\{\d?\}/g)||[]).sort().join();
 function texts(){
  const w={};vm.runInNewContext(read(path.join(root,'mfit-i18n-en.js')),{window:w});const all={};
@@ -23,12 +24,12 @@ if(cmd==='export'){
  if(!/^[a-z]{2}$/.test(lang||''))throw Error('language code missing');const src=JSON.parse(read(P('source.json'))),got=new Map(),bad=[];
  for(const f of fs.readdirSync(P('parts')).filter(f=>f.startsWith(lang+'-')&&f.endsWith('.txt')).sort())for(const l of read(P('parts',f)).split('\n')){if(!l.trim())continue;const i=l.indexOf('\t');if(i<1||!/^\d+$/.test(l.slice(0,i))){bad.push(f+': '+l.slice(0,60));continue;}got.set(+l.slice(0,i),back(l.slice(i+1).trim()));}
  const miss=src.filter(x=>!got.get(x.n)).map(x=>x.n);for(const x of src){const v=got.get(x.n);if(v&&holes(v)!==holes(x.e))bad.push(x.n+' placeholders: '+x.e.slice(0,50)+' -> '+v.slice(0,50));}
- const same=src.filter(x=>got.get(x.n)===x.e&&x.e.split(' ').length>3).map(x=>x.n);if(same.length>25)bad.push(same.length+' long texts are still English: '+same.slice(0,20));
+ const same=src.filter(x=>got.get(x.n)===x.e&&!x.keys.includes(x.e)&&x.e.split(' ').length>3).map(x=>x.n);if(same.length>25)bad.push(same.length+' long texts are still English: '+same.slice(0,20));
  const mf=P('parts',lang+'-meta.json'),meta=fs.existsSync(mf)?JSON.parse(read(mf)):null;if(!meta?.name||!meta?.locale||!meta?.plural||!meta?.join)bad.push('meta file incomplete');
  console.log(lang+': '+(src.length-miss.length)+' of '+src.length+' texts. Missing: '+(miss.length?miss.slice(0,40).join(' ')+(miss.length>40?' ...':''):'none')+(bad.length?'\nProblems:\n'+bad.slice(0,40).join('\n'):''));
  if(miss.length||bad.length)process.exit(1);
  if(cmd==='build'){
-  const o={};for(const x of src)for(const k of x.keys)o[k]=got.get(x.n);const {name,locale,...rest}=meta;
+  const o={};for(const x of src)for(const k of x.keys)o[k]=edge(x.e,got.get(x.n));const {name,locale,...rest}=meta;
   fs.writeFileSync(path.join(root,'mfit-i18n-'+lang+'.js'),'/* MFit: '+name+'. Made by tools/i18n/build.cjs, change the files in tools/i18n/parts. */\nwindow.mfitI18nMeta=window.mfitI18nMeta||{};window.mfitI18nMeta.'+lang+'='+JSON.stringify(rest)+';\nwindow.mfitI18n=window.mfitI18n||{};window.mfitI18n.'+lang+'={\n'+Object.entries(o).map(([k,v])=>JSON.stringify(k)+':'+JSON.stringify(v)).join(',\n')+'\n};\n');
   let i=read(path.join(root,'i18n.js'));if(!new RegExp('^'+lang+':\\[','m').test(i)){i=i.replace(/(const LANGS=\{\n[\s\S]*?)\n\};/,(m,a)=>a+',\n'+lang+":['"+name+"','"+locale+"']\n};");fs.writeFileSync(path.join(root,'i18n.js'),i);}
   let s=read(path.join(root,'sw.js'));if(!s.includes('mfit-i18n-'+lang+'.js')){s=s.replace("'./mfit-i18n-ru.js'","'./mfit-i18n-ru.js','./mfit-i18n-"+lang+".js'");fs.writeFileSync(path.join(root,'sw.js'),s);}

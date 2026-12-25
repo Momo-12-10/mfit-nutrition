@@ -1,0 +1,400 @@
+1	Hoy
+2	Nutrición
+3	Entreno
+4	Progreso
+5	Perfil
+6	Diario
+7	Recetas
+8	Compra
+9	Plan
+10	Ejercicios
+11	Herramientas
+12	Fuerza
+13	Resistencia
+14	Cuerpo
+15	Recuperación
+16	Objetivos
+17	Informes
+18	Datos
+19	Cuenta
+20	Ajustes
+21	Alemán (Austria)
+22	Idioma de la app
+23	Elige el idioma de toda la app. Tu elección se guarda en este dispositivo.
+24	Tus ajustes
+25	Todos los ajustes importantes en un solo lugar.
+26	Perfil y objetivos
+27	Datos personales
+28	Apariencia
+29	Colores y diseño
+30	Recordatorios
+31	Tus check-ins
+32	Historial
+33	Peso corporal
+34	Datos y copia
+35	Guardar y restaurar
+36	Consejos de nutrición
+37	Tus datos son privados.
+38	Tus registros se guardan en este dispositivo. Haz una copia de seguridad de vez en cuando para no perderlos.
+39	Día
+40	Semana
+41	Mes
+42	Año
+43	Tu semana
+44	Acceso rápido
+45	Registrar comida
+46	Registrar alimentos
+47	Abrir entreno
+48	Buscar ideas nuevas
+49	Proteína
+50	Agua
+51	Fibra
+52	Registrar bebidas aparte
+53	Iniciar contador de pasos
+54	+ 500 pasos
+55	Macros del día
+56	Carbohidratos
+57	Grasa
+58	Azúcar total
+59	Tu próximo consejo de nutrición
+60	Registros del día
+61	+ Añadir
+62	Micronutrientes del día
+63	Beber
+64	Cantidad de agua a medida
+65	Tus registros de agua
+66	Puedes borrar cada registro por separado.
+67	Registrar comida y bebida
+68	¿Qué has tomado?
+69	Escanear código de barras
+70	Buscar código de barras a mano
+71	Tamaño del envase (g/ml)
+72	Recordar el tamaño del envase para este código
+73	¿Cuánto has comido?
+74	Envase entero
+75	Medio envase
+76	Otra cantidad
+77	Unidad
+78	Calorías de tu cantidad (kcal)
+79	Proteína de tu cantidad (g)
+80	Carbohidratos de tu cantidad (g)
+81	Grasa de tu cantidad (g)
+82	Fibra de tu cantidad (g)
+83	Azúcar total de tu cantidad (g)
+84	De ellos, azúcar añadido (g)
+85	Cantidad de bebida (ml)
+86	Vitaminas y minerales (opcional)
+87	Comida
+88	Desayuno
+89	Almuerzo
+90	Cena
+91	Snack
+92	Bebida
+93	Guardar registro
+94	Alimentos predefinidos
+95	Come bien. Rinde más.
+96	Descubre platos nuevos, guarda tus favoritos y encuentra ideas para cada día.
+97	Platos fáciles de diario
+98	Proteína y energía
+99	DESCUBRIR
+100	Buscador de recetas
+101	Buscar recetas o ingredientes
+102	Alimentación
+103	Todo
+104	Vegana
+105	Vegetariana
+106	Pescetariana
+107	Omnívora
+108	Enfoque
+109	Rica en proteína
+110	Baja en calorías
+111	Baja en grasa
+112	Más grasa / mucha energía
+113	Equilibrada
+114	♡ Solo favoritos
+115	Idea al azar
+116	¿Qué tienes en la cocina?
+117	Ideas con lo que tengo
+118	Tu lista de la compra
+119	Añade productos, indica cantidades y planifica tu compra. La lista se queda en este dispositivo.
+120	Busca o elige un producto
+121	Producto propio
+122	Cantidad
+123	+ Añadir producto propio
+124	Mi lista
+125	Copiar lista
+126	Quitar lo marcado
+127	Precios y ofertas en Austria
+128	Supermercado para tu lista de la compra
+129	Presupuesto semanal (€)
+130	Plan de comidas de 7 días
+131	Presupuesto de comida (€)
+132	El presupuesto es por
+133	Comidas al día
+134	Intolerancias y exclusiones
+135	Opcional · toca para elegir
+136	Alimentos que quieres evitar
+137	Excluir más alimentos
+138	Tengo que vigilar mi glucosa en sangre (p. ej., diabetes)
+139	Crear mi semana
+140	Añadir todos los ingredientes a la lista de la compra
+141	Tu plan de entrenamiento personal
+142	¿Qué quieres entrenar?
+143	Cuerpo entero
+144	Espalda
+145	Pecho
+146	Hombros
+147	Brazos
+148	Piernas y glúteos
+149	Tren superior
+150	Días de entreno por semana
+151	Gimnasio / material
+152	Sobre todo máquinas
+153	Peso libre y poleas
+154	Duración del entreno
+155	Crear plan de entreno
+156	Registro de entrenos
+157	Guarda ejercicios, series, repeticiones y pesos.
+158	Ejercicio
+159	Grupo muscular
+160	Fecha
+161	Series
+162	Repeticiones por serie
+163	Peso (kg)
+164	Guardar entreno
+165	Plantillas de entreno
+166	Temporizador de descanso
+167	Tiempo restante
+168	Empezar
+169	Descanso
+170	Reiniciar
+171	Historial de entrenos
+172	Registros en total
+173	Análisis del progreso
+174	Récords personales
+175	Grupos musculares
+176	Sueño de anoche (horas)
+177	Agujetas (1–10)
+178	Nivel de energía (1–10)
+179	Guardar recuperación
+180	Tu perfil y tus objetivos
+181	Edad
+182	Sexo (para el cálculo)
+183	Hombre
+184	Mujer
+185	Altura (cm)
+186	Tu objetivo
+187	Actividad diaria
+188	Sesiones de deporte por semana
+189	Deporte(s)
+190	Días de fuerza por semana
+191	Tus pasos actuales al día (opcional)
+192	Calcular mis necesidades
+193	Guardar perfil y objetivos
+194	Objetivos manuales
+195	Objetivo diario de calorías
+196	Objetivo de proteína (g)
+197	Guardar objetivos manuales
+198	Aspecto de la app
+199	Elige tu color de acento. Se guarda en este dispositivo.
+200	Elegir color
+201	O elige un tema
+202	Tu estilo MFit
+203	Vista previa de tu color de acento
+204	Recordatorios inteligentes
+205	MFit revisa tus registros a las horas que elijas y te avisa si falta algo.
+206	Recordatorio de agua
+207	Hora
+208	Mínimo hasta entonces (ml)
+209	Comida pendiente
+210	Hora de revisión
+211	Permitir notificaciones en el iPhone
+212	Historial de peso corporal
+213	Anota tu peso de vez en cuando y observa la tendencia.
+214	Guardar peso
+215	Copia de seguridad
+216	Tus registros se quedan en este dispositivo. Haz copias con regularidad para no perderlos al cambiar de móvil o de navegador.
+217	Descargar copia
+218	Restaurar copia
+219	Nutrición para entrenar
+220	Ver ideas
+221	Inicio
+222	Registrar
+223	Compra
+224	Fitness
+225	Aún no hay nada.
+226	Tu lista de la compra está vacía. Añade productos arriba o usa los ingredientes de tu plan semanal.
+227	No se ha encontrado nada. Añádelo como producto propio.
+228	Objetivos guardados.
+229	Lista de la compra copiada.
+230	Aún no hay nada en la lista.
+231	Todos los recordatorios en pausa.
+232	Entreno guardado.
+233	Temporizador en pausa.
+234	Temporizador reiniciado.
+235	Aún no hay entrenos.
+236	Aún no hay datos de peso.
+237	Aún no hay datos de recuperación.
+238	Aún no hay datos de entreno.
+239	Poca actividad, casi siempre sentado
+240	Ligeramente activo
+241	Moderadamente activo
+242	Muy activo
+243	Extremadamente activo
+244	Nombre del producto
+245	p. ej., 2 paquetes
+246	p. ej., skyr, huevos, arroz…
+247	p. ej., skyr, cereales, cola zero…
+248	p. ej., huevos, skyr, arroz, verdura congelada
+249	automático, o ponlo una vez
+250	se toma del envase
+251	p. ej., 350 ml
+252	p. ej., 78,0
+253	p. ej., 8
+254	p. ej., press de banca
+255	Descartar entreno
+256	¿Seguro que quieres descartar este entreno? Se perderán todas las series sin guardar.
+257	Añadir serie
+258	Serie
+259	Repeticiones
+260	Última vez
+261	No hay series anteriores de este ejercicio.
+262	Aún no has empezado un entreno
+263	Añade tu primer ejercicio.
+264	Empieza primero tu entreno.
+265	Revisa el ejercicio, el peso y las repeticiones.
+266	Serie añadida.
+267	Tu entreno ya está en marcha.
+268	No hay ningún entreno en marcha.
+269	Añade al menos una serie antes de guardar.
+270	Entreno guardado
+271	Tus series se han añadido al historial de entrenos.
+272	Se acabó el descanso. Empieza la siguiente serie cuando quieras.
+273	Borrador recuperado.
+274	El borrador guardado está dañado y no se ha cargado.
+275	No se ha podido guardar el borrador del entreno. Comprueba el espacio libre.
+276	Entreno descartado.
+277	Nueva contraseña
+278	Guardar contraseña
+279	Al menos 8 caracteres
+280	La nueva contraseña debe tener al menos 8 caracteres.
+281	Abre primero el enlace del correo de la contraseña.
+282	Tu nueva contraseña se ha guardado. Ya puedes iniciar sesión con ella.
+283	¿Borrar todos los datos y ajustes de MFit en este dispositivo? También se cerrará aquí tu sesión en la nube. Los datos ya guardados en Supabase se conservan. No se puede deshacer, así que haz antes una copia de seguridad si la necesitas.
+284	Hay una cuenta MFit con copia manual en la nube. No hay sincronización automática.
+285	Temporizador de intervalos
+286	Intervalos de trabajo y descanso con rondas, sonido y vibración.
+287	Trabajo (s)
+288	Descanso (s)
+289	Rondas
+290	Listo
+291	Trabajo
+292	Sesión de intervalos completada.
+293	Temporizador en marcha.
+294	En pausa.
+295	Reiniciado.
+296	Día de partido
+297	Planifica el día de partido y marca lo que necesitas.
+298	Fecha y hora de la competición
+299	Elige una fecha
+300	Lista de equipaje
+301	Elemento propio
+302	Añadir
+303	Asistente de calentamiento
+304	Un calentamiento corto para tu deporte. Adáptalo a cómo te sientes.
+305	Deporte
+306	Crear rutina
+307	Entrar en calor
+308	Movilidad dinámica
+309	Activación
+310	Calculadora de discos
+311	Peso objetivo (kg)
+312	Peso de la barra (kg)
+313	Calcular
+314	Carga de entrenamiento
+315	Anota cuánto tiempo y con qué intensidad has entrenado (RPE 1–10). Carga = minutos × RPE. Es una guía aproximada, no una medida médica.
+316	Duración (min)
+317	Guardar sesión
+318	Carga semanal
+319	Diario de síntomas
+320	Notas sobre molestias y dolores, solo si quieres. MFit no hace diagnósticos y tus notas se quedan en este dispositivo.
+321	Zona del cuerpo
+322	Intensidad (1–10)
+323	Posible causa
+324	Nota (opcional)
+325	¿Qué has notado?
+326	Plan de temporada
+327	Planifica tus fases de preparación, competición y recuperación. Sirve para organizarte, nada más.
+328	Inicio de temporada
+329	Fin de temporada
+330	Fase de preparación hasta
+331	Fase de competición hasta
+332	Guardar plan de temporada
+333	Preparación
+334	Competición
+335	Hasta el inicio
+336	Borrar
+337	Introduce una fecha, una duración y un RPE válidos.
+338	Introduce la fecha y una intensidad de 1 a 10.
+339	Elige las fechas en este orden: inicio ≤ fin de preparación ≤ fin de competición ≤ fin de temporada.
+340	Tu día de un vistazo
+341	Registros de entreno
+342	Registros de comidas
+343	Bebidas registradas
+344	Tus favoritos
+345	TU ACCESO RÁPIDO
+346	Personalizar
+347	Elige hasta cuatro favoritos para el acceso rápido.
+348	Elige como máximo cuatro favoritos.
+349	Copiar lo de ayer
+350	Revisa la comida de ayer antes de añadirla. No se añade nada hasta que lo confirmes.
+351	Ver los registros de ayer
+352	No hay registros de comida de ayer.
+353	También se copiarán los demás registros.
+354	Añadir estos registros a hoy
+355	Añadido a hoy. Lo que ya había no ha cambiado.
+356	No hay registros que copiar.
+357	Vuelta a la calma y movilidad
+358	Rutinas cortas y suaves para después de entrenar. Estira solo hasta donde te siente bien y para si duele.
+359	Rutina
+360	General tras el entreno
+361	Después de correr
+362	Tras entrenar fuerza
+363	Empezar / seguir
+364	Siguiente paso
+365	Volver a empezar
+366	Rutina completada
+367	Elige una rutina y empieza.
+368	Paso
+369	Importar GPX
+370	Importa un archivo de carrera o ciclismo directamente desde tu móvil. Solo se guarda el resumen.
+371	Elegir archivo GPX
+372	La distancia, el tiempo y el ritmo salen de los puntos GPS. El archivo no se envía a ningún sitio.
+373	Aún no has importado actividades GPX.
+374	El archivo GPX ocupa más de 10 MB.
+375	El archivo GPX está dañado o no es XML válido.
+376	El archivo contiene muy pocos puntos GPS.
+377	No se ha podido calcular una distancia válida con los puntos GPS.
+378	Faltan los datos de tiempo
+379	guardado. El archivo en sí no se ha subido.
+380	LOGROS
+381	Comparte tu semana de entreno
+382	Crea una imagen con tus días de entreno de los últimos siete días. Nunca incluye el peso ni datos de salud.
+383	Crear y compartir imagen
+384	Menú de compartir abierto.
+385	Imagen creada y lista para guardar.
+386	Se ha cancelado el envío.
+387	No se ha podido crear la imagen.
+388	No se ha podido compartir la imagen:
+389	Activar notificaciones push
+390	Desactivar notificaciones push
+391	Las notificaciones push están activadas. Los recordatorios pueden llegar aunque la app esté cerrada.
+392	Las notificaciones push se han desactivado en este dispositivo.
+393	Este navegador no admite notificaciones push.
+394	Las notificaciones push llegan a las horas que elijas, aunque MFit esté cerrada. Solo se guían por el reloj. MFit puede comprobar lo que has registrado de verdad solo mientras está abierta.
+395	Sesión cerrada. Las notificaciones push se han desactivado en este dispositivo. Tus datos locales y el vínculo con la cuenta se conservan.
+396	La autorización del dispositivo falta o no es válida.
+397	Esta suscripción push ya pertenece a otro dispositivo o perfil del navegador.
+398	Este dispositivo no está autorizado para eliminar esta suscripción push.
+399	No se ha podido asociar de forma segura esta suscripción push antigua a este perfil del navegador. Desactiva las notificaciones push una vez y vuelve a activarlas.
+400	La suscripción push ha cambiado al mismo tiempo. Inténtalo de nuevo.

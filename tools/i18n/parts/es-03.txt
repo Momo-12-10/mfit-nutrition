@@ -1,0 +1,450 @@
+851	Ternera
+852	Salmón
+853	Atún
+854	Jamón
+855	Queso
+856	Queso crema
+857	Tofu
+858	Lentejas
+859	Garbanzos
+860	Alubias
+861	Arroz
+862	Arroz basmati
+863	Arroz integral
+864	Pasta
+865	Pasta integral
+866	Muesli
+867	Pan
+868	Pan de molde
+869	Panecillo
+870	Panecillo integral
+871	Barrita de pretzel
+872	Pretzel
+873	Wrap
+874	Tortilla de trigo
+875	Tomates
+876	Pimiento
+877	Zanahorias
+878	Patatas
+879	Boniatos
+880	Ensalada
+881	Espinacas
+882	Maíz
+883	Guisantes
+884	Frutos secos
+885	Chocolate
+886	Tortitas de arroz
+887	Palomitas
+888	Pizza
+889	Patatas fritas
+890	Sushi
+891	Té helado zero
+892	Café
+893	Bebida energética
+894	Bebida isotónica
+895	Skyr bebible
+896	Bebida proteica
+897	Arroz con leche
+898	Crema de sémola
+899	Pudin
+900	Porridge
+901	Pan crujiente
+902	Mostaza
+903	Jamón de pavo estilo rústico
+904	Lonchas de jamón de pavo
+905	Fiambre de pavo
+906	Pechuga de pavo en lonchas
+907	Pechuga de pollo en lonchas
+908	Jamón de pollo estilo rústico
+909	Jamón de la Selva Negra
+910	Jamón cocido
+911	Jamón de Parma
+912	Jamón curado
+913	Extrawurst picante
+914	Salchicha polaca
+915	Salchicha Krakauer
+916	Salchicha de pavo
+917	Salami suave
+918	Salami picante
+919	Salami de la casa
+920	Salchicha de jamón
+921	Pastel de carne
+922	Salchichas de Frankfurt
+923	Salchichas de pollo
+924	Lonchas de queso mantequilla
+925	Lonchas de gouda
+926	Lonchas de emmental
+927	Queso para tostar
+928	Parmesano rallado
+929	Pan proteico
+930	Pan de espelta
+931	Pan de pita
+932	Panecillo de pizza
+933	Panecillo de queso
+934	Panecillo de jamón y queso
+935	Cerdo
+936	Muslo de pollo
+937	Filete de pollo
+938	Tiras de pollo
+939	Filete de pavo
+940	Beicon
+941	Puré de patatas
+942	Cuscús
+943	Quinoa
+944	Bulgur
+945	Polenta
+946	Spätzle
+947	Tortellini
+948	Lasaña
+949	Pesto
+950	Alubias rojas
+951	Alubias blancas
+952	Lentejas rojas
+953	Coliflor
+954	Repollo
+955	Espárragos
+956	Aceitunas
+957	Melón
+958	Nueces pecanas
+959	Cacahuetes
+960	Fruta para untar
+961	Tortitas de maíz
+962	Bebida proteica de vainilla
+963	Bebida proteica de chocolate
+964	Leche sin lactosa
+965	Café con hielo
+966	Zumo de manzana con gas
+967	Zumo de naranja natural
+968	Mayonesa
+969	Mayonesa ligera
+970	Salsa barbacoa
+971	Vinagre balsámico
+972	Nata agria
+973	Nata para montar
+974	Levadura nutricional
+975	Caldo de verduras
+976	Catálogo
+977	Tus registros
+978	Alimentos
+979	Manzanas
+980	Alimentos comunes
+981	Usados hace poco
+982	Aún no hay sugerencias. Puedes escribir el producto tú mismo.
+983	Producto
+984	Búsquedas populares
+985	Marca
+986	unidad
+987	Valores medios añadidos como estimación. Ajusta la cantidad si quieres.
+988	No hay valores guardados de este alimento. Añádelos tú o escanea el código de barras.
+989	Producto añadido. Compáralo con el envase.
+990	Formato de copia no válido.
+991	La copia no contiene datos válidos de MFit.
+992	Una clave de la copia es demasiado larga.
+993	La copia ocupa más de 4 MB y no se ha restaurado por seguridad.
+994	MFit Performance
+995	No se ha podido comprobar la copia de seguridad previa. Tus datos no han cambiado.
+996	No se han podido comprobar del todo los datos restaurados.
+997	La restauración ha fallado y MFit no ha podido volver atrás automáticamente. No borres los datos del navegador. La copia de seguridad previa sigue ahí.
+998	Restauración cancelada. Tus datos están como antes. Motivo
+999	Copia no guardada. Toca otra vez y elige «Guardar en Archivos».
+1000	Copia creada: {} elementos guardados. Guarda el archivo en un lugar seguro.
+1001	No se ha podido crear la copia. Comprueba el espacio libre.
+1002	El archivo ocupa más de 5 MB y no se ha abierto.
+1003	Copia de MFit no válida
+1004	¿Restaurar la copia del {}? MFit guarda antes tus datos actuales.
+1005	fecha desconocida
+1006	Copia restaurada. Tus datos anteriores quedan guardados como copia de seguridad previa en este dispositivo. MFit se está recargando…
+1007	No se ha podido restaurar la copia: {}.
+1008	No se ha podido leer el archivo.
+1009	Aún no hay copia de seguridad previa en este dispositivo.
+1010	La copia de seguridad local no es válida.
+1011	¿Restaurar la copia de seguridad local del {}? Se reemplazarán tus datos actuales de MFit.
+1012	Copia de seguridad previa restaurada. MFit se está recargando…
+1013	No se ha podido restaurar la copia de seguridad previa
+1014	sin precio orientativo
+1015	No se han podido sincronizar los ajustes push
+1016	Activo
+1017	Las notificaciones push están activadas.
+1018	Las comprobaciones funcionan mientras la app está abierta.
+1019	Notificación
+1020	Hora de beber algo
+1021	Llevas registrados unos {} ml. Bebe algo si tienes sed y añádelo.
+1022	Comida aún sin registrar
+1023	Hoy aún no has registrado {}. Si ya has comido, añádelo.
+1024	Servicio push no disponible ({}).
+1025	No se ha podido guardar el permiso para este dispositivo.
+1026	Europe/Vienna
+1027	Las notificaciones push necesitan una conexión HTTPS segura.
+1028	Notificaciones no permitidas. Revisa los ajustes de tu dispositivo.
+1029	Configurando push…
+1030	El servicio en segundo plano no se ha iniciado a tiempo. Cierra MFit por completo y vuelve a abrirla.
+1031	Falta la clave push pública en el servidor.
+1032	No se ha podido configurar push
+1033	Error desconocido
+1034	Introduce ejercicio, series, repeticiones y un peso válido.
+1035	Press de banca
+1036	Press de hombros
+1037	Elevaciones laterales
+1038	Extensión de tríceps en polea
+1039	Tríceps
+1040	Jalón al pecho
+1041	Remo
+1042	Face pulls
+1043	Curl de bíceps
+1044	Bíceps
+1045	Sentadillas
+1046	Piernas
+1047	Prensa de piernas
+1048	Curl femoral
+1049	Elevación de gemelos
+1050	Gemelos
+1051	– regístralo ejercicio por ejercicio.
+1052	¿Seguro que quieres borrar este entreno?
+1053	series × {} rep.
+1054	Volumen: {} kg
+1055	Glúteos
+1056	Abdominales
+1057	Aún no hay datos de peso. Añade tu peso en el perfil.
+1058	Introduce horas de sueño (0–24), agujetas y energía (1–10 cada una).
+1059	Último check-in ({}): {} h de sueño
+1060	Agujetas
+1061	Energía {}/10. Escucha a tu cuerpo y baja el ritmo si hace falta.
+1062	h de sueño
+1063	Energía
+1064	Skyr
+1065	Frutos rojos
+1066	Plátanos
+1067	No se ha podido renovar la suscripción push
+1068	MFit Service Worker
+1069	Lácteos
+1070	envase
+1071	litros
+1072	paquete
+1073	Queso light
+1074	Carne y pescado
+1075	filetes
+1076	lata
+1077	Vegetal
+1078	Cereales y guarniciones
+1079	barra
+1080	Wraps
+1081	Fruta
+1082	manojo
+1083	Frutos rojos congelados
+1084	Naranjas
+1085	Verduras
+1086	Pepinos
+1087	Espinacas congeladas
+1088	Cebollas
+1089	malla
+1090	Grasas y extras
+1091	botella
+1092	Crema de cacahuete
+1093	bote
+1094	Tomate triturado
+1095	Despensa
+1096	Especias
+1097	al gusto
+1098	Artículo sin nombre
+1099	Aún no se ha podido unir la lista de la compra.
+1100	g en seco
+1101	Wrap integral con queso cottage
+1102	Salmón con patatas
+1103	Chili de alubias con arroz
+1104	Tortilla de verduras
+1105	rebanadas
+1106	Pasta con salsa de atún y tomate
+1107	Overnight oats con crema de frutos secos
+1108	Bol de arroz, tofu y cacahuete
+1109	Tortitas de quark
+1110	Ensalada de garbanzos y cuscús
+1111	cdta.
+1112	Sartén de carne picada y patata
+1113	Muesli con yogur y manzana
+1114	Introduce un nombre de producto.
+1115	Hofer
+1116	Precio no disponible
+1117	Coste estimado en {}: {} €
+1118	Presupuesto: {} €
+1119	Precios aproximados, no en tiempo real.
+1120	Ningún plato encaja con estas exclusiones. Quita alguna o elige otro enfoque.
+1121	Lunes
+1122	Martes
+1123	Miércoles
+1124	Jueves
+1125	Viernes
+1126	Sábado
+1127	Domingo
+1128	No se ha podido crear tu plan de comidas de 7 días.
+1129	Inténtalo de nuevo. Tus datos siguen guardados.
+1130	Semana de comidas MFit
+1131	Sobre la glucosa en sangre: este plan no cuenta carbohidratos ni ajusta medicación o insulina. No lo uses como plan para la diabetes y comenta tus comidas con tu equipo médico.
+1132	Objetivo: {} €
+1133	Coste estimado de la comida
+1134	€ / semana
+1135	Ø {} € / día{}.
+1136	Precios aproximados, no en tiempo real. Solo se incluyen ingredientes con precio conocido.
+1137	Tus objetivos diarios guardados: {} kcal y {} g de proteína. Los platos son ideas, no un plan exacto. Puedes crear otra semana cuando quieras.
+1138	Los ingredientes de tus 7 días están en tu lista de la compra.
+1139	Sartén de pavo y verduras con cuscús
+1140	Patata asada con quark a las hierbas
+1141	Hierbas
+1142	al gusto
+1143	Ensalada de quinoa y alubias de colores
+1144	Huevos revueltos con patatas y espinacas
+1145	Wrap de pollo con ensalada
+1146	Boloñesa de lentejas con pasta
+1147	Ensalada de atún y patata
+1148	Bol de boniato y tofu
+1149	Pan con queso cottage y tomate
+1150	Sartén mediterránea de garbanzos
+1151	Tiras de ternera con arroz y verduras
+1152	Avena al horno con frutos rojos
+1153	Wrap de falafel con pepino
+1154	Tortilla de verduras con pan
+1155	Guiso de alubias y patatas
+1156	Pasta con pollo y espinacas
+1157	Gachas de manzana y canela
+1158	Wrap de tofu y verduras
+1159	Crema de quark con frutos rojos
+1160	Pasta con guisantes y queso crema
+1161	Bol de arroz con huevo y verduras
+1162	Patatas y verduras al horno con feta
+1163	Jalón al pecho
+1164	Máquina / polea
+1165	Dorsales
+1166	Remo sentado en polea
+1167	Polea
+1168	Espalda media
+1169	Remo con apoyo en el pecho
+1170	Máquina / mancuernas
+1171	Remo con mancuerna a una mano
+1172	Mancuerna + banco
+1173	Face pull
+1174	Polea + cuerda
+1175	Deltoides posterior
+1176	Extensión de espalda
+1177	Banco de hiperextensiones
+1178	Zona lumbar
+1179	Press de pecho
+1180	Máquina
+1181	Press inclinado
+1182	Mancuernas
+1183	Pecho superior
+1184	Contractora / pec deck
+1185	Aperturas en polea
+1186	Hombro
+1187	Deltoides lateral
+1188	Contractora inversa
+1189	Curl martillo
+1190	Bíceps / antebrazo
+1191	Extensión de tríceps sobre la cabeza
+1192	Cuádriceps / glúteos
+1193	Isquiotibiales
+1194	Extensión de piernas
+1195	Cuádriceps
+1196	Hip thrust
+1197	Máquina / barra
+1198	Peso muerto rumano
+1199	Plancha
+1200	Core
+1201	Remo invertido
+1202	Peso corporal / barra
+1203	Superman isométrico
+1204	Bird dog
+1205	por lado
+1206	Flexiones
+1207	Flexiones cerradas
+1208	Pecho / tríceps
+1209	Flexión en pica
+1210	Elevaciones Y-T-W
+1211	Flexión diamante
+1212	Dominada supina
+1213	barra
+1214	Zancadas
+1215	Puente de glúteos
+1216	Empieza con buena técnica y un peso que controles. Sube solo cuando todas las repeticiones sean seguras. Si duele, para y cambia de ejercicio.
+1217	BILLA Protein Mousse Schoko
+1218	BILLA Protein Double Choco
+1219	BILLA Protein Topfencreme Vanille Schoko
+1220	BILLA Protein Topfencreme Erdbeere
+1221	BILLA Protein Naturjoghurt
+1222	BILLA Protein Toast
+1223	BILLA Proteindrink Kakao
+1224	BILLA Proteindrink Vanille
+1225	BILLA High Protein Butter Chicken
+1226	BILLA High Protein Pasta Hähnchen und Gemüse
+1227	BILLA High Protein Kürbis Orzo Hähnchen
+1228	BILLA High Protein Chicken Tikka Masala
+1229	BILLA High Protein Pasta Chicken Alfredo
+1230	BILLA High Protein Linsenbolognese
+1231	Schärdinger Protein Käse-Kugel
+1232	Schärdinger Protein Mozzarella leicht
+1233	Schärdinger Protein Bergbaron Scheiben
+1234	Dr. Oetker High Protein Milchreis
+1235	Dr. Oetker High Protein Pudding Grieß
+1236	Dr. Oetker High Protein Pudding Grieß Schoko
+1237	Ehrmann High Protein Pudding Karamell
+1238	Ehrmann High Protein Pudding Haselnuss
+1239	Ehrmann High Protein Pudding Vanille
+1240	Ehrmann High Protein Mousse Vanille
+1241	Ehrmann High Protein Mousse Lemon
+1242	nöm PRO Proteinmilch
+1243	nöm PRO Vanille Proteindrink
+1244	nöm PRO Kakao Proteindrink
+1245	nöm PRO Banane Proteindrink
+1246	nöm PRO Erdbeere Proteindrink
+1247	nöm PRO Salted Caramel Proteindrink
+1248	nöm PRO Protein Skyr
+1249	nöm PRO Vanille Protein Skyr
+1250	nöm PRO Vanille Protein Topfencreme
+1251	nöm PRO Blueberry Cheesecake Protein Topfencreme
+1252	nöm PRO Stracciatella Protein Topfencreme
+1253	nöm PRO Schoko-Banane Protein Topfencreme
+1254	Emmi Caffè Latte Protein
+1255	Alpro Protein Joghurt Mango-Banane
+1256	Ölz Protein Waffeln
+1257	Mini Babybel Protein
+1258	MILSANI High Protein Mousse Vanille
+1259	MILSANI High Protein Mousse Schoko
+1260	MILSANI XXL High Protein Drink Schokolade
+1261	MILSANI XXL High Protein Drink Erdbeere
+1262	MILSANI Protein Naturjoghurt
+1263	MILSANI High Protein Joghurt Erdbeere
+1264	MILSANI Protein Shot Erdbeere
+1265	MILSANI High Protein Pudding Schoko
+1266	ALDI SPORTS Protein Coffee Pulver
+1267	GOLDEN BRIDGE Protein Granola
+1268	GOLDEN BRIDGE Protein Hafer Cubes
+1269	HAPPY HARVEST Protein Knäcke
+1270	NATURE VALLEY Protein Riegel Salted Caramel
+1271	NATURE VALLEY Protein Riegel Peanut Chocolate
+1272	LAYENBERGER 3K Crunchy Riegel
+1273	MULTIPOWER Protein Layer Riegel Cookies & Cream
+1274	MULTIPOWER Protein Layer Riegel White Choco Salty Almond
+1275	EHRMANN High Protein Pudding Schoko
+1276	EHRMANN High Protein Mousse
+1277	BILLA immer gut Protein Vanillepudding
+1278	BILLA immer gut Protein Caffe Latte
+1279	SPAR High Protein Joghurt Natur
+1280	MILBONA High Protein Pudding Schoko
+1281	CRANE High Protein Pudding Schoko
+1282	MEVGAL High Protein Joghurt
+1283	NOEM Pro 35 High Protein Drink Banane
+1284	SCHAERDINGER Protein Traum Kakao
+1285	ALPRO Protein Drink Schokolade
+1286	LATTELLA Proteinmolke
+1287	Kelloggs Frosties
+1288	Kelloggs Corn Flakes
+1289	Kelloggs Choco Krispies
+1290	Monster Ultra
+1291	Philadelphia
+1292	Empuje
+1293	Tirón
+1294	Ejercicio tomado de tu plan
+1295	Ingredientes a la lista de la compra
+1296	Aún no hay ingredientes guardados para esta receta.
+1297	Ingredientes añadidos.
+1298	Pasos pequeños. Grandes cambios.
+1299	La disciplina gana a la motivación.
+1300	Gánate tu progreso. Cada día.
