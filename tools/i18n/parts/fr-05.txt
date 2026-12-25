@@ -1,0 +1,450 @@
+1951	Un instant …
+1952	La restauration sécurisée n’est pas disponible. Mets l’appli à jour.
+1953	Saisis un e-mail et un mot de passe d’au moins 8 caractères.
+1954	Lis la politique de confidentialité et confirme explicitement le traitement facultatif de tes données de santé.
+1955	Consentement explicite au traitement et au stockage cloud facultatif des données de santé que tu saisis, selon l’art. 9, par. 2, point a) du RGPD.
+1956	Compte créé et connecté.
+1957	Confirme le lien reçu par e-mail. Ensuite, tu pourras te connecter.
+1958	Saisis ton e-mail et ton mot de passe.
+1959	Connecté, mais les données de cet appareil appartiennent à un autre compte. Les envois sont bloqués jusqu’à ce que tu restaures la bonne sauvegarde.
+1960	Saisis d’abord ton e-mail.
+1961	Si cette adresse a un compte, nous avons envoyé un lien pour réinitialiser le mot de passe.
+1962	Connecte-toi d’abord.
+1963	Avant l’envoi dans le cloud, tu dois accepter explicitement le traitement de tes données de santé.
+1964	Envoi bloqué : les données de cet appareil appartiennent à un autre compte. Restaure d’abord la sauvegarde cloud de ce compte.
+1965	Les données de cet appareil ne sont encore liées à aucun compte. Les lier à {} et les y sauvegarder ?
+1966	Aucune donnée MFit trouvée sur cet appareil.
+1967	Consentement explicite selon l’art. 9, par. 2, point a) du RGPD pour les données de santé que tu as choisies.
+1968	Sauvegarde cloud enregistrée, mais le lien avec ton compte n’a pas pu être enregistré. Confirme-le à nouveau la prochaine fois.
+1969	Sauvegarde cloud enregistrée ({} éléments). Les données de cet appareil sont liées à ce compte.
+1970	ATTENTION : ceci supprime définitivement ton compte MFit et ta sauvegarde cloud. Les données de cet appareil restent. Continuer ?
+1971	Pour confirmer, tape LÖSCHEN exactement comme ça.
+1972	Annulé. Rien n’a été modifié.
+1973	Impossible de savoir avec certitude si le compte a été supprimé.
+1974	Ton compte MFit et tes données cloud sont supprimés. Les données de cet appareil sont toujours là.
+1975	Charger les données cloud de ce compte sur cet appareil ? Elles remplacent les données MFit présentes ici. MFit fait d’abord une sauvegarde de sécurité.
+1976	Ce compte n’a pas encore de sauvegarde cloud.
+1977	La sauvegarde cloud n’est pas valide.
+1978	Sauvegarde cloud du {} chargée. MFit redémarre …
+1979	Le cloud n’est pas disponible pour le moment
+1980	Saisis d’abord un nom d’aliment.
+1981	Impossible d’enregistrer. Vérifie ta mémoire.
+1982	retirer des favoris
+1983	Pas encore de favoris enregistrés.
+1984	Favoris enregistrés
+1985	Rien de plus ancien pour l’instant.
+1986	TA SAISIE RAPIDE
+1987	Aliments favoris
+1988	Enregistre comme modèles les aliments que tu utilises souvent et ajoute-les plus vite.
+1989	Navigation principale
+1990	TES DONNÉES
+1991	Bilans et sauvegarde
+1992	Consulte tes entrées ou sauvegarde-les.
+1993	Bilan du mois en CSV
+1994	Sauvegarde en JSON
+1995	Le bilan du mois n’est pas disponible pour le moment.
+1996	La sauvegarde n’est pas disponible pour le moment.
+1997	Chercher dans les favoris ou récents
+1998	Chercher dans les favoris
+1999	Gérer les sections
+2000	Tout replier
+2001	Tout ouvrir
+2002	Déplier la section
+2003	Replier la section
+2004	ÉQUILIBRE MUSCULAIRE
+2005	Tes séries des 7 derniers jours. C’est un aperçu, pas une règle.
+2006	ASSISTANT MFIT
+2007	Assistant nutrition
+2008	Pose tes questions sur les entrées du jour. Les réponses viennent de tes propres données et de règles simples, pas d’une IA externe.
+2009	Que veux-tu savoir ?
+2010	Où en sont mes protéines aujourd’hui ?
+2011	Que pourrais-je manger ensuite ?
+2012	Que manger après ma séance ?
+2013	Mon alimentation est-elle équilibrée aujourd’hui ?
+2014	Que faut-il savoir sur les boissons ?
+2015	Voir la réponse
+2016	Choisis une question et touche « Voir la réponse ».
+2017	Ceci n’est pas un avis médical, et il n’y a pas de règles automatiques de calories ou de régime.
+2018	HISTORIQUE DES SCANS
+2019	Produits scannés récemment
+2020	Les derniers codes-barres scannés sur cet appareil. Touche-en un pour reprendre son nom.
+2021	Supprimer l’historique des scans
+2022	Tes étapes d’entraînement
+2023	Les badges récompensent l’activité, jamais le fait de manger moins ou de peser moins.
+2024	séries ces 7 derniers jours. Un muscle non entraîné n’est pas « négligé ». La récupération compte aussi.
+2025	Aucune série ces 7 derniers jours.
+2026	Tu as pris {} g de protéines aujourd’hui.{} Si tu as encore faim, le skyr, le fromage blanc, les œufs, les haricots ou un repas normal avec des protéines sont de bons choix.
+2027	Ton objectif est de {} g.
+2028	Tu n’as pas encore fixé d’objectif de protéines.
+2029	Essaie un bowl de skyr avec banane et flocons d’avoine, un œuf sur du pain grillé ou un bowl de riz avec poulet ou tofu et légumes. Choisis ce que tu aimes et ce qui correspond à ta faim.
+2030	Après l’entraînement, un repas normal avec glucides et protéines est une bonne idée, p. ex. du riz avec œuf, poulet ou tofu, ou du fromage blanc ou du skyr avec des fruits et du pain. Bois quand tu as soif et repose-toi.
+2031	Aujourd’hui, tu as noté environ {} kcal, {} g de protéines, {} g de glucides et {} g de lipides. Ce n’est complet que si tu as tout noté.
+2032	En général, l’eau suffit. Pour les séances longues ou avec beaucoup de transpiration, plus de liquide et des électrolytes peuvent aider. Fie-toi à la soif, à la météo et à l’effort. Les boissons énergisantes ne remplacent ni l’eau ni le sommeil.
+2033	Aucun scan réussi enregistré pour l’instant.
+2034	Dernier scan choisi. Vérifie les valeurs et la portion.
+2035	Supprimer l’historique local des scans ?
+2036	Saisis un code-barres de 8 à 14 chiffres.
+2037	Première entrée
+2038	Au moins une séance notée
+2039	Dix séances notées
+2040	Cinquante séries notées
+2041	Persévérance
+2042	Entraîné sept jours ou plus
+2043	Suivi commencé
+2044	Repas notés cinq jours ou plus
+2045	Obliques
+2046	Haut du dos
+2047	voir en 3D
+2048	Bouge en contrôlant, reste stable et sans élan.
+2049	D : {}. Fais glisser pour tourner.
+2050	Glisse pour tourner
+2051	Comment faire
+2052	Ajouter à la séance en cours
+2053	Commencer une séance avec cet exercice
+2054	Muscles principaux
+2055	Muscles secondaires
+2056	Lire
+2057	D indisponible pour le moment
+2058	supprimé
+2059	Chercher un aliment
+2060	Liste
+2061	Compose un kebab, un bowl, un burger et plus
+2062	Saisir à la main
+2063	Récents
+2064	Favoris
+2065	Toutes les catégories
+2066	ajouter tout de suite
+2067	Produits de marque
+2068	Données : Open Food Facts (ODbL), de 2021. Fie-toi toujours à l’emballage.
+2069	Trouvé en ligne
+2070	Source : Open Food Facts. Compare avec l’emballage.
+2071	Aucun produit de marque trouvé.
+2072	Recherche de produits de marque …
+2073	Chercher plus en ligne
+2074	Chercher « {} » en ligne
+2075	Rien dans la liste. Cherche en ligne ou saisis-le à la main.
+2076	Ce que tu notes apparaît ici. La prochaine fois, une touche suffit.
+2077	Touche l’étoile d’un aliment et il apparaît ici.
+2078	Enregistre dans ton journal un repas que tu manges souvent. Tu pourras le noter ici d’une seule touche.
+2079	Marques populaires
+2080	Catégories
+2081	portion
+2082	Tu es hors ligne. Les produits de marque ont besoin d’internet.
+2083	La recherche de produits ne répond pas. Réessaie dans une minute ou scanne le code-barres.
+2084	Modifier l’entrée
+2085	Moins
+2086	Plus
+2087	Enregistrer
+2088	★ Favori
+2089	☆ Aux favoris
+2090	Saisis une quantité.
+2091	Entrée modifiée
+2092	repris d’hier
+2093	Enregistrer le repas
+2094	p. ex. mon petit-déj
+2095	Saisis un nom.
+2096	Enregistré. Tu le trouveras dans « Repas ».
+2097	p. ex. œufs, riz, fromage blanc
+2098	Vite prêt
+2099	Compose ton assiette
+2100	Plats à cuisiner
+2101	Qu’as-tu à la maison ? (facultatif)
+2102	Ta faim compte plus que le chiffre. S’il te faut plus après l’entraînement, mange plus.
+2103	À emporter
+2104	kcal restantes
+2105	de protéines restantes
+2106	Tu as presque atteint ton objectif. Si tu as encore faim, mange quand même.
+2107	Il te faut surtout plus de protéines. Ces idées t’aideront.
+2108	Ça colle bien à ce qu’il te reste aujourd’hui.
+2109	Voir les {} idées
+2110	utilise tes ingrédients
+2111	Démarrage
+2112	Les 10 premiers mètres
+2113	Sprint 10 m
+2114	Sprinte à fond, légèrement penché en avant. Récupère complètement entre les courses.
+2115	Sprint 20 m
+2116	Pars à fond, arrêté. Stoppe quand tu ralentis nettement.
+2117	Saut en longueur sans élan
+2118	Saute avec puissance et atterris en douceur sur les deux pieds.
+2119	Contact au sol rapide, genoux presque tendus.
+2120	Changement de direction
+2121	Freiner et repartir
+2122	Skater jumps
+2123	Saute sur le côté et tiens un instant la réception. Genou au-dessus du pied.
+2124	Course navette
+2125	mètres sur le côté, 10 en retour, 5 vers le milieu. Baisse-toi avant de tourner.
+2126	Pas chassés 10 m
+2127	Reste bas et ne croise pas les pieds.
+2128	Corps aligné, par côté.
+2129	Jambes solides
+2130	Protège tes ischios et tes adducteurs
+2131	Nordic curls
+2132	Descends lentement et rattrape-toi avec les mains. Commence par quelques-uns, car ça donne des courbatures.
+2133	Par jambe. Garde le pied avant à plat au sol.
+2134	Par côté. Appuie avec la jambe du dessus.
+2135	Tiens un instant en haut, puis descends lentement.
+2136	s vite, 15 tranquille
+2137	Journal des matchs
+2138	Test de sprint
+2139	Matchs
+2140	Noter un match
+2141	Gardien
+2142	buts
+2143	passe décisive
+2144	Buts, minutes, notes
+2145	Se chronométrer
+2146	Meilleur temps sur {} m
+2147	ou 30 mètres
+2148	Depuis le 1er juillet
+2149	Après chaque match, note comment ça s’est passé. Tu verras où tu progresses.
+2150	La prochaine fois
+2151	Défense
+2152	Milieu
+2153	Attaque
+2154	Modifier le match
+2155	Nom de l’équipe
+2156	Adversaire
+2157	Nous
+2158	Poste
+2159	C’était dur à quel point ?
+2160	Qu’est-ce qui a bien marché ?
+2161	Que vas-tu travailler ?
+2162	Supprimer le match
+2163	Match supprimé
+2164	Vérifie le jour.
+2165	Vérifie les minutes.
+2166	Match modifié
+2167	Enregistré. Maintenant, bois beaucoup et mange bien.
+2168	Match enregistré
+2169	C’est plus précis si quelqu’un d’autre te chronomètre à l’arrivée. À la main, les écarts de moins de 0,2 seconde sont dus au hasard. Échauffe-toi bien avant.
+2170	Temps en secondes
+2171	Meilleur temps {} m
+2172	km/h en moyenne
+2173	Supprimer le temps
+2174	Encore une fois
+2175	Ce temps ne colle pas pour {} mètres.
+2176	Nouveau record !
+2177	Temps enregistré
+2178	Temps supprimé
+2179	Sprint, soutenu
+2180	Coach MFit
+2181	Coach MFit gratuit
+2182	Fermer le chat
+2183	Pose une question ou donne un ordre …
+2184	Message
+2185	Réponses directement sur ton téléphone
+2186	Envoyer
+2187	Ta vue d’ensemble actuelle : calories : {} protéines : {} eau : {} fibres : {} jours d’entraînement (7 jours) : {} poids : {} Ces valeurs viennent des entrées que MFit affiche en ce moment.
+2188	Bonjour ! Je peux ouvrir des sections de MFit, résumer tes valeurs et lancer les outils de planification. Que veux-tu faire ?
+2189	Résumé du jour
+2190	Où en sont mes valeurs aujourd’hui ?
+2191	Crée mon programme d’entraînement
+2192	Ouvrir la nutrition
+2193	J’ai ouvert la nutrition. Saisis-y les aliments et les quantités, puis enregistre. Je n’enregistre rien sans toi.
+2194	La section Entraînement est ouverte.
+2195	La section Recettes est ouverte.
+2196	Ta liste de courses est ouverte.
+2197	J’ai ouvert la bonne section. Si tu ne la vois pas, utilise le menu.
+2198	Les réglages du programme sont ouverts. Vérifie type, objectif, jours et matériel, puis lance « Créer mon programme de 7 jours ». Je ne change pas de données d’entraînement moi-même.
+2199	Ouvre l’entraînement et lance le programme là-bas.
+2200	Ton menu sur 7 jours est ouvert. Choisis tes réglages et touche « Créer ma semaine ».
+2201	Ouvre la liste de courses, puis le menu sur 7 jours.
+2202	Le minuteur d’intervalles est mis en évidence dans l’entraînement.
+2203	Ouvre l’entraînement et cherche le minuteur d’intervalles.
+2204	Je suis l’assistant MFit gratuit. Je peux ouvrir des sections, résumer tes valeurs visibles et lancer des outils de planification. Je ne peux pas répondre à tout comme un grand modèle de langage, et je n’enregistre ni ne supprime rien moi-même.
+2205	Je ne peux pas diagnostiquer de douleurs. Si la douleur est forte, augmente ou dure, va voir un médecin. Je peux ouvrir tes séances ou le journal des symptômes.
+2206	Par sécurité, je ne supprime, ne réinitialise et ne restaure rien par chat. Utilise la fonction dans l’appli et vérifie d’abord ta sauvegarde.
+2207	Je n’ai pas encore d’action pour ça. Je peux résumer tes valeurs ou ouvrir des sections. Essaie : « Où en sont mes valeurs aujourd’hui ? », « Ouvrir la nutrition » ou « Créer un programme ».
+2208	Salut ! Demande-moi tes valeurs ou dis-moi quoi ouvrir.
+2209	Programme d’entraînement
+2210	Liste de courses
+2211	Ouvrir la liste de courses
+2212	Minutes d’entraînement
+2213	Course et marche
+2214	Séries de musculation
+2215	commence le
+2216	dernier jour
+2217	encore 1 jour
+2218	encore {} jours
+2219	Ami
+2220	sur {} {} Ouvre dans MFit ou colle-le là-bas sous « Coller le code »
+2221	Copié. Colle-le dans ton chat.
+2222	Partager le code
+2223	Copie le texte et envoie-le à tes amis.
+2224	Comment t’appelles-tu ?
+2225	Tes amis voient ce nom à côté de ton score.
+2226	Nom ou surnom
+2227	Toi
+2228	Défis entre amis
+2229	Nouveau défi
+2230	Coller le code
+2231	Lance un défi et envoie-le à tes amis. Chacun compte dans sa propre appli.
+2232	Qu’est-ce qui compte ?
+2233	Combien de temps ?
+2234	Objectif
+2235	Lancer le défi
+2236	dans {} jours
+2237	Saisis un objectif de 1 à {}.
+2238	Tu ne peux pas caser plus de {} jours d’entraînement.
+2239	Tes séances comptent automatiquement. Tu vois les scores de tes amis quand ils t’envoient leur lien. Les nouveaux liens mettent la liste à jour.
+2240	Supprimer le défi
+2241	Mis à jour
+2242	Envoyer mes résultats
+2243	Inviter des amis
+2244	Ajouter un extra ({})
+2245	Saisis un nombre.
+2246	Défi supprimé
+2247	Ce code ne marche pas. Copie le lien en entier.
+2248	C’est ton propre lien
+2249	en est à
+2250	Défi ouvert
+2251	Invitation à un défi
+2252	jusqu’au {}.
+2253	Participer
+2254	Pas maintenant
+2255	t’invite
+2256	Copie le message de ton ami et colle-le ici.
+2257	Lien ou code
+2258	Note ta première séance avec cet exercice et MFit fera les calculs.
+2259	Une prévision demande au moins 4 semaines de cet exercice. Jusqu’ici : {}.
+2260	Les chiffres disent que tu es prêt. Essaie quand tu es reposé et que quelqu’un t’assure.
+2261	Pas de progrès ces derniers temps. Une semaine plus légère, plus de sommeil ou des paliers plus petits aident souvent.
+2262	Cet objectif est encore loin, une prévision ne serait pas honnête. Fixe-toi une étape intermédiaire.
+2263	Si tu continues comme ça : environ {} à {} semaines. Les progrès ralentissent avec le temps, et c’est normal.
+2264	Objectif atteint
+2265	Voir
+2266	Objectifs de force
+2267	Nouvel objectif de force
+2268	maximum estimé {} kg
+2269	rien de noté
+2270	Record
+2271	Fixe-toi un objectif, comme 10 tractions ou 80 kg au développé couché. MFit te montre comment y arriver.
+2272	Modifier l’objectif de force
+2273	Avec charge
+2274	Sans charge
+2275	Enregistrer l’objectif
+2276	Choisis quelque chose d’atteignable en 2 à 3 mois. Ne tente des répétitions uniques lourdes que si tu es reposé et que quelqu’un t’assure.
+2277	Ton maximum estimé : {} kg
+2278	Ton record
+2279	Supprimer l’objectif
+2280	Objectif supprimé
+2281	Saisis une charge de 600 kg maximum.
+2282	Saisis un nombre réaliste.
+2283	Tu l’as déjà fait. Vise un peu plus haut.
+2284	Objectif enregistré
+2285	Quel exercice ?
+2286	OUTIL D’ENTRAÎNEMENT MFIT
+2287	Démarrer / reprendre
+2288	En pause
+2289	Terminé
+2290	p. ex. strap
+2291	JOUR DE MATCH MFIT
+2292	Conseil : mange ce dont tu as l’habitude, bois régulièrement et dors assez. N’essaie pas de nouveaux compléments ni rien d’autre de nouveau un jour de match.
+2293	Chaussures de sport
+2294	Tenue de sport
+2295	Gourde
+2296	Serviette
+2297	Protège-tibias / équipement
+2298	En-cas pour après
+2299	Date non valide
+2300	C’est l’heure du match
+2301	min avant le début
+2302	S’étirer trois fois
+2303	Même trois minutes t’assouplissent.
+2304	Boire 2 litres 4 jours
+2305	Boire assez aide ton entraînement.
+2306	Faire quatre check-ins
+2307	Tu remarqueras tôt quand il te faut une pause.
+2308	Travailler le tronc deux fois
+2309	Un tronc solide aide pour chaque exercice.
+2310	Travailler les jambes deux fois
+2311	Ce sont tes plus gros muscles.
+2312	Une séance de cardio
+2313	Course, vélo ou match – tout compte.
+2314	Terminer un circuit
+2315	Court, rapide et top pour ta forme.
+2316	Essayer un nouvel exercice
+2317	La nouveauté garde l’entraînement amusant.
+2318	Fruits ou légumes 4 jours
+2319	Note-le dans le journal et ça compte.
+2320	Atteindre ton objectif de la semaine
+2321	Entraîne-toi autant de jours que prévu.
+2322	Mission de la semaine réussie
+2323	Une fois
+2324	Deux fois
+2325	Trois fois
+2326	Un jour
+2327	{} jours
+2328	Mission de la semaine
+2329	Réussi ! La prochaine commence lundi.
+2330	Le faire maintenant
+2331	Autre mission
+2332	min de mobilité
+2333	Dormir avant minuit
+2334	Fruits ou légumes à chaque repas
+2335	Habitudes
+2336	Coche ce qui compte pour toi chaque jour, comme le sommeil ou la mobilité.
+2337	Choisir des habitudes
+2338	Modifier
+2339	Ta propre habitude
+2340	Deux à quatre suffisent. De petites choses que tu peux faire presque chaque jour.
+2341	8 habitudes au maximum.
+2342	Tendance du poids
+2343	Note ton poids deux fois et tu verras ici une tendance lissée. Les variations du jour dues à l’eau et à la nourriture comptent moins.
+2344	Tendance du poids de {} à {} kg
+2345	Les points sont tes mesures. La ligne est la tendance lissée sur les 90 derniers jours.
+2346	kg en 4 semaines
+2347	Encore {} pour ton objectif de la semaine.
+2348	La semaine est encore ouverte. Choisis un jour pour ta première séance.
+2349	Choisis deux jours fixes pour la semaine prochaine. Les séances courtes comptent aussi.
+2350	Tu as dormi {} heures en moyenne. Un peu plus de sommeil t’aiderait le plus en ce moment.
+2351	Tu en as fait beaucoup plus que la semaine d’avant. Une semaine un peu plus légère te fera du bien.
+2352	Il te manquait {} pour ton objectif. Une séance de 15 minutes compte aussi.
+2353	Ajoute un peu de travail pour {} la semaine prochaine.
+2354	les jambes
+2355	le dos
+2356	les pectoraux
+2357	Objectif atteint. Continue comme ça !
+2358	semaine dernière
+2359	Semaine précédente
+2360	Semaine suivante
+2361	protéines par jour
+2362	Rien de noté
+2363	Nouveaux records
+2364	Rétrospective de l’année
+2365	Ton
+2366	Bilan du mois
+2367	une petite voiture
+2368	un éléphant
+2369	un bus
+2370	un camion chargé
+2371	une locomotive
+2372	Il n’y a pas encore d’entrées pour {}.
+2373	en chiffres
+2374	Touche pour continuer
+2375	minutes actives
+2376	soulevés au total
+2377	C’est à peu près aussi lourd que
+2378	plus fort
+2379	le plus travaillé
+2380	Course, vélo et plus
+2381	nouveau badge
+2382	nouveaux badges
+2383	C’était ton
+2384	Mon
+2385	Partager l’image
+2386	Revoir
+2387	Partager cette page
+2388	C’était ton année avec MFit
+2389	ton exercice préféré
+2390	Entraîné {}
+2391	ton mois le plus fort
+2392	ton jour d’entraînement préféré
+2393	fois
+2394	semaines
+2395	d’entraînement de suite
+2396	Ta plus longue série de jours
+2397	sur le terrain
+2398	d’étirements et d’échauffement
+2399	ce que tu as mangé le plus
+2400	badges gagnés

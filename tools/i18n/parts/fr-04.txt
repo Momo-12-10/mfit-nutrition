@@ -1,0 +1,450 @@
+1501	Marche
+1502	Noter du cardio
+1503	Distance (km)
+1504	Vérifie la durée et la date.
+1505	Séance enregistrée
+1506	Repas
+1507	ml d’eau
+1508	Check-in
+1509	Pas
+1510	Demander au coach
+1511	Ajout rapide
+1512	Extensions triceps à la poulie
+1513	Squat
+1514	Au programme aujourd’hui
+1515	D’abord {} min d’étirements
+1516	Prépare ta semaine dans « Programme ».
+1517	Mes modèles
+1518	Nouveau modèle
+1519	Modèles tout prêts
+1520	Séances récentes
+1521	Calendrier
+1522	Autres saisies
+1523	Aller à la section
+1524	Modèles
+1525	Échauffement et étirements
+1526	Étirements
+1527	Circuits et intervalles
+1528	Circuit
+1529	Figures
+1530	Modifier
+1531	Crée ta propre séance ou enregistre tes exercices comme modèle après l’entraînement.
+1532	Refaire
+1533	Tes séances terminées apparaissent ici. Refais-les d’une seule touche.
+1534	Prépare d’abord ton programme de la semaine plus bas.
+1535	Programme pour « Aujourd’hui » changé
+1536	Programme actif
+1537	jours de programme
+1538	Callisthénie
+1539	Le mien
+1540	Évolution de {} à
+1541	semaines d’activité
+1542	Choisir un exercice
+1543	Maximum estimé (1RM)
+1544	Meilleure série
+1545	Calculé avec tes charges et répétitions. C’est une estimation, pas un test de max.
+1546	Pas encore de valeurs pour cet exercice.
+1547	Après ta première séance, tu verras ta force progresser pour chaque exercice.
+1548	min cette semaine
+1549	km cette semaine
+1550	Noter une séance
+1551	Supprimer la séance
+1552	Note tes courses, tes sorties à vélo ou ton foot. Ça compte aussi pour ton objectif de la semaine.
+1553	kg de poids
+1554	Ouvrir le coach
+1555	Ouvrir les réglages
+1556	Installer comme appli
+1557	Sans barre de navigateur, et MFit s’ouvre en plein écran
+1558	Ouvre MFit dans Safari.
+1559	Touche l’icône de partage en bas (carré avec une flèche vers le haut).
+1560	Choisis « Sur l’écran d’accueil », puis « Ajouter ».
+1561	À partir de maintenant, ouvre MFit avec la nouvelle icône.
+1562	Sans barre de navigateur, et MFit s’ouvre en plein écran.
+1563	Installer maintenant
+1564	Ouvre le menu du navigateur.
+1565	Choisis « Installer l’application » ou « Ajouter à l’écran d’accueil ».
+1566	Important
+1567	Sur iPhone, l’appli installée a sa propre mémoire. Télécharge d’abord une sauvegarde, puis restaure-la dans l’appli sous Réglages, Confidentialité et données.
+1568	Masquer l’astuce
+1569	Utiliser MFit comme appli
+1570	Plein écran, sans barre de navigateur
+1571	Installer
+1572	ml d’eau ajoutés
+1573	Séance libre
+1574	Séance supprimée
+1575	Se connecter
+1576	Créer un compte
+1577	Masquer
+1578	Afficher
+1579	MFit est maintenant en version
+1580	Genou
+1581	Poignet
+1582	Coude
+1583	Cheville
+1584	Hanche et aine
+1585	Squat (poids du corps)
+1586	Squat bulgare
+1587	Pompes pike
+1588	Pompes scapulaires
+1589	Dead bug
+1590	Gainage latéral
+1591	Crunchs
+1592	Hollow hold groupé
+1593	Bascule du bassin
+1594	Marche genoux fléchis
+1595	Avant-bras
+1596	À la place de : {}.
+1597	Sans matériel
+1598	Arrête si tu sens une douleur vive. En cas de fort gonflement ou d’engourdissement, après un accident ou si tu ne peux pas t’appuyer dessus, va tout de suite voir un médecin. MFit ne peut poser aucun diagnostic.
+1599	J’ai mal quelque part
+1600	Qu’est-ce qu’on doit ménager ? Avant chaque séance, MFit remplace les exercices qui sollicitent cette zone.
+1601	est marqué depuis deux semaines ou plus. Si ça ne va pas mieux, va voir un médecin ou un kiné.
+1602	Enregistré. MFit va adapter tes séances.
+1603	Super, tout est revenu à la normale.
+1604	Séance en chambre
+1605	Haut du corps en chambre
+1606	Pectoraux, épaules, abdos
+1607	Jambes sans bruit
+1608	Silencieux, sans sauts
+1609	minutes de gainage
+1610	Il y a toujours le temps pour ça
+1611	Mode voyage
+1612	Pas de salle à côté ? MFit remplace les exercices avec matériel par des exercices silencieux, sans matériel ni sauts.
+1613	Mode voyage activé
+1614	Pour toutes les séances jusqu’à ce que tu le désactives
+1615	Jusqu’à quand ? (facultatif)
+1616	Commencer tout de suite
+1617	La date est déjà passée.
+1618	Le mode voyage est activé. Bon voyage !
+1619	Le mode voyage est désactivé.
+1620	Idéal pour aujourd’hui
+1621	Changer d’exercices
+1622	On ménage en ce moment
+1623	Genou, épaule, dos
+1624	Activé
+1625	Jusqu’au
+1626	Jusqu’à ce que tu le désactives
+1627	S’entraîner à l’hôtel
+1628	Match
+1629	Entraînement d’équipe
+1630	Rendez-vous
+1631	Musculation
+1632	Lun
+1633	Mar
+1634	Mer
+1635	Jeu
+1636	Ven
+1637	Sam
+1638	Dim
+1639	Jour d’entraînement
+1640	Supprimer le rendez-vous
+1641	De ton plan de jour de match
+1642	Prévu : jour de repos
+1643	Prévu
+1644	Aucune séance notée.
+1645	kcal, {} g de protéines notés
+1646	Ajouter un rendez-vous
+1647	Ouvrir la journée
+1648	Rendez-vous supprimé
+1649	Annuler
+1650	p. ex. match à domicile
+1651	Heure (si tu la connais)
+1652	Description
+1653	Choisis un jour.
+1654	Rendez-vous enregistré
+1655	Modifier la séance
+1656	Durée en minutes
+1657	Ajouter un exercice
+1658	Supprimer la séance
+1659	rép. / s
+1660	Ajoute les exercices que tu as faits.
+1661	Séance supprimée
+1662	Ajoute au moins un exercice.
+1663	Séance modifiée
+1664	Séance ajoutée
+1665	Demain
+1666	Push + bases du handstand
+1667	Garde les bras tendus. Écarte et rapproche tes omoplates en contrôlant.
+1668	Handstand au mur
+1669	ventre face au mur
+1670	Ne monte que tant que tu te sens en contrôle. Mains à largeur d’épaules, bras tendus, pousse avec les épaules. Repos de 2–3 minutes.
+1671	Dip support tenu
+1672	Tiens-toi sur les barres. Bras tendus, cou long, épaules stables. Arrête quand tes épaules remontent ou que tu commences à trembler.
+1673	Garde le corps droit, contracte abdos et fessiers, coudes en biais vers l’arrière.
+1674	Hanches hautes, descends la tête entre les mains en contrôlant. Passe cet exercice si tes épaules te font mal.
+1675	Allonge-toi sur le dos, genoux fléchis. En expirant, bascule doucement le bassin et plaque le bas du dos au sol. Tiens chaque répétition environ 3 secondes.
+1676	Allonge-toi sur le dos, genoux fléchis. Contracte légèrement et lève un pied à la fois de quelques centimètres sans bouger le bassin.
+1677	Genoux fléchis, lève à peine les épaules. Garde le bas du dos au sol et continue de respirer. Simplifie dès que ton dos se décolle.
+1678	Pull + préparation muscle-up
+1679	Active hang assisté
+1680	Saisis la barre et pose légèrement les pieds sur une box ou au sol pour t’alléger. Active les épaules sans les hausser. Arrête si ça fait mal.
+1681	Tractions scapulaires
+1682	Garde les bras tendus et soulève légèrement le corps en bougeant seulement les omoplates.
+1683	Tractions strictes
+1684	Monte sans élan. Compte seulement les répétitions contrôlées et arrête-toi avec 2 en réserve.
+1685	Tractions explosives
+1686	Monte vite, mais seulement autant que ta technique le permet. Ne va pas à l’échec.
+1687	Tractions australiennes
+1688	Garde le corps droit et tire la poitrine vers la barre en contrôlant.
+1689	Relevés de genoux suspendu
+1690	Lève les genoux sans élan. Arrête quand ta prise ou tes épaules fatiguent.
+1691	Dead bug talons au sol
+1692	Allonge-toi sur le dos, jambes à 90°. Touche lentement le sol avec un talon et reviens. Garde le bas du dos au sol et ne descends que tant que tu contrôles.
+1693	Farmer hold / farmer carry
+1694	Prends deux haltères légers. Tiens-toi droit, serre fort et marche lentement ou tiens sur place. Épaules relâchées, poignets droits. Pose-les avant que ta prise lâche.
+1695	Jambes + stabilité du tronc
+1696	Squats bulgares
+1697	par jambe
+1698	Pose le pied arrière sur une marche basse. Descends en 2–3 secondes, genou avant aligné avec le pied. Commence au poids du corps et ne descends que tant que tu es stable et sans douleur.
+1699	Pistol squats assistés sur box
+1700	Tiens-toi d’une main à quelque chose de stable et assieds-toi sur une box ou un banc haut. Choisis une hauteur où genou et pied restent stables. Ne force pas la profondeur.
+1701	Nordic curl
+1702	assisté, amplitude partielle
+1703	Protège bien tes genoux et bloque tes pieds. Penche-toi juste un peu en avant, rattrape-toi avec les mains et repousse. Seulement si tes pieds sont bien fixés et que rien ne fait mal.
+1704	Tiens légèrement une rampe ou un mur. Descends les talons, monte sur la pointe des pieds et tiens 1 seconde. Sans rebond.
+1705	À quatre pattes, tends lentement le bras et la jambe opposés. Garde le bassin immobile et ne cambre pas. Tiens un instant et reviens.
+1706	Gainage latéral à genoux
+1707	s par côté
+1708	Avant-bras sous l’épaule, genoux fléchis au sol. Lève les hanches, garde la tête et le buste alignés et continue de respirer. Arrête quand ta technique se dégrade.
+1709	Allonge-toi sur le dos, jambes à 90°. Touche lentement le sol avec un talon et reviens. Ne descends que tant que le bas du dos reste au sol.
+1710	Technique handstand + tension du corps
+1711	Pike tenu
+1712	Mains et pieds au sol, hanches hautes. Épaules actives, bras tendus.
+1713	Planche haute
+1714	Mains sous les épaules, bras tendus, abdos et fessiers légèrement contractés.
+1715	Recommence seulement quand tu es frais et que tu peux redescendre en sécurité. Ne te force pas à te rapprocher du mur.
+1716	En planche haute, bouge les omoplates en contrôlant. Les coudes restent tendus.
+1717	Tends lentement le bras et la jambe opposés. Garde le bas du dos au sol.
+1718	Haut du corps + gainage
+1719	Tractions
+1720	Répétitions strictes sans élan, 2 en réserve.
+1721	Garde le corps aligné et descends en contrôlant.
+1722	Rowing aux anneaux
+1723	Garde le corps droit, tire les anneaux vers la poitrine et reviens lentement.
+1724	En expirant, bascule doucement le bassin et plaque le bas du dos au sol.
+1725	Descends lentement le talon et reviens. Seulement tant que ton dos reste stable.
+1726	Genoux fléchis, lève un peu les épaules. Le bas du dos reste au sol. Termine la série quand tu perds le contrôle.
+1727	Extensions des doigts à l’élastique
+1728	Mets un élastique léger autour du bout des doigts. Ouvre lentement les doigts contre lui et reviens en contrôlant. Ça n’a pas besoin de brûler.
+1729	Technique légère et mobilité
+1730	Reste léger et ne fatigue pas tes épaules.
+1731	Préparation au L-sit
+1732	Appuie-toi avec les pieds au sol ou sur une marche. Ne hausse pas les épaules.
+1733	Mobilité poignets et épaules
+1734	Mouvement doux et sans douleur. Ne force pas dans les positions extrêmes.
+1735	Mouvement léger
+1736	Une marche ou un peu de mobilité douce. Pas de musculation en plus.
+1737	Pas besoin de musculation ni de figures. Une marche ou un peu de mouvement léger, si tu veux.
+1738	Niveau
+1739	tenir 3 secondes à chaque fois
+1740	Allonge-toi sur le dos, genoux fléchis. En expirant, bascule doucement le bassin pour rapprocher le bas du dos du sol. Continue de respirer.
+1741	Allonge-toi sur le dos, lève lentement un pied de quelques centimètres et repose-le. Le bassin et le dos restent immobiles.
+1742	Jambes à 90°. Descends lentement un talon au sol et ramène-le. Seulement tant que ton dos reste stable.
+1743	secondes
+1744	Genoux fléchis, épaules légèrement décollées, bas du dos au sol. Continue de respirer. Plus tard, tends une jambe, puis les deux.
+1745	Noter dans la séance
+1746	Fait
+1747	Marquer comme fait
+1748	Réinitialiser ce jour
+1749	Jambes + gainage
+1750	env. 40–55 minutes
+1751	Échauffement
+1752	minutes
+1753	de marche ou de vélo tranquille, puis 10 squats faciles, 8 flexions de hanches au poids du corps et 10 montées sur pointes.
+1754	secondes pour les jambes, 45–60 secondes pour le gainage. D’abord les jambes, puis bird dog, gainage latéral et dead bug. Garde le contrôle et termine chaque série avec environ 2 bonnes répétitions en réserve. Arrête si ça fait mal.
+1755	Aujourd’hui, c’est récupération. Tu n’as rien à rattraper.
+1756	Force de prise et des mains
+1757	Objectif : tenir et rester suspendu plus longtemps. Garde le contrôle et ne va pas jusqu’à ce que ta prise lâche.
+1758	Si tu ne tiens pas encore longtemps suspendu, pose les pieds sur une box et aide-toi autant qu’il faut. Ajoute 2–5 secondes quand les deux séries sont solides.
+1759	Farmer hold / carry
+1760	Haltères légers, tiens-toi droit, poignets droits, épaules immobiles. Choisis une charge que tu peux poser en sécurité.
+1761	Extensions des doigts
+1762	Ouvre les doigts contre un élastique léger. Ça travaille les muscles opposés à ceux de la prise.
+1763	Repose-toi 60–90 secondes entre les séries de prise. Arrête si l’épaule, le coude ou le poignet fait mal. Ne force pas les suspensions longues ou à un bras.
+1764	Choisir le jour d’entraînement
+1765	TON PROGRAMME PERSONNEL
+1766	Construis technique, tension du corps et force, étape par étape.
+1767	Séances principales
+1768	Priorité gainage
+1769	Technique du handstand
+1770	Cette semaine : {} exercices sur {} faits
+1771	Progression gainage
+1772	ton niveau actuel
+1773	Tu commences au niveau 1. Ne monte que quand tu contrôles tout sans tricher.
+1774	Niveau actuel
+1775	Règle de technique importante
+1776	Pour le hollow hold, réduis le mouvement ou termine la série dès que le bas du dos se décolle. Ne bloque pas ta respiration. Fais des handstands seulement si tu peux redescendre en sécurité et si tes épaules, ta nuque et tes poignets ne font pas mal. Évite les dips tant que tes épaules ne sont pas stables.
+1777	Programme de callisthénie et de gainage
+1778	Chargement du programme …
+1779	Au temps, avec des repos courts
+1780	Une nouvelle tâche chaque minute
+1781	Le plus de tours possible
+1782	Hollow hold
+1783	Corps entier, sans matériel
+1784	Court et intense
+1785	Squats sautés
+1786	EMOM force
+1787	Jambes et tronc
+1788	Classique
+1789	Grands cercles lents. Change de sens à la moitié.
+1790	Tourne à partir du milieu du corps, hanches vers l’avant.
+1791	Balancements souples d’avant en arrière. Tiens-toi si tu vacilles.
+1792	Genoux à hauteur de hanches, buste droit.
+1793	Lentement, et seulement aussi bas que c’est agréable.
+1794	Fais un grand pas et descends lentement le genou arrière.
+1795	Bouge avec ta respiration : arrondis le dos, puis creuse-le doucement.
+1796	Bras tendus. Seules les omoplates bougent.
+1797	Petits sauts élastiques depuis les chevilles.
+1798	Pousse les hanches loin en arrière, genoux souples. Sans à-coups.
+1799	Amène le talon vers la fesse, genou vers le bas.
+1800	Contracte les fessiers et avance doucement les hanches.
+1801	Le talon arrière reste au sol, genou tendu.
+1802	Ouvre grand les bras, épaules basses, respire lentement.
+1803	Assieds-toi sur les talons, bras allongés, pose le front.
+1804	Plantes de pieds l’une contre l’autre, laisse les genoux descendre seuls.
+1805	Les hanches restent au sol. Ne monte que tant que ton dos aime ça.
+1806	Mains sur un banc, hanches au-dessus des genoux. Laisse descendre la poitrine lentement.
+1807	Tire doucement le bras devant la poitrine. Garde l’épaule basse.
+1808	Main derrière la tête, tire doucement le coude vers le milieu.
+1809	À quatre pattes, ouvre un bras vers le plafond et suis ta main du regard.
+1810	Dos au mur. Lève lentement les bras et serre les omoplates en descendant.
+1811	Paumes au sol, avance lentement ton poids.
+1812	Talons au sol. Écarte doucement les genoux avec les coudes.
+1813	Lentement d’un côté à l’autre, garde l’autre jambe tendue.
+1814	Pose une cheville sur l’autre genou et tire la cuisse vers toi.
+1815	Étirer le haut du corps
+1816	Avant les jours haut du corps
+1817	Cercles de bras
+1818	Chat-vache
+1819	Rotation thoracique
+1820	Étirement du dos
+1821	Étirement des pectoraux
+1822	Étirement arrière d’épaule
+1823	Étirement des triceps
+1824	Étirement des poignets
+1825	Cobra
+1826	Posture de l’enfant
+1827	Anges au mur
+1828	Étirer le bas du corps
+1829	Avant les jours bas du corps
+1830	Balancements de jambe
+1831	Squat profond
+1832	Étirement des fléchisseurs
+1833	Fente latérale
+1834	Étirement des ischios
+1835	Étirement des quadriceps
+1836	Papillon
+1837	Étirement des fessiers
+1838	Étirement des mollets
+1839	Rotations du buste
+1840	Échauffement football
+1841	Jambes et chevilles
+1842	Montées de genoux debout
+1843	Pogo jumps
+1844	Étirements d’après-séance
+1845	Après l’entraînement
+1846	Détendre le dos
+1847	Après être resté longtemps assis
+1848	Routine du soir
+1849	Calme, avant de dormir
+1850	Modifier la routine
+1851	Ma routine perso
+1852	p. ex. après le football
+1853	Ta routine
+1854	Supprimer la routine
+1855	plus court
+1856	plus long
+1857	monter
+1858	Touche plus haut les exercices que tu veux.
+1859	15 exercices au maximum.
+1860	ajouté
+1861	Routine supprimée
+1862	Ma routine
+1863	Termine d’abord ta séance en cours.
+1864	Ta propre routine
+1865	Le personnage montre chaque mouvement et le coach l’annonce.
+1866	Voix du coach activée
+1867	Tester la voix
+1868	Tu dois sentir un étirement, jamais une douleur.
+1869	Intervalles de course
+1870	La voix te dit quand courir vite et quand ralentir
+1871	Endurance de match
+1872	Vite
+1873	Trot léger
+1874	Puissance de sprint
+1875	Sprint
+1876	Débutant
+1877	Minutes de tempo
+1878	Soutenu
+1879	une minute
+1880	minute
+1881	Mise en route
+1882	Mise en route. {}, tranquillement.
+1883	Assez lent pour pouvoir parler.
+1884	Dernier tour.
+1885	Retour au calme
+1886	Costaud. Maintenant, retour au calme tranquille.
+1887	Respire lentement et laisse ton cœur ralentir.
+1888	Garde l’écran allumé, par exemple dans un brassard.
+1889	Tu ménages en ce moment : {}. Courir vite sollicite cette zone, mieux vaut éviter aujourd’hui.
+1890	Mise en route et retour au calme
+1891	Mes intervalles
+1892	Tu entends quelque chose ?
+1893	La voix fonctionne. Si tu ne l’entends pas, monte le volume et vérifie le bouton silence sur le côté.
+1894	Ton téléphone ne lit pas la voix pour le moment. Ferme complètement MFit et rouvre-le. Les bips et le minuteur marchent toujours.
+1895	Effort (s)
+1896	Sollicite
+1897	Ajoute au moins un exercice.
+1898	12 exercices au maximum.
+1899	Prépare-toi
+1900	Tour {} sur
+1901	Tour
+1902	Voix du coach
+1903	Arrêter
+1904	Repos, ensuite
+1905	répétitions, puis repos jusqu’à la minute suivante
+1906	Ensuite
+1907	Tour terminé ({})
+1908	Démarrer
+1909	Annuler le tour
+1910	Passer
+1911	C’est bientôt parti.
+1912	Premier exercice
+1913	Repos. Ensuite
+1914	Go.
+1915	Change de côté.
+1916	Change de côté
+1917	Encore dix secondes.
+1918	On reprend bientôt.
+1919	La voix du coach est activée.
+1920	Tour {} terminé.
+1921	Terminé. Super course !
+1922	Kilomètres (facultatif)
+1923	Ne pas enregistrer
+1924	Déjà fini ?
+1925	Terminé !
+1926	Continuer à courir
+1927	Quitter sans enregistrer cette course ?
+1928	Vérifie la distance.
+1929	Course enregistrée : {} min
+1930	Tu es prêt. Maintenant, on y va pour de vrai.
+1931	Fini. Bien joué.
+1932	Prêt pour la séance
+1933	min faites
+1934	Terminé. Bravo !
+1935	en {} min
+1936	Compter un tour de plus
+1937	Quitter sans enregistrer cette séance ?
+1938	Impossible de charger le cloud. Vérifie ta connexion et recharge la page.
+1939	Connecté
+1940	Attention : les données de cet appareil appartiennent à un autre compte. Ne les sauvegarde pas ici. Restaure d’abord la bonne sauvegarde cloud.
+1941	Connecté. Avant le premier envoi, confirme que les données de cet appareil sont les tiennes.
+1942	Connecté en tant que {}. Les données de cet appareil sont liées à ce compte.
+1943	Utilisateur MFit
+1944	L’e-mail ou le mot de passe est faux.
+1945	Confirme d’abord le lien reçu par e-mail.
+1946	Cet e-mail a déjà un compte. Connecte-toi.
+1947	Trop d’essais. Attends quelques minutes.
+1948	Serveur injoignable. Vérifie ta connexion et réessaie.
+1949	Cette adresse e-mail n’est pas valide.
+1950	Le mot de passe est trop faible.

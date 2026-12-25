@@ -1,0 +1,450 @@
+2401	Regarde ce qui vient ensuite
+2402	Image enregistrée
+2403	Ton image est prête. Touche encore Partager.
+2404	Impossible de partager l’image.
+2405	durée
+2406	nouveau record
+2407	nouveaux records
+2408	Aperçu de l’image à partager
+2409	L’image est créée sur ton téléphone. Rien n’est envoyé.
+2410	Nouveau badge !
+2411	Nouveaux badges !
+2412	Objectif atteint : {}. Tu l’as vraiment fait !
+2413	Première séance
+2414	Objectif de la semaine
+2415	semaines de suite
+2416	tonnes soulevées
+2417	Entraînement complet
+2418	groupes musculaires en une semaine
+2419	niveaux de figures
+2420	niveaux
+2421	Figure maîtrisée
+2422	figure
+2423	km de cardio
+2424	Écoute ton corps
+2425	check-ins
+2426	Bien hydraté
+2427	jours avec 2 litres
+2428	jours avec tout de coché
+2429	Défi réussi
+2430	défi
+2431	Première mission
+2432	mission
+2433	missions de la semaine
+2434	missions
+2435	Objectif de force atteint
+2436	objectif de force
+2437	Nouveau badge
+2438	Badges
+2439	Ensuite
+2440	{} : c’est prêt
+2441	Bilan de la semaine
+2442	Voilà ta semaine dernière
+2443	Enregistrer le modèle
+2444	Supprimer le modèle
+2445	Enregistrer comme modèle
+2446	Combien de temps as-tu ?
+2447	Ménager les jambes
+2448	Plus facile aujourd’hui
+2449	C’est parti
+2450	vs la dernière fois
+2451	Changer d’exercice
+2452	Monter
+2453	Descendre
+2454	Repos après chaque série
+2455	Note sur l’exercice
+2456	Afficher des conseils de progression
+2457	Handstand
+2458	Traction
+2459	S’exercer
+2460	Muscles, 7 derniers jours
+2461	Face
+2462	Où tu en es aujourd’hui par rapport à tes objectifs.
+2463	Se met à jour tout seul quand tu notes.
+2464	TON OBJECTIF DU JOUR
+2465	Calories et macros
+2466	Activité des sept derniers jours
+2467	Ta semaine d’entraînement en un coup d’œil.
+2468	Activité d’entraînement
+2469	7 derniers jours
+2470	Seules les entrées enregistrées comptent. Le volume est une comparaison approximative et varie selon les exercices.
+2471	CENTRE D’ENTRAÎNEMENT
+2472	Ton aperçu d’entraînement
+2473	Noter une séance
+2474	Voir des idées de recettes
+2475	Continuer
+2476	Comment les calories du jour se répartissent entre tes repas.
+2477	Seuls les repas avec des entrées enregistrées s’affichent.
+2478	APERÇU NUTRITION
+2479	Calories par repas
+2480	Tes derniers check-ins : sommeil, énergie et courbatures.
+2481	C’est ta propre évaluation, pas une évaluation médicale.
+2482	Tes derniers check-ins
+2483	Le poids que tu as noté. Les valeurs varient avec l’eau et l’heure de la journée.
+2484	ÉVOLUTION DU CORPS
+2485	Historique du poids
+2486	Un petit aperçu de tes entrées enregistrées.
+2487	Check-ins de récupération
+2488	Ceci montre seulement tes données. Rien n’est modifié ni supprimé.
+2489	APERÇU DES DONNÉES
+2490	Ton activité MFit
+2491	Calories
+2492	Entrées pour
+2493	Ces valeurs sont des estimations.
+2494	Pas encore d’entrées de nutrition pour {}.
+2495	Pas encore de repas notés pour {}.
+2496	Pas encore de check-ins de récupération.
+2497	Ø sommeil
+2498	Ø énergie
+2499	Ø courbatures
+2500	Pas encore de poids. Tu peux noter ton poids dans ton profil.
+2501	Historique du poids avec {} mesures
+2502	Une mesure enregistrée jusqu’ici.
+2503	Nordic hamstring curls
+2504	Protège bien tes genoux et bloque tes pieds. Descends lentement, rattrape-toi avec les mains et repousse.
+2505	Ramène les genoux vers la poitrine et décolle lentement le bassin du sol. Redescends sans élan.
+2506	Haut A
+2507	Pectoraux, dos et bras
+2508	Depuis une suspension active, monte sans élan jusqu’à ce que le menton dépasse la barre. Descends lentement.
+2509	Pompes pseudo planche
+2510	Mains à hauteur des côtes basses, doigts un peu vers l’extérieur. Garde les épaules devant les mains.
+2511	Dips
+2512	Garde les épaules basses, penche-toi un peu en avant et ne descends que tant que tes épaules l’acceptent.
+2513	Tractions australiennes avec pause
+2514	Corps droit, poitrine à la barre. Serre les omoplates deux secondes en haut, puis descends lentement.
+2515	Élévations W couché
+2516	Allonge-toi sur le ventre, bras en W. Serre d’abord les omoplates, puis lève bras et coudes. Tiens une seconde, cou long.
+2517	Hanches hautes. Descends la tête devant tes mains en contrôlant, coudes en biais vers l’arrière.
+2518	Jambes à 90°. Touche lentement le sol avec un talon. Le bas du dos reste au sol.
+2519	Bas A
+2520	Jambes et gainage
+2521	Pistol squats assistés
+2522	Tiens-toi à un poteau ou à un cadre de porte. Descends lentement, genou aligné avec les orteils.
+2523	Fentes arrière
+2524	Fais un grand pas en arrière jusqu’à ce que le genou arrière touche presque le sol. Remonte en poussant sur le talon avant.
+2525	Mollets sur une jambe
+2526	Avant du pied sur une marche. Descends bien le talon, puis pousse jusqu’en haut. Tiens un instant.
+2527	Tends lentement le bras et la jambe opposés. Le bassin reste immobile. Tiens un instant.
+2528	Crunchs inversés
+2529	Haut B
+2530	Dos, épaules et figures
+2531	Tuck front lever tenu
+2532	Bras tendus, genoux près de la poitrine, dos parallèle au sol. Tire les omoplates vers l’arrière et le bas.
+2533	Pompes prise serrée
+2534	Mains rapprochées sous la poitrine, coudes le long du corps.
+2535	Rowing scapulaire
+2536	Suspends-toi en biais sous la barre, bras tendus. Serre seulement les omoplates et tiens deux secondes.
+2537	Élévations T couché
+2538	Allonge-toi sur le ventre, bras sur les côtés, pouces vers le haut. Serre les omoplates, lève les bras et tiens une seconde.
+2539	Pompes déclinées
+2540	Pieds surélevés sur quelque chose de stable. Garde le corps bien droit.
+2541	Suspends-toi bras tendus. Tire les omoplates vers le bas et l’arrière pour soulever légèrement le corps.
+2542	Handstand, ventre face au mur
+2543	Ne te rapproche du mur que tant que tu peux redescendre en sécurité. Repousse le sol.
+2544	Relevés de genoux assis
+2545	Assieds-toi au bord d’un banc et tiens-toi. Ramène les genoux vers la poitrine, puis redescends lentement les pieds.
+2546	Bas B
+2547	Jambes, fessiers et gainage
+2548	Pied arrière sur le banc. Descends en deux à trois secondes. Le pied avant reste à plat.
+2549	RDL sur une jambe
+2550	Pousse les hanches en arrière jusqu’à ce que le dos et la jambe arrière forment une ligne. Garde le genou d’appui légèrement fléchi.
+2551	Descends lentement les talons, puis pousse jusqu’en haut et tiens une seconde.
+2552	Tends lentement le bras et la jambe opposés. Le bas du dos reste au sol.
+2553	Aujourd’hui, c’est repos. C’est là que ton corps devient plus fort.
+2554	Récupération. Une marche ou la routine du soir conviennent bien.
+2555	D’abord
+2556	min avec personnage et voix
+2557	Ton propre exercice, p. ex. biceps
+2558	En tirer le maximum
+2559	Rhomboïdes
+2560	Dans chaque exercice marqué, serre d’abord les omoplates, puis bouge. Tenir deux secondes vaut mieux que beaucoup de répétitions.
+2561	Progresser
+2562	Quand tu atteins le chiffre du haut à chaque série, passe à une variante plus dure ou fais plus de répétitions.
+2563	à 120 secondes. MFit les règle pour chaque exercice.
+2564	Court et doux avant l’entraînement. Garde les longs étirements pour après ou pour les jours de repos.
+2565	à 9 heures de sommeil, assez de protéines et beaucoup d’eau.
+2566	Travail en plus des rhomboïdes
+2567	À toi
+2568	À partir de maintenant, cet exercice est dans ton programme chaque semaine, ce jour-là.
+2569	Ajouter à {}
+2570	Retirer du programme
+2571	Vérifie séries et répétitions, p. ex. 3 et 8–12.
+2572	est dans le programme
+2573	Enregistré
+2574	8 exercices perso par jour au maximum.
+2575	Cet exercice est déjà dans ce jour.
+2576	Exercice perso
+2577	Ton programme de 4 jours est actif
+2578	Nouveau programme
+2579	jours de callisthénie
+2580	Avec des étirements avant chaque séance et un travail en plus des rhomboïdes.
+2581	Utiliser ce programme
+2582	OUTIL DE SALLE MFIT
+2583	Montre quels disques mettre de chaque côté de la barre. Avec des disques standard.
+2584	La charge visée ne peut pas être plus légère que la barre.
+2585	Impossible à atteindre exactement avec des disques standard. Par côté : {}. Reste : {} kg.
+2586	Par côté : {}. Poids total : {} kg.
+2587	aucun disque
+2588	Jalapeños
+2589	Kebab
+2590	Pain, dürüm ou box
+2591	Base
+2592	Viande et plus
+2593	Kebab au poulet
+2594	Viande de kebab
+2595	Sauce
+2596	Sauce au yaourt
+2597	Bowl
+2598	Riz, protéines, légumes
+2599	Avec
+2600	Burger
+2601	Fait maison ou au resto
+2602	Steak
+2603	Steak de bœuf haché
+2604	Garniture
+2605	Oignons frits
+2606	Accompagnement
+2607	Vite roulé
+2608	Galette
+2609	Garniture
+2610	Avec ce que tu as sous la main
+2611	Extra
+2612	Croûtons
+2613	Vinaigrette
+2614	Une entière, environ 30 cm
+2615	Pâte
+2616	Pâte à pizza
+2617	Bowl de muesli
+2618	Petit-déjeuner ou en-cas
+2619	Croquant
+2620	Sandwich
+2621	Pain, petit pain ou toast
+2622	À tartiner
+2623	Qu’est-ce qu’on met en premier ? Touche des ingrédients et MFit calcule.
+2624	Chercher un ingrédient
+2625	Chercher un autre ingrédient
+2626	Autre chose avec ?
+2627	Ton assiette
+2628	Revenir à la suggestion
+2629	Ce sont des portions typiques. Au restaurant, ça peut être plus ou moins.
+2630	choisis-en un
+2631	Glucides
+2632	Touche un ingrédient plus haut.
+2633	kcal par
+2634	Wrap complet
+2635	Vermicelles de soja
+2636	Salade verte
+2637	Whey en poudre
+2638	Sauce piquante
+2639	Dattes
+2640	Skyr, banane et noix
+2641	Fromage blanc, fruits rouges et miel
+2642	Flocons d’avoine, lait et pomme
+2643	Yaourt grec au granola
+2644	Pain, beurre de cacahuète et banane
+2645	Galettes de riz au beurre de cacahuète
+2646	Banane et amandes
+2647	Shake de whey au lait
+2648	Shake banane et flocons d’avoine
+2649	Pudding riche en protéines
+2650	Pomme et fromage
+2651	Dattes et noix
+2652	Pain complet au cottage cheese
+2653	Pain, jambon de dinde et fromage
+2654	Deux œufs et un petit pain
+2655	Wrap thon et maïs
+2656	Houmous, carottes et pain
+2657	Tomate, mozzarella et pain
+2658	Salade de pois chiches à la feta
+2659	Salade thon et haricots
+2660	Riz, poulet et légumes
+2661	Pâtes sauce tomate et parmesan
+2662	Pain au saumon fumé
+2663	Taille
+2664	Bras
+2665	Cuisse
+2666	Vérifie les valeurs saisies.
+2667	Saisis au moins une mensuration.
+2668	Mesure enregistrée. Les anciennes sont toujours là.
+2669	Pas encore de mensurations enregistrées.
+2670	Mesure
+2671	Après quelques entrées, MFit peut montrer tes vraies moyennes.
+2672	Aperçu des protéines
+2673	Les jours notés, tu es à {} g en moyenne.
+2674	Essaie de répartir tes protéines sur la journée.
+2675	Compare avec ton objectif et ta faim.
+2676	Rythme d’entraînement
+2677	Tu t’es entraîné {} jours sur 7. Laisse aussi assez de place à la récupération.
+2678	Noter l’entraînement
+2679	Note exercices, séries, répétitions et charges pour voir tes progrès.
+2680	Dernier check-in : {} h de sommeil, énergie {}/10 et courbatures {}/10. C’est un repère, pas une évaluation médicale.
+2681	Ajouter la récupération
+2682	Un petit check-in sur le sommeil, l’énergie et les courbatures rend tes données plus utiles.
+2683	entrées de nutrition enregistrées
+2684	Ta prochaine étape
+2685	COACH MFIT
+2686	Conseils basés sur tes entrées. Pas un diagnostic médical.
+2687	Tout est calculé sur ton appareil.
+2688	Ton bilan de la semaine
+2689	JOURS : BILAN
+2690	Tes chiffres de la semaine apparaissent après tes premières entrées.
+2691	Aperçu de la récupération
+2692	BILAN RÉCUPÉRATION
+2693	Note régulièrement sommeil, énergie et courbatures.
+2694	Aucun check-in ces sept derniers jours. En faire un petit t’aide à repérer les changements.
+2695	Tes dernières entrées indiquent que tu as peut-être besoin de plus de récupération. Fie-toi à ton ressenti et lève le pied si besoin.
+2696	Tes chiffres te donnent un aperçu. Observe sommeil, énergie et courbatures sur plusieurs semaines.
+2697	Repas notés {} jours et {} jours d’entraînement notés. Les jours sans entrée ne comptent pas comme zéro.
+2698	Pas encore de données pour le bilan de la semaine.
+2699	Note un repas pour que MFit puisse te montrer ta semaine.
+2700	Garder un œil sur les protéines
+2701	Les jours notés, tu es à {} g en moyenne. Vérifie si ton objectif est réaliste.
+2702	Nutrition notée
+2703	Tu es à {} g de protéines en moyenne sur {} jours notés.
+2704	jours d’entraînement ces sept derniers jours. Planifie ta récupération avec autant de soin que ton entraînement.
+2705	Ajouter une séance
+2706	Si tu t’es entraîné, note-le pour garder un bilan complet.
+2707	Pense à récupérer
+2708	Ton dernier check-in indique qu’un peu de récupération te ferait du bien. Entraîne-toi selon ton ressenti.
+2709	Des check-ins réguliers sur le sommeil, l’énergie et les courbatures rendent ton bilan plus utile.
+2710	check-ins de récupération analysés.
+2711	Pommes de terre, cuites
+2712	Riz, cuit
+2713	Pâtes, cuites
+2714	Lentilles, cuites
+2715	Blanc de dinde, cuit
+2716	Haricots d’Espagne, cuits
+2717	BASE D’ALIMENTS RAPIDE
+2718	Aliments autrichiens
+2719	Choix rapides avec des moyennes approximatives pour 100 g. Fie-toi toujours à l’étiquette.
+2720	g de protéines / 100 g
+2721	Exporter le bilan de la semaine en CSV ↓
+2722	Modèle chargé. Ajuste la quantité et le repas, puis touche « Enregistrer ».
+2723	Entrées d’aliments
+2724	Laisse décongeler les fruits rouges ou réchauffe-les un peu.
+2725	Mets le skyr dans un bol et remue jusqu’à ce qu’il soit lisse.
+2726	Répartis fruits rouges, flocons d’avoine et graines de chia dessus.
+2727	Verse un filet de miel.
+2728	Fais cuire le riz selon le paquet.
+2729	Assaisonne le poulet et cuis-le des deux côtés jusqu’à ce qu’il ne soit plus rose à l’intérieur.
+2730	Cuis le brocoli 5 minutes à la vapeur, coupe le poivron en lanières.
+2731	Tranche le poulet et sers le tout sur le riz.
+2732	Cuis les lentilles selon le paquet jusqu’à ce qu’elles soient tendres.
+2733	Coupe le tofu en dés, fais-le dorer dans l’huile jusqu’à ce qu’il soit croustillant, puis retire-le.
+2734	Fais revenir carottes et poivron 5 minutes dans la poêle.
+2735	Ajoute lentilles et épinards, assaisonne et incorpore le tofu.
+2736	Coupe le poulet en lanières, assaisonne et cuis-le bien à cœur.
+2737	Écrase l’avocat et mélange-le avec le yaourt.
+2738	Réchauffe un peu le wrap et tartine-le de crème.
+2739	Ajoute salade, tomates et poulet, roule bien serré et coupe en deux.
+2740	Mixe fromage blanc, œufs et flocons d’avoine et laisse reposer 5 minutes.
+2741	Fais de petits pancakes à feu moyen, retourne-les après environ 2 minutes.
+2742	Sers avec des fruits rouges et du sirop d’érable.
+2743	Fais revenir courgette et tomates 6 minutes dans l’huile.
+2744	Assaisonne le saumon et cuis-le 3 à 4 minutes de chaque côté.
+2745	Arrose de citron et sers.
+2746	Assaisonne le poulet de paprika et de cumin et cuis-le bien à cœur.
+2747	Rince haricots et maïs, coupe les tomates en deux.
+2748	Sers le tout sur le riz et ajoute l’avocat.
+2749	Fais cuire le riz et laisse-le un peu refroidir.
+2750	Cuis les edamame 3 minutes dans l’eau chaude.
+2751	Tranche concombre et avocat.
+2752	Sers le tout avec le saumon sur le riz, termine avec sauce soja et sésame.
+2753	Bats et assaisonne les œufs.
+2754	Laisse prendre les œufs dans l’huile à feu moyen, puis plie l’omelette.
+2755	Coupe salade, tomates et concombre.
+2756	Fais griller le pain et sers le tout ensemble.
+2757	Mélange farine, œuf et lait jusqu’à ce que ce soit lisse et laisse reposer 5 minutes.
+2758	Fais de petits pancakes dans un peu de beurre, retourne-les une fois.
+2759	Empile et sers avec yaourt et fruits rouges.
+2760	Fais cuire les spaghettis selon le paquet.
+2761	Fais fondre l’oignon dans l’huile, ajoute les tomates et laisse mijoter 10 minutes.
+2762	Assaisonne de sel, poivre et basilic.
+2763	Mélange avec les spaghettis et parsème de parmesan.
+2764	Fais revenir l’ail un instant dans l’huile, ajoute les crevettes 3 minutes, puis retire-les.
+2765	Mets les tomates dans la poêle et laisse mijoter 6 minutes.
+2766	Incorpore pâtes et crevettes.
+2767	Cuis les pommes de terre en petits morceaux 15 minutes à l’eau.
+2768	Ajoute brocoli et asperges les 5 dernières minutes.
+2769	Cuis le saumon dans l’huile 3 à 4 minutes de chaque côté.
+2770	Mélange le fromage frais avec un peu d’eau de cuisson, assaisonne et ajoute.
+2771	Assaisonne le poulet, cuis-le bien à cœur et tranche-le.
+2772	Coupe salade, tomates et concombre et assaisonne d’huile et de vinaigre.
+2773	Sers le tout dans un bol.
+2774	Fais cuire les pâtes selon le paquet.
+2775	Coupe les tomates en deux et cuis-les 5 minutes dans l’huile.
+2776	Ajoute olives et pâtes.
+2777	Sers avec parmesan et herbes.
+2778	Assaisonne le poulet et cuis-le bien à cœur.
+2779	Cuis brocoli, carottes et edamame 5 minutes à la vapeur.
+2780	Sers le tout sur le riz et assaisonne de sauce soja.
+2781	Recette MFit
+2782	Fruits et légumes
+2783	Viande et poisson
+2784	Rayon frais
+2785	Surgelés
+2786	Pain et céréales
+2787	Conserves
+2788	env. {} €
+2789	Dans le panier
+2790	Ta liste est vide. Ajoute des produits ou reprends ceux des recettes et de ton plan de repas.
+2791	Liste copiée
+2792	ingrédients sur la liste de courses
+2793	Mon plan de repas
+2794	Remplir la semaine
+2795	Faire les courses
+2796	portions
+2797	Autre chose
+2798	Planifier un repas
+2799	repas planifiés
+2800	Ta semaine est déjà pleine
+2801	Moins de portions
+2802	Plus de portions
+2803	Ingrédients
+2804	Préparation
+2805	Sur la liste de courses
+2806	Valeurs par portion, calculées avec les ingrédients. Riz et pâtes sont pesés crus.
+2807	Planifier
+2808	Retiré du plan
+2809	planifié pour {}
+2810	Mangé
+2811	Planifie d’abord un repas.
+2812	ingrédients sur la liste
+2813	Plan de repas
+2814	Noter l’eau
+2815	Mensurations
+2816	Noter les pas
+2817	Ma routine d’étirements
+2818	Apprendre le handstand
+2819	Apprendre la traction
+2820	Apprendre le muscle-up
+2821	Apprendre le L-sit
+2822	Programmes football
+2823	Noter une course ou du cardio
+2824	Progression de la force
+2825	Carte musculaire
+2826	Créer une sauvegarde
+2827	Changer l’objectif du jour
+2828	Compte et connexion
+2829	Coach
+2830	Aide
+2831	Fonctions
+2832	Séances passées
+2833	Recherche
+2834	Exercice, aliment ou fonction
+2835	Chercher dans MFit
+2836	Populaire
+2837	Rien trouvé pour « {} ». Essaie un mot plus court.
+2838	PLAN DE SAISON MFIT
+2839	Fin
+2840	Le brouillon n’a pas pu être enregistré.
+2841	La dernière fois, tu as réussi toutes les séries avec {} kg.
+2842	La dernière fois, tu as réussi toutes les séries.
+2843	La voix ne marche pas. Vérifie le volume et le bouton silence.
+2844	Salut, je suis ton coach. C’est parti !
+2845	série d’échauffement
+2846	kilos
+2847	virgule
+2848	Une séance est déjà en cours.
+2849	Ouvrir
+2850	Réduire la séance
