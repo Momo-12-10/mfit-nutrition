@@ -1,0 +1,400 @@
+801	Domatesli mercimek tavası
+802	Soğanı ve sebzeleri kavur, mercimek ve domatesi ekle, mercimekler yumuşayana kadar pişir. Önceden pişmiş mercimek daha kısa sürer.
+803	Patatesli quark kasesi
+804	Patatesleri haşla veya fırınla. Quark'ı biraz yoğurt ve otlarla karıştırıp yanında servis et.
+805	Sebzeli tofu tavası
+806	Tofuyu küp küp doğra ve altın rengi olana kadar kızart. Sebzeleri ekle, hafif diri kalacak kadar pişir ve istersen soya sosuyla tatlandır.
+807	Nohut körisi
+808	Soğanı kavur, nohut ve sebzeleri ekle. Domates veya hindistan cevizi sütüyle kısık ateşte pişir ve baharatla.
+809	doyurucu
+810	Avokadolu yumurtalı tost
+811	Ekmeği kızart, avokadoyu ezip üzerine sür. İstersen sahanda veya haşlanmış yumurta ekle.
+812	Sebzeli kuskus kasesi
+813	Kuskusu sıcak suda beklet. Sebzeleri küp doğrayıp karıştır, istersen feta veya nohut ekle.
+814	Yulaf lapası
+815	Yulafı süt veya suyla karıştırarak kısa süre pişir. Üzerine meyve, istersen skyr ekle.
+816	Domatesli mozzarellalı ekmek
+817	Ekmeğin üzerine domates ve mozzarella koy, baharatla ve istersen kısa süre fırınla.
+818	Somonlu pirinç kasesi
+819	Pirinci pişir. Somonu iyice pişir ve sebzelerle birlikte pirincin üzerinde servis et.
+820	Önce malzemelerini gir, mesela: yumurta, pirinç, skyr, domates.
+821	Henüz uygun tarif yok. Virgülle ayrılmış basit malzemeler dene, ör. “yumurta, pirinç, domates”.
+822	uygun tarif fikri
+823	Elindekilere göre sıralı
+824	Sende var
+825	Eksik
+826	Önemli olan her şey sende var!
+827	Lütfen geçerli bir yaş, boy ve kilo gir.
+828	Yaklaşık hedeflerin
+829	Korumak için: {} kcal/gün
+830	Hedef: {} kcal/gün
+831	Protein: {} g/gün
+832	Adım: günde yaklaşık {}
+833	Bazal metabolizma (tahmini): {} kcal
+834	18 yaşından küçüksün, yani vücudun hâlâ büyüyor. Bu yüzden MFit “yağ yak” için kalori açığı belirlemez. Kilon hakkında düşünüyorsan bir doktorla veya sporcu diyetisyeniyle konuş.
+835	Bunlar başlangıç için tahminlerdir, kesin kurallar değil. Enerjine, performansına ve uzun vadeli gidişata göre yavaşça ayarla.
+836	Profil ve hedefler kaydedildi.
+837	Başlamak için birkaç bilgi.
+838	Kontrol sende.
+839	Mangolu skyr
+840	Quark
+841	Yunan yoğurdu
+842	Sade yoğurt
+843	Proteinli puding
+844	Proteinli yoğurt
+845	Cottage peyniri
+846	Süt
+847	Yulaf sütü
+848	Kakao
+849	Yumurta
+850	Hindi göğsü
+851	Dana eti
+852	Somon
+853	Ton balığı
+854	Jambon
+855	Peynir
+856	Krem peynir
+857	Tofu
+858	Mercimek
+859	Nohut
+860	Fasulye
+861	Pirinç
+862	Basmati pirinci
+863	Esmer pirinç
+864	Makarna
+865	Tam buğday makarna
+866	Müsli
+867	Ekmek
+868	Tost ekmeği
+869	Küçük ekmek
+870	Tam buğday küçük ekmek
+871	Pretzel çubuğu
+872	Pretzel
+873	Dürüm
+874	Tortilla
+875	Domates
+876	Biber
+877	Havuç
+878	Patates
+879	Tatlı patates
+880	Salata
+881	Ispanak
+882	Mısır
+883	Bezelye
+884	Kuruyemiş
+885	Çikolata
+886	Pirinç patlağı
+887	Patlamış mısır
+888	Pizza
+889	Patates kızartması
+890	Suşi
+891	Şekersiz buzlu çay
+892	Kahve
+893	Enerji içeceği
+894	İzotonik içecek
+895	Skyr içeceği
+896	Proteinli içecek
+897	Sütlaç
+898	İrmik lapası
+899	Puding
+900	Yulaf lapası
+901	Gevrek ekmek
+902	Hardal
+903	Çiftlik usulü hindi jambon
+904	Dilim hindi jambon
+905	Hindi salam
+906	Dilim hindi göğsü
+907	Dilim tavuk göğsü
+908	Çiftlik usulü tavuk jambon
+909	Kara Orman jambonu
+910	Pişmiş jambon
+911	Parma jambonu
+912	Çiğ jambon
+913	Baharatlı Extrawurst
+914	Polonya sosisi
+915	Krakauer sosisi
+916	Hindi sosisi
+917	Hafif salam (salami)
+918	Acılı salami
+919	Ev usulü salami
+920	Jambonlu sosis
+921	Et somunu (Leberkäse)
+922	Frankfurter sosis
+923	Tavuk sosis
+924	Dilim tereyağlı peynir
+925	Dilim gouda
+926	Dilim emmental
+927	Tost peyniri
+928	Rendelenmiş parmesan
+929	Protein ekmeği
+930	Kavuzlu buğday ekmeği
+931	Pide ekmeği
+932	Pizzalı ekmek
+933	Peynirli ekmek
+934	Jambonlu peynirli ekmek
+935	Domuz eti
+936	Tavuk but
+937	Tavuk fileto
+938	Tavuk şeritleri
+939	Hindi fileto
+940	Bacon
+941	Patates püresi
+942	Kuskus
+943	Kinoa
+944	Bulgur
+945	Polenta
+946	Spätzle
+947	Tortellini
+948	Lazanya
+949	Pesto
+950	Kırmızı barbunya
+951	Kuru fasulye
+952	Kırmızı mercimek
+953	Karnabahar
+954	Lahana
+955	Kuşkonmaz
+956	Zeytin
+957	Kavun
+958	Pikan cevizi
+959	Yer fıstığı
+960	Meyve ezmesi
+961	Mısır patlağı
+962	Vanilyalı proteinli içecek
+963	Çikolatalı proteinli içecek
+964	Laktozsuz süt
+965	Buzlu kahve
+966	Elmalı soda
+967	Taze portakal suyu
+968	Mayonez
+969	Light mayonez
+970	Barbekü sosu
+971	Balzamik sirke
+972	Ekşi krema
+973	Sıvı krema
+974	Besin mayası
+975	Sebze suyu
+976	Katalog
+977	Kayıtların
+978	Yiyecekler
+979	Elma
+980	Sık yenenler
+981	Son kullanılanlar
+982	Henüz öneri yok. Ürünü kendin yazabilirsin.
+983	Ürün
+984	Popüler aramalar
+985	Marka
+986	adet
+987	Ortalama değerler tahmin olarak dolduruldu. İstersen miktarı ayarla.
+988	Bu yiyecek için kayıtlı değer yok. Kendin ekle veya barkodu tara.
+989	Ürün eklendi. Lütfen paketle karşılaştır.
+990	Geçersiz yedek biçimi.
+991	Yedekte geçerli MFit verisi yok.
+992	Bir yedek anahtarı çok uzun.
+993	Yedek 4 MB'tan büyük, güvenlik için geri yüklenmedi.
+994	MFit Performance
+995	Güvenlik yedeği kontrol edilemedi. Verilerin değiştirilmedi.
+996	Geri yüklenen veriler tam olarak kontrol edilemedi.
+997	Geri yükleme başarısız oldu ve MFit otomatik olarak eski hâle dönemedi. Lütfen tarayıcı verilerini silme. Güvenlik yedeği hâlâ duruyor.
+998	Geri yükleme iptal edildi. Verilerin eski hâlinde. Neden
+999	Yedek kaydedilmedi. Tekrar dokun ve “Dosyalara Kaydet”i seç.
+1000	Yedek oluşturuldu: {} öğe kaydedildi. Dosyayı güvenli bir yerde sakla.
+1001	Yedek oluşturulamadı. Boş depolama alanını kontrol et.
+1002	Dosya 5 MB'tan büyük ve açılmadı.
+1003	Geçersiz MFit yedeği
+1004	Yedek geri yüklensin mi? Tarihi: {}. MFit önce mevcut verilerini kaydeder.
+1005	bilinmeyen tarih
+1006	Yedek geri yüklendi. Önceki verilerin bu cihazda güvenlik yedeği olarak saklandı. MFit yeniden yükleniyor …
+1007	Yedek geri yüklenemedi: {}.
+1008	Dosya okunamadı.
+1009	Bu cihazda henüz güvenlik yedeği yok.
+1010	Yerel güvenlik yedeği geçersiz.
+1011	Yerel güvenlik yedeği geri yüklensin mi? Tarihi: {}. Mevcut MFit verilerinin yerine geçer.
+1012	Güvenlik yedeği geri yüklendi. MFit yeniden yükleniyor …
+1013	Güvenlik yedeği geri yüklenemedi
+1014	yaklaşık fiyat yok
+1015	Bildirim ayarları eşitlenemedi
+1016	Aktif
+1017	Anlık bildirimler açık.
+1018	Kontroller uygulama açıkken yapılır.
+1019	Bildirim
+1020	Su molası zamanı
+1021	Şu ana kadar yaklaşık {} ml kaydettin. Susadıysan bir şeyler iç ve ekle.
+1022	Öğün henüz kaydedilmedi
+1023	Bugün henüz kaydetmediğin öğün: {}. Zaten yediysen eklemen yeterli.
+1024	Bildirim hizmetine ulaşılamıyor ({}).
+1025	Bu cihazın izni kaydedilemedi.
+1026	Europe/Vienna
+1027	Anlık bildirimler için güvenli bir HTTPS bağlantısı gerekir.
+1028	Bildirimlere izin verilmedi. Lütfen cihaz ayarlarını kontrol et.
+1029	Bildirimler ayarlanıyor …
+1030	Arka plan hizmeti zamanında başlamadı. Lütfen MFit'i tamamen kapatıp yeniden aç.
+1031	Sunucuda genel bildirim anahtarı eksik.
+1032	Bildirimler ayarlanamadı
+1033	Bilinmeyen hata
+1034	Lütfen egzersiz, set, tekrar ve geçerli bir ağırlık gir.
+1035	Bench press
+1036	Omuz press
+1037	Yana açış
+1038	Triceps pushdown
+1039	Triceps
+1040	Lat pulldown
+1041	Row
+1042	Face pull
+1043	Biceps curl
+1044	Biceps
+1045	Squat
+1046	Bacak
+1047	Leg press
+1048	Leg curl
+1049	Baldır kaldırma
+1050	Baldır
+1051	– egzersiz egzersiz kaydet.
+1052	Bu antrenman kaydı gerçekten silinsin mi?
+1053	set × {} tekrar
+1054	Hacim: {} kg
+1055	Kalça
+1056	Karın
+1057	Henüz kilo verisi yok. Kilonu profiline gir.
+1058	Lütfen uyku saatini (0–24), kas ağrısını ve enerjiyi (1–10) gir.
+1059	Son check-in ({}): {} sa uyku
+1060	Kas ağrısı
+1061	Enerji {}/10. Vücudunu dinle ve gerekirse hafiften al.
+1062	sa uyku
+1063	Enerji
+1064	Skyr
+1065	Orman meyveleri
+1066	Muz
+1067	Bildirim aboneliği yenilenemedi
+1068	MFit Service Worker
+1069	Süt ürünleri
+1070	kap
+1071	litre
+1072	paket
+1073	Light peynir
+1074	Et ve balık
+1075	fileto
+1076	kutu
+1077	Bitkisel
+1078	Tahıl ve garnitür
+1079	somun
+1080	Dürüm ekmeği
+1081	Meyve
+1082	demet
+1083	Dondurulmuş orman meyvesi
+1084	Portakal
+1085	Sebze
+1086	Salatalık
+1087	Dondurulmuş ıspanak
+1088	Soğan
+1089	file
+1090	Yağlar ve ekstralar
+1091	şişe
+1092	Yer fıstığı ezmesi
+1093	kavanoz
+1094	Domates püresi
+1095	Kiler
+1096	Baharatlar
+1097	ihtiyaca göre
+1098	Adsız ürün
+1099	Alışveriş listesi henüz birleştirilemedi.
+1100	g kuru
+1101	Cottage peynirli tam buğday dürüm
+1102	Patatesli somon
+1103	Pirinçli fasulye chili
+1104	Sebzeli omlet
+1105	dilim
+1106	Ton balıklı domates soslu makarna
+1107	Fıstık ezmeli gece yulafı
+1108	Tofulu fıstıklı pirinç kasesi
+1109	Quark'lı pankek
+1110	Nohutlu kuskus salatası
+1111	tatlı kaşığı
+1112	Kıymalı patates tavası
+1113	Elmalı yoğurtlu müsli
+1114	Lütfen bir ürün adı gir.
+1115	Hofer
+1116	Fiyat bilgisi yok
+1117	Tahmini tutar ({}): {} €
+1118	Bütçe: {} €
+1119	Yaklaşık fiyatlar, güncel fiyat değil.
+1120	Bu hariç tutmalara uygun yemek yok. Bazılarını kaldır veya başka bir odak seç.
+1121	Pazartesi
+1122	Salı
+1123	Çarşamba
+1124	Perşembe
+1125	Cuma
+1126	Cumartesi
+1127	Pazar
+1128	7 günlük beslenme planın oluşturulamadı.
+1129	Lütfen tekrar dene. Kayıtların hâlâ duruyor.
+1130	MFit yemek haftası
+1131	Kan şekeri hakkında: bu plan karbonhidrat saymaz ve ilaç ya da insülini ayarlamaz. Lütfen onu diyabet planı olarak kullanma ve öğünlerini tedavi ekibinle konuş.
+1132	Hedef: {} €
+1133	Tahmini yiyecek tutarı
+1134	€ / hafta
+1135	Ø {} € / gün{}.
+1136	Yaklaşık fiyatlar, güncel fiyat değil. Sadece fiyatı bilinen malzemeler dahildir.
+1137	Kayıtlı günlük hedeflerin: {} kcal ve {} g protein. Yemekler fikirdir, kesin plan değil. İstediğin zaman yeni bir hafta oluşturabilirsin.
+1138	7 gününün malzemeleri alışveriş listende.
+1139	Kuskuslu sebzeli hindi tavası
+1140	Otlu quark'lı fırın patates
+1141	Otlar
+1142	damak zevkine göre
+1143	Renkli kinoa fasulye salatası
+1144	Patatesli ıspanaklı çırpılmış yumurta
+1145	Salatalı tavuk dürüm
+1146	Mercimek bolonez soslu makarna
+1147	Ton balıklı patates salatası
+1148	Tatlı patatesli tofu kasesi
+1149	Cottage peynirli domatesli ekmek
+1150	Akdeniz usulü nohut tavası
+1151	Pirinçli sebzeli dana şeritleri
+1152	Orman meyveli fırın yulaf
+1153	Salatalıklı falafel dürüm
+1154	Ekmekli sebzeli omlet
+1155	Fasulyeli patates yahnisi
+1156	Ispanaklı tavuklu makarna
+1157	Elmalı tarçınlı yulaf lapası
+1158	Sebzeli tofu dürüm
+1159	Orman meyveli kremamsı quark
+1160	Bezelyeli krem peynirli makarna
+1161	Yumurtalı sebzeli pirinç kasesi
+1162	Fetalı fırın patates ve sebze
+1163	Göğse lat pulldown
+1164	Makine / kablo
+1165	Kanat kasları
+1166	Oturarak kablo row
+1167	Kablo makinesi
+1168	Orta sırt
+1169	Göğüs destekli row
+1170	Makine / dambıl
+1171	Tek kol dambıl row
+1172	Dambıl + sehpa
+1173	Face pull
+1174	Kablo + halat
+1175	Arka omuz
+1176	Back extension
+1177	Bel sehpası
+1178	Bel
+1179	Chest press
+1180	Makine
+1181	Incline bench press
+1182	Dambıl
+1183	Üst göğüs
+1184	Butterfly / pec deck
+1185	Kablo fly
+1186	Omuz
+1187	Yan omuz
+1188	Ters butterfly
+1189	Hammer curl
+1190	Biceps / ön kol
+1191	Baş üstü triceps extension
+1192	Ön bacak / kalça
+1193	Arka bacak
+1194	Leg extension
+1195	Ön bacak
+1196	Hip thrust
+1197	Makine / halter
+1198	Romanian deadlift
+1199	Plank
+1200	Merkez bölge

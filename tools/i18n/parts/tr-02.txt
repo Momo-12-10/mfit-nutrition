@@ -1,0 +1,400 @@
+401	Bildirim aboneliği veya yerel veriler güvenli şekilde kaldırılamadı. Bağlantını kontrol et ve tekrar dene. Hiçbir yerel veri silinmedi.
+402	ANTRENMANA GENEL BAKIŞ
+403	Aylık takvim
+404	Antrenman günlerin ve müsabakaların, sezon planındaki dönemler ve işaretlediğin dinlenme günleri.
+405	Önceki ay
+406	Sonraki ay
+407	Dinlenme günü
+408	Sezon dönemi
+409	Kayıtlı antrenman veya müsabaka yok.
+410	Dinlenme gününü kaldır
+411	Dinlenme günü olarak işaretle
+412	KOŞU PERFORMANSI
+413	En iyi koşular
+414	İçe aktarılan GPX aktivitelerindeki en iyi sonuçların. MFit tüm aktiviteleri karşılaştırır, ara süre uydurmaz.
+415	EN UZUN AKTİVİTE
+416	EN İYİ TEMPO
+417	EN KISA TOPLAM SÜRE
+418	AKTİVİTELER
+419	Henüz GPX aktivitesi kaydedilmedi.
+420	Önce GPX içe aktarma bölümünden bir koşu GPX dosyası al.
+421	EKİPMAN
+422	Ekipman takibi
+423	Ayakkabınla veya bisikletinle yaptığın mesafeyi takip et. MFit kontrol etmeni hatırlatır ama ne kadar aşındıklarını bilemez.
+424	Ad
+425	Tür
+426	Koşu ayakkabısı
+427	Bisiklet
+428	Diğer
+429	Kontrolü şu mesafede hatırlat (km)
+430	Ekipman ekle
+431	Ekipman
+432	Gidilen / koşulan mesafe
+433	Kilometre kaydet
+434	Önce ekipman ekle
+435	Kontrol zamanı: durumuna ve oturuşuna bak.
+436	Mesafe:
+437	km olunca kontrolü hatırlat.
+438	Henüz ekipman kaydedilmedi.
+439	İSTEĞE BAĞLI · 4 HAFTA
+440	4 haftalık meydan okuma
+441	Gerçekten ulaşabileceğin antrenman ve mobilite hedefleri koy. Dinlenme günleri de buna dahil. Kilo veya kalori hedefi yok.
+442	Haftalık antrenman sayısı
+443	Haftalık mobilite sayısı
+444	Sabit dinlenme günlerin
+445	Başlat / hedefleri kaydet
+446	Bugünkü mobilite tamam
+447	Henüz bir meydan okuma başlatmadın. Antrenmanların olduğu gibi kalır.
+448	Dinlenme günleri:
+449	seçilmedi
+450	Sadece kayıtlı antrenmanlar ve mobilite işaretlerin sayılır. Hedeflerini istediğin zaman duraklatabilir veya değiştirebilirsin.
+451	PAYLAŞILABİLİR ÖZET
+452	Antrenör raporu
+453	Rapora ne gireceğini seç. Sen eklemedikçe sağlık verileri dışarıda kalır.
+454	İçeriği seç
+455	GPX koşu aktiviteleri
+456	Beslenme kayıtları
+457	Sağlık verileri (isteğe bağlı)
+458	Sağlık verileri hassastır. Bunu sadece gerçekten paylaşmak istiyorsan aç.
+459	Başlangıç tarihi
+460	Bitiş tarihi
+461	Raporu hazırla
+462	Lütfen geçerli bir tarih aralığı seç.
+463	Lütfen en az bir veri kategorisi seç.
+464	Tarayıcı rapor penceresini engelledi. MFit için açılır pencerelere izin ver ve tekrar dene.
+465	Rapor yeni bir pencerede hazır. Orada Yazdır'ı ve PDF olarak kaydet'i seç.
+466	ERİŞİLEBİLİRLİK
+467	Erişilebilirlik kontrolü
+468	Yazı boyutu ve kontrast, Kullanım ve geri bildirim altında. Bu, klavye ve ekran okuyucular için kısa bir kontrol listesi.
+469	Düğmeler, alanlar ve menü arasında gezinmek için Tab ve Shift+Tab kullan.
+470	Odak çerçevesi her zaman görünmeli; Enter veya Boşluk düğmeleri çalıştırır.
+471	Form alanlarında görünür etiketler olmalı; hata mesajları anlaşılır olmalı.
+472	Durum mesajları ve değişen sonuçlar ekran okuyucu tarafından okunmalı.
+473	iPhone: VoiceOver'ı aç, menüyü ve takvimi dene.
+474	Android: TalkBack'i aç, menüyü ve takvimi dene.
+475	Daha büyük yazı, Daha yüksek kontrast ve Daha az hareket ayarları kullanılmaya devam eder.
+476	Erişilebilirlik ayarlarını aç
+477	Sesli anonsları aç (Başlat, Duraklat, son 3 saniye)
+478	Turlar, ses, titreşim ve isteğe bağlı sesli anonslarla çalışma ve dinlenme aralıkları.
+479	KİŞİSEL PERFORMANS ALANIN
+480	BESLENME · ANTRENMAN · GELİŞİM
+481	GÜNÜN DÜŞÜNCESİ
+482	MFIT PERFORMANS ÖZETİ
+483	HAFTALIK ÖZETİN
+484	ANTRENMAN ODAĞIN
+485	HAFTAN
+486	7 günlük antrenman planı
+487	Egzersizleri ve detayları görmek için bir gün seç.
+488	Antrenman günleri
+489	Dinlenme günü: kasların ve sinir sistemin toparlanır
+490	Toparlanma, hafif hareket veya yürüyüş
+491	Ayarlarını istediğin zaman değiştirip yeni bir hafta oluşturabilirsin.
+492	Ayarlarını istediğin zaman değiştirebilirsin.
+493	Uygun olanların hepsini seç. Alerjin varsa içindekiler listesini ve olası izleri her zaman kontrol et.
+494	Damak zevkine uygun, çeşitli bir hafta.
+495	Antrenman, yemek ve toparlanma bir bakışta.
+496	Küçük adımlar da sayılır
+497	Verilerin inceleniyor…
+498	Yemeği, antrenmanı ve toparlanmayı kaydet.
+499	Henüz kas grubu kaydedilmedi.
+500	Kayıtlı günlük hedeflerin:
+501	kalori hedefi yok
+502	protein hedefi yok
+503	Günün ve hızlı erişim
+504	Bugünkü kalori ve makrolar
+505	Haftalık ve aylık rapor
+506	Koç ve beslenme ipuçları
+507	Yiyecek ve öğün favorileri
+508	Antrenman analizi
+509	Toparlanma ve check-in
+510	Vücut ve kilo
+511	Hedefler, seviyeler ve dönüm noktaları
+512	Görünüm ve uygulama tasarımı
+513	Veriler, gizlilik ve yedek
+514	Sayaç araçları
+515	Takvim ve antrenman planı
+516	Uyku hedefi
+517	Check-in'lerine eşlik eden kendi uyku hedefin.
+518	Gecelik uyku hedefi (saat)
+519	Uyku hedefini kaydet
+520	Son check-in'lerindeki ortalama uyku
+521	Henüz uyku verisi yok
+522	RPE (algılanan zorluk derecesi), antrenmanın sana ne kadar zor geldiğini anlatır: 1 = çok kolay, 10 = azami çaba.
+523	Seni anlamak için telefonun sesini yazıya çevirir. Telefonuna göre bu, Apple'ın veya Google'ın sunucularında olur. MFit hiçbir kayıt saklamaz.
+524	Anladım, başla
+525	Yazmayı tercih ederim
+526	Mikrofon şu anda burada çalışmıyor. Yazı alanına dokun ve klavyendeki mikrofonu kullan, bu her zaman çalışır.
+527	Dinliyorum …
+528	Bana bir şey sor …
+529	Konuş
+530	Günüm
+531	Bugün ne var?
+532	Bugünkü antrenman
+533	Bugün ne çalışıyorum?
+534	Ne yesem?
+535	Şimdi ne yesem?
+536	Haftam nasıl gidiyor?
+537	ör. 2 yumurta ve 100 g pirinç
+538	Motivasyon
+539	Beni motive et!
+540	Neler yapabilirsin?
+541	Günaydın!
+542	Selam!
+543	İyi akşamlar!
+544	Antrenmanın hâlâ sürüyor: 
+545	set.
+546	Devam et
+547	Şu an en iyi antrenman uyku. Neye ihtiyacın var?
+548	Bugünkü antrenman tamam, harika iş! Şimdi sıra yemek, su ve uykuda.
+549	Bana antrenman, yemek veya gelişimin hakkında soru sor. Senin için kayıt da yapabilirim, mesela “2 yumurta ve 100 g pirinç”.
+550	Geri silindi.
+551	Neyi değiştireyim? Üzerine dokun.
+552	Bunu kaydedeyim mi?
+553	Bulunamadı: 
+554	Geri alındı.
+555	Güzel! Sayıları doldurdum, sadece kaydetmen gerekiyor.
+556	Setleri doğrudan antrenmanında kaydetmek en iyisi, böylece gelişimin ve rekorların doğru kalır.
+557	Antrenmana git
+558	Geçmiş antrenman ekle
+559	bugün için işaretlendi.
+560	– bugün için işaretleyeyim mi?
+561	İşaretle
+562	Geçen sefer: 
+563	Yavaş ve kontrollü hareket et. Ağrırsa dur.
+564	3D olarak gör
+565	Gelişimim
+566	En iyi: 
+567	 (tahmini maksimum)
+568	Şu an biraz takıldı, bu normal. Bir tekrar daha, biraz daha uzun dinlenme ve yeterli uyku çoğu zaman yardımcı olur.
+569	En güçlü setlerin:
+570	Henüz ağırlıklı rekor yok. Bir dahaki sefere ağırlıklarını kaydet, burada görünürler.
+571	Bu, doktorun yerini tutmaz.
+572	Bugün henüz kayıt yok. Bana ne yediğini söyle, mesela “skyr ve muz yedim”.
+573	Günün şu ana kadar:
+574	Hâlâ açsan çekinmeden ye. Mesela:
+575	Protein iyi görünüyor. Canın ne istiyorsa onu ye:
+576	 g protein
+577	Hızlı fikirler
+578	Tabak hazırla
+579	Henüz bir planın yok. Nereden seçeceğini göstereyim.
+580	Plan seç
+581	Yarın?
+582	yaklaşık 
+583	Bugün zaten antrenman yaptın. Daha fazlasına gerek yok.
+584	Bugünkü check-in'in düşüktü. Setlerin yarısı fazlasıyla yeter.
+585	Önce esne
+586	Antrenmana devam et
+587	Bugünlük tamam
+588	Antrenman, yaklaşık 
+589	10 dakika esneme iyi gelir
+590	Bugün kendini nasıl hissediyorsun?
+591	ml şu ana kadar
+592	250 ml su
+593	İşte günün. Başlamak için birine dokun.
+594	Haftalık hedef tamam! Gerisi ekstra.
+595	Bolca zamanın var.
+596	Bugünden itibaren her gün yaparsan tam yetişirsin.
+597	Bu hafta biraz sıkışık. Sorun değil, her antrenman sayılır.
+598	Gelişimi gör
+599	Rekorlarım
+600	Hızlı bir check-in yap, bugün ne kadar yüklenebileceğini söyleyeyim.
+601	Hazır olma: 
+602	İyi dinlenmişsin. Bugün yüklenebilirsin.
+603	Her zamanki gibi çalış ve vücudunu dinle.
+604	Bugün hafiften al: setlerin yarısı, esneme veya yürüyüş.
+605	Motive hissetmen gerekmiyor. Sadece başlaman yeterli. Beş dakika sonra neredeyse hep kolaylaşır.
+606	Tek bir set yap. Sonra bırakmak istersen bırakabilirsin.
+607	Kısa bir antrenman, hiç yapılmayan kusursuz olandan iyidir.
+608	Sonrasında nasıl hissedeceğini düşün. Bunu onun için yapıyorsun.
+609	Kas ağrısı normaldir, özellikle yeni egzersizlerden sonra, ve genelde 2 ila 4 günde geçer. Hafif hareket, uyku ve yeterli yemek yardımcı olur. Bu sırada başka kasları çalıştır.
+610	Hafif esneme
+611	Kreatin iyi araştırılmıştır ve kısa, zorlu setlerde biraz yardımcı olabilir. Ama buna ihtiyacın yok. 18 yaşından küçüksen, böbrek sorunun varsa veya ilaç kullanıyorsan önce bir doktorla konuş. Antrenman, yemek ve uyku çok daha fazlasını sağlar.
+612	Ağır kaldırışlarda 2 ila 3 dakika, hafiflerde 60 ila 90 saniye. Hâlâ nefes nefeseysen biraz daha bekle.
+613	Kabaca: egzersiz başına 3 ila 4 set ve kas başına haftada yaklaşık 10 set. Kas yapmak için 6 ila 15 tekrar yap ve 1 ila 3 tekrar daha yapabilecekken dur.
+614	1 ila 3 saat önce karbonhidratlı ve biraz proteinli normal bir öğün ye, mesela tavuklu pirinç. Hemen öncesinde bir muz yeter.
+615	Sonraki birkaç saat içinde proteinli ve karbonhidratlı bir şey ye ve yeterince iç. Shake olması şart değil, 30 dakika içinde yetiştirme telaşı da yok.
+616	Yemek fikirleri
+617	Yetişkinlere yaklaşık 7 ila 9, gençlere 8 ila 10 saat gerekir. En çok sabit saatler, karanlık bir oda ve telefonu kenara koymak yardımcı olur.
+618	Uyku kaydet
+619	En iyi küçük alışkanlıklar işe yarar: düzenli antrenman yap, çok hareket et, yeterli protein ve sebze ye, iyi uyu. Kendini aç bırakma, bu sana güç ve kas kaybettirir. 18 yaşından küçüksen veya çok şey değiştirmek istiyorsan bir doktor ya da diyetisyenle konuş.
+620	Üç şey: her hafta biraz daha fazlasını yap (bir tekrar daha veya biraz daha ağırlık), her kası haftada yaklaşık iki kez çalıştır, yeterince ye ve uyu. Sonrası sabır işi.
+621	Planım
+622	5 dakika yeter: hareketlen, eklemlerini gevşet, sonra ilk egzersizinden bir iki hafif set yap.
+623	Isınmayı başlat
+624	Önce tekrar, sonra ağırlık: her set aralığın üst sınırına ulaşınca bir sonraki küçük adıma geç. Haftalarca takılırsan daha hafif bir hafta yap.
+625	Sorun değil, hiçbir şey kaydetmiyorum.
+626	Güvenlik için sohbetten hiçbir şey silmem. Tek tek kayıtları günlükten veya takvimden silebilirsin. Daha büyük bir işlemden önce yedek al.
+627	Paketteki tablonun fotoğrafını çek, miktarı ben hesaplarım.
+628	Detayları gör
+629	Hasta veya hamile olduğun ya da ilaç kullandığın için lütfen önce bir doktora veya eczacıya sor.
+630	Önce ipuçlarında 18 yaşında olup olmadığını söyle. Sonra sana uygun olanı gösteririm.
+631	18 yaşından küçüksen hedefin için takviyeye ihtiyacın yok. İyi yemek, antrenman ve uyku yeter. Yine de bir şey almak istersen ailenle ve bir doktorla konuş.
+632	En önemlisi, hedef: 
+633	Bunu duyduğuma üzüldüm. MFit'e neresinin ağrıdığını söyle, o bölgeyi zorlayan egzersizleri değiştirsin. Çok ağrıyorsa, şişmişse veya birkaç gün sonra geçmediyse lütfen bir doktora git.
+634	Bölgeyi seç
+635	Rica ederim! Hadi, göster kendini.
+636	Her zaman.
+637	Yapabildiklerim:
+638	“2 yumurta ve 100 g pirinç”, “500 ml su”, “74,5 kiloyum”
+639	Günün ve haftan
+640	“Bugün ne var?”
+641	“Bir muzda kaç kalori var?”
+642	Bir muzda kaç kalori var?
+643	“Biceps egzersizleri”, “Barfiks nasıl yapılır?”
+644	Biceps egzersizleri
+645	“Rekorlarım”
+646	Ben MFit Koçu'yum: sabit kuralları olan bir programım, büyük bir yapay zekâ değilim. Yani ücretsizim, internetsiz çalışırım ve verilerin telefonunda kalır.
+647	Planım, daha kısa
+648	Hazır: 
+649	Bugün dinlenmek iyi olur.
+650	Hâlâ toparlanıyor: 
+651	Yaklaşık bu kadar. Kaydedeyim mi?
+652	Başkalarını göster
+653	Susayınca iç, antrenmanda veya sıcakta daha fazla iç. Çoğu insan için günde yaklaşık 2 litre uygundur.
+654	250 ml ekle
+655	İşte haftalık planın. 4 günlük planı veya kalisteniği kullanabilir ya da kendi planını oluşturabilirsin.
+656	Planı aç
+657	Buyur:
+658	Bana ne yediğini söyle ya da listeyi aç.
+659	Dambıl neden evde kaldı? Zaten yeterince ağırlık taşıyordu.
+660	En sevdiğim burpee mi? Sonuncusu.
+661	Buna bakamıyorum. Ama içeride antrenman her zaman olur.
+662	Bunlardan birini mi demek istedin?
+663	Bunu anlamadım. Şunu sormayı dene:
+664	Sırt egzersizleri
+665	Ne kadar proteine ihtiyacım var?
+666	Bugün dinlenme günü. On dakika esneme iyi gelir.
+667	Check-in'in düşük, o yüzden hafiften al.
+668	Hâlâ yorgun: 
+669	Haftalık hedefine bir antrenman kaldı.
+670	Sabah ipucun
+671	Antrenman tamam
+672	Dinlenme günü iyi değerlendirildi.
+673	Bugün antrenman yok. Yarın yeni bir gün.
+674	 g protein ve 
+675	 ml su, şu ana kadar.
+676	Yarın: 
+677	dinlenme günü.
+678	Gününün özeti
+679	Limon yeşili
+680	Mavi
+681	Mercan
+682	Gümüş
+683	Yağsız quark
+684	Yumurta
+685	Tavuk göğsü
+686	Orman meyveli skyr kasesi
+687	Skyr, orman meyveleri, yulaf ve chia tohumu
+688	Tavuklu pirinç kasesi
+689	Tavuk, pirinç, brokoli ve biber
+690	Mercimekli tofu tavası
+691	Tofu, mercimek, ıspanak ve sebze
+692	Tavuklu avokadolu dürüm
+693	Tavuk, avokado ve salatalı tam buğday dürüm
+694	Orman meyveli yumuşacık pankek
+695	Somonlu pirinç tabağı
+696	Pirinç ve Akdeniz sebzeli somon
+697	Tavuklu burrito kasesi
+698	Pirinç, baharatlı tavuk, mısır, fasulye, domates ve avokado.
+699	Somonlu poke kasesi
+700	Pirinç, avokado, salatalık, edamame ve susamlı somon.
+701	Salatalı ve tostlu omlet
+702	Taze salata ve çıtır ekmekle hafif omlet.
+703	Orman meyveli pankek
+704	Taze orman meyveli ve biraz yoğurtlu yumuşacık pankek.
+705	Domates soslu spagetti
+706	Bol domates soslu, otlu ve parmesanlı makarna.
+707	Karidesli makarna
+708	Karides, sarımsak ve baharatlı domates soslu spagetti.
+709	Kremalı somon ve sebze
+710	Yeşil sebzeli, kremalı soslu yumuşacık somon.
+711	Tavuklu pirinç salatası kasesi
+712	Pirinç üstünde ızgara tavuk, çıtır salata ve domates.
+713	Parmesanlı Akdeniz makarnası
+714	Soslu, taze otlu ve parmesanlı doyurucu makarna.
+715	Tavuklu pirinç güç kasesi
+716	Tavuk, sebze ve baharatlı soslu pirinç kasesi.
+717	Lütfen 8–14 haneli geçerli bir barkod gir.
+718	Ürün aranıyor: {} …
+719	Ürün bulunamadı
+720	Ağ hatası
+721	Veritabanında bu ürünün adı yok
+722	Paket boyutu bulundu: {} {}, tüm paket seçildi.
+723	Paket boyutu eksik. Bir kez gir, MFit hatırlar.
+724	Besin değerleri eklendi.
+725	Besin değeri yok.
+726	Bu barkod için tam veri yok. Rakamları kontrol et veya değerleri kendin gir. ({})
+727	Önce geçerli bir barkod ve g ya da ml olarak paket boyutu gir.
+728	Paket boyutu kaydedildi. Bu ürünü bir daha taradığında MFit onu kullanır.
+729	Bu tarayıcı kamerayı kullanamıyor. Lütfen barkodu elle yaz.
+730	Barkodun tamamı görünsün
+731	Kamerayı barkodun üzerinde yavaşça gezdir ve görüntü netleşene kadar sabit tut.
+732	Işığı aç
+733	Tarayıcıyı kapat
+734	Işığı kapat
+735	Bu kamera veya tarayıcı ışığı açamıyor.
+736	Tarayıcı yüklenemedi
+737	Barkod bulundu: {}. Ürün yükleniyor …
+738	Tarayıcı başlatılamadı
+739	de-AT
+740	Günlük hedef: {} adım
+741	Adımlar elle eklendi.
+742	Bu tarayıcıda hareket sensörü yok. Lütfen adımlarını elle gir.
+743	Hareket erişimine izin verilmedi.
+744	Adımsayar çalışıyor. MFit'i açık, iPhone'unu cebinde tut.
+745	Adımsayarı durdur
+746	Adımsayar çalışmıyor
+747	Adımsayar duraklatıldı.
+748	Henüz kilo kaydı yok.
+749	Lütfen geçerli bir kilo gir.
+750	Lütfen bir yiyecek ve miktar gir.
+751	Lütfen 1 ile 5000 ml arasında bir miktar gir.
+752	Kaydı sil
+753	Henüz su kaydı yok. Her kayıt burada görünecek.
+754	Günlük hedef: {} kcal
+755	kaldı
+756	Hedef: {} g
+757	Öneri: serbest veya ilave şeker en fazla {} g
+758	ne kadar az, o kadar iyi
+759	g protein
+760	Bu gün için henüz kayıt yok.
+761	gün
+762	Kayıt
+763	Tam bir hafta kaydettin. Harika!
+764	Bu hafta henüz kayıt yok. Sonraki öğününle başla.
+765	/ 7 gün kaydedildi. Kusursuz olması gerekmez.
+766	/ {} gün kaydedildi
+767	‹ Gün
+768	‹ Hafta
+769	‹ Ay
+770	‹ Yıl
+771	Gün ›
+772	Hafta ›
+773	Ay ›
+774	Yıl ›
+775	Kayıtlı
+776	Kayıtsız
+777	Bu günün kayıtları
+778	g protein / 100 g veya porsiyon
+779	Kullan
+780	♥ Favoriler
+781	FİKİRLER
+782	MFIT YEMEK FİKRİ
+783	Favorilerden çıkar
+784	Favorilere ekle
+785	Uygun tarif bulunamadı
+786	Aramanı değiştir veya başka bir filtre dene.
+787	Filtreleri sıfırla
+788	Proteinli skyr kasesi
+789	Skyr'ı kremamsı olana kadar karıştır, sonra orman meyvelerini ve sevdiğin malzemeleri ekle.
+790	dk
+791	Tatlı
+792	Muzlu pankek
+793	Muzu ez, yumurtayla ve istersen yulafla karıştır. Yapışmaz tavada porsiyon porsiyon pişir.
+794	Sebzeli çırpılmış yumurta
+795	Sebzeleri doğrayıp kavur. Yumurtaları çırp, ekle ve pişmeye bırak.
+796	Tuzlu
+797	Tavuklu pirinç tavası
+798	Pirinci pişir. Tavuğu iyice pişir, sebzeleri kavur ve pirinçle karıştır.
+799	Ton balıklı makarna
+800	Makarnayı pişir. Ton balığını süz, sebzeler ve biraz makarna suyuyla karıştır.

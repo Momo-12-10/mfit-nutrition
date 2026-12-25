@@ -1,0 +1,400 @@
+1	Bugün
+2	Beslenme
+3	Antrenman
+4	Gelişim
+5	Profil
+6	Günlük
+7	Tarifler
+8	Alışveriş
+9	Plan
+10	Egzersizler
+11	Araçlar
+12	Güç
+13	Dayanıklılık
+14	Vücut
+15	Toparlanma
+16	Hedefler
+17	Raporlar
+18	Detaylar
+19	Hesap
+20	Ayarlar
+21	Almanca (Avusturya)
+22	Uygulama dili
+23	Tüm uygulamanın dilini seç. Seçimin bu cihaza kaydedilir.
+24	Ayarların
+25	Tüm önemli ayarlar tek yerde.
+26	Profil ve hedefler
+27	Kişisel bilgiler
+28	Görünüm
+29	Renkler ve tema
+30	Hatırlatıcılar
+31	Check-in'lerin
+32	Geçmiş
+33	Vücut ağırlığı
+34	Veriler ve yedek
+35	Yedekle ve geri yükle
+36	Beslenme ipuçları
+37	Verilerin gizli kalır.
+38	Kayıtların bu cihazda saklanır. Güvende kalmaları için arada bir yedek al.
+39	Gün
+40	Hafta
+41	Ay
+42	Yıl
+43	Haftan
+44	Hızlı erişim
+45	Yemek takibi
+46	Yemek ekle
+47	Antrenmanı aç
+48	Yeni fikirler bul
+49	Protein
+50	Su
+51	Lif
+52	İçecekleri ayrı kaydet
+53	Adımsayarı başlat
+54	+ 500 adım
+55	Günlük makrolar
+56	Karbonhidrat
+57	Yağ
+58	Toplam şeker
+59	Sıradaki beslenme ipucun
+60	Günün kayıtları
+61	+ Ekle
+62	Günlük mikro besinler
+63	Su içme
+64	Özel su miktarı
+65	Su kayıtların
+66	Her kaydı tek tek silebilirsin.
+67	Yiyecek ve içecek ekle
+68	Ne yedin, ne içtin?
+69	Barkod tara
+70	Barkodu elle ara
+71	Paket boyutu (g/ml)
+72	Bu barkod için paket boyutunu hatırla
+73	Ne kadar yedin?
+74	Tüm paket
+75	Yarım paket
+76	Özel miktar
+77	Birim
+78	Miktarının kalorisi (kcal)
+79	Miktarının proteini (g)
+80	Miktarının karbonhidratı (g)
+81	Miktarının yağı (g)
+82	Miktarının lifi (g)
+83	Miktarının toplam şekeri (g)
+84	İlave şeker (g)
+85	İçecek miktarı (ml)
+86	Vitamin ve mineraller (isteğe bağlı)
+87	Öğün
+88	Kahvaltı
+89	Öğle yemeği
+90	Akşam yemeği
+91	Ara öğün
+92	İçecek
+93	Kaydı sakla
+94	Hazır yiyecekler
+95	İyi beslen. Daha güçlü ol.
+96	Yeni yemekler bul, favorilerini kaydet ve her güne fikir edin.
+97	Günlük kolay yemekler
+98	Protein ve enerji
+99	KEŞFET
+100	Tarif bulucu
+101	Tarif veya malzeme ara
+102	Beslenme şekli
+103	Hepsi
+104	Vegan
+105	Vejetaryen
+106	Pesketaryen
+107	Her şey
+108	Odak
+109	Yüksek protein
+110	Düşük kalori
+111	Az yağlı
+112	Daha yağlı / yüksek enerji
+113	Dengeli
+114	♡ Sadece favoriler
+115	Rastgele fikir
+116	Mutfağında ne var?
+117	Malzemelerimden fikirler
+118	Alışveriş listen
+119	Ürün ekle, miktarı belirle ve alışverişini planla. Liste bu cihazda kalır.
+120	Ürün ara veya seç
+121	Kendi ürünün
+122	Miktar
+123	+ Kendi ürününü ekle
+124	Listem
+125	Listeyi kopyala
+126	İşaretlileri sil
+127	Avusturya'da fiyatlar ve indirimler
+128	Alışveriş listen için market
+129	Haftalık bütçe (€)
+130	7 günlük beslenme planı
+131	Yemek bütçesi (€)
+132	Bütçe süresi
+133	Günlük öğün sayısı
+134	İntoleranslar ve hariç tutulanlar
+135	İsteğe bağlı · seçmek için dokun
+136	Kaçınılacak yiyecekler
+137	Başka yiyecekleri hariç tut
+138	Kan şekerimi takip etmem gerekiyor (ör. diyabet)
+139	Haftamı oluştur
+140	Tüm malzemeleri alışveriş listesine ekle
+141	Kişisel antrenman planın
+142	Neyi çalıştırmak istersin?
+143	Tüm vücut
+144	Sırt
+145	Göğüs
+146	Omuz
+147	Kol
+148	Bacak ve kalça
+149	Üst vücut
+150	Haftalık antrenman günü
+151	Salon / ekipman
+152	Çoğunlukla makineler
+153	Serbest ağırlık ve kablo
+154	Antrenman süresi
+155	Antrenman planı oluştur
+156	Antrenman takibi
+157	Egzersizleri, setleri, tekrarları ve ağırlıkları kaydet.
+158	Egzersiz
+159	Kas grubu
+160	Tarih
+161	Set
+162	Set başına tekrar
+163	Ağırlık (kg)
+164	Antrenmanı kaydet
+165	Antrenman şablonları
+166	Dinlenme sayacı
+167	Kalan süre
+168	Başlat
+169	Dinlenme
+170	Sıfırla
+171	Antrenman geçmişi
+172	Toplam kayıt
+173	Gelişim analizi
+174	Kişisel rekorlar
+175	Kas grupları
+176	Dün geceki uyku (saat)
+177	Kas ağrısı (1–10)
+178	Enerji seviyesi (1–10)
+179	Toparlanmayı kaydet
+180	Profilin ve hedeflerin
+181	Yaş
+182	Cinsiyet (tahmin için)
+183	Erkek
+184	Kadın
+185	Boy (cm)
+186	Hedefin
+187	Günlük hareket
+188	Haftalık spor antrenmanı
+189	Spor dal(lar)ı
+190	Haftalık kuvvet antrenmanı günü
+191	Şu anki günlük adımın (isteğe bağlı)
+192	İhtiyacımı hesapla
+193	Profili ve hedefleri kaydet
+194	Elle girilen hedefler
+195	Günlük kalori hedefi
+196	Protein hedefi (g)
+197	Hedefleri kaydet
+198	Uygulama görünümü
+199	Vurgu rengini seç. Bu cihaza kaydedilir.
+200	Renk seç
+201	Ya da bir tema seç
+202	MFit tarzın
+203	Vurgu renginin önizlemesi
+204	Akıllı hatırlatıcılar
+205	MFit seçtiğin saatlerde kayıtlarına bakar ve eksik varsa sana hatırlatır.
+206	Su hatırlatıcısı
+207	Saat
+208	O saate kadar en az (ml)
+209	Eksik öğün
+210	Kontrol saati
+211	iPhone bildirimlerine izin ver
+212	Vücut ağırlığı geçmişi
+213	Ara sıra kilonu kaydet ve gidişatı izle.
+214	Kiloyu kaydet
+215	Veri yedeği
+216	Kayıtların bu cihazda kalır. Telefon veya tarayıcı değiştirince kaybolmasınlar diye düzenli yedek al.
+217	Yedeği indir
+218	Yedeği geri yükle
+219	Antrenman beslenmesi
+220	Fikirleri göster
+221	Ana sayfa
+222	Takip
+223	Market
+224	Fitness
+225	Henüz bir şey yok.
+226	Alışveriş listen boş. Yukarıdan ürün ekle veya malzemeleri haftalık planından al.
+227	Bir şey bulunamadı. Kendi ürünün olarak ekle.
+228	Hedefler kaydedildi.
+229	Alışveriş listesi kopyalandı.
+230	Listede henüz bir şey yok.
+231	Tüm hatırlatıcılar duraklatıldı.
+232	Antrenman kaydedildi.
+233	Sayaç duraklatıldı.
+234	Sayaç sıfırlandı.
+235	Henüz antrenman kaydı yok.
+236	Henüz kilo verisi yok.
+237	Henüz toparlanma verisi yok.
+238	Henüz antrenman verisi yok.
+239	Az hareketli, çoğunlukla oturarak
+240	Biraz hareketli
+241	Orta derecede hareketli
+242	Çok hareketli
+243	Aşırı hareketli
+244	Ürün adı
+245	ör. 2 paket
+246	ör. skyr, yumurta, pirinç …
+247	ör. skyr, mısır gevreği, cola zero …
+248	ör. yumurta, skyr, pirinç, dondurulmuş sebze
+249	otomatik, ya da bir kez gir
+250	paketten alınır
+251	ör. 350 ml
+252	ör. 78,0
+253	ör. 8
+254	ör. bench press
+255	Antrenmanı iptal et
+256	Bu antrenmanı gerçekten iptal etmek istiyor musun? Kaydedilmemiş tüm setler silinir.
+257	Set ekle
+258	Set
+259	Tekrar
+260	Geçen sefer
+261	Bu egzersiz için önceki set yok.
+262	Henüz antrenman başlatılmadı
+263	İlk egzersizini ekle.
+264	Önce antrenmanını başlat.
+265	Lütfen egzersizi, ağırlığı ve tekrarı kontrol et.
+266	Set eklendi.
+267	Antrenmanın zaten sürüyor.
+268	Şu anda süren bir antrenman yok.
+269	Kaydetmeden önce en az bir set ekle.
+270	Antrenman kaydedildi
+271	Setlerin antrenman geçmişine eklendi.
+272	Dinlenme bitti. Hazır olunca sonraki sete başla.
+273	Taslak geri yüklendi.
+274	Kayıtlı taslak bozuk ve yüklenmedi.
+275	Antrenman taslağın kaydedilemedi. Boş depolama alanını kontrol et.
+276	Antrenman iptal edildi.
+277	Yeni şifre
+278	Yeni şifreyi kaydet
+279	En az 8 karakter
+280	Yeni şifre en az 8 karakter olmalı.
+281	Lütfen önce şifre e-postasındaki bağlantıyı aç.
+282	Yeni şifren kaydedildi. Artık onunla giriş yapabilirsin.
+283	Bu cihazdaki tüm MFit verileri ve ayarları silinsin mi? Buradaki bulut oturumun da kapatılır. Supabase'e daha önce kaydedilen veriler kalır. Bu işlem geri alınamaz, gerekiyorsa önce yedek al.
+284	Elle bulut yedeği yapılan bir MFit hesabı var. Otomatik eşitleme yok.
+285	Aralık sayacı
+286	Turlar, ses ve titreşimle çalışma ve dinlenme aralıkları.
+287	Çalışma (sn)
+288	Dinlenme (sn)
+289	Tur
+290	Hazır
+291	Çalışma
+292	Aralık antrenmanı tamamlandı.
+293	Sayaç çalışıyor.
+294	Duraklatıldı.
+295	Sıfırlandı.
+296	Maç günü
+297	Maç gününü planla ve ihtiyacın olanları işaretle.
+298	Müsabaka tarihi ve saati
+299	Tarih seç
+300	Çanta listesi
+301	Kendi maddem
+302	Ekle
+303	Isınma asistanı
+304	Sporun için kısa bir ısınma. Kendini nasıl hissettiğine göre ayarla.
+305	Spor dalı
+306	Program oluştur
+307	Hafif hareket
+308	Dinamik mobilite
+309	Aktivasyon
+310	Plaka hesaplayıcı
+311	Hedef ağırlık (kg)
+312	Bar ağırlığı (kg)
+313	Hesapla
+314	Antrenman yükü
+315	Ne kadar uzun ve ne kadar zorlu çalıştığını kaydet (RPE 1–10). Yük = dakika × RPE. Kaba bir yol göstericidir, tıbbi bir ölçüm değildir.
+316	Süre (dk)
+317	Antrenmanı kaydet
+318	Haftalık yük
+319	Şikâyet günlüğü
+320	Ağrı ve sızılar için notlar, sadece istersen. MFit teşhis koymaz ve notların bu cihazda kalır.
+321	Vücut bölgesi
+322	Şiddet (1–10)
+323	Olası tetikleyici
+324	Not (isteğe bağlı)
+325	Ne fark ettin?
+326	Sezon planı
+327	Hazırlık, müsabaka ve toparlanma dönemlerini planla. Sadece düzen kurmana yardımcı olur, fazlası değil.
+328	Sezon başı
+329	Sezon sonu
+330	Hazırlık döneminin sonu
+331	Müsabaka döneminin sonu
+332	Sezon planını kaydet
+333	Hazırlık
+334	Müsabaka
+335	Başlangıca kadar
+336	Sil
+337	Lütfen geçerli bir tarih, süre ve RPE gir.
+338	Lütfen tarih ve 1 ile 10 arası bir şiddet gir.
+339	Lütfen tarihleri şu sırayla seç: başlangıç ≤ hazırlık sonu ≤ müsabaka sonu ≤ sezon sonu.
+340	Bir bakışta günün
+341	Antrenman kayıtları
+342	Öğün kayıtları
+343	Kaydedilen içecekler
+344	Favorilerin
+345	HIZLI ERİŞİMİN
+346	Özelleştir
+347	Hızlı erişim için en fazla dört favori seç.
+348	Dörtten fazla favori seçme.
+349	Dünü kopyala
+350	Eklemeden önce dünkü yemeklere göz at. Sen onaylamadan hiçbir şey eklenmez.
+351	Dünkü kayıtlara bak
+352	Dün için yemek kaydı bulunamadı.
+353	Kalan kayıtlar da kopyalanacak.
+354	Bu kayıtları bugüne ekle
+355	Bugüne eklendi. Var olan kayıtlar değişmedi.
+356	Kopyalanacak kayıt yok.
+357	Soğuma ve mobilite
+358	Antrenman sonrası kısa, yumuşak programlar. Sadece iyi hissettiğin kadar esne ve ağrırsa dur.
+359	Program
+360	Antrenman sonrası genel
+361	Koşudan sonra
+362	Kuvvet antrenmanından sonra
+363	Başlat / devam
+364	Sonraki adım
+365	Baştan başlat
+366	Program tamamlandı
+367	Bir program seç ve başla.
+368	Adım
+369	GPX içe aktarma
+370	Koşu veya bisiklet dosyasını doğrudan telefonundan içe aktar. Sadece özet kaydedilir.
+371	GPX dosyası seç
+372	Mesafe, süre ve tempo GPS noktalarından alınır. Dosya hiçbir yere gönderilmez.
+373	Henüz GPX aktivitesi içe aktarılmadı.
+374	GPX dosyası 10 MB'tan büyük.
+375	GPX dosyası bozuk veya geçerli bir XML değil.
+376	Dosyada çok az GPS noktası var.
+377	GPS noktalarından geçerli bir mesafe hesaplanamadı.
+378	Süre verisi eksik
+379	kaydedildi. Dosyanın kendisi yüklenmedi.
+380	BAŞARILAR
+381	Antrenman haftanı paylaş
+382	Son yedi günün antrenman günlerinden bir resim yapar. Kilo ve sağlık verileri asla eklenmez.
+383	Resim oluştur ve paylaş
+384	Paylaşım menüsü açıldı.
+385	Resim oluşturuldu ve kaydetmeye hazır.
+386	Paylaşım iptal edildi.
+387	Resim oluşturulamadı.
+388	Resim paylaşılamadı:
+389	Anlık bildirimleri aç
+390	Anlık bildirimleri kapat
+391	Anlık bildirimler açık. Hatırlatıcılar uygulama kapalıyken de gelebilir.
+392	Bu cihazda anlık bildirimler kapatıldı.
+393	Bu tarayıcı anlık bildirimleri desteklemiyor.
+394	Anlık bildirimler, MFit kapalı olsa bile seçtiğin saatlerde gelir. Sadece saate göre çalışırlar. MFit gerçekte ne kaydettiğini yalnızca açıkken kontrol edebilir.
+395	Çıkış yapıldı. Bu cihazda anlık bildirimler kapatıldı. Yerel verilerin ve hesap bağlantın kayıtlı kalır.
+396	Cihaz yetkisi eksik veya geçersiz.
+397	Bu bildirim aboneliği zaten başka bir cihaza veya tarayıcı profiline ait.
+398	Bu cihazın bu bildirim aboneliğini kaldırma yetkisi yok.
+399	Bu eski bildirim aboneliği bu tarayıcı profiliyle güvenli şekilde eşleştirilemedi. Bildirimleri bir kez kapat, sonra yeniden aç.
+400	Bildirim aboneliği aynı anda değişti. Lütfen tekrar dene.
