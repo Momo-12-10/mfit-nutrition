@@ -1,0 +1,586 @@
+5901	Yüzünde güneş, kollarında güç.
+5902	Dondurma antrenmandan sonra iki kat lezzetli.
+5903	Yapraklar düşüyor, serin düşmüyor.
+5904	Dışarısı renkleniyor. Yürüyüşe çık.
+5905	Rahatlık güzel. Önce biraz hareket daha da güzel.
+5906	Yağmur, duşlu antrenmandan başka bir şey değil.
+5907	Mutlu Paskalyalar
+5908	Mutlu Cadılar Bayramı
+5909	Her mevsim için görünüm
+5910	İlkbahar, yaz ve sonbahar kendiliğinden gelir. Ya da ayarlardan seç.
+5911	Yol arkadaşın
+5912	Her antrenman gününde büyüyen küçük bir yaratık.
+5913	Bir yumurta seç. Yol arkadaşın her antrenman gününde büyür. Ara verdiğinde seni mutlu mutlu bekler ve asla hastalanmaz.
+5914	Bu yumurtayı al
+5915	Sallanıyor!
+5916	Yumurtaya dokun
+5917	Yumurtaya üç kez dokun.
+5918	İki kez daha!
+5919	Bir kez daha!
+5920	Adı ne olsun?
+5921	Merhaba de
+5922	Sev
+5923	Bebek
+5924	Ufaklık
+5925	Yaramaz
+5926	Sporcu
+5927	Şampiyon
+5928	Efsane
+5929	Saç bandı
+5930	Pelerin
+5931	Taç
+5932	Yumurtadan çıktı
+5933	{} gün
+5934	Zirveye ulaştın. Ne takım ama!
+5935	Nasıl büyür
+5936	Ad ve görünüm
+5937	Sadece antrenman günleri sayılır, yemek veya kilo değil. Aralar onu üzmez.
+5938	Şşş … uyuyor.
+5939	Ana sayfada göster
+5940	Bir yumurta sallanıyor!
+5941	Yol arkadaşını al
+5942	Mışıl mışıl uyuyor. Sen de birazdan?
+5943	Harika! Bu antrenman ikimize de iyi geldi.
+5944	Bugün keyfimiz çok yerinde!
+5945	Hissediyor musun? Büyüyoruz.
+5946	Seni görmek güzel!
+5947	Dinlenme günleri büyümek içindir.
+5948	Seve seve beklerim. Başlayınca haber ver.
+5949	Birlikte daha eğlenceli.
+5950	Birkaç squat? Ya da bir kucak?
+5951	{} büyüdü!
+5952	Ufaklık olmasına 1 antrenman günü kaldı
+5953	Ufaklık olmasına {} antrenman günü kaldı
+5954	Yaramaz olmasına 1 antrenman günü kaldı
+5955	Yaramaz olmasına {} antrenman günü kaldı
+5956	Sporcu olmasına 1 antrenman günü kaldı
+5957	Sporcu olmasına {} antrenman günü kaldı
+5958	Şampiyon olmasına 1 antrenman günü kaldı
+5959	Şampiyon olmasına {} antrenman günü kaldı
+5960	Efsane olmasına 1 antrenman günü kaldı
+5961	Efsane olmasına {} antrenman günü kaldı
+5962	Başlangıç için
+5963	Karışık
+5964	Maksimum kuvvet
+5965	Daha atletik ol
+5966	Genel olarak daha formda
+5967	Yüksek enerji
+5968	ör. squat
+5969	Favorilerde ara
+5970	Ara …
+5971	Yavaş kas kazanımı
+5972	Güç ve vücut formu
+5973	Kilo (yaşa uygun)
+5974	En üstteki çubuk ve tüm kutular
+5975	Toparlandı: artık hiçbir şey taşmıyor, metinler daha kısa.
+5976	Arkadaşlar, yenilikler
+5977	Ana sayfayı özelleştir
+5978	Kartları tutacağından sürükleyip sırala. İşareti olmayanlar gizlenir.
+5979	İlk hâline dön
+5980	Hep orada
+5981	Antrenman ve kalori
+5982	Programım
+5983	Yol arkadaşı
+5984	Pil tasarrufu
+5985	Kar yok, hareket yok, daha az gölge. Eski telefonlara da yardımcı olur.
+5986	Pil tasarrufu açık
+5987	Pil tasarrufu kapalı
+5988	Nasıl uyudun?
+5989	Uykun
+5990	Şöyle böyle
+5991	Kötü
+5992	Bugün biraz hafiften al. En iyisi bu akşam daha erken yatmak.
+5993	Bu gerçekten çok iyi gidiyor!
+5994	Sabit bir yatma saati işi kolaylaştırır.
+5995	MFit sana yatmayı hatırlatır ve sabah nasıl uyuduğunu sorar.
+5996	Akşam hatırlatıcısı
+5997	Uyku hatırlatıcısını kapat
+5998	Gençlere genelde 8 ila 10, yetişkinlere 7 ila 9 saat uyku gerekir.
+5999	Lütfen bir saat seç.
+6000	Uyku hatırlatıcısı: {}
+6001	Kaydedildi. Şimdi bildirimleri aç.
+6002	Uyku hatırlatıcısı kapalı
+6003	Yatma zamanı. Telefonunu kenara koy ve iyi uyu.
+6004	Uyku saati
+6005	Uyku hatırlatıcısı
+6006	Uykuyu kaldır
+6007	Düello
+6008	24 saat
+6009	Bir arkadaşına meydan oku. 24 saatte daha çok yapan 25 jeton kazanır.
+6010	Bir arkadaşa meydan oku
+6011	sana meydan okuyor
+6012	Kazandın!
+6013	Arkadaşın daha güçlüydü
+6014	Berabere
+6015	Sonuçsuz bitti
+6016	Sıra sende
+6017	Sonuç bekleniyor
+6018	Kabul et
+6019	Hayır, teşekkürler
+6020	Düello kazanıldı!
+6021	Önce grubuna bir arkadaşını davet et.
+6022	Kim?
+6023	Meydan oku
+6024	İkinizin de 24 saati ve bir denemesi var. Temiz yapmak çok yapmaktan önemlidir. Ağrırsa dur.
+6025	Bu arkadaşınla zaten bir düellon var.
+6026	Meydan okuma gönderildi. Şimdi sıra sende.
+6027	Sayılan sonucun: {} tekrar
+6028	Sayılan sonucun: {} sn
+6029	Takıma karşı takım
+6030	3 kişiden itibaren MFit grubunu her hafta iki takıma ayırır.
+6031	⚡ Yıldırım
+6032	🌩️ Gök Gürültüsü
+6033	Takımın puan ortalaması sayılır. Pazartesi yeni takımlar kurulur.
+6034	Yol arkadaşlarınız
+6035	Arkadaşlarınla çalış
+6036	Grup başlat veya davet yapıştır
+6037	Arkadaşlarını davet et
+6038	Grupta hâlâ yalnızsın
+6039	Bir davetim var
+6040	Takma ad, antrenman günleri, dakika, set, seri, seviye, yol arkadaşı, düellolar ve son antrenmanların
+6041	Telefonu yüzünün altına koy. Her tekrarın en altında burnunla ekrana dokun.
+6042	Telefonu önünde tut ve her squat'ın en altında dokun.
+6043	Başlamak için dokun, bırakınca tekrar dokun.
+6044	Telefonu önünde tut ve her tekrarın en üstünde dokun.
+6045	Sayaç
+6046	Sesli say
+6047	En iyin: {} tekrar
+6048	En iyin: {} sn
+6049	Sadece temiz yapabildiğin kadar yap.
+6050	Buraya dokun
+6051	Tut!
+6052	Say
+6053	Antrenman olarak kaydet
+6054	Sonucu gönder
+6055	tekrar · Yeni rekor!
+6056	sn · Yeni rekor!
+6057	Sayaç: Şınav
+6058	Sayaç: Squat
+6059	Sayaç: Plank
+6060	Sayaç: Crunch
+6061	Şans çarkı
+6062	Çevir
+6063	Günde bir kez. Küçük bir görev ve 5 jeton.
+6064	Tamam, 5 jetonu al
+6065	Tamam! Yarın tekrar çevirebilirsin.
+6066	🔥 30 saniye plank
+6067	🦵 10 squat
+6068	💧 Bir bardak su
+6069	🌤️ 5 dakika dışarı çık
+6070	🧘 Sırtını esnet
+6071	💪 8 şınav, duvarda da olur
+6072	🦩 1 dakika tek ayak üstünde
+6073	🎵 Bir şarkıyla dans et
+6074	Teknik kontrolü
+6075	Kendini yandan çek. Sonra figürle karşılaştır.
+6076	Videon
+6077	Video çek veya seç
+6078	Ağır çekim
+6079	Yarı hız
+6080	Dikkat et
+6081	Video telefonunda kalır. MFit onu kaydetmez ve göndermez.
+6082	Lütfen bir video seç.
+6083	Bu video oynatılamıyor.
+6084	Figür, başlangıç
+6085	Vücut tahta gibi düz
+6086	Dirsekler açıyla geriye, yana açık değil
+6087	Göğüs neredeyse yere kadar
+6088	Topuklar yerde kalır
+6089	Dizler ayak parmaklarına doğru
+6090	Sırt uzun kalır
+6091	Kalça sarkmaz
+6092	Dirsekler omuzların altında
+6093	Sakin nefes almaya devam et
+6094	Üst vücut dik
+6095	Ön diz sabit kalır
+6096	Arka diz yavaşça iner
+6097	Hareketsiz asılmadan başla
+6098	Önce omuzlar aşağı
+6099	Bacaklarla sallanma yok
+6100	Omuzları aşağıda tut
+6101	Sadece iyi hissettiğin kadar in
+6102	Yukarıda sakince düzelt
+6103	5 km koş
+6104	30 şınav
+6105	İlk barfiks
+6106	İlk muscle-up
+6107	Hedefli programlar
+6108	Haftada üç antrenman. Arada her zaman en az bir dinlenme günü.
+6109	Yürüyüşten koşuya · {} hafta
+6110	Tek seferde ve temiz · {} hafta
+6111	Adım adım yukarı · {} hafta
+6112	8 temiz barfiks yapabilenlere · {} hafta
+6113	Programı bitir
+6114	Bir hafta çok zorsa onu tekrarla. Ağrırsa dur ve şüphen varsa bir doktora sor.
+6115	🏃 5 km koş
+6116	💪 30 şınav
+6117	🧗 İlk barfiks
+6118	🤸 İlk muscle-up
+6119	Hafta {} / {}
+6120	Bu haftaki antrenman {} / 3
+6121	Bugünlük tamam. Yarın dinlenme günü.
+6122	Hepsini başardın. Muhteşem!
+6123	Antrenmanı başlat
+6124	Bu haftayı tekrarla
+6125	Programa git
+6126	Yeni programda 1. haftadan başlarsın. Değiştirilsin mi?
+6127	Program gerçekten bitirilsin mi?
+6128	Nefes egzersizi
+6129	4 saniye al, 6 saniye ver. Uzun nefes verme seni sakinleştirir.
+6130	Burnundan yumuşakça nefes al. Başın dönerse normal nefes al.
+6131	Birazdan başlıyor
+6132	Nefes al
+6133	Nefes ver
+6134	Aferin
+6135	Denenecek daha çok şey
+6136	Burunla şınav
+6137	Bugün çevir
+6138	Görev açık
+6139	Programlar
+6140	Bir hedef seç
+6141	Figürün yanında sen
+6142	Sabah başlangıcı
+6143	Kalktıktan sonra
+6144	5 dakikada uyan
+6145	Sakinleş
+6146	Yol arkadaşın için
+6147	Mağazadan aksesuarlar
+6148	Önce ana sayfada yol arkadaşını al.
+6149	Güneş gözlüğü
+6150	Çiçek
+6151	Atkı
+6152	Kulaklık
+6153	Parti şapkası
+6154	Sihirbaz şapkası
+6155	Plaj
+6156	Oda
+6157	Uzay
+6158	Her antrenman günü 10, her tam hafta 20, her rozet 15, her boss 40, kazanılan düello 25 ve çark 5 jeton. Burada gerçek para yok.
+6159	Haftan nasıl geçti
+6160	Bu hafta için henüz kayıt yok.
+6161	Haftan böyleydi
+6162	Haftam
+6163	Yenildi!
+6164	Önceki hafta: {} kg
+6165	Görünüm ve kullanım
+6166	Renkler, dil, pil tasarrufu
+6167	Yemek, su, antrenman ve uyku
+6168	Yedekle, hiçbir şey gönderme, sil
+6169	Sürüm ve yükleme
+6170	Arkadaşlar tek yerde
+6171	Ana sayfanın en üstünde: sıralama, düellolar, takımlar ve arkadaşlarının yol arkadaşları.
+6172	Şınav sayacı
+6173	Telefon yerde, burnunla dokun.
+6174	Her gün küçük bir görev ve jeton.
+6175	5 km, 30 şınav, barfiks veya muscle-up.
+6176	Kartları sırala ve gizle.
+6177	Yol arkadaşın için aksesuarlar
+6178	Jetonlarınla şapka, gözlük ve odalar.
+6179	{} sa kaldı
+6180	{} dk kaldı
+6181	Şınav · {} sa kaldı
+6182	Şınav · {} dk kaldı
+6183	Şınav · bitti
+6184	Squat · {} sa kaldı
+6185	Squat · {} dk kaldı
+6186	Squat · bitti
+6187	Plank · {} sa kaldı
+6188	Plank · {} dk kaldı
+6189	Plank · bitti
+6190	Crunch · {} sa kaldı
+6191	Crunch · {} dk kaldı
+6192	Crunch · bitti
+6193	5 km koş · Hafta {}, antrenman {}
+6194	Program başladı: 5 km koş
+6195	Program tamamlandı: 5 km koş
+6196	30 şınav · Hafta {}, antrenman {}
+6197	Program başladı: 30 şınav
+6198	Program tamamlandı: 30 şınav
+6199	İlk barfiks · Hafta {}, antrenman {}
+6200	Program başladı: İlk barfiks
+6201	Program tamamlandı: İlk barfiks
+6202	İlk muscle-up · Hafta {}, antrenman {}
+6203	Program başladı: İlk muscle-up
+6204	Program tamamlandı: İlk muscle-up
+6205	Koçu göster
+6206	Koçu taşı. Ok tuşlarını kullan.
+6207	Antrenman ve kaloriyi göster
+6208	Antrenman ve kaloriyi taşı. Ok tuşlarını kullan.
+6209	Programımı göster
+6210	Programımı taşı. Ok tuşlarını kullan.
+6211	Uykuyu göster
+6212	Uykuyu taşı. Ok tuşlarını kullan.
+6213	Arkadaşları göster
+6214	Arkadaşları taşı. Ok tuşlarını kullan.
+6215	Yol arkadaşını göster
+6216	Yol arkadaşını taşı. Ok tuşlarını kullan.
+6217	Haftanın boss'unu göster
+6218	Haftanın boss'unu taşı. Ok tuşlarını kullan.
+6219	Yeni yıl meydan okumasını göster
+6220	Yeni yıl meydan okumasını taşı. Ok tuşlarını kullan.
+6221	Öğünleri göster
+6222	Öğünleri taşı. Ok tuşlarını kullan.
+6223	Bu haftayı göster
+6224	Bu haftayı taşı. Ok tuşlarını kullan.
+6225	Haftalık görevi göster
+6226	Haftalık görevi taşı. Ok tuşlarını kullan.
+6227	Alışkanlıkları göster
+6228	Alışkanlıkları taşı. Ok tuşlarını kullan.
+6229	Takviyeleri göster
+6230	Takviyeleri taşı. Ok tuşlarını kullan.
+6231	Günün sürprizini göster
+6232	Günün sürprizini taşı. Ok tuşlarını kullan.
+6233	Güneş gözlüğü artık senin
+6234	Çiçek artık senin
+6235	Atkı artık senin
+6236	Kulaklık artık senin
+6237	Parti şapkası artık senin
+6238	Sihirbaz şapkası artık senin
+6239	Plaj artık senin
+6240	Oda artık senin
+6241	Uzay artık senin
+6242	3 dakika, figür ve sesle
+6243	Diğer analizler
+6244	Diğer hedefler
+6245	Diğer raporlar
+6246	Daha çok tarif
+6247	Daha çok ürün
+6248	Tüm rozetler
+6249	Bölüm seç
+6250	Bugün için daha fazlası
+6251	Yeni başlayanlara tüm vücut
+6252	Bugün toparlanıyorsun. Bir yürüyüş iyi gelir.
+6253	Başlangıç planın
+6254	Pazartesi, çarşamba ve cuma tüm vücudunu çalıştırırsın, ekipman gerekmez. Kendini hazır hissedince yukarıdan başka bir plan seç.
+6255	Çok mu zor? Dizlerinin üzerinde veya duvarda yap.
+6256	Toparlandı
+6257	Daha kısa ana sayfa, konulara göre antrenman ve eski analizler tek düğmenin arkasında. Hiçbir şey kaybolmaz.
+6258	Kolay başlangıç
+6259	Yeni kullanıcılar basit bir tüm vücut planıyla başlar.
+6260	Çok daha akıcı
+6261	Tüm hareketler artık grafik işlemcisinde çalışıyor. Bu pilden de tasarruf eder.
+6262	Antrenmanlarını taşı
+6263	Geçmiş antrenmanlarını başka bir uygulamadan getir. MFit o zaman ağırlıklarını ve rekorlarını hemen bilir.
+6264	Diğer uygulamanın ayarlarını aç ve şunu ara:
+6265	CSV dosyasını telefonuna kaydet.
+6266	Burada seç.
+6267	CSV dosyası seç
+6268	Bunun yerine metin yapıştır
+6269	Hevy, Strong, FitNotes ve tarih, egzersiz, ağırlık ve tekrarı dışa aktaran diğer uygulamalarla çalışır. Dosya cihazında kalır.
+6270	Dosya çok büyük.
+6271	Metin yapıştır
+6272	CSV dosyasının içeriği
+6273	Bu dosya boş veya CSV değil.
+6274	MFit bu dosyada antrenman bulamıyor. Tüm antrenmanları içeren CSV dışa aktarımını kullan.
+6275	Bu antrenmanların hepsi zaten MFit'te.
+6276	Bu dosyada antrenman yok.
+6277	Bunları bulduk
+6278	Dosyadaki ağırlıklar
+6279	Kilogram
+6280	Pound (lbs)
+6281	En ağır setlerin
+6282	Egzersizlerinin MFit'teki adı
+6283	1 antrenman zaten burada ve atlanacak.
+6284	{} antrenman zaten burada ve atlanacak.
+6285	1 satır eksikti.
+6286	{} satır eksikti.
+6287	Var olan kayıtların olduğu gibi kalır. Jeton sadece MFit'te yapılan antrenmanlara verilir.
+6288	1 antrenman artık MFit'te
+6289	{} antrenman artık MFit'te
+6290	Son ağırlıkların sonraki antrenmanın için hazır.
+6291	MFit en fazla 4.000 kayıt tutar. En eskileri artık sığmıyor.
+6292	Gücümü gör
+6293	İçe aktarmayı geri al
+6294	İçe aktarma geri alındı
+6295	Başka bir uygulamadan geçiş
+6296	Hevy, Strong ve diğerlerinden antrenman aktar
+6297	Başka uygulamadan antrenman aktar
+6298	Antrenman içe aktar
+6299	Burada daha fazlası var
+6300	1 egzersiz
+6301	{} haftadır
+6302	{} gündür
+6303	{} haftadır aynı: {}
+6304	{} gündür aynı: {}
+6305	{} haftadır yeni rekor yok
+6306	{} gündür yeni rekor yok
+6307	yeni rekor yok. O zamandan beri {} antrenman.
+6308	Burada daha fazlası var: {}
+6309	Ağırlık ve tekrardan tahmini maksimum
+6310	Seni muhtemelen ne tutuyor
+6311	Çok az uyku
+6312	Son zamanlarda ortalama {} saat uyudun. Kaslar gece büyür, en çok 8 ila 9 saat yardımcı olur.
+6313	Vücudun yorgun
+6314	Uzun süredir hafif hafta yapmadan çalıştın. Gelişim çoğu zaman bundan sonra kendiliğinden döner.
+6315	Yeterince sık değil
+6316	Daha fazla protein
+6317	Günde ortalama {} g aldın. Sana yaklaşık {} g uygundur.
+6318	Hep aynı zorluk
+6319	Haftalardır neredeyse aynı tekrarları yaptın. Vücudun buna alıştı.
+6320	Yeni bir zorluk zamanı
+6321	Bu herkese olur. Küçük bir değişiklik çoğu zaman yeter.
+6322	Daha ağır, daha az tekrar
+6323	Daha hafif, daha çok tekrar
+6324	Aynı egzersiz ama yavaş
+6325	Daha kısa tut, bir set fazla yap
+6326	Yavaş ve temiz
+6327	Set başına daha az, bir set fazla
+6328	Yeni zorluk: daha ağır ve daha kısa.
+6329	Yeni zorluk: daha hafif ve daha uzun.
+6330	3 saniyede in, altta bekle.
+6331	Tam gerginlikle daha kısa setler.
+6332	Daha çok set ama asla sınırına kadar değil.
+6333	Hafif hafta başlat
+6334	Sonraki antrenmanında
+6335	Böyle iyi, tekrar gösterme
+6336	Bir yerin ağrıyorsa artırma ve kontrol ettir.
+6337	Not edildi. MFit bunu sonraki antrenmanında önerir.
+6338	Yeniden ilerliyorsun!
+6339	Yeni zorluk açık. 2 hafta daha devam et.
+6340	Sonraki antrenmanında: {}
+6341	Bitti
+6342	Burada zaten ilerliyorsun.
+6343	Şu an takılan bir şey yok. Böyle devam!
+6344	Duraklamayı aş
+6345	Tarif yapıştır
+6346	Bir mesajdan veya web sitesinden tarif kopyala. MFit malzemeleri bulur ve besin değerlerini hesaplar.
+6347	Tarif
+6348	Besin değerlerini hesapla
+6349	Örnek gör
+6350	Önce bir tarif yapıştır.
+6351	Malzeme bulunamadı. Her birini ayrı satıra yaz, ör. 200 g pirinç.
+6352	Tarifi düzenle
+6353	Tarifin
+6354	Porsiyon:
+6355	Toplam
+6356	Malzeme ekle
+6357	Tarifi kaydet
+6358	Tarifi sil
+6359	Metni değiştir
+6360	Porsiyon başına ortalama değerler. Pirinç, makarna ve et çiğ sayılır. Alerjin varsa her zaman pakete güven.
+6361	Lütfen kontrol et
+6362	Henüz malzeme yok.
+6363	Tanınmayanlar:
+6364	Neredeyse kalorisiz:
+6365	Tarif silindi
+6366	Tarif kaydedildi
+6367	Lütfen miktarıyla en az bir malzeme gir.
+6368	En fazla 60 kendi tarifini kaydedebilirsin.
+6369	Yiyecek seç
+6370	Bir şey bulunamadı. Başka bir kelime dene.
+6371	Tariflerim
+6372	Bir tarifi metin olarak yapıştır. MFit kalori ve proteini hesaplar.
+6373	Tarifi metin olarak yapıştır
+6374	Hepsini tarifinde yazdığı gibi hazırla.
+6375	Tavuklu domatesli makarna
+6376	2 porsiyon için, 25 dk
+6377	Malzemeler:
+6378	200 g penne
+6379	300 g tavuk göğsü
+6380	1 kutu doğranmış domates
+6381	1 soğan
+6382	2 diş sarımsak
+6383	1 yemek kaşığı zeytinyağı
+6384	30 g rendelenmiş parmesan
+6385	Tuz, karabiber, fesleğen
+6386	Hazırlanışı:
+6387	1. Penneyi pakette yazdığı gibi pişir.
+6388	2. Tavuğu küp doğra ve içi pembe kalmayana kadar kızart.
+6389	3. Soğanı ve sarımsağı da kavur, domatesi ekle ve kısık ateşte 10 dakika pişir.
+6390	4. Penneyle karıştır ve üzerine parmesan serp.
+6391	Antrenör modu
+6392	Bir arkadaşın için antrenman planı yaz. Kabul ederse plana uyup uymadığını görebilirsin.
+6393	Plan gönder
+6394	Senin için yeni plan
+6395	Gönderen:
+6396	Senin için bir plan
+6397	sana bir plan gönderiyor
+6398	bu antrenmanları ne zaman, kaç setle ve ne kadar sürede yaptığını görür. Başka hiçbir şey görmez. İstediğin zaman kapatabilirsin.
+6399	Planı kabul et
+6400	Bu plan bir arkadaştan geliyor, doktordan değil. Bir yerin ağrırsa dur.
+6401	Plan artık antrenman sayfanda.
+6402	Planın
+6403	Şu ana kadar yapılan
+6404	Bu antrenmanların tarihi, set sayısı ve süresi. Başka hiçbir şey.
+6405	Şablon olarak kaydet
+6406	Planı bitir
+6407	Plan bitti
+6408	Artık paylaşılıyor
+6409	Artık paylaşılmıyor
+6410	1 şablon kaydedildi
+6411	{} şablon kaydedildi
+6412	Bu plandan henüz antrenman yok.
+6413	Bu hafta tamam
+6414	Kabul edildi, gelişim gizli
+6415	Planı bitirdi veya reddetti
+6416	Cevap bekleniyor
+6417	Gelişimini seninle paylaşıyor
+6418	Kabul etti, gelişim gizli kalıyor
+6419	Henüz cevap vermedi
+6420	Yeni plan gönder
+6421	Planı geri çek
+6422	Listeden çıkar
+6423	Haftalık planım
+6424	Arkadaşın hangi antrenmanları yapsın? En fazla 7 tane seç.
+6425	Yeni antrenman oluştur
+6426	İleri ({})
+6427	Plan adı
+6428	ör. 4 hafta temel
+6429	Haftanın günleri
+6430	İsteğe bağlı: her antrenman için bir güne dokun.
+6431	ör. Temiz forma dikkat et!
+6432	Kime?
+6433	Grubunda henüz kimse yok. Bağlantı grupsuz da çalışır.
+6434	Bağlantıyla gönder
+6435	Plan telefonunda şifrelenir. Sadece arkadaşın okuyabilir.
+6436	7'den fazla antrenman olmaz.
+6437	Antrenmanı şablon olarak kaydet. Sonra burada seçebilirsin.
+6438	Önce bir arkadaş seç.
+6439	Plan yolda
+6440	Plan bir bağlantı için çok büyük. Daha az antrenman kullan.
+6441	Senin için bir antrenman planı hazırladım:
+6442	Bu bağlantı çalışmıyor. Lütfen bağlantının tamamını kopyala.
+6443	“Hiçbir şey gönderme” açık. Planı bağlantıyla gönder.
+6444	Şu anda bağlantı yok. Lütfen sonra tekrar dene.
+6445	Arkadaşının yeni sürümü alması için MFit'i bir kez açması gerekiyor.
+6446	Bunun için aynı grupta olmanız gerekir.
+6447	Bu olmadı. Lütfen sonra tekrar dene.
+6448	Bir arkadaşa plan gönder
+6449	Geçiş artık kolay
+6450	Antrenmanlarını Hevy, Strong ve diğer uygulamalardan getir.
+6451	MFit bir egzersizin takıldığını fark eder ve neyin yardımcı olduğunu söyler.
+6452	Tarif yapıştır, besin değerlerini oku.
+6453	Arkadaşlarına plan gönder. İzin verirlerse gelişimlerini görürsün.
+6454	· son 4 haftada 1 antrenman günü.
+6455	· son 4 haftada {} antrenman günü.
+6456	Haftada iki kez genelde daha iyi işe yarar.
+6457	MFit'e bir bak: antrenman, yemek ve arkadaşlar tek uygulamada.
+6458	MFit'i öner
+6459	MFit'i henüz bilmeyen herkes için bir sayfa
+6460	Günlük hedefin
+6461	Öneriyi kullan
+6462	18 yaş altında ne kadar yediğine bağlıdır. Sana günde yaklaşık {} g uygundur.
+6463	Yetişkinlere günde en az 30 g önerilir.
+6464	Bugün yediklerinde
+6465	İyi kaynaklar
+6466	Bilmekte fayda var
+6467	Lif seni daha uzun süre tok tutar, bağırsağına ve kalbine iyi gelir.
+6468	Şimdiye kadar az yediysen yavaşça artır ve yeterince iç. Yoksa karnın rahatsız olabilir.
+6469	Bağırsak hastalığın varsa veya ameliyattan sonraysan önce doktoruna sor.
+6470	Hedefe {} g kaldı
+6471	günlük lif
+6472	Artık protein, karbonhidrat ve yağın yanında. Hedefini görmek için dokun.
+6473	Marketlere göre market markaları
+6474	Ürün listesi hâlâ yükleniyor. Birazdan tekrar dokun.
+6475	Billa, Spar, Hofer, Lidl ve Penny: yemek eklerken “Hepsi” altında bulursun.
+6476	Artık İspanyolca da var
+6477	Tüm uygulama İspanyolca konuşuyor. Ayarlardan değiştirebilirsin.
+6478	Yeni 3D figürler
+6479	Doğal ten, saç, spor ayakkabı ve daha net kaslar, her egzersizde.
+6480	Figürler daha da güzel
+6481	Yeni saç kesimi, daha yumuşak kas renkleri ve daha doğru form, mesela yan plankta.
+6482	Artık Fransızca da var
+6483	Tüm uygulama Fransızca konuşuyor. Ayarlardan değiştirebilirsin.
+6484	MFit daha güvenilir başlıyor
+6485	İnternet yavaşsa veya telefon doluysa uygulama artık kendiliğinden yeniden yüklenir.
+6486	Bu tarayıcı hiçbir şey kaydetmiyor. MFit'i gizli modda değil, Safari veya Chrome'da aç.
