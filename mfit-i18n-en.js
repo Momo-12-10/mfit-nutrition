@@ -5055,7 +5055,7 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.en={
 "Damit rechnet MFit, wie viel Energie du ungefähr brauchst. Alles freiwillig und nur auf deinem Handy.":"MFit uses this to work out roughly how much energy you need. All optional and only on your phone.",
 "Größe in cm":"Height in cm",
 "Ohne Angaben weiter":"Continue without details",
-"Bitte ein Alter von 13 bis 100 eintragen.":"Please enter an age from 13 to 100.",
+"Bitte ein Alter von 14 bis 100 eintragen.":"Please enter an age from 14 to 100.",
 "Bitte die Größe in cm eintragen, z. B. 178.":"Please enter your height in cm, e.g. 178.",
 "Bitte das Gewicht in kg eintragen, z. B. 72.":"Please enter your weight in kg, e.g. 72.",
 "MFit stellt sich auf dich ein":"MFit is getting ready for you",

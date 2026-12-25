@@ -1,0 +1,37 @@
+name: MFit Tests
+# Läuft bei jeder Änderung am Hauptzweig und bei jedem Pull Request.
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: JavaScript prüfen
+        run: for f in *.js tests/*.cjs; do node --check "$f" || exit 1; done
+      - name: Browser installieren
+        run: |
+          npm install --no-save --no-package-lock playwright
+          npx playwright install --with-deps chromium
+      - name: Alle Tests
+        run: |
+          failed=""
+          for f in tests/*.cjs; do
+            echo "::group::$f"
+            timeout 300 node "$f" || failed="$failed $f"
+            echo "::endgroup::"
+          done
+          if [ -n "$failed" ]; then echo "::error::Fehlgeschlagen:$failed"; exit 1; fi

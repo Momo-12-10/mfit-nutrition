@@ -5055,7 +5055,7 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.ru={
 "Damit rechnet MFit, wie viel Energie du ungefähr brauchst. Alles freiwillig und nur auf deinem Handy.":"По этим данным MFit считает, сколько энергии тебе примерно нужно. Всё по желанию и только на телефоне.",
 "Größe in cm":"Рост в см",
 "Ohne Angaben weiter":"Продолжить без данных",
-"Bitte ein Alter von 13 bis 100 eintragen.":"Укажи возраст от 13 до 100.",
+"Bitte ein Alter von 14 bis 100 eintragen.":"Укажи возраст от 14 до 100.",
 "Bitte die Größe in cm eintragen, z. B. 178.":"Укажи рост в см, например 178.",
 "Bitte das Gewicht in kg eintragen, z. B. 72.":"Укажи вес в кг, например 72.",
 "MFit stellt sich auf dich ein":"MFit настраивается под тебя",
