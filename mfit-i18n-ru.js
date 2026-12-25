@@ -6044,5 +6044,6 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.ru={
 "Deine gespeicherten Tagesrichtwerte:":"Твои сохранённые цели на день:",
 "Dein Tag & Schnellzugriff":"Твой день и быстрый доступ",
 "Eigenmarken nach Laden":"Марки магазинов",
-"Die Produktliste lädt noch. Tippe gleich noch einmal.":"Список продуктов ещё загружается. Нажми ещё раз через момент."
+"Die Produktliste lädt noch. Tippe gleich noch einmal.":"Список продуктов ещё загружается. Нажми ещё раз через момент.",
+"Billa, Spar, Hofer, Lidl und Penny: Du findest sie beim Eintragen unter „Alle“.":"Billa, Spar, Hofer, Lidl и Penny: ищи их в разделе «Все», когда записываешь еду."
 };

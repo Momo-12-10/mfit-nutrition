@@ -1,14 +1,14 @@
 # Neue Sprache einbauen
 
-Gearbeitet wird nur im Zweig `nacht/stabilitaet`. Nie nach `main` pushen, keine Datenbank ändern, nichts installieren, das Geld kostet.
+Gearbeitet wird im Zweig `sprache/xx` (von `main` aus). Nach `main` kommt nur eine vollständige Sprache, bei der alle Tests bestanden sind. Keine Datenbank ändern, nichts nutzen, das Geld kostet.
 
-1. `git fetch && git checkout nacht/stabilitaet && git pull --rebase`. Gibt es `mfit-i18n-xx.js` schon, ist die Sprache fertig.
+1. `git fetch`, dann den Zweig `sprache/xx` auschecken oder von `origin/main` neu anlegen. `source.txt` nicht neu ausgeben, solange die Sprache in Arbeit ist, sonst ändern sich die Nummern. Gibt es `mfit-i18n-xx.js` schon, ist die Sprache fertig.
 2. `tools/i18n/source.txt` in Blöcken von etwa 400 Zeilen lesen. Spalten: Nummer, Englisch, bei kurzen Texten Deutsch als Hilfe für den Sinn.
 3. Jeden Block selbst übersetzen und als `tools/i18n/parts/xx-01.txt`, `xx-02.txt` … speichern: `Nummer<Tab>Übersetzung`, eine Zeile pro Text. Kein Übersetzungsdienst, kein Skript, das Wörter ersetzt. Nach jeweils 4 Blöcken committen und pushen. Vorhandene Teile weiterverwenden.
 4. `tools/i18n/parts/xx-meta.json` anlegen (Beispiel unten).
 5. `node tools/i18n/build.cjs check xx`, alles Gemeldete beheben, dann `node tools/i18n/build.cjs build xx`. Unvollständige Sprachen kommen nicht in die App.
 6. Test: `NODE_PATH=$(npm root -g) LANGS=xx SHOT=/tmp node tests/mfit-v272-more-languages.cjs`. Bilder von „heute“, „Training“ und „Einstellungen“ ansehen. Zu lange Texte kürzer übersetzen. Danach `tests/mfit-v249-languages.cjs`.
-7. Committen, `git pull --rebase`, pushen. Konflikte in `i18n.js` oder `sw.js`: beide Sprachen behalten.
+7. `origin/main` hereinholen. Konflikte in `i18n.js` oder `sw.js`: beide Sprachen behalten. Versionsnummer überall um 1 erhöhen (wie im letzten Versions-Commit, auch in den Tests), alle `tests/*.cjs` laufen lassen, dann nach `main` pushen. Schlägt ein Test fehl, nicht nach `main` pushen.
 
 ## Regeln für die Texte
 - Einfach, freundlich, natürlich, Anrede per Du (die übliche lockere Form der Sprache). So kurz wie das Englische, Knöpfe besonders kurz.

@@ -6472,3 +6472,4 @@
 6472	Now next to protein, carbs and fat. Tap it to see your goal.
 6473	Store brands by shop	Eigenmarken nach Laden
 6474	The product list is still loading. Tap again in a moment.
+6475	Billa, Spar, Hofer, Lidl and Penny: find them under “All” when you log food.
