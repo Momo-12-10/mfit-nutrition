@@ -1,0 +1,600 @@
+1	Aujourd’hui
+2	Nutrition
+3	Entraînement
+4	Progrès
+5	Profil
+6	Journal
+7	Recettes
+8	Courses
+9	Programme
+10	Exercices
+11	Outils
+12	Force
+13	Endurance
+14	Corps
+15	Récupération
+16	Objectifs
+17	Bilans
+18	Détails
+19	Compte
+20	Réglages
+21	Allemand (Autriche)
+22	Langue de l’appli
+23	Choisis la langue de toute l’appli. Ton choix est enregistré sur cet appareil.
+24	Tes réglages
+25	Tous les réglages importants au même endroit.
+26	Profil et objectifs
+27	Informations personnelles
+28	Apparence
+29	Couleurs et thème
+30	Rappels
+31	Tes check-ins
+32	Historique
+33	Poids
+34	Données et sauvegarde
+35	Sauvegarder et restaurer
+36	Conseils nutrition
+37	Tes données restent privées.
+38	Tes entrées sont stockées sur cet appareil. Fais une sauvegarde de temps en temps pour ne rien perdre.
+39	Jour
+40	Semaine
+41	Mois
+42	Année
+43	Ta semaine
+44	Accès rapide
+45	Noter un repas
+46	Noter un aliment
+47	Ouvrir l’entraînement
+48	Trouver des idées
+49	Protéines
+50	Eau
+51	Fibres
+52	Noter les boissons à part
+53	Lancer le podomètre
+54	+ 500 pas
+55	Macros du jour
+56	Glucides
+57	Lipides
+58	Sucres totaux
+59	Ton prochain conseil nutrition
+60	Entrées du jour
+61	+ Ajouter
+62	Micronutriments du jour
+63	Boire
+64	Autre quantité d’eau
+65	Tes entrées d’eau
+66	Tu peux supprimer chaque entrée séparément.
+67	Noter aliments et boissons
+68	Qu’est-ce que tu as pris ?
+69	Scanner un code-barres
+70	Saisir le code-barres
+71	Taille du paquet (g/ml)
+72	Retenir la taille du paquet pour ce code-barres
+73	Combien en as-tu mangé ?
+74	Paquet entier
+75	Demi-paquet
+76	Autre quantité
+77	Unité
+78	Calories pour ta quantité (kcal)
+79	Protéines pour ta quantité (g)
+80	Glucides pour ta quantité (g)
+81	Lipides pour ta quantité (g)
+82	Fibres pour ta quantité (g)
+83	Sucres totaux pour ta quantité (g)
+84	Dont sucres ajoutés (g)
+85	Quantité bue (ml)
+86	Vitamines et minéraux (facultatif)
+87	Repas
+88	Petit-déjeuner
+89	Déjeuner
+90	Dîner
+91	En-cas
+92	Boisson
+93	Enregistrer
+94	Modèles d’aliments
+95	Mange bien. Sois plus fort.
+96	Découvre de nouveaux plats, garde tes favoris et trouve des idées pour chaque jour.
+97	Facile au quotidien
+98	Protéines et énergie
+99	DÉCOUVRIR
+100	Trouver une recette
+101	Chercher une recette ou un ingrédient
+102	Régime
+103	Tout
+104	Végan
+105	Végétarien
+106	Pescétarien
+107	Omnivore
+108	Priorité
+109	Riche en protéines
+110	Pauvre en calories
+111	Pauvre en matières grasses
+112	Plus gras / énergétique
+113	Équilibré
+114	♡ Favoris seulement
+115	Idée au hasard
+116	Qu’y a-t-il dans ta cuisine ?
+117	Idées avec ce que j’ai
+118	Ta liste de courses
+119	Ajoute des produits, choisis les quantités et prépare tes courses. La liste reste sur cet appareil.
+120	Chercher ou choisir un produit
+121	Mon produit
+122	Quantité
+123	+ Ajouter mon produit
+124	Ma liste
+125	Copier la liste
+126	Retirer les articles cochés
+127	Prix et promos en Autriche
+128	Supermarché pour ta liste de courses
+129	Budget par semaine (€)
+130	Menu sur 7 jours
+131	Budget nourriture (€)
+132	Budget valable par
+133	Repas par jour
+134	Intolérances et exclusions
+135	Facultatif · touche pour choisir
+136	Aliments à éviter
+137	Exclure d’autres aliments
+138	Je dois surveiller ma glycémie (p. ex. diabète)
+139	Créer ma semaine
+140	Ajouter tous les ingrédients à la liste de courses
+141	Ton programme d’entraînement personnel
+142	Que veux-tu travailler ?
+143	Corps entier
+144	Dos
+145	Pectoraux
+146	Épaules
+147	Bras
+148	Jambes et fessiers
+149	Haut du corps
+150	Jours d’entraînement par semaine
+151	Salle / matériel
+152	Surtout des machines
+153	Poids libres et poulies
+154	Durée de la séance
+155	Créer le programme
+156	Suivi d’entraînement
+157	Enregistre exercices, séries, répétitions et charges.
+158	Exercice
+159	Groupe musculaire
+160	Date
+161	Séries
+162	Répétitions par série
+163	Charge (kg)
+164	Enregistrer la séance
+165	Modèles de séance
+166	Minuteur de repos
+167	Temps restant
+168	Démarrer
+169	Repos
+170	Réinitialiser
+171	Historique des séances
+172	Total des entrées
+173	Analyse des progrès
+174	Records personnels
+175	Groupes musculaires
+176	Sommeil cette nuit (heures)
+177	Courbatures (1–10)
+178	Énergie (1–10)
+179	Enregistrer la récupération
+180	Ton profil et tes objectifs
+181	Âge
+182	Sexe (pour l’estimation)
+183	Homme
+184	Femme
+185	Taille (cm)
+186	Ton objectif
+187	Activité au quotidien
+188	Entraînements en club par semaine
+189	Sport(s)
+190	Jours de musculation par semaine
+191	Tes pas par jour actuels (facultatif)
+192	Calculer mes besoins
+193	Enregistrer profil et objectifs
+194	Objectifs manuels
+195	Objectif de calories par jour
+196	Objectif de protéines (g)
+197	Enregistrer les objectifs
+198	Look de l’appli
+199	Choisis ta couleur. Elle est enregistrée sur cet appareil.
+200	Choisir une couleur
+201	Ou choisir un thème
+202	Ton style MFit
+203	Aperçu de ta couleur
+204	Rappels intelligents
+205	MFit vérifie tes entrées aux heures que tu choisis et te prévient s’il manque quelque chose.
+206	Rappel pour boire
+207	Heure
+208	Minimum à cette heure (ml)
+209	Repas manquant
+210	Heure de vérification
+211	Autoriser les notifications iPhone
+212	Historique du poids
+213	Note ton poids de temps en temps et suis la tendance.
+214	Enregistrer le poids
+215	Sauvegarde des données
+216	Tes entrées restent sur cet appareil. Sauvegarde-les régulièrement pour ne pas les perdre si tu changes de téléphone ou de navigateur.
+217	Télécharger la sauvegarde
+218	Restaurer la sauvegarde
+219	Nutrition sportive
+220	Voir des idées
+221	Accueil
+222	Suivi
+223	Courses
+224	Fitness
+225	Rien pour l’instant.
+226	Ta liste de courses est vide. Ajoute des produits plus haut ou reprends les ingrédients de ton menu de la semaine.
+227	Rien trouvé. Ajoute-le comme ton propre produit.
+228	Objectifs enregistrés.
+229	Liste de courses copiée.
+230	Rien sur la liste pour l’instant.
+231	Tous les rappels sont en pause.
+232	Séance enregistrée.
+233	Minuteur en pause.
+234	Minuteur réinitialisé.
+235	Aucune séance pour l’instant.
+236	Aucun poids pour l’instant.
+237	Aucune donnée de récupération pour l’instant.
+238	Aucune donnée d’entraînement pour l’instant.
+239	Peu d’activité, surtout assis
+240	Légèrement actif
+241	Modérément actif
+242	Très actif
+243	Extrêmement actif
+244	Nom du produit
+245	p. ex. 2 paquets
+246	p. ex. skyr, œufs, riz …
+247	p. ex. skyr, céréales, cola zéro …
+248	p. ex. œufs, skyr, riz, légumes surgelés
+249	automatique, ou à saisir une seule fois
+250	repris du paquet
+251	p. ex. 350 ml
+252	p. ex. 78,0
+253	p. ex. 8
+254	p. ex. développé couché
+255	Abandonner la séance
+256	Veux-tu vraiment abandonner cette séance ? Toutes les séries non enregistrées seront perdues.
+257	Ajouter une série
+258	Série
+259	Répétitions
+260	La dernière fois
+261	Aucune série précédente pour cet exercice.
+262	Aucune séance commencée
+263	Ajoute ton premier exercice.
+264	Commence d’abord ta séance.
+265	Vérifie l’exercice, la charge et les répétitions.
+266	Série ajoutée.
+267	Ta séance est déjà en cours.
+268	Aucune séance en cours.
+269	Ajoute au moins une série avant d’enregistrer.
+270	Séance enregistrée
+271	Tes séries ont été ajoutées à ton historique.
+272	Repos terminé. Commence ta prochaine série quand tu veux.
+273	Brouillon restauré.
+274	Le brouillon enregistré est endommagé et n’a pas été chargé.
+275	Le brouillon de ta séance n’a pas pu être enregistré. Vérifie l’espace libre.
+276	Séance abandonnée.
+277	Nouveau mot de passe
+278	Enregistrer le mot de passe
+279	Au moins 8 caractères
+280	Le nouveau mot de passe doit avoir au moins 8 caractères.
+281	Ouvre d’abord le lien reçu par e-mail.
+282	Ton nouveau mot de passe est enregistré. Tu peux maintenant te connecter avec.
+283	Supprimer toutes les données et tous les réglages MFit de cet appareil ? Tu seras aussi déconnecté du cloud ici. Les données déjà enregistrées dans Supabase restent. C’est définitif, alors fais d’abord une sauvegarde si tu en as besoin.
+284	Il existe un compte MFit avec sauvegarde manuelle dans le cloud. Il n’y a pas de synchronisation automatique.
+285	Minuteur d’intervalles
+286	Phases d’effort et de repos avec tours, son et vibration.
+287	Effort (s)
+288	Repos (s)
+289	Tours
+290	Prêt
+291	Effort
+292	Intervalles terminés.
+293	Le minuteur tourne.
+294	En pause.
+295	Réinitialisé.
+296	Jour de match
+297	Prépare ton jour de match et coche ce qu’il te faut.
+298	Date et heure de la compétition
+299	Choisir une date
+300	Liste d’affaires
+301	Ajout perso
+302	Ajouter
+303	Assistant d’échauffement
+304	Un échauffement court pour ton sport. Adapte-le à ton ressenti.
+305	Sport
+306	Créer la routine
+307	Se mettre en mouvement
+308	Mobilité dynamique
+309	Activation
+310	Calculateur de disques
+311	Charge visée (kg)
+312	Poids de la barre (kg)
+313	Calculer
+314	Charge d’entraînement
+315	Note combien de temps et à quelle intensité tu t’es entraîné (RPE 1–10). Charge = minutes × RPE. C’est un repère, pas une mesure médicale.
+316	Durée (min)
+317	Enregistrer la séance
+318	Charge de la semaine
+319	Journal des symptômes
+320	Des notes sur tes douleurs, seulement si tu le veux. MFit ne pose aucun diagnostic et tes notes restent sur cet appareil.
+321	Zone du corps
+322	Intensité (1–10)
+323	Déclencheur possible
+324	Note (facultatif)
+325	Qu’as-tu remarqué ?
+326	Plan de saison
+327	Planifie tes phases de préparation, de compétition et de récupération. C’est une aide pour t’organiser, rien de plus.
+328	Début de saison
+329	Fin de saison
+330	Préparation jusqu’au
+331	Compétition jusqu’au
+332	Enregistrer le plan
+333	Préparation
+334	Compétition
+335	Avant le départ
+336	Supprimer
+337	Saisis une date, une durée et un RPE valides.
+338	Saisis la date et une intensité de 1 à 10.
+339	Choisis les dates dans cet ordre : début ≤ fin de la préparation ≤ fin de la compétition ≤ fin de saison.
+340	Ta journée en un coup d’œil
+341	Entraînements notés
+342	Repas notés
+343	Boissons notées
+344	Tes favoris
+345	TON ACCÈS RAPIDE
+346	Personnaliser
+347	Choisis jusqu’à quatre favoris pour l’accès rapide.
+348	Choisis quatre favoris au maximum.
+349	Copier hier
+350	Vérifie ce que tu as mangé hier avant de l’ajouter. Rien n’est ajouté sans ta confirmation.
+351	Aperçu des entrées d’hier
+352	Aucun aliment trouvé pour hier.
+353	Les autres entrées seront copiées aussi.
+354	Ajouter ces entrées à aujourd’hui
+355	Ajouté à aujourd’hui. Ce qui y était déjà n’a pas changé.
+356	Il n’y a rien à copier.
+357	Retour au calme et mobilité
+358	Des routines courtes et douces après l’entraînement. Étire-toi seulement tant que c’est agréable et arrête si ça fait mal.
+359	Routine
+360	Général après l’entraînement
+361	Après la course
+362	Après la musculation
+363	Démarrer / continuer
+364	Étape suivante
+365	Recommencer
+366	Routine terminée
+367	Choisis une routine et démarre.
+368	Étape
+369	Import GPX
+370	Importe un fichier de course ou de vélo directement depuis ton téléphone. Seul le résumé est enregistré.
+371	Choisir un fichier GPX
+372	Distance, temps et allure viennent des points GPS. Le fichier n’est envoyé nulle part.
+373	Aucune activité GPX importée pour l’instant.
+374	Le fichier GPX dépasse 10 Mo.
+375	Le fichier GPX est endommagé ou n’est pas un XML valide.
+376	Le fichier contient trop peu de points GPS.
+377	Impossible de calculer une distance valide avec les points GPS.
+378	Données de temps manquantes
+379	enregistré. Le fichier lui-même n’a pas été envoyé.
+380	SUCCÈS
+381	Partager ta semaine
+382	Crée une image de tes jours d’entraînement des sept derniers jours. Le poids et les données de santé n’y figurent jamais.
+383	Créer et partager l’image
+384	Menu de partage ouvert.
+385	Image créée et prête à enregistrer.
+386	Partage annulé.
+387	Impossible de créer l’image.
+388	Impossible de partager l’image :
+389	Activer les notifications push
+390	Désactiver les notifications push
+391	Les notifications push sont actives. Les rappels peuvent arriver même quand l’appli est fermée.
+392	Les notifications push sont désactivées sur cet appareil.
+393	Ce navigateur ne prend pas en charge les notifications push.
+394	Les notifications push arrivent aux heures que tu choisis, même quand MFit est fermé. Elles suivent seulement l’horloge. MFit ne peut vérifier ce que tu as vraiment noté que lorsqu’il est ouvert.
+395	Déconnecté. Les notifications push sont désactivées sur cet appareil. Tes données locales et le lien avec ton compte sont conservés.
+396	L’autorisation de l’appareil manque ou n’est pas valide.
+397	Cet abonnement push appartient déjà à un autre appareil ou profil de navigateur.
+398	Cet appareil n’est pas autorisé à supprimer cet abonnement push.
+399	Cet ancien abonnement push n’a pas pu être associé de façon sûre à ce profil de navigateur. Désactive le push une fois, puis réactive-le.
+400	L’abonnement push a changé au même moment. Réessaie.
+401	L’abonnement push ou les données locales n’ont pas pu être supprimés de façon sûre. Vérifie ta connexion et réessaie. Aucune donnée locale n’a été supprimée.
+402	VUE D’ENSEMBLE
+403	Calendrier du mois
+404	Tes jours d’entraînement et tes compétitions, les phases de ton plan de saison et les jours de repos que tu as marqués.
+405	Mois précédent
+406	Mois suivant
+407	Jour de repos
+408	Phase de saison
+409	Aucun entraînement ni compétition enregistré.
+410	Retirer le jour de repos
+411	Marquer comme repos
+412	PERFORMANCE EN COURSE
+413	Meilleures courses
+414	Tes meilleurs résultats issus des activités GPX importées. MFit compare des activités entières et n’invente pas de temps intermédiaires.
+415	PLUS LONGUE ACTIVITÉ
+416	MEILLEURE ALLURE
+417	TEMPS TOTAL LE PLUS COURT
+418	ACTIVITÉS
+419	Aucune activité GPX enregistrée pour l’instant.
+420	Importe d’abord un fichier GPX de course dans la section Import GPX.
+421	MATÉRIEL
+422	Suivi du matériel
+423	Note les kilomètres de tes chaussures ou de ton vélo. MFit te rappelle de les vérifier, mais ne peut pas dire à quel point ils sont usés.
+424	Nom
+425	Type
+426	Chaussures de course
+427	Vélo
+428	Autre
+429	Me rappeler de vérifier après (km)
+430	Ajouter du matériel
+431	Matériel
+432	Kilomètres parcourus
+433	Noter des kilomètres
+434	Ajoute d’abord du matériel
+435	C’est l’heure du contrôle : regarde l’état et l’ajustement.
+436	À
+437	km, me rappeler de le vérifier.
+438	Aucun matériel enregistré pour l’instant.
+439	FACULTATIF · 4 SEMAINES
+440	Défi de 4 semaines
+441	Fixe-toi des objectifs d’entraînement et de mobilité vraiment réalisables. Les jours de repos en font partie. Aucun objectif de poids ou de calories.
+442	Séances d’entraînement par semaine
+443	Séances de mobilité par semaine
+444	Tes jours de repos fixes
+445	Lancer le défi / enregistrer
+446	Mobilité faite aujourd’hui
+447	Tu n’as pas encore lancé de défi. Tes séances restent telles quelles.
+448	Jours de repos :
+449	aucun choisi
+450	Seules les séances enregistrées et tes coches de mobilité comptent. Tu peux faire une pause ou changer tes objectifs à tout moment.
+451	RÉSUMÉ À PARTAGER
+452	Rapport pour le coach
+453	Choisis ce qui figure dans le rapport. Les données de santé sont exclues, sauf si tu les ajoutes.
+454	Choisir le contenu
+455	Courses GPX
+456	Entrées de nutrition
+457	Données de santé (facultatif)
+458	Les données de santé sont sensibles. Active-les seulement si tu veux vraiment les partager.
+459	Période du
+460	Période au
+461	Préparer le rapport
+462	Choisis une période valide.
+463	Choisis au moins une catégorie de données.
+464	Le navigateur a bloqué la fenêtre du rapport. Autorise les pop-ups pour MFit et réessaie.
+465	Le rapport est prêt dans une nouvelle fenêtre. Choisis-y « Imprimer », puis « Enregistrer en PDF ».
+466	ACCESSIBILITÉ
+467	Vérifier l’accessibilité
+468	La taille du texte et le contraste se trouvent dans « Commandes et retours ». Voici une courte liste de contrôle pour clavier et lecteur d’écran.
+469	Utilise Tab et Maj+Tab pour passer d’un bouton, d’un champ ou d’un menu à l’autre.
+470	Le cadre de sélection doit toujours être bien visible ; Entrée ou Espace active les boutons.
+471	Les champs ont besoin d’étiquettes visibles ; les messages d’erreur doivent être clairs.
+472	Les messages d’état et les résultats dynamiques doivent être annoncés par les lecteurs d’écran.
+473	iPhone : active VoiceOver et teste la navigation et le calendrier.
+474	Android : active TalkBack et teste la navigation et le calendrier.
+475	Les réglages Texte plus grand, Plus de contraste et Moins d’animations restent disponibles.
+476	Ouvrir les réglages d’accessibilité
+477	Activer les annonces vocales (départ, repos, 3 dernières secondes)
+478	Phases d’effort et de repos avec tours, son, vibration et annonces vocales en option.
+479	TON ESPACE PERFORMANCE
+480	NUTRITION · ENTRAÎNEMENT · PROGRÈS
+481	PENSÉE DU JOUR
+482	MFIT PERFORMANCE EN BREF
+483	TON BILAN DE LA SEMAINE
+484	TA PRIORITÉ D’ENTRAÎNEMENT
+485	TA SEMAINE
+486	Programme sur 7 jours
+487	Choisis un jour pour voir les exercices et les détails.
+488	Jours d’entraînement
+489	Jour de repos : tes muscles et ton système nerveux récupèrent
+490	Récupération, mouvement doux ou marche
+491	Tu peux changer tes réglages et créer une nouvelle semaine à tout moment.
+492	Tu peux changer tes réglages à tout moment.
+493	Choisis tout ce qui te concerne. En cas d’allergie, vérifie toujours la liste des ingrédients et les traces possibles.
+494	Une semaine variée, à ton goût.
+495	Entraînement, nutrition et récupération en un coup d’œil.
+496	Chaque petit pas compte
+497	Analyse de tes données en cours…
+498	Note tes repas, ton entraînement et ta récupération.
+499	Aucun groupe musculaire noté pour l’instant.
+500	Tes objectifs quotidiens enregistrés :
+501	pas d’objectif de calories
+502	pas d’objectif de protéines
+503	Ta journée et accès rapide
+504	Calories et macros du jour
+505	Bilan de la semaine et du mois
+506	Coach et conseils nutrition
+507	Aliments et repas favoris
+508	Analyse d’entraînement
+509	Récupération et check-in
+510	Corps et poids
+511	Objectifs, niveaux et étapes
+512	Apparence et design
+513	Données, confidentialité et sauvegarde
+514	Minuteurs
+515	Calendrier et programme
+516	Objectif de sommeil
+517	Ton propre objectif de sommeil, en plus de tes check-ins.
+518	Objectif de sommeil par nuit (heures)
+519	Enregistrer l’objectif
+520	Sommeil moyen de tes derniers check-ins
+521	Pas encore de données de sommeil
+522	Le RPE (Rate of Perceived Exertion) décrit à quel point la séance te paraît dure : 1 = très facile, 10 = effort maximal.
+523	Pour te comprendre, ton téléphone transforme ta voix en texte. Selon le téléphone, cela passe par les serveurs d’Apple ou de Google. MFit n’enregistre rien.
+524	Compris, c’est parti
+525	Je préfère écrire
+526	Le micro ne marche pas ici pour le moment. Touche le champ de texte et utilise le micro de ton clavier, ça marche toujours.
+527	Je t’écoute …
+528	Demande-moi …
+529	Parler
+530	Ma journée
+531	Quoi de prévu aujourd’hui ?
+532	Séance du jour
+533	Je m’entraîne à quoi aujourd’hui ?
+534	Je mange quoi ?
+535	Que devrais-je manger maintenant ?
+536	Comment se passe ma semaine ?
+537	p. ex. 2 œufs et 100 g de riz
+538	Motivation
+539	Motive-moi !
+540	Que sais-tu faire ?
+541	Bonjour !
+542	Salut !
+543	Bonsoir !
+544	Ta séance est encore en cours :
+545	séries.
+546	Continuer
+547	Dormir est le meilleur entraînement maintenant. De quoi as-tu besoin ?
+548	La séance du jour est faite, bravo ! Place à la nourriture, à l’eau et au sommeil.
+549	Pose-moi tes questions sur l’entraînement, la nutrition ou tes progrès. Je peux aussi noter pour toi, par exemple « 2 œufs et 100 g de riz ».
+550	C’est retiré.
+551	Que veux-tu changer ? Touche-le.
+552	Je note ça ?
+553	Pas trouvé :
+554	Annulé.
+555	Bravo ! J’ai rempli les chiffres, tu n’as plus qu’à enregistrer.
+556	Le mieux est de noter tes séries pendant la séance, comme ça tes progrès et tes records restent justes.
+557	Aller à la séance
+558	Ajouter une séance passée
+559	est coché pour aujourd’hui.
+560	: le cocher pour aujourd’hui ?
+561	Cocher
+562	Dernière fois :
+563	Bouge lentement et en contrôle. Arrête si ça fait mal.
+564	Voir en 3D
+565	Mes progrès
+566	Record :
+567	(maximum estimé)
+568	Ça stagne un peu en ce moment, et c’est normal. Une répétition de plus, un repos un peu plus long et assez de sommeil aident souvent.
+569	Tes séries les plus fortes :
+570	Pas encore de records avec charge. Note tes charges la prochaine fois et ils apparaîtront ici.
+571	Ceci ne remplace pas un médecin.
+572	Rien de noté aujourd’hui. Dis-moi simplement ce que tu as mangé, par exemple « J’ai mangé un skyr et une banane ».
+573	Voici ta journée jusqu’ici :
+574	Si tu as encore faim, mange. Par exemple :
+575	Côté protéines, c’est bon. Mange ce qui te fait envie :
+576	g de protéines
+577	Idées rapides
+578	Composer une assiette
+579	Tu n’as pas encore de programme. Je te montre où en choisir un.
+580	Choisir un programme
+581	Demain ?
+582	environ
+583	Tu t’es déjà entraîné aujourd’hui. Pas besoin d’en faire plus.
+584	Ton check-in était bas aujourd’hui. La moitié des séries suffit largement.
+585	D’abord s’étirer
+586	Reprendre la séance
+587	Fini pour aujourd’hui
+588	Séance, environ
+589	10 minutes d’étirements feraient du bien
+590	Quelle forme aujourd’hui ?
+591	ml jusqu’ici
+592	250 ml d’eau
+593	Voici ta journée. Touche ce que tu veux pour commencer.
+594	Objectif de la semaine atteint ! Le reste, c’est du bonus.
+595	Tu as largement le temps.
+596	Tous les jours à partir d’aujourd’hui et ça passe tout juste.
+597	Ça va être serré cette semaine. Pas grave, chaque séance compte.
+598	Voir les progrès
+599	Mes records
+600	Fais un petit check-in et je te dirai à quelle intensité t’entraîner aujourd’hui.

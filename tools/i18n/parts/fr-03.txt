@@ -1,0 +1,450 @@
+1217	BILLA Protein Mousse Schoko
+1218	BILLA Protein Double Choco
+1219	BILLA Protein Topfencreme Vanille Schoko
+1220	BILLA Protein Topfencreme Erdbeere
+1221	BILLA Protein Naturjoghurt
+1222	BILLA Protein Toast
+1223	BILLA Proteindrink Kakao
+1224	BILLA Proteindrink Vanille
+1225	BILLA High Protein Butter Chicken
+1226	BILLA High Protein Pasta Hähnchen und Gemüse
+1227	BILLA High Protein Kürbis Orzo Hähnchen
+1228	BILLA High Protein Chicken Tikka Masala
+1229	BILLA High Protein Pasta Chicken Alfredo
+1230	BILLA High Protein Linsenbolognese
+1231	Schärdinger Protein Käse-Kugel
+1232	Schärdinger Protein Mozzarella leicht
+1233	Schärdinger Protein Bergbaron Scheiben
+1234	Dr. Oetker High Protein Milchreis
+1235	Dr. Oetker High Protein Pudding Grieß
+1236	Dr. Oetker High Protein Pudding Grieß Schoko
+1237	Ehrmann High Protein Pudding Karamell
+1238	Ehrmann High Protein Pudding Haselnuss
+1239	Ehrmann High Protein Pudding Vanille
+1240	Ehrmann High Protein Mousse Vanille
+1241	Ehrmann High Protein Mousse Lemon
+1242	nöm PRO Proteinmilch
+1243	nöm PRO Vanille Proteindrink
+1244	nöm PRO Kakao Proteindrink
+1245	nöm PRO Banane Proteindrink
+1246	nöm PRO Erdbeere Proteindrink
+1247	nöm PRO Salted Caramel Proteindrink
+1248	nöm PRO Protein Skyr
+1249	nöm PRO Vanille Protein Skyr
+1250	nöm PRO Vanille Protein Topfencreme
+1251	nöm PRO Blueberry Cheesecake Protein Topfencreme
+1252	nöm PRO Stracciatella Protein Topfencreme
+1253	nöm PRO Schoko-Banane Protein Topfencreme
+1254	Emmi Caffè Latte Protein
+1255	Alpro Protein Joghurt Mango-Banane
+1256	Ölz Protein Waffeln
+1257	Mini Babybel Protein
+1258	MILSANI High Protein Mousse Vanille
+1259	MILSANI High Protein Mousse Schoko
+1260	MILSANI XXL High Protein Drink Schokolade
+1261	MILSANI XXL High Protein Drink Erdbeere
+1262	MILSANI Protein Naturjoghurt
+1263	MILSANI High Protein Joghurt Erdbeere
+1264	MILSANI Protein Shot Erdbeere
+1265	MILSANI High Protein Pudding Schoko
+1266	ALDI SPORTS Protein Coffee Pulver
+1267	GOLDEN BRIDGE Protein Granola
+1268	GOLDEN BRIDGE Protein Hafer Cubes
+1269	HAPPY HARVEST Protein Knäcke
+1270	NATURE VALLEY Protein Riegel Salted Caramel
+1271	NATURE VALLEY Protein Riegel Peanut Chocolate
+1272	LAYENBERGER 3K Crunchy Riegel
+1273	MULTIPOWER Protein Layer Riegel Cookies & Cream
+1274	MULTIPOWER Protein Layer Riegel White Choco Salty Almond
+1275	EHRMANN High Protein Pudding Schoko
+1276	EHRMANN High Protein Mousse
+1277	BILLA immer gut Protein Vanillepudding
+1278	BILLA immer gut Protein Caffe Latte
+1279	SPAR High Protein Joghurt Natur
+1280	MILBONA High Protein Pudding Schoko
+1281	CRANE High Protein Pudding Schoko
+1282	MEVGAL High Protein Joghurt
+1283	NOEM Pro 35 High Protein Drink Banane
+1284	SCHAERDINGER Protein Traum Kakao
+1285	ALPRO Protein Drink Schokolade
+1286	LATTELLA Proteinmolke
+1287	Kelloggs Frosties
+1288	Kelloggs Corn Flakes
+1289	Kelloggs Choco Krispies
+1290	Monster Ultra
+1291	Philadelphia
+1051	: note-le exercice par exercice.
+1052	Supprimer vraiment cette séance ?
+1053	séries × {} rép.
+1054	Volume : {} kg
+1055	Fessiers
+1056	Abdos
+1057	Pas encore de poids. Saisis ton poids dans ton profil.
+1058	Saisis tes heures de sommeil (0–24), tes courbatures et ton énergie (1–10 chacun).
+1059	Dernier check-in ({}) : {} h de sommeil
+1060	Courbatures
+1061	Énergie {}/10. Écoute ton corps et lève le pied si besoin.
+1062	h de sommeil
+1063	Énergie
+1064	Skyr
+1065	Fruits rouges
+1066	Bananes
+1067	L’abonnement push n’a pas pu être renouvelé
+1068	MFit Service Worker
+1069	Produits laitiers
+1070	pot
+1071	litres
+1072	paquet
+1073	Fromage allégé
+1074	Viande et poisson
+1075	filets
+1076	boîte
+1077	Végétal
+1078	Céréales et accompagnements
+1079	miche
+1080	Wraps
+1081	Fruits
+1082	botte
+1083	Fruits rouges surgelés
+1084	Oranges
+1085	Légumes
+1086	Concombres
+1087	Épinards surgelés
+1088	Oignons
+1089	filet
+1090	Matières grasses et extras
+1091	bouteille
+1092	Beurre de cacahuète
+1093	verre
+1094	Passata
+1095	Placard
+1096	Épices
+1097	selon besoin
+1098	Article sans nom
+1099	Impossible de fusionner la liste de courses pour l’instant.
+1100	g à sec
+1101	Wrap complet au cottage cheese
+1102	Saumon et pommes de terre
+1103	Chili de haricots et riz
+1104	Omelette aux légumes
+1105	tranches
+1106	Pâtes sauce tomate au thon
+1107	Overnight oats au beurre de noix
+1108	Bowl tofu, cacahuète et riz
+1109	Pancakes au fromage blanc
+1110	Salade de couscous aux pois chiches
+1111	c. à c.
+1112	Poêlée bœuf haché et pommes de terre
+1113	Muesli au yaourt et à la pomme
+1114	Saisis un nom de produit.
+1115	Hofer
+1116	Pas de prix disponible
+1117	Coût estimé chez {} : {} €
+1118	Budget : {} €
+1119	Prix approximatifs, pas en temps réel.
+1120	Aucun plat ne correspond à ces exclusions. Retires-en ou choisis une autre priorité.
+1121	Lundi
+1122	Mardi
+1123	Mercredi
+1124	Jeudi
+1125	Vendredi
+1126	Samedi
+1127	Dimanche
+1128	Ton menu sur 7 jours n’a pas pu être créé.
+1129	Réessaie. Tes entrées sont toujours enregistrées.
+1130	Semaine de repas MFit
+1131	À propos de la glycémie : ce menu ne compte pas les glucides et n’adapte ni les médicaments ni l’insuline. Ne l’utilise pas comme plan pour le diabète et parle de tes repas avec ton équipe soignante.
+1132	Objectif : {} €
+1133	Coût estimé des aliments
+1134	€ / semaine
+1135	Ø {} € / jour{}.
+1136	Prix approximatifs, pas en temps réel. Seuls les ingrédients dont le prix est connu sont comptés.
+1137	Tes objectifs quotidiens : {} kcal et {} g de protéines. Les plats sont des idées, pas un plan exact. Tu peux créer une nouvelle semaine à tout moment.
+1138	Les ingrédients de tes 7 jours sont sur ta liste de courses.
+1139	Poêlée dinde et légumes au couscous
+1140	Pomme de terre au four et fromage blanc aux herbes
+1141	Herbes
+1142	à ton goût
+1143	Salade colorée quinoa et haricots
+1144	Œufs brouillés, pommes de terre et épinards
+1145	Wrap au poulet et salade
+1146	Pâtes bolognaise aux lentilles
+1147	Salade thon et pommes de terre
+1148	Bowl patate douce et tofu
+1149	Pain, cottage cheese et tomates
+1150	Poêlée méditerranéenne aux pois chiches
+1151	Émincé de bœuf, riz et légumes
+1152	Baked oats aux fruits rouges
+1153	Wrap falafel et concombre
+1154	Omelette aux légumes et pain
+1155	Ragoût haricots et pommes de terre
+1156	Pâtes au poulet et aux épinards
+1157	Porridge pomme cannelle
+1158	Wrap tofu et légumes
+1159	Crème de fromage blanc aux fruits rouges
+1160	Pâtes aux petits pois et fromage frais
+1161	Bowl de riz, œuf et légumes
+1162	Pommes de terre et légumes au four avec feta
+1163	Tirage vertical poitrine
+1164	Machine / poulie
+1165	Grand dorsal
+1166	Rowing assis à la poulie
+1167	Poulie
+1168	Milieu du dos
+1169	Rowing buste appuyé
+1170	Machine / haltères
+1171	Rowing haltère à un bras
+1172	Haltère + banc
+1173	Face pull
+1174	Poulie + corde
+1175	Arrière d’épaule
+1176	Extension du dos
+1177	Banc à lombaires
+1178	Bas du dos
+1179	Presse à pectoraux
+1180	Machine
+1181	Développé incliné
+1182	Haltères
+1183	Haut des pectoraux
+1184	Butterfly / pec deck
+1185	Écartés à la poulie
+1186	Épaule
+1187	Côtés d’épaule
+1188	Butterfly inversé
+1189	Curls marteau
+1190	Biceps / avant-bras
+1191	Extension triceps au-dessus de la tête
+1192	Quadriceps / fessiers
+1193	Ischio-jambiers
+1194	Leg extension
+1195	Quadriceps
+1196	Hip thrust
+1197	Machine / barre
+1198	Soulevé de terre roumain
+1199	Gainage
+1200	Tronc
+1201	Tirage inversé
+1202	Poids du corps / barre
+1203	Superman tenu
+1204	Bird dog
+1205	par côté
+1206	Pompes
+1207	Pompes serrées
+1208	Pectoraux / triceps
+1209	Pompe pike
+1210	Élévations Y-T-W
+1211	Pompe diamant
+1212	Traction supination
+1213	barre
+1214	Fentes
+1215	Pont fessier
+1216	Commence avec une bonne technique et une charge que tu contrôles. N’augmente que si chaque répétition est sûre. Si ça fait mal, arrête et change d’exercice.
+1292	Push
+1293	Pull
+1294	Exercice repris de ton programme
+1295	Ingrédients vers la liste de courses
+1296	Pas encore d’ingrédients enregistrés pour cette recette.
+1297	Ingrédients ajoutés.
+1298	Petits pas. Grands changements.
+1299	La discipline bat la motivation.
+1300	Mérite tes progrès. Chaque jour.
+1301	Nourris ton corps. Respecte le processus.
+1302	Plus fort qu’hier.
+1303	La régularité est ton superpouvoir.
+1304	Entraîne-toi avec un but. Récupère avec fierté.
+1305	Les progrès demandent de la patience. Continue.
+1306	Ta seule concurrence, c’est ta dernière séance.
+1307	Bâtis des habitudes. De la force. De la confiance.
+1308	Pas de raccourcis. Juste du travail malin.
+1309	Fais compter cette journée.
+1310	Touche pour ouvrir
+1311	Réglages enregistrés.
+1312	Réglages personnels de l’appli
+1313	Infos personnelles et objectifs d’entraînement
+1314	Couleurs et apparence
+1315	Rappels et check-ins
+1316	Ton historique de poids
+1317	Sauvegarder et restaurer les données
+1318	Confidentialité et contrôle des données
+1319	Conseils et suggestions
+1320	Atlas des muscles
+1321	Vue de face et de dos
+1322	Touche un groupe musculaire
+1323	Type d’entraînement, objectif et plan de la semaine
+1324	Exercices et groupes musculaires
+1325	Cherche, choisis ou ajoute tes exercices
+1326	Noter la séance
+1327	Saisis séries, répétitions et charges
+1328	Push, pull, jambes et haut
+1329	Repos entre tes séries
+1330	Volume et séances d’entraînement
+1331	Progrès et records
+1332	Historique du poids et records personnels
+1333	Volume d’entraînement par semaine
+1334	Sommeil, courbatures et énergie
+1335	Que manger avant et après l’entraînement
+1336	Autres données d’entraînement
+1337	Informations supplémentaires
+1338	Installer l’appli
+1339	Installée
+1340	MFit a été installé comme appli web.
+1341	Installation lancée.
+1342	L’installation n’a pas été lancée.
+1343	L’installation n’est pas disponible dans ce navigateur pour le moment.
+1344	Sur iPhone ou iPad : touche « Partager » dans Safari et choisis « Sur l’écran d’accueil ». Si tu utilises un autre navigateur, ouvre d’abord cette page dans Safari.
+1345	Ouvre le menu du navigateur (⋮ ou Partager) et choisis « Installer » ou « Ajouter à l’écran d’accueil ».
+1346	En ligne
+1347	Hors ligne
+1348	Mode hors ligne disponible
+1349	Non pris en charge
+1350	Dans le navigateur
+1351	Mode hors ligne : non disponible
+1352	Mode hors ligne actif
+1353	Mode hors ligne en préparation
+1354	Pas encore actif
+1355	Impossible de vérifier le mode hors ligne
+1356	Connexion sécurisée
+1357	Environnement de navigateur non sécurisé
+1358	Connexion internet disponible
+1359	Pas de connexion internet
+1360	ℹ Les données sont enregistrées dans ce navigateur
+1361	Ko
+1362	Mo
+1363	Non disponible
+1364	jour noté
+1365	jours notés
+1366	Aucune entrée de nutrition
+1367	Séance notée
+1368	Pas de séance
+1369	Première valeur enregistrée
+1370	Note entraînement, repas et récupération, et MFit rassemble tout ici.
+1371	Tu as noté tes repas {} jours et tu t’es entraîné {} jours. Trouve un rythme qui laisse de la place à la récupération.
+1372	Ton entraînement est noté. Ajoute tes repas pour avoir une vue complète.
+1373	Tes repas sont notés. Ajoute tes séances pour comparer les deux.
+1374	use strict
+1375	OUTILS MFIT PERFORMANCE
+1376	Protéines des sept derniers jours
+1377	Tes sept derniers jours, uniquement d’après ce que tu as noté.
+1378	Ø calories
+1379	Ø protéines
+1380	Jours suivis
+1381	Protéines par jour
+1382	grammes
+1383	Ton analyse apparaît ici dès que tu notes quelque chose.
+1384	Analyse nutrition
+1385	p. ex. bowl de skyr
+1386	Enregistre les repas que tu manges souvent et ajoute-les d’une touche. Les valeurs viennent de ton entrée actuelle.
+1387	Nom du repas
+1388	Enregistrer l’entrée comme favori
+1389	Repas favoris
+1390	Volume d’entraînement des sept derniers jours
+1391	Charge d’entraînement et records de tes séances.
+1392	Séances
+1393	Séries de travail
+1394	Volume
+1395	Volume d’entraînement
+1396	Le volume, c’est séries × répétitions × charge. C’est un repère approximatif de ce que tu as fait. Les machines et les exercices au poids du corps se comparent mal.
+1397	Fixe-toi des objectifs de la semaine vraiment réalisables. MFit compte ce que tu notes. Pas besoin que ce soit parfait.
+1398	séances par semaine
+1399	Séances
+1400	Noter la nutrition
+1401	Enregistrer les objectifs
+1402	Objectifs de la semaine et niveau
+1403	Pas encore de données de nutrition pour les sept derniers jours.
+1404	Tes protéines sont en moyenne sous ton objectif. Vérifie tes entrées et répartis les protéines sur la journée.
+1405	Les jours notés, tu as mangé en moyenne {} g de protéines. Vois si cela correspond à tes besoins.
+1406	Tes charges notées les plus lourdes
+1407	rép.
+1408	Pas encore d’exercices avec charge. Les exercices au poids du corps n’apparaissent pas ici.
+1409	Noter la nutrition
+1410	NIVEAU
+1411	XP
+1412	XP jusqu’au niveau
+1413	Séance 30 XP
+1414	Nutrition 5 XP
+1415	Check-in 10 XP
+1416	Reprendre
+1417	Pas encore de favoris. Saisis d’abord un aliment et enregistre-le comme modèle.
+1418	Saisis d’abord un aliment, une quantité et un nom.
+1419	Favori enregistré sur cet appareil.
+1420	La mémoire est pleine. Fais d’abord une sauvegarde.
+1421	Fermer
+1422	En pleine forme
+1423	Entraîne-toi normalement
+1424	Vas-y doucement aujourd’hui
+1425	s
+1426	Une marche ou un peu de mouvement léger, si tu veux.
+1427	Callisthénie et gainage
+1428	Choisir le jour
+1429	repas notés
+1430	Séance en cours
+1431	séries sur {} faites
+1432	Entraîné aujourd’hui
+1433	Entraîné
+1434	kg soulevés
+1435	Une autre séance
+1436	Séance du jour
+1437	Lancer une séance libre
+1438	Pas encore de programme
+1439	Lance une séance libre ou prépare ton plan de la semaine.
+1440	env. {} min
+1441	Commencer la séance
+1442	Encore debout ?
+1443	Bonjour
+1444	Bonjour
+1445	C’est parti
+1446	Bonsoir
+1447	Prévois aujourd’hui une séance adaptée à ton énergie et à ta récupération.
+1448	Ouvrir le calendrier
+1449	Objectif du jour
+1450	Forme
+1451	sur {} l
+1452	sur {} séances
+1453	Poids
+1454	Pas aujourd’hui
+1455	Repas
+1456	Bilan
+1457	Jours de suite avec quelque chose de noté
+1458	jours de suite
+1459	kcal restantes
+1460	kcal au-dessus de l’objectif
+1461	Que manger encore ?
+1462	Check-in rapide
+1463	Pas de check-in
+1464	ml d’eau à ajouter
+1465	Cette semaine
+1466	semaine dernière {} kg
+1467	ajouter
+1468	Rien de noté pour l’instant
+1469	Hier
+1470	Jour précédent
+1471	Jour suivant
+1472	objectif en kcal
+1473	Code-barres
+1474	Composer l’assiette
+1475	au-dessus de l’objectif
+1476	Boissons et autres
+1477	modifier
+1478	supprimer
+1479	Comme la veille
+1480	Enregistrer comme repas
+1481	Comment vas-tu aujourd’hui ?
+1482	Sommeil
+1483	Enregistrer le check-in
+1484	Comment le score est calculé : le sommeil compte pour 40 %, l’énergie pour 35 % et l’absence de courbatures pour 25 %. C’est un repère, pas une évaluation médicale.
+1485	h
+1486	Check-in enregistré
+1487	Noter le poids
+1488	Poids en kg
+1489	Enregistrer
+1490	Les hauts et les bas d’un jour à l’autre sont normaux. C’est la tendance sur plusieurs semaines qui compte.
+1491	Saisis un poids entre 25 et 300 kg.
+1492	Poids enregistré
+1493	Total des pas
+1494	Une appli web ne peut pas lire Apple Santé ni Google Fit. Regarde tes pas là-bas et saisis-les ici.
+1495	Saisis un nombre de pas valide.
+1496	Pas enregistrés
+1497	Course
+1498	Vélo
+1499	Football
+1500	Natation

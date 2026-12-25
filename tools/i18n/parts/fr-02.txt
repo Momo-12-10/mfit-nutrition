@@ -1,0 +1,450 @@
+601	Forme du jour :
+602	Tu es bien reposé. Tu peux y aller à fond aujourd’hui.
+603	Entraîne-toi comme d’habitude et écoute ton corps.
+604	Vas-y doucement aujourd’hui : moitié moins de séries, des étirements ou une marche.
+605	Pas besoin d’être motivé. Il suffit de commencer. Au bout de cinq minutes, c’est presque toujours plus facile.
+606	Fais une seule série. Si tu veux t’arrêter après, tu peux.
+607	Une séance courte vaut mieux que la séance parfaite qui n’a jamais lieu.
+608	Pense à comment tu te sentiras après. C’est pour ça que tu le fais.
+609	Les courbatures sont normales, surtout après de nouveaux exercices, et passent en général au bout de 2 à 4 jours. Bouger un peu, dormir et manger assez aident. En attendant, entraîne d’autres muscles.
+610	Étirements doux
+611	La créatine est bien étudiée et peut aider un peu pour les séries courtes et dures. Mais tu n’en as pas besoin. Si tu as moins de 18 ans, des problèmes de reins ou si tu prends des médicaments, parles-en d’abord à un médecin. L’entraînement, la nourriture et le sommeil font bien plus.
+612	Pour les exercices lourds 2 à 3 minutes, pour les plus légers 60 à 90 secondes. Si tu es encore essoufflé, attends un peu plus.
+613	Comme repère : 3 à 4 séries par exercice et environ 10 séries par muscle chaque semaine. Pour prendre du muscle, fais 6 à 15 répétitions et arrête-toi quand il t’en reste 1 à 3 en réserve.
+614	1 à 3 heures avant, prends un repas normal avec des glucides et un peu de protéines, comme du riz au poulet. Juste avant, une banane suffit.
+615	Prends quelque chose avec des protéines et des glucides dans les heures qui suivent et bois assez. Pas besoin de shake, et rien ne presse dans les 30 minutes.
+616	Idées de repas
+617	Les adultes ont besoin d’environ 7 à 9 heures, les ados de 8 à 10. Des horaires fixes, une chambre sombre et le téléphone loin de toi aident le plus.
+618	Noter le sommeil
+619	Les petites habitudes marchent le mieux : t’entraîner régulièrement, bouger beaucoup, manger assez de protéines et de légumes, bien dormir. Ne t’affame pas, tu y perds de la force et du muscle. Si tu as moins de 18 ans ou si tu veux changer beaucoup, parles-en à un médecin ou à un diététicien.
+620	Trois choses : en faire un peu plus chaque semaine (une répétition de plus ou un peu plus de charge), entraîner chaque muscle environ deux fois par semaine, et manger et dormir assez. Ensuite, il faut juste de la patience.
+621	Mon programme
+622	5 minutes suffisent : mets-toi en mouvement, assouplis tes articulations, puis fais une ou deux séries légères de ton premier exercice.
+623	Lancer l’échauffement
+624	D’abord les répétitions, puis la charge : quand chaque série atteint le haut de la fourchette, passe au petit palier suivant. Si tu stagnes pendant des semaines, fais une semaine plus légère.
+625	Pas de souci, je ne note rien.
+626	Par sécurité, je ne supprime rien par chat. Tu peux retirer des entrées une par une dans le journal ou le calendrier. Fais une sauvegarde avant tout grand changement.
+627	Prends en photo le tableau sur l’emballage et je calcule la quantité.
+628	Voir les détails
+629	Comme tu es malade, enceinte ou sous médicaments, demande d’abord à un médecin ou à un pharmacien.
+630	Dis-moi d’abord dans les conseils si tu as 18 ans. Je te montrerai ensuite ce qui convient.
+631	Avant 18 ans, tu n’as pas besoin de compléments pour ton objectif. Bien manger, t’entraîner et dormir suffisent. Si tu veux quand même prendre quelque chose, parles-en à tes parents et à un médecin.
+632	Le plus important pour
+633	Désolé pour toi. Dis à MFit où tu as mal et il remplacera les exercices qui sollicitent cet endroit. Si c’est fort, gonflé ou pas mieux après quelques jours, va voir un médecin.
+634	Choisir l’endroit
+635	De rien ! Et maintenant, fonce.
+636	Avec plaisir.
+637	Voici ce que je sais faire :
+638	« 2 œufs et 100 g de riz », « 500 ml d’eau », « je pèse 74,5 »
+639	Ta journée et ta semaine
+640	« Quoi de prévu aujourd’hui ? »
+641	« Combien de calories dans une banane ? »
+642	Combien de calories dans une banane ?
+643	« Exercices pour les biceps », « Comment faire des tractions ? »
+644	Exercices pour les biceps
+645	« Mes records »
+646	Je suis le coach MFit : un programme avec des règles fixes, pas une grande IA. C’est pour ça que je suis gratuit, que je marche hors ligne et que tes données restent sur ton téléphone.
+647	Mon programme, plus court
+648	Prêt :
+649	Du repos te ferait du bien aujourd’hui.
+650	Encore en récupération :
+651	À peu près ça. Je le note ?
+652	En voir d’autres
+653	Bois quand tu as soif, et plus quand tu t’entraînes ou qu’il fait chaud. Environ 2 litres par jour conviennent à beaucoup de gens.
+654	Ajouter 250 ml
+655	Voici ton programme de la semaine. Tu peux prendre le programme de 4 jours, la callisthénie ou créer le tien.
+656	Ouvrir le programme
+657	C’est par ici :
+658	Dis-moi simplement ce que tu as mangé, ou ouvre la liste.
+659	Pourquoi l’haltère est-il resté à la maison ? Il portait déjà assez de poids.
+660	Mon burpee préféré ? Le dernier.
+661	Ça, je ne peux pas le vérifier. Mais s’entraîner à l’intérieur marche toujours.
+662	Tu voulais dire l’un de ceux-ci ?
+663	Je n’ai pas compris. Essaie par exemple :
+664	Exercices pour le dos
+665	De combien de protéines ai-je besoin ?
+666	Aujourd’hui, c’est repos. Dix minutes d’étirements font du bien.
+667	Ton check-in est bas, alors vas-y doucement.
+668	Encore fatigué :
+669	Encore une séance et ton objectif de la semaine est atteint.
+670	Ton conseil du matin
+671	Séance faite
+672	Jour de repos bien utilisé.
+673	Pas de séance aujourd’hui. Demain est un autre jour.
+674	g de protéines et
+675	ml d’eau jusqu’ici.
+676	Demain :
+677	jour de repos.
+678	Ta journée en bref
+679	Citron vert
+680	Bleu
+681	Corail
+682	Argent
+683	Fromage blanc maigre
+684	Œuf
+685	Blanc de poulet
+686	Bowl skyr et fruits rouges
+687	Skyr, fruits rouges, flocons d’avoine et graines de chia
+688	Bowl poulet et riz
+689	Poulet, riz, brocoli et poivron
+690	Poêlée lentilles et tofu
+691	Tofu, lentilles, épinards et légumes
+692	Wrap poulet avocat
+693	Wrap complet au poulet, à l’avocat et à la salade
+694	Pancakes moelleux aux fruits rouges
+695	Assiette saumon et riz
+696	Saumon avec riz et légumes méditerranéens
+697	Burrito bowl au poulet
+698	Riz, poulet épicé, maïs, haricots, tomates et avocat.
+699	Poke bowl au saumon
+700	Saumon avec riz, avocat, concombre, edamame et sésame.
+701	Omelette, salade et toast
+702	Omelette légère avec salade fraîche et toast croustillant.
+703	Pancakes aux fruits rouges
+704	Pancakes moelleux avec des fruits rouges frais et un peu de yaourt.
+705	Spaghettis sauce tomate
+706	Pâtes avec une sauce tomate riche, des herbes et du parmesan.
+707	Pâtes aux crevettes
+708	Spaghettis aux crevettes, à l’ail et à la sauce tomate épicée.
+709	Saumon crémeux aux légumes
+710	Saumon fondant avec des légumes verts et une sauce crémeuse.
+711	Bowl salade, poulet et riz
+712	Poulet grillé sur du riz avec salade croquante et tomates.
+713	Pâtes méditerranéennes au parmesan
+714	Des pâtes généreuses avec sauce, herbes fraîches et parmesan.
+715	Power bowl poulet et riz
+716	Bowl de riz avec poulet, légumes et sauce épicée.
+717	Saisis un code-barres valide de 8 à 14 chiffres.
+718	Recherche du produit {} …
+719	Produit introuvable
+720	Erreur réseau
+721	La base de données n’a pas de nom pour ce produit
+722	Paquet de {} {} trouvé, paquet entier choisi.
+723	La taille du paquet manque. Saisis-la une fois et MFit la retiendra.
+724	Valeurs nutritionnelles ajoutées.
+725	Aucune valeur nutritionnelle disponible.
+726	Pas de données complètes pour ce code-barres. Vérifie les chiffres ou saisis les valeurs toi-même. ({})
+727	Saisis d’abord un code-barres valide et une taille de paquet en g ou ml.
+728	Taille du paquet enregistrée. MFit l’utilisera au prochain scan de ce produit.
+729	Ce navigateur ne peut pas utiliser l’appareil photo. Saisis le code-barres.
+730	Garde tout le code-barres dans l’image
+731	Passe lentement l’appareil sur le code-barres et tiens-le immobile jusqu’à ce que l’image soit nette.
+732	Allumer la lampe
+733	Fermer le scanner
+734	Éteindre la lampe
+735	Cet appareil ou ce navigateur ne peut pas allumer la lampe.
+736	Impossible de charger le scanner
+737	Code-barres trouvé : {}. Chargement du produit …
+738	Impossible de lancer le scanner
+739	de-AT
+740	Objectif du jour : {} pas
+741	Pas ajoutés à la main.
+742	Ce navigateur n’a pas de capteur de mouvement. Saisis tes pas à la main.
+743	L’accès aux mouvements n’a pas été autorisé.
+744	Le podomètre tourne. Garde MFit ouvert et ton iPhone dans ta poche.
+745	Arrêter le podomètre
+746	Podomètre arrêté
+747	Podomètre en pause.
+748	Aucun poids noté pour l’instant.
+749	Saisis un poids valide.
+750	Saisis un aliment et une quantité.
+751	Saisis une quantité entre 1 et 5000 ml.
+752	Supprimer l’entrée
+753	Pas encore d’eau notée. Chaque entrée apparaîtra ici.
+754	Objectif du jour : {} kcal
+755	restants
+756	Objectif : {} g
+757	Repère : moins de {} g de sucres libres ou ajoutés
+758	le moins possible
+759	g de protéines
+760	Rien de noté ce jour-là pour l’instant.
+761	jours
+762	Entrées
+763	Une semaine complète notée. Super !
+764	Rien de noté cette semaine. Commence simplement par ton prochain repas.
+765	jours sur 7 notés. Pas besoin que ce soit parfait.
+766	sur {} jours notés
+767	‹ Jour
+768	‹ Semaine
+769	‹ Mois
+770	‹ Année
+771	Jour ›
+772	Semaine ›
+773	Mois ›
+774	Année ›
+775	Noté
+776	Non noté
+777	Entrées de ce jour
+778	g de protéines / 100 g ou portion
+779	Utiliser
+780	♥ Favoris
+781	IDÉES
+782	IDÉE REPAS MFIT
+783	Retirer des favoris
+784	Ajouter aux favoris
+785	Aucune recette trouvée
+786	Change ta recherche ou essaie un autre filtre.
+787	Réinitialiser les filtres
+788	Bowl de skyr protéiné
+789	Mélange le skyr jusqu’à ce qu’il soit crémeux, puis ajoute des fruits rouges et ce que tu aimes.
+790	min
+791	Sucré
+792	Pancakes à la banane
+793	Écrase la banane et mélange-la avec l’œuf et, si tu veux, des flocons d’avoine. Fais cuire par portions dans une poêle antiadhésive.
+794	Œufs brouillés aux légumes
+795	Coupe et fais revenir les légumes. Bats les œufs, ajoute-les et laisse-les prendre.
+796	Salé
+797	Poêlée poulet et riz
+798	Fais cuire le riz. Cuis bien le poulet à cœur, fais revenir les légumes et mélange avec le riz.
+799	Pâtes au thon
+800	Fais cuire les pâtes. Égoutte le thon et mélange-le avec les légumes et un peu d’eau de cuisson.
+801	Poêlée lentilles et tomates
+802	Fais revenir l’oignon et les légumes, ajoute lentilles et tomates et cuis jusqu’à ce que les lentilles soient tendres. Les lentilles précuites demandent moins de temps.
+803	Bowl pommes de terre et fromage blanc
+804	Cuis les pommes de terre à l’eau ou au four. Mélange le fromage blanc avec un peu de yaourt et des herbes et sers avec.
+805	Poêlée tofu et légumes
+806	Coupe le tofu en dés et fais-le dorer. Ajoute les légumes, cuis-les juste tendres et assaisonne de sauce soja si tu veux.
+807	Curry de pois chiches
+808	Fais revenir l’oignon, ajoute pois chiches et légumes. Laisse mijoter avec des tomates ou du lait de coco et assaisonne.
+809	rassasiant
+810	Toast avocat et œuf
+811	Fais griller le pain, écrase l’avocat et étale-le dessus. Ajoute un œuf au plat ou dur si tu veux.
+812	Bowl couscous et légumes
+813	Fais gonfler le couscous dans l’eau chaude. Coupe les légumes en dés, mélange et ajoute de la feta ou des pois chiches si tu veux.
+814	Porridge aux flocons d’avoine
+815	Fais mijoter un peu les flocons d’avoine dans du lait ou de l’eau en remuant. Ajoute des fruits et du skyr si tu veux.
+816	Tartine tomate mozzarella
+817	Garnis le pain de tomate et de mozzarella, assaisonne et passe un peu au four si tu veux.
+818	Bowl saumon et riz
+819	Fais cuire le riz. Cuis bien le saumon à cœur et sers-le sur le riz avec des légumes.
+820	Saisis d’abord tes ingrédients, par exemple : œufs, riz, skyr, tomates.
+821	Pas encore de recette. Essaie des ingrédients simples séparés par des virgules, p. ex. « œufs, riz, tomates ».
+822	idées de recettes
+823	Trié selon ce que tu as déjà
+824	Tu as
+825	Il manque
+826	Tu as tout l’essentiel !
+827	Saisis un âge, une taille et un poids valides.
+828	Tes repères approximatifs
+829	Maintien : {} kcal/jour
+830	Objectif : {} kcal/jour
+831	Protéines : {} g/jour
+832	Pas : environ {} par jour
+833	Métabolisme de base (estimé) : {} kcal
+834	Tu as moins de 18 ans, ton corps grandit encore. C’est pourquoi MFit ne prévoit pas de déficit calorique pour « perdre du gras ». Si ton poids te préoccupe, parles-en à un médecin ou à un diététicien du sport.
+835	Ce sont des estimations pour commencer, pas des règles exactes. Ajuste-les doucement selon ton énergie, tes performances et la tendance à long terme.
+836	Profil et objectifs enregistrés.
+837	Quelques infos pour commencer.
+838	Tu gardes le contrôle.
+839	Skyr mangue
+840	Fromage blanc
+841	Yaourt grec
+842	Yaourt nature
+843	Pudding protéiné
+844	Yaourt protéiné
+845	Cottage cheese
+846	Lait
+847	Lait d’avoine
+848	Cacao
+849	Œufs
+850	Blanc de dinde
+851	Bœuf
+852	Saumon
+853	Thon
+854	Jambon
+855	Fromage
+856	Fromage frais
+857	Tofu
+858	Lentilles
+859	Pois chiches
+860	Haricots
+861	Riz
+862	Riz basmati
+863	Riz complet
+864	Pâtes
+865	Pâtes complètes
+866	Muesli
+867	Pain
+868	Pain de mie
+869	Petit pain
+870	Petit pain complet
+871	Bâtonnet bretzel
+872	Bretzel
+873	Wrap
+874	Tortilla
+875	Tomates
+876	Poivron
+877	Carottes
+878	Pommes de terre
+879	Patates douces
+880	Salade
+881	Épinards
+882	Maïs
+883	Petits pois
+884	Noix
+885	Chocolat
+886	Galettes de riz
+887	Popcorn
+888	Pizza
+889	Frites
+890	Sushi
+891	Thé glacé zéro
+892	Café
+893	Boisson énergisante
+894	Boisson isotonique
+895	Skyr à boire
+896	Boisson protéinée
+897	Riz au lait
+898	Semoule au lait
+899	Pudding
+900	Porridge
+901	Pain croustillant
+902	Moutarde
+903	Jambon de dinde fermier
+904	Jambon de dinde en tranches
+905	Jambon de dinde reconstitué
+906	Blanc de dinde en tranches
+907	Blanc de poulet en tranches
+908	Jambon de poulet fermier
+909	Jambon de Forêt-Noire
+910	Jambon cuit
+911	Jambon de Parme
+912	Jambon cru
+913	Extrawurst piquante
+914	Saucisse polonaise
+915	Saucisse Krakauer
+916	Saucisse de dinde
+917	Salami doux
+918	Salami piquant
+919	Salami maison
+920	Saucisson au jambon
+921	Pain de viande
+922	Saucisses de Francfort
+923	Saucisses de poulet
+924	Butterkäse en tranches
+925	Gouda en tranches
+926	Emmental en tranches
+927	Fromage à toast
+928	Parmesan râpé
+929	Pain protéiné
+930	Pain d’épeautre
+931	Pita
+932	Petit pain pizza
+933	Petit pain au fromage
+934	Petit pain jambon fromage
+935	Porc
+936	Cuisse de poulet
+937	Filet de poulet
+938	Émincé de poulet
+939	Filet de dinde
+940	Bacon
+941	Purée de pommes de terre
+942	Couscous
+943	Quinoa
+944	Boulgour
+945	Polenta
+946	Spätzle
+947	Tortellinis
+948	Lasagnes
+949	Pesto
+950	Haricots rouges
+951	Haricots blancs
+952	Lentilles corail
+953	Chou-fleur
+954	Chou
+955	Asperges
+956	Olives
+957	Melon
+958	Noix de pécan
+959	Cacahuètes
+960	Pâte de fruits à tartiner
+961	Galettes de maïs
+962	Boisson protéinée vanille
+963	Boisson protéinée chocolat
+964	Lait sans lactose
+965	Café glacé
+966	Jus de pomme pétillant
+967	Jus d’orange frais
+968	Mayonnaise
+969	Mayonnaise allégée
+970	Sauce barbecue
+971	Vinaigre balsamique
+972	Crème aigre
+973	Crème à fouetter
+974	Levure maltée
+975	Bouillon de légumes
+976	Catalogue
+977	Tes entrées
+978	Aliments
+979	Pommes
+980	Aliments courants
+981	Utilisés récemment
+982	Pas encore de suggestions. Tu peux saisir le produit toi-même.
+983	Produit
+984	Recherches fréquentes
+985	Marque
+986	pièce
+987	Valeurs moyennes remplies comme estimation. Ajuste la quantité si tu veux.
+988	Aucune valeur enregistrée pour cet aliment. Ajoute-les toi-même ou scanne le code-barres.
+989	Produit ajouté. Compare-le avec l’emballage.
+990	Format de sauvegarde non valide.
+991	La sauvegarde ne contient pas de données MFit valides.
+992	Une clé de sauvegarde est trop longue.
+993	La sauvegarde dépasse 4 Mo et n’a pas été restaurée par sécurité.
+994	MFit Performance
+995	Impossible de vérifier la sauvegarde de sécurité. Tes données n’ont pas changé.
+996	Impossible de vérifier entièrement les données restaurées.
+997	La restauration a échoué et MFit n’a pas pu revenir en arrière automatiquement. N’efface pas les données de ton navigateur. La sauvegarde de sécurité est toujours là.
+998	Restauration annulée. Tes données sont comme avant. Raison
+999	Sauvegarde non enregistrée. Touche encore et choisis « Enregistrer dans Fichiers ».
+1000	Sauvegarde créée : {} éléments enregistrés. Garde le fichier en lieu sûr.
+1001	Impossible de créer la sauvegarde. Vérifie l’espace libre.
+1002	Le fichier dépasse 5 Mo et n’a pas été ouvert.
+1003	Sauvegarde MFit non valide
+1004	Restaurer la sauvegarde du {} ? MFit enregistre d’abord tes données actuelles.
+1005	date inconnue
+1006	Sauvegarde restaurée. Tes données précédentes sont gardées comme sauvegarde de sécurité sur cet appareil. MFit redémarre …
+1007	La sauvegarde n’a pas pu être restaurée : {}.
+1008	Le fichier n’a pas pu être lu.
+1009	Pas encore de sauvegarde de sécurité sur cet appareil.
+1010	La sauvegarde de sécurité locale n’est pas valide.
+1011	Restaurer la sauvegarde de sécurité locale du {} ? Tes données MFit actuelles seront remplacées.
+1012	Sauvegarde de sécurité restaurée. MFit redémarre …
+1013	La sauvegarde de sécurité n’a pas pu être restaurée
+1014	pas de prix indicatif
+1015	Les réglages push n’ont pas pu être synchronisés
+1016	Actif
+1017	Les notifications push sont activées.
+1018	Les vérifications se font quand l’appli est ouverte.
+1019	Notification
+1020	C’est l’heure de boire
+1021	Tu as noté environ {} ml jusqu’ici. Bois si tu as soif et ajoute-le.
+1022	Repas pas encore noté
+1023	Tu n’as pas encore noté {} aujourd’hui. Si tu as déjà mangé, ajoute-le.
+1024	Service push injoignable ({}).
+1025	Impossible d’enregistrer l’autorisation de cet appareil.
+1026	Europe/Vienna
+1027	Les notifications push ont besoin d’une connexion HTTPS sécurisée.
+1028	Notifications non autorisées. Vérifie les réglages de ton appareil.
+1029	Configuration du push …
+1030	Le service en arrière-plan n’a pas démarré à temps. Ferme complètement MFit et rouvre-le.
+1031	La clé push publique manque sur le serveur.
+1032	Le push n’a pas pu être configuré
+1033	Erreur inconnue
+1034	Saisis exercice, séries, répétitions et une charge valide.
+1035	Développé couché
+1036	Développé épaules
+1037	Élévations latérales
+1038	Extensions triceps poulie
+1039	Triceps
+1040	Tirage vertical
+1041	Rowing
+1042	Face pulls
+1043	Curls biceps
+1044	Biceps
+1045	Squats
+1046	Jambes
+1047	Presse à cuisses
+1048	Leg curl
+1049	Mollets debout
+1050	Mollets
