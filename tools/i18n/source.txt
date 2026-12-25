@@ -6473,3 +6473,7 @@
 6473	Store brands by shop	Eigenmarken nach Laden
 6474	The product list is still loading. Tap again in a moment.
 6475	Billa, Spar, Hofer, Lidl and Penny: find them under “All” when you log food.
+6476	Now in Spanish too	Jetzt auch auf Spanisch
+6477	The whole app speaks Spanish. You can switch in the settings.
+6478	New 3D figures	Neue 3D-Figuren
+6479	Natural skin, hair, trainers and clearer muscles, in every exercise.

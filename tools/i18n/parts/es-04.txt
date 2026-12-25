@@ -1,0 +1,420 @@
+1301	Alimenta tu cuerpo. Respeta el proceso.
+1302	Más fuerte que ayer.
+1303	La constancia es tu superpoder.
+1304	Entrena con sentido. Recupera con orgullo.
+1305	El progreso pide paciencia. Sigue viniendo.
+1306	Tu único rival es tu última sesión.
+1307	Crea hábitos. Crea fuerza. Crea confianza.
+1308	Sin atajos. Solo trabajo inteligente.
+1309	Haz que hoy cuente.
+1310	Toca para abrir
+1311	Ajustes guardados.
+1312	Ajustes personales de la app
+1313	Datos personales y objetivos de entreno
+1314	Colores y apariencia
+1315	Recordatorios y check-ins
+1316	Tu historial de peso
+1317	Guardar y restaurar datos
+1318	Privacidad y control de datos
+1319	Consejos y sugerencias
+1320	Atlas muscular
+1321	Vista frontal y trasera
+1322	Toca un grupo muscular
+1323	Tipo de entreno, objetivo y plan semanal
+1324	Ejercicios y grupos musculares
+1325	Busca, elige o añade tus propios ejercicios
+1326	Registrar entreno
+1327	Introduce series, repeticiones y pesos
+1328	Empuje, tirón, piernas y tren superior
+1329	Descansos entre tus series
+1330	Volumen de entreno y sesiones
+1331	Progreso y mejores marcas
+1332	Historial de peso y récords personales
+1333	Volumen de entreno semanal
+1334	Sueño, agujetas y energía
+1335	Qué comer antes y después de entrenar
+1336	Más datos de entreno
+1337	Información adicional
+1338	Instalar app
+1339	Instalada
+1340	MFit se ha instalado como app web.
+1341	Instalación iniciada.
+1342	La instalación no se ha iniciado.
+1343	Ahora mismo no se puede instalar en este navegador.
+1344	En iPhone o iPad: toca «Compartir» en Safari y elige «Añadir a pantalla de inicio». Si usas otro navegador, abre primero esta página en Safari.
+1345	Abre el menú del navegador (⋮ o Compartir) y elige «Instalar» o «Añadir a pantalla de inicio».
+1346	En línea
+1347	Sin conexión
+1348	Modo sin conexión disponible
+1349	No compatible
+1350	En el navegador
+1351	Modo sin conexión: no disponible
+1352	Modo sin conexión activo
+1353	Preparando el modo sin conexión
+1354	Aún no activo
+1355	No se ha podido comprobar el modo sin conexión
+1356	Conexión segura
+1357	Entorno del navegador no seguro
+1358	Hay conexión a internet
+1359	Sin conexión a internet
+1360	ℹ Los datos se guardan en este navegador
+1361	KB
+1362	MB
+1363	No disponible
+1364	día registrado
+1365	días registrados
+1366	Sin registros de nutrición
+1367	Entreno registrado
+1368	Sin entreno
+1369	Primer valor guardado
+1370	Registra entreno, comida y recuperación, y MFit lo reúne todo aquí.
+1371	Has registrado comida {} días y has entrenado {} días. Busca un ritmo que deje espacio a la recuperación.
+1372	Tu entreno está registrado. Añade algo de comida para verlo completo.
+1373	Tu comida está registrada. Añade tus entrenos para comparar ambos.
+1374	use strict
+1375	HERRAMIENTAS MFIT PERFORMANCE
+1376	Proteína de los últimos siete días
+1377	Tus últimos siete días, solo según lo que has registrado.
+1378	Ø calorías
+1379	Ø proteína
+1380	Días registrados
+1381	Proteína al día
+1382	gramos
+1383	Tu análisis aparece aquí cuando registres algo.
+1384	Análisis de nutrición
+1385	p. ej., bol de skyr
+1386	Guarda las comidas que repites y añádelas con un toque. Los valores salen de tu registro actual.
+1387	Nombre de la comida
+1388	Guardar registro actual como favorito
+1389	Comidas favoritas
+1390	Volumen de entreno de los últimos siete días
+1391	Carga de entreno y mejores marcas de tus entrenos.
+1392	Entrenos
+1393	Series efectivas
+1394	Volumen
+1395	Volumen de entreno
+1396	El volumen es series × repeticiones × peso. Es una guía aproximada de cuánto has hecho. Las máquinas y los ejercicios con peso corporal son difíciles de comparar.
+1397	Ponte objetivos semanales que puedas cumplir de verdad. MFit cuenta lo que registras. No tiene que ser perfecto.
+1398	entrenos por semana
+1399	Sesiones
+1400	Registrar nutrición
+1401	Guardar objetivos semanales
+1402	Objetivos semanales y nivel
+1403	Aún no hay datos de nutrición de los últimos siete días.
+1404	Tu media de proteína está por debajo de tu objetivo. Revisa tus registros y reparte la proteína a lo largo del día.
+1405	En los días registrados has tomado {} g de proteína de media. Mira si encaja con lo que necesitas.
+1406	Tus pesos registrados más altos
+1407	rep.
+1408	Aún no hay ejercicios con peso. Los ejercicios con peso corporal no aparecen aquí.
+1409	Registrar nutrición
+1410	NIVEL
+1411	XP
+1412	XP para el nivel
+1413	Entreno 30 XP
+1414	Nutrición 5 XP
+1415	Check-in 10 XP
+1416	Importar
+1417	Aún no hay favoritos. Introduce primero un alimento y guárdalo como plantilla.
+1418	Introduce primero un alimento, una cantidad y un nombre.
+1419	Favorito guardado en este dispositivo.
+1420	El almacenamiento está lleno. Crea antes una copia de seguridad.
+1421	Cerrar
+1422	Listo para apretar
+1423	Entrena como siempre
+1424	Hoy con calma
+1425	s
+1426	Un paseo o algo de movimiento suave es opcional.
+1427	Calistenia y core
+1428	Elegir día
+1429	comida registrada
+1430	Entreno en marcha
+1431	de {} series hechas
+1432	Entrenado hoy
+1433	Entrenado
+1434	kg levantados
+1435	Otra sesión
+1436	Entreno de hoy
+1437	Empezar entreno libre
+1438	Aún no hay plan
+1439	Empieza un entreno libre o crea un plan semanal.
+1440	aprox. {} min
+1441	Empezar entreno
+1442	¿Aún despierto?
+1443	Buenos días
+1444	Hola
+1445	Vamos
+1446	Buenas noches
+1447	Planea hoy un entreno que encaje con tu energía y tu recuperación.
+1448	Abrir calendario
+1449	Objetivo diario
+1450	Preparación
+1451	de {} l
+1452	de {} sesiones
+1453	Peso
+1454	Pasos hoy
+1455	Comidas
+1456	Resumen
+1457	Días seguidos con algo registrado
+1458	días seguidos
+1459	kcal restantes
+1460	kcal por encima del objetivo
+1461	¿Qué encaja hoy?
+1462	Check-in rápido
+1463	Sin check-in
+1464	añadir ml de agua
+1465	Esta semana
+1466	semana pasada {} kg
+1467	añadir
+1468	Aún nada registrado
+1469	Ayer
+1470	Día anterior
+1471	Día siguiente
+1472	objetivo en kcal
+1473	Código de barras
+1474	Crea tu plato
+1475	por encima del objetivo
+1476	Bebidas y más
+1477	editar
+1478	borrar
+1479	Igual que ayer
+1480	Guardar como comida
+1481	¿Cómo estás hoy?
+1482	Sueño
+1483	Guardar check-in
+1484	Cómo se calcula: el sueño cuenta un 40 %, la energía un 35 % y tener pocas agujetas un 25 %. Es una guía aproximada, no una valoración médica.
+1485	h
+1486	Check-in guardado
+1487	Registrar peso
+1488	Peso en kg
+1489	Guardar
+1490	Los altibajos de un día a otro son normales. Lo que cuenta es la tendencia de varias semanas.
+1491	Introduce un peso entre 25 y 300 kg.
+1492	Peso guardado
+1493	Pasos totales
+1494	Una app web no puede leer Apple Health ni Google Fit. Mira allí tus pasos e introdúcelos aquí.
+1495	Introduce un número de pasos válido.
+1496	Pasos guardados
+1497	Correr
+1498	Ciclismo
+1499	Fútbol
+1500	Natación
+1501	Caminar
+1502	Registrar cardio
+1503	Distancia (km)
+1504	Revisa la duración y la fecha.
+1505	Sesión guardada
+1506	Comida
+1507	ml de agua
+1508	Check-in
+1509	Pasos
+1510	Preguntar al coach
+1511	Añadir rápido
+1512	Extensión de tríceps en polea
+1513	Sentadilla
+1514	Plan de hoy
+1515	{} min de estiramientos primero
+1516	Prepara tu semana en «Plan».
+1517	Mis plantillas
+1518	Nueva plantilla
+1519	Plantillas listas
+1520	Sesiones recientes
+1521	Calendario
+1522	Más registros
+1523	Ir a la sección
+1524	Plantillas
+1525	Calentar y estirar
+1526	Estirar
+1527	Circuitos e intervalos
+1528	Circuito
+1529	Skills
+1530	Editar
+1531	Crea tu propio entreno o guarda tus ejercicios como plantilla al terminar.
+1532	Repetir
+1533	Tus entrenos terminados aparecen aquí. Repite cualquiera con un toque.
+1534	Prepara primero tu plan semanal abajo.
+1535	Plan de «Hoy» cambiado
+1536	Plan activo
+1537	días de plan
+1538	Calistenia
+1539	Propio
+1540	Evolución de {} a
+1541	semanas de actividad
+1542	Elegir ejercicio
+1543	Máximo estimado (1RM)
+1544	Mejor serie
+1545	Calculado con tus pesos y repeticiones. Es una estimación, no un test de máximo.
+1546	Aún no hay valores de este ejercicio.
+1547	Tras tu primer entreno verás cómo crece tu fuerza en cada ejercicio.
+1548	min esta semana
+1549	km esta semana
+1550	Registrar sesión
+1551	Borrar sesión
+1552	Registra carreras, salidas en bici o fútbol. También cuentan para tu objetivo semanal.
+1553	kg de peso
+1554	Abrir coach
+1555	Abrir ajustes
+1556	Instalar como app
+1557	Sin barra del navegador y MFit a pantalla completa
+1558	Abre MFit en Safari.
+1559	Toca el icono de compartir abajo (cuadrado con una flecha hacia arriba).
+1560	Elige «Añadir a pantalla de inicio» y luego «Añadir».
+1561	A partir de ahora, abre MFit desde el icono nuevo.
+1562	Sin barra del navegador y MFit a pantalla completa.
+1563	Instalar ahora
+1564	Abre el menú del navegador.
+1565	Elige «Instalar app» o «Añadir a pantalla de inicio».
+1566	Importante
+1567	En el iPhone, la app instalada tiene su propio almacenamiento. Descarga antes una copia y luego restáurala en la app en Ajustes, Privacidad y datos.
+1568	Ocultar aviso
+1569	Usar MFit como app
+1570	Pantalla completa, sin barra del navegador
+1571	Instalar
+1572	ml de agua añadidos
+1573	Entreno libre
+1574	Sesión borrada
+1575	Iniciar sesión
+1576	Crear cuenta
+1577	Ocultar
+1578	Mostrar
+1579	MFit está ahora en la versión
+1580	Rodilla
+1581	Muñeca
+1582	Codo
+1583	Tobillo
+1584	Cadera e ingle
+1585	Sentadilla (peso corporal)
+1586	Sentadilla búlgara
+1587	Flexiones en pica
+1588	Flexiones escapulares
+1589	Dead bug
+1590	Plancha lateral
+1591	Crunches
+1592	Hollow hold recogido
+1593	Basculación pélvica
+1594	Marcha con rodillas dobladas
+1595	Antebrazos
+1596	En lugar de: {}.
+1597	Sin material
+1598	Para si notas un dolor agudo. Si hay mucha hinchazón o entumecimiento, tras un accidente o si no puedes apoyar el peso, ve al médico de inmediato. MFit no puede diagnosticar nada.
+1599	Algo me duele
+1600	¿Qué zona cuidamos? Antes de cada entreno, MFit cambia los ejercicios que la cargan.
+1601	lleva marcado dos semanas o más. Si no mejora, ve al médico o al fisio.
+1602	Guardado. MFit adaptará tus entrenos.
+1603	Genial, todo normal otra vez.
+1604	Entreno en la habitación
+1605	Tren superior en la habitación
+1606	Pecho, hombros, abdominales
+1607	Piernas sin ruido
+1608	Silencioso, sin saltos
+1609	minutos de core
+1610	Para esto siempre hay tiempo
+1611	Modo viaje
+1612	¿Sin gimnasio cerca? MFit cambia los ejercicios con material por otros silenciosos, sin material ni saltos.
+1613	Modo viaje activado
+1614	Para todos los entrenos hasta que lo desactives
+1615	¿Hasta cuándo? (opcional)
+1616	Empezar ya
+1617	La fecha ya ha pasado.
+1618	El modo viaje está activado. ¡Buen viaje!
+1619	El modo viaje está desactivado.
+1620	Ideal para hoy
+1621	Cambiar ejercicios
+1622	Cuidando ahora
+1623	Rodilla, hombro, espalda
+1624	Está activado
+1625	Hasta
+1626	Hasta que lo desactives
+1627	Entrenar en el hotel
+1628	Partido
+1629	Entreno de equipo
+1630	Evento
+1631	Entreno de fuerza
+1632	Lun
+1633	Mar
+1634	Mié
+1635	Jue
+1636	Vie
+1637	Sáb
+1638	Dom
+1639	Día de entreno
+1640	Borrar evento
+1641	De tu plan de día de partido
+1642	Previsto: día de descanso
+1643	Previsto
+1644	Ningún entreno registrado.
+1645	kcal, {} g de proteína registrados
+1646	Añadir evento
+1647	Abrir día
+1648	Evento borrado
+1649	Deshacer
+1650	p. ej., partido en casa
+1651	Hora (si la sabes)
+1652	Descripción
+1653	Elige un día.
+1654	Evento guardado
+1655	Editar entreno
+1656	Duración en minutos
+1657	Añadir ejercicio
+1658	Borrar entreno
+1659	rep. / s
+1660	Añade los ejercicios que has hecho.
+1661	Entreno borrado
+1662	Añade al menos un ejercicio.
+1663	Entreno actualizado
+1664	Entreno añadido
+1665	Mañana
+1666	Empuje + base del pino
+1667	Mantén los brazos rectos. Separa y junta los omóplatos con control.
+1668	Pino en la pared
+1669	pecho hacia la pared
+1670	Sube solo hasta donde tengas control. Manos a la anchura de los hombros, brazos rectos, empuja hacia arriba con los hombros. Descansa 2–3 minutos.
+1671	Apoyo en paralelas
+1672	Sostente sobre las barras. Brazos rectos, cuello largo, hombros estables. Para cuando se te suban los hombros o empieces a temblar.
+1673	Mantén el cuerpo recto, aprieta abdomen y glúteos, codos hacia atrás en ángulo.
+1674	Cadera alta, baja la cabeza entre las manos con control. Sáltatelo si te duelen los hombros.
+1675	Túmbate boca arriba con las rodillas dobladas. Al soltar el aire, bascula suavemente la pelvis y presiona la zona lumbar contra el suelo. Mantén cada repetición unos 3 segundos.
+1676	Túmbate boca arriba con las rodillas dobladas. Activa un poco el abdomen y levanta un pie cada vez unos centímetros sin mover la pelvis.
+1677	Rodillas dobladas, levanta solo un poco los hombros. Mantén la zona lumbar en el suelo y sigue respirando. Hazlo más fácil en cuanto se despegue la espalda.
+1678	Tirón + preparación del muscle-up
+1679	Suspensión activa asistida
+1680	Agarra la barra y apoya ligeramente los pies en un cajón o en el suelo para quitar peso. Activa los hombros sin encogerlos. Para si duele.
+1681	Dominadas escapulares
+1682	Mantén los brazos rectos y eleva un poco el cuerpo moviendo solo los omóplatos.
+1683	Dominadas estrictas
+1684	Sube sin balancearte. Cuenta solo las repeticiones controladas y para con 2 en reserva.
+1685	Dominadas explosivas
+1686	Sube rápido, pero solo tanto como permita tu técnica. No llegues al fallo.
+1687	Remo australiano
+1688	Mantén el cuerpo recto y lleva el pecho a la barra con control.
+1689	Elevación de rodillas colgado
+1690	Sube las rodillas sin balancearte. Para cuando se cansen el agarre o los hombros.
+1691	Dead bug con toque de talón
+1692	Túmbate boca arriba con las piernas a 90 grados. Toca despacio el suelo con un talón y vuelve. Mantén la zona lumbar abajo y baja solo hasta donde controles.
+1693	Farmer hold / paseo del granjero
+1694	Coge dos mancuernas ligeras. De pie y erguido, agarra fuerte y camina despacio o aguanta. Hombros relajados, muñecas rectas. Déjalas antes de que falle el agarre.
+1695	Piernas + estabilidad del core
+1696	Sentadillas búlgaras
+1697	por pierna
+1698	Apoya el pie de atrás en un escalón bajo. Baja en 2–3 segundos, rodilla delantera alineada con el pie. Empieza con el peso corporal y baja solo hasta donde estés estable y sin dolor.
+1699	Pistol squat asistida a cajón
+1700	Agárrate a algo estable con una mano y siéntate en un cajón o banco alto. Elige una altura en la que rodilla y pie estén firmes. No fuerces la profundidad.
+1701	Curl nórdico
+1702	asistido, recorrido parcial
+1703	Pon algo blando bajo las rodillas y sujeta los pies. Inclínate solo un poco hacia delante, frena con las manos y empuja para volver. Solo si los pies están bien sujetos y no duele nada.
+1704	Sujétate ligeramente a una barandilla o pared. Baja los talones, sube sobre la punta de los pies y aguanta 1 segundo. Sin rebotes.
+1705	A cuatro patas, estira despacio el brazo y la pierna contrarios. Mantén la pelvis quieta y no arquees la espalda. Aguanta un momento y vuelve.
+1706	Plancha lateral de rodillas
+1707	s por lado
+1708	Antebrazo bajo el hombro, rodillas dobladas en el suelo. Sube la cadera, mantén cabeza y torso alineados y sigue respirando. Para cuando pierdas la técnica.
+1709	Túmbate boca arriba con las piernas a 90 grados. Toca despacio el suelo con un talón y vuelve. Baja solo mientras la zona lumbar siga en el suelo.
+1710	Técnica de pino + tensión corporal
+1711	Posición de pica
+1712	Manos y pies en el suelo, cadera alta. Hombros activos, brazos rectos.
+1713	Plancha alta
+1714	Manos bajo los hombros, brazos rectos, abdomen y glúteos ligeramente activos.
+1715	Repite solo cuando estés fresco y puedas bajar con seguridad. No te fuerces a acercarte más a la pared.
+1716	En plancha alta, mueve los omóplatos con control. Los codos siguen rectos.
+1717	Estira despacio el brazo y la pierna contrarios. Mantén la zona lumbar en el suelo.
+1718	Tren superior + core
+1719	Dominadas
+1720	Repeticiones estrictas sin balanceo, 2 en reserva.

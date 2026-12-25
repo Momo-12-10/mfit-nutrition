@@ -41,7 +41,8 @@ window.dictionaries=dictionaries;
 /* v272: every language of the app. A new one needs a line here and its file mfit-i18n-xx.js; tools/i18n/build.cjs adds both, and only when it is complete. */
 const LANGS={
 en:['English','en-GB'],
-ru:['Русский','ru-RU']
+ru:['Русский','ru-RU'],
+es:['Español','es-ES']
 };
 const OWN=l=>l==='en'||l==='ru',META=l=>window.mfitI18nMeta?.[l]||{};
 function active(){let v=null;try{v=localStorage.getItem(key)}catch(e){}return v&&Object.prototype.hasOwnProperty.call(LANGS,v)?v:'de-AT'}

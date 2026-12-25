@@ -1,0 +1,480 @@
+4421	Pizza de champiñones
+4422	Pizza hawaiana
+4423	Pizza de atún
+4424	Pizza cuatro quesos
+4425	Porción de pizza
+4426	Espaguetis a la boloñesa
+4427	Espaguetis a la carbonara
+4428	Espaguetis con ajo y aceite
+4429	Penne arrabbiata
+4430	Pasta con salsa de tomate
+4431	Pasta con pesto
+4432	Pasta con atún
+4433	Lasaña boloñesa
+4434	Lasaña de verduras
+4435	Pasta al horno
+4436	Macarrones con queso
+4437	Ensalada de pasta
+4438	Chili con carne
+4439	Chili sin carne
+4440	Pollo con arroz
+4441	Pollo con arroz y verduras
+4442	Curry de pollo con arroz
+4443	Butter chicken
+4444	Pollo tikka masala
+4445	Curry tailandés con leche de coco
+4446	Curry de verduras
+4447	Curry de lentejas
+4448	Dal de lentejas
+4449	Sopa de lentejas
+4450	Minestrone
+4451	Sopa de tomate
+4452	Sopa de gulash
+4453	Sopa de pollo con fideos
+4454	Ramen
+4455	Pho
+4456	Sopa de miso
+4457	Fideos fritos con pollo
+4458	Fideos fritos con verduras
+4459	Pad thai
+4460	Pollo agridulce con arroz
+4461	Rollito de primavera
+4462	Rollito vietnamita fresco
+4463	Gyoza
+4464	Bibimbap
+4465	Poke bowl con salmón
+4466	Burrito de carne
+4467	Burrito de alubias
+4468	Taco de carne picada
+4469	Quesadilla
+4470	Nachos con queso
+4471	Fajita de pollo
+4472	Musaca
+4473	Gyros
+4474	Souvlaki
+4475	Paella
+4476	Ratatouille
+4477	Shakshuka
+4478	Quiche lorraine
+4479	Tarta flambeada
+4480	Börek de queso
+4481	Börek de carne
+4482	Verduras al horno
+4483	Curry de pescado
+4484	Salmón con verduras
+4485	Filete con patatas fritas
+4486	Ternera stroganoff
+4487	Ensalada de cuscús
+4488	Ensalada de quinoa
+4489	Ensalada de pollo
+4490	Ensalada César con pollo
+4491	Ensalada griega
+4492	Ensalada de atún
+4493	Caprese
+4494	Ensalada mixta sin aliño
+4495	Ensalada mixta con aliño
+4496	Ensalada de repollo
+4497	Ensalada coleslaw
+4498	Ensalada de pepino
+4499	Ensalada de tomate
+4500	Ensalada de salchicha
+4501	Ensalada de arroz
+4502	Hamburguesa
+4503	Hamburguesa con queso
+4504	Hamburguesa doble con queso
+4505	Hamburguesa de pollo
+4506	Hamburguesa vegetal
+4507	Perrito caliente
+4508	Bocadillo de salchicha Bosna
+4509	Kebab en pan
+4510	Dürüm kebab
+4511	Kebab al plato
+4512	Falafel en pan
+4513	Caja de kebab con patatas
+4514	Sándwich club
+4515	Sándwich de atún
+4516	Sándwich mixto
+4517	Wrap de pollo
+4518	Patatas de bolsa
+4519	Patatas de bolsa light
+4520	Chips de lentejas
+4521	Nachos de maíz
+4522	Ganchitos de cacahuete
+4523	Palitos salados
+4524	galleta salada
+4525	Palomitas saladas
+4526	Palomitas dulces
+4527	Palomitas sin grasa
+4528	Guisantes con wasabi
+4529	Chips de verduras
+4530	Snack de algas
+4531	Chocolate con leche
+4532	Chocolate negro 70 %
+4533	Chocolate 85 %
+4534	Chocolate blanco
+4535	Chocolate con frutos secos
+4536	Barrita de chocolate y caramelo
+4537	Barrita de chocolate y cacahuete
+4538	Barrita de barquillo y chocolate
+4539	Barrita de coco
+4540	Barquillos napolitanos
+4541	Ositos de goma
+4542	Regaliz
+4543	Nubes de azúcar
+4544	Caramelos duros
+4545	Galleta de mantequilla
+4546	Galleta integral
+4547	Galleta de chocolate
+4548	Galleta de avena
+4549	Galleta rellena de cacao
+4550	Cookie de chocolate
+4551	Brownie
+4552	Magdalena de chocolate
+4553	Magdalena de arándanos
+4554	Dónut glaseado
+4555	Bizcocho marmolado
+4556	Tarta de queso
+4557	Tarta de quark
+4558	Tarta de zanahoria
+4559	Tarta de manzana
+4560	Tarta de frutas
+4561	Tarta Selva Negra
+4562	Tiramisú
+4563	Panna cotta
+4564	Mousse de chocolate
+4565	Pan de plátano
+4566	Pastel de plátano
+4567	Pastelito de ponche
+4568	Plátano con chocolate
+4569	Baklava
+4570	Barrita de muesli
+4571	Barrita de frutos secos
+4572	Barrita de dátil y frutos secos
+4573	Proteína whey en polvo
+4574	Whey isolate en polvo
+4575	Caseína en polvo
+4576	Proteína vegana en polvo
+4577	Proteína de guisante en polvo
+4578	Batido de proteína con agua
+4579	Batido de proteína con leche 1,5 %
+4580	Bebida proteica lista
+4581	Barrita proteica
+4582	Barrita proteica baja en azúcar
+4583	Chips proteicos
+4584	Cookie proteica
+4585	Ganador de peso en polvo
+4586	Maltodextrina
+4587	Gel energético
+4588	Barrita energética
+4589	Creatina monohidrato
+4590	Agua mineral
+4591	Té sin azúcar
+4592	Infusión de frutas sin azúcar
+4593	Té con azúcar
+4594	Café solo
+4595	Espresso
+4596	Café americano con leche
+4597	Capuchino
+4598	Melange vienés
+4599	Latte macchiato
+4600	Flat white
+4601	Café helado con helado de vainilla
+4602	Vaso de café con leche frío
+4603	Chocolate caliente
+4604	Chai latte
+4605	Matcha latte
+4606	Cola
+4607	Cola Zero
+4608	Cola light
+4609	Refresco de naranja
+4610	Refresco de naranja sin azúcar
+4611	Refresco de limón
+4612	Refresco de hierbas
+4613	Refresco de hierbas sin azúcar
+4614	Tónica
+4615	Bitter lemon
+4616	Té helado de melocotón
+4617	Té helado de limón
+4618	Té helado sin azúcar
+4619	Bebida energética sin azúcar
+4620	Zumo de manzana
+4621	Zumo de manzana con agua con gas
+4622	Zumo de naranja
+4623	Zumo multivitaminas
+4624	Zumo de uva
+4625	Zumo de tomate
+4626	Zumo de zanahoria
+4627	Néctar de grosella
+4628	Néctar de albaricoque
+4629	Zumo de saúco con agua
+4630	Agua de coco
+4631	Smoothie de frutos rojos
+4632	Smoothie de mango
+4633	Smoothie verde
+4634	Batido de vainilla
+4635	Batido de chocolate
+4636	Kombucha
+4637	Sirope diluido 1:7
+4638	Cerveza sin alcohol
+4639	Cerveza de malta
+4640	Milka leche alpina
+4641	Milka avellanas enteras
+4642	Lila Pause fresa
+4643	Toblerone con leche
+4644	Ritter Sport leche alpina
+4645	Ritter Sport nougat
+4646	Ritter Sport avellanas enteras
+4647	Ritter Sport mazapán
+4648	Ritter Sport yogur
+4649	Lindt Lindor con leche
+4650	Lindt Excellence 70 %
+4651	Lindt Excellence 85 %
+4652	Conejo de oro Lindt con leche
+4653	Barrita Kinder
+4654	Kinder Chocolate
+4655	Kinder Sorpresa
+4656	Caramelos Nimm2
+4657	Caramelos Werther's Original
+4658	Barrita de muesli Corny chocolate
+4659	Corny Big cacahuete y chocolate
+4660	Barrita Nussini
+4661	Knoppers NutBar
+4662	Galletas Oreo
+4663	Galleta de mantequilla Leibniz
+4664	Barquillos napolitanos Manner
+4665	Barquillos Manner integrales
+4666	Barquillos Manner de limón
+4667	Casali ron y coco
+4668	Casali plátanos de chocolate
+4669	Bombón Mozart
+4670	Bombón Mozart Mirabell
+4671	Bensdorp chocolate con leche
+4672	Barrita Bobby
+4673	Castañas de chocolate Heindl
+4674	Dulce de merengue y chocolate Niemetz
+4675	Barquillo Manner Tortenecken
+4676	Ositos de oro Haribo
+4677	Patatas ácidas Haribo
+4678	Ruedas de regaliz Haribo
+4679	Gusanos ácidos Trolli
+4680	Conejo de orejas verdes Katjes
+4681	Caramelos masticables Maoam
+4682	Tiras masticables Fritt
+4683	Chupa Chups
+4684	Palomitas con sal
+4685	Palomitas de microondas con mantequilla
+4686	Algodón de azúcar
+4687	Almendras garrapiñadas
+4688	Patatas Kelly's clásicas
+4689	Patatas Kelly's paprika
+4690	Palitos salados Soletti
+4691	Patatas Funny-frisch húngaras
+4692	Patatas Funny-frisch con sal
+4693	Ganchitos de cacahuete Funny-frisch
+4694	Cheetos de queso
+4695	Tortita de arroz y chocolate
+4696	Cacahuetes tostados y salados
+4697	Frutos secos con wasabi
+4698	Snack de minisalami
+4699	Magnum almendra
+4700	Magnum doble caramelo
+4701	Cornetto fresa
+4702	Polo Twister
+4703	Polo Capri
+4704	Helado Kinder Bueno
+4705	Helado Snickers
+4706	Sándwich helado Oreo
+4707	Bola de helado de leche
+4708	Bola de helado de fruta
+4709	Café helado con nata
+4710	Patatas fritas McDonald's
+4711	McToast jamón y queso
+4712	Pastel de manzana McDonald's
+4713	Döner kebab
+4714	Dürüm döner
+4715	Lahmacun
+4716	Pide de queso
+4717	Panecillo con Leberkäse
+4718	Currywurst con salsa
+4719	Pizza margarita de restaurante
+4720	Pizza de salami de restaurante
+4721	Pizza de prosciutto de restaurante
+4722	Bubble tea con leche
+4723	Churros con azúcar
+4724	Dónut con glaseado de chocolate
+4725	Dr. Oetker Ristorante atún
+4726	Palitos de pescado Iglo
+4727	Espinacas a la crema Iglo
+4728	Lasaña boloñesa congelada
+4729	Croquetas de patata congeladas
+4730	Patatas gajo congeladas
+4731	Rollitos de primavera congelados
+4732	Raviolis en salsa de tomate en lata
+4733	Fideos instantáneos Yum Yum preparados
+4734	Cup Noodles preparados
+4735	Knödel dulce congelado
+4736	Knödel de albaricoque congelados
+4737	Kaiserschmarrn preparado
+4738	Strudel de manzana congelado
+4739	Strudel de quark congelado
+4740	Spätzle con queso preparados
+4741	Té helado Rauch melocotón
+4742	Barrita Barebells
+4743	Barrita proteica Corny
+4744	Ehrmann High Protein Pudding
+4745	Milbona High Protein Pudding
+4746	Yogur alto en proteína
+4747	Arroz con leche alto en proteína
+4748	Chips proteicos, bolsa
+4749	diente
+4750	rebanada
+4751	bola
+4752	cucharadita
+4753	cucharada
+4754	plato
+4755	bol
+4756	batido
+4757	taza
+4758	barrita
+4759	onza
+4760	fila
+4761	triángulo
+4762	trozos
+4763	caramelo
+4764	galleta
+4765	3 barquillos
+4766	gragea
+4767	tira
+4768	piruleta
+4769	Mediano
+4770	15 cm
+4771	grande
+4772	bolsa
+4773	Fruta seca
+4774	Pan y bollería
+4775	Leche y yogur
+4776	Aves
+4777	Ternera y vacuno
+4778	Cerdo y caza
+4779	Embutido y jamón
+4780	Pescado y marisco
+4781	Legumbres y soja
+4782	Bebidas vegetales y alternativas
+4783	Frutos secos y semillas
+4784	Untables y endulzantes
+4785	Grasas y aceites
+4786	Salsas y dips
+4787	Cocina austriaca
+4788	Platos
+4789	Comida rápida y snacks
+4790	Dulces
+4791	Nutrición deportiva
+4792	Bebidas
+4793	Chocolate y barritas
+4794	Dulces austriacos
+4795	Patatas de bolsa y snacks
+4796	Helado
+4797	Comida rápida
+4798	Congelados y platos preparados
+4799	Refrescos y energéticas
+4800	Proteína y fitness
+4801	Dormir también es entrenar.
+4802	Los músculos crecen en la cama. ¡Buenas noches!
+4803	La mejor serie que puedes hacer ahora: apagar la luz.
+4804	Mañana necesitarás esa energía. A la cama.
+4805	Hecho. Eso ya no te lo quita nadie.
+4806	Hoy has cumplido. Ahora come bien y relájate.
+4807	Gran trabajo. Empezar era lo más difícil.
+4808	Hecho por hoy. Tu cuerpo ya se está reconstruyendo.
+4809	Muy bien hecho. Mañana lo notarás.
+4810	Descansar forma parte del plan.
+4811	Hoy toca construir, no desgastar.
+4812	Tómatelo con calma. Mañana tendrás más energía.
+4813	Día de descanso: un paseo, dormir y buena comida.
+4814	Hoy es el día. Confía en tu entreno.
+4815	Día de partido. Cabeza clara, piernas frescas.
+4816	Calienta, respira, cumple.
+4817	Qué bien verte. Basta con empezar poco a poco.
+4818	¿Nuevo comienzo? Es el día perfecto.
+4819	Solo una serie. Luego ya veremos.
+4820	No empiezas de cero.
+4821	Todos los pros tuvieron un primer día.
+4822	Hoy es el día uno. Recuérdalo.
+4823	Empieza suave. Lo que importa es empezar.
+4824	Objetivo semanal cumplido. Desde aquí, todo es extra.
+4825	Semana en el bolsillo. Disfrútala.
+4826	Objetivo cumplido. Estás en racha.
+4827	El día es tuyo. A por él.
+4828	Primero agua, luego el mundo.
+4829	Despierto temprano. Va a ser un buen día.
+4830	Levantarte ha sido tu primera serie.
+4831	Veinte minutos son más que cero.
+4832	Tu móvil puede esperar. La mancuerna no.
+4833	La buena técnica es el nuevo peso.
+4834	Una repetición más que la última vez. No hace falta más.
+4835	La motivación llega haciendo.
+4836	No hace falta tener ganas. Solo empieza.
+4837	La fuerza se construye en días normales.
+4838	Haz hoy algo de lo que mañana estés orgulloso.
+4839	No hay momento perfecto. Solo este.
+4840	Hoy sudas, mañana sonríes.
+4841	No rendirte es tu superpoder.
+4842	Zapatillas puestas. Lo demás viene solo.
+4843	¿Una ronda más? Corta también cuenta.
+4844	El día aún no ha terminado.
+4845	Estira diez minutos y la noche está salvada.
+4846	Noche fuerte, sueño profundo.
+4847	Un entreno por delante de tu yo de ayer.
+4848	Ha sido duro y lo has logrado.
+4849	Bebe algo, come algo y siéntete orgulloso.
+4850	Otro entreno en la cuenta.
+4851	Así es la constancia.
+4852	Tu yo del futuro te lo agradece.
+4853	kcal
+4854	g
+4855	kg
+4856	mg
+4857	µg
+4858	ml
+4859	km
+4860	cm
+4861	horas
+4862	km/h
+4863	m
+4864	h
+4865	t
+4866	x
+4867	enero
+4868	febrero
+4869	marzo
+4870	abril
+4871	mayo
+4872	junio
+4873	julio
+4874	agosto
+4875	septiembre
+4876	octubre
+4877	noviembre
+4878	diciembre
+4879	{} de {}
+4880	{} de {} g
+4881	{} de {} kcal
+4882	{} a {}
+4883	Quitar {}
+4884	Registrar {}
+4885	{} registrado
+4886	Ver {}
+4887	Ver {} en 3D
+4888	Más {}
+4889	Menos {}
+4890	más
+4891	menos
+4892	Planificar {}
+4893	{} previsto
+4894	{} guardado
+4895	Empezar {}
+4896	{} hecho
+4897	{} pendiente
+4898	desde
+4899	{} desde {}
+4900	{} kg desde {}

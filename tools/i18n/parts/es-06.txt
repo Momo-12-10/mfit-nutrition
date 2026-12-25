@@ -1,0 +1,450 @@
+2151	Defensa
+2152	Centro del campo
+2153	Delantera
+2154	Editar partido
+2155	Nombre del equipo
+2156	Rival
+2157	Nosotros
+2158	Posición
+2159	¿Cómo de duro fue?
+2160	¿Qué salió bien?
+2161	¿Qué vas a mejorar?
+2162	Borrar partido
+2163	Partido borrado
+2164	Revisa el día.
+2165	Revisa los minutos.
+2166	Partido actualizado
+2167	Guardado. Ahora bebe bastante y come bien.
+2168	Partido guardado
+2169	Lo más preciso es que otra persona te cronometre en la meta. Al medir a mano, las diferencias de menos de 0,2 segundos son pura casualidad. Calienta bien antes.
+2170	Tiempo en segundos
+2171	Mejor tiempo {} m
+2172	km/h de media
+2173	Borrar tiempo
+2174	Otra vez
+2175	Ese tiempo no encaja con {} metros.
+2176	¡Nueva mejor marca!
+2177	Tiempo guardado
+2178	Tiempo borrado
+2179	Sprint, ligero
+2180	Coach MFit
+2181	MFit Free Coach
+2182	Cerrar chat
+2183	Pregunta algo o da una orden…
+2184	Mensaje
+2185	Respuestas directas en tu móvil
+2186	Enviar
+2187	Tu resumen actual: calorías: {} proteína: {} agua: {} fibra: {} días de entreno (7 días): {} peso: {} Estos valores salen de los registros que MFit muestra ahora mismo.
+2188	¡Hola! Puedo abrir secciones de MFit, resumir tus valores e iniciar las herramientas de planes. ¿Qué quieres hacer?
+2189	Resumen del día
+2190	¿Cómo van mis valores hoy?
+2191	Crea mi plan de entreno
+2192	Abrir nutrición
+2193	He abierto Nutrición. Introduce allí alimentos y cantidades y guárdalos. No guardo nada sin ti.
+2194	La sección de entreno está abierta.
+2195	La sección de recetas está abierta.
+2196	Tu lista de la compra está abierta.
+2197	He abierto la sección correcta. Si no la ves, usa el menú.
+2198	Los ajustes del plan de entreno están abiertos. Revisa tipo, objetivo, días y material, y luego toca «Crear mi plan de 7 días». No cambio datos de entreno por mi cuenta.
+2199	Abre Entreno e inicia allí el plan.
+2200	Tu plan de comidas de 7 días está abierto. Elige tus ajustes y toca «Crear mi semana».
+2201	Abre la lista de la compra y, allí, el plan de comidas de 7 días.
+2202	El temporizador de intervalos está resaltado en Entreno.
+2203	Abre Entreno y busca el temporizador de intervalos.
+2204	Soy el asistente gratuito de MFit. Puedo abrir secciones, resumir tus valores visibles e iniciar herramientas de planes. No puedo responder a cualquier pregunta como un gran modelo de lenguaje, y no guardo ni borro nada por mi cuenta.
+2205	No puedo diagnosticar molestias. Si el dolor es fuerte, va a más o no se va, ve al médico. Puedo abrir tus entrenos o el diario de síntomas.
+2206	Por seguridad no borro, reinicio ni restauro nada desde el chat. Usa la función de la app y revisa antes tu copia.
+2207	Aún no tengo una acción para eso. Puedo resumir tus valores o abrir secciones. Prueba: «¿Cómo van mis valores hoy?», «Abrir nutrición» o «Crear plan de entreno».
+2208	¡Hola! Pregúntame por tus valores o dime qué abro.
+2209	Plan de entreno
+2210	Lista de la compra
+2211	Abrir lista de la compra
+2212	Minutos de entreno
+2213	Correr y caminar
+2214	Series de fuerza
+2215	empieza el
+2216	último día
+2217	queda 1 día
+2218	quedan {} días
+2219	Amigo
+2220	de {} {} Abre en MFit o pégalo allí en «Pegar código»
+2221	Copiado. Pégalo en tu chat.
+2222	Compartir código
+2223	Copia el texto y envíaselo a tus amigos.
+2224	¿Cómo te llamas?
+2225	Tus amigos ven este nombre junto a tu puntuación.
+2226	Nombre o apodo
+2227	Tú
+2228	Retos con amigos
+2229	Nuevo reto
+2230	Pegar código
+2231	Crea un reto y envíaselo a tus amigos. Cada uno cuenta en su propia app.
+2232	¿Qué cuenta?
+2233	¿Cuánto dura?
+2234	Objetivo
+2235	Empezar reto
+2236	en {} días
+2237	Introduce un objetivo de 1 a {}.
+2238	No caben más de {} días de entreno.
+2239	Tus entrenos cuentan automáticamente. Verás la puntuación de tus amigos cuando te envíen su enlace. Los enlaces nuevos actualizan la lista.
+2240	Borrar reto
+2241	A fecha de
+2242	Enviar mis resultados
+2243	Invitar a amigos
+2244	Añadir extra ({})
+2245	Introduce un número.
+2246	Reto borrado
+2247	Ese código no funciona. Copia el enlace entero.
+2248	Ese es tu propio enlace
+2249	va por
+2250	Reto abierto
+2251	Invitación a un reto
+2252	hasta el {}.
+2253	Unirme
+2254	Ahora no
+2255	te invita
+2256	Copia el mensaje de tu amigo y pégalo aquí.
+2257	Enlace o código
+2258	Registra tu primer entreno con este ejercicio y MFit hará las cuentas.
+2259	Para un pronóstico hacen falta al menos 4 semanas con este ejercicio. Hasta ahora: {}.
+2260	Los números dicen que estás listo. Inténtalo descansado y con alguien que te asista.
+2261	Últimamente no hay progreso. Suelen ayudar una semana más suave, dormir más o pasos más pequeños.
+2262	Este objetivo aún queda lejos, así que un pronóstico no sería honesto todavía. Ponte un paso intermedio.
+2263	Si sigues así: entre {} y {} semanas más o menos. El progreso se frena con el tiempo, y es normal.
+2264	Objetivo cumplido
+2265	Ver
+2266	Objetivos de fuerza
+2267	Nuevo objetivo de fuerza
+2268	máximo estimado {} kg
+2269	aún nada registrado
+2270	Mejor
+2271	Ponte un objetivo, como 10 dominadas u 80 kg en press de banca. MFit te enseña cómo llegar.
+2272	Editar objetivo de fuerza
+2273	Con peso
+2274	Sin peso
+2275	Guardar objetivo
+2276	Elige algo que puedas lograr en 2 o 3 meses. Prueba repeticiones máximas solo descansado y con alguien que te asista.
+2277	Tu máximo estimado: {} kg
+2278	Tu mejor marca
+2279	Borrar objetivo
+2280	Objetivo borrado
+2281	Introduce un peso de hasta 600 kg.
+2282	Introduce un número que tenga sentido.
+2283	Eso ya lo has hecho. Apunta un poco más alto.
+2284	Objetivo guardado
+2285	¿Qué ejercicio?
+2286	HERRAMIENTA DE ENTRENO MFIT
+2287	Empezar / seguir
+2288	En pausa
+2289	Terminado
+2290	p. ej., tape
+2291	DÍA DE PARTIDO MFIT
+2292	Consejo: come lo de siempre, bebe con regularidad y duerme lo suficiente. No pruebes suplementos nuevos ni ninguna otra novedad el día de partido.
+2293	Zapatillas
+2294	Ropa deportiva
+2295	Botella de agua
+2296	Toalla
+2297	Espinilleras / equipación
+2298	Snack para después
+2299	Fecha no válida
+2300	Es la hora del partido
+2301	min para empezar
+2302	Estirar tres veces
+2303	Incluso tres minutos te hacen más flexible.
+2304	Beber 2 litros en 4 días
+2305	Beber lo suficiente ayuda a tu entreno.
+2306	Hacer cuatro check-ins
+2307	Notarás pronto cuándo necesitas un descanso.
+2308	Entrenar el core dos veces
+2309	Un core fuerte ayuda en todos los ejercicios.
+2310	Entrenar piernas dos veces
+2311	Son tus músculos más grandes.
+2312	Una sesión de cardio
+2313	Correr, bici o un partido: todo cuenta.
+2314	Terminar un circuito
+2315	Corto, rápido y genial para tu forma física.
+2316	Probar un ejercicio nuevo
+2317	Algo nuevo hace que entrenar siga siendo divertido.
+2318	Fruta o verdura en 4 días
+2319	Regístralo en el diario y cuenta.
+2320	Cumplir tu objetivo semanal
+2321	Entrena tantos días como habías previsto.
+2322	Misión semanal cumplida
+2323	Una vez
+2324	Dos veces
+2325	Tres veces
+2326	En un día
+2327	En {} días
+2328	Misión semanal
+2329	¡Hecho! La próxima empieza el lunes.
+2330	Hacerlo ahora
+2331	Otra misión
+2332	min de movilidad
+2333	Dormir antes de medianoche
+2334	Fruta o verdura en cada comida
+2335	Hábitos
+2336	Marca lo que te importa cada día, como dormir o la movilidad.
+2337	Elegir hábitos
+2338	Cambiar
+2339	Hábito propio
+2340	Con dos a cuatro basta. Cosas pequeñas que puedas hacer casi cada día.
+2341	Hasta 8 hábitos.
+2342	Tendencia de peso
+2343	Registra tu peso dos veces y verás aquí una tendencia suavizada. Los altibajos diarios por agua y comida importan menos.
+2344	Tendencia de peso de {} a {} kg
+2345	Los puntos son tus mediciones. La línea es la tendencia suavizada de los últimos 90 días.
+2346	kg en 4 semanas
+2347	Te faltan {} para tu objetivo semanal.
+2348	La semana está abierta. Elige un día para tu primer entreno.
+2349	Elige dos días fijos para la próxima semana. Los entrenos cortos también cuentan.
+2350	Has dormido {} horas de media. Dormir un poco más es lo que más te ayudaría ahora.
+2351	Has hecho mucho más que la semana anterior. Una semana algo más suave te vendrá bien.
+2352	Te faltaron {} para tu objetivo. Un entreno de 15 minutos también cuenta.
+2353	La próxima semana añade algo de trabajo para {}.
+2354	las piernas
+2355	la espalda
+2356	el pecho
+2357	Objetivo cumplido. ¡Sigue así!
+2358	semana pasada
+2359	Semana anterior
+2360	Semana siguiente
+2361	proteína al día
+2362	Nada registrado
+2363	Nuevos récords
+2364	Resumen del año
+2365	Tu
+2366	Resumen del mes
+2367	un coche pequeño
+2368	un elefante
+2369	un autobús
+2370	un camión cargado
+2371	una locomotora
+2372	Aún no hay registros de {}.
+2373	en números
+2374	Toca para seguir
+2375	minutos en movimiento
+2376	levantado en total
+2377	Pesa más o menos como
+2378	más fuerte
+2379	lo más entrenado
+2380	Correr, bici y más
+2381	insignia nueva
+2382	insignias nuevas
+2383	Así fue tu
+2384	Mi
+2385	Compartir imagen
+2386	Ver otra vez
+2387	Compartir esta página
+2388	Así fue tu año con MFit
+2389	tu ejercicio favorito
+2390	Entrenado en {}
+2391	tu mes más fuerte
+2392	tu día de entreno favorito
+2393	veces
+2394	semanas
+2395	entrenando sin parar
+2396	Tu racha más larga
+2397	en el campo
+2398	estirado y calentado
+2399	lo que más has comido
+2400	insignias ganadas
+2401	Mira lo que viene ahora
+2402	Imagen guardada
+2403	Tu imagen está lista. Toca compartir otra vez.
+2404	No se ha podido compartir la imagen.
+2405	duración
+2406	nuevo récord
+2407	nuevos récords
+2408	Vista previa de la imagen para compartir
+2409	La imagen se crea en tu móvil. No se sube nada.
+2410	¡Insignia nueva!
+2411	¡Insignias nuevas!
+2412	Objetivo cumplido: {}. ¡Lo has logrado de verdad!
+2413	Primer entreno
+2414	Objetivo semanal
+2415	semanas seguidas
+2416	toneladas levantadas
+2417	Entreno completo
+2418	grupos musculares en una semana
+2419	niveles de skills
+2420	niveles
+2421	Skill dominada
+2422	skill
+2423	km de cardio
+2424	Escucha a tu cuerpo
+2425	check-ins
+2426	Bien hidratado
+2427	días con 2 litros
+2428	días con todo marcado
+2429	Reto completado
+2430	reto
+2431	Primera misión
+2432	misión
+2433	misiones semanales
+2434	misiones
+2435	Objetivo de fuerza cumplido
+2436	objetivo de fuerza
+2437	Insignia nueva
+2438	Insignias
+2439	A continuación
+2440	Tu {} está listo
+2441	Resumen de la semana
+2442	Así fue tu última semana
+2443	Guardar plantilla
+2444	Borrar plantilla
+2445	Guardar como plantilla
+2446	¿Cuánto tiempo tienes?
+2447	Cuidar las piernas
+2448	Hoy más suave
+2449	Vamos
+2450	vs. la última vez
+2451	Cambiar ejercicio
+2452	Subir
+2453	Bajar
+2454	Descanso tras cada serie
+2455	Nota del ejercicio
+2456	Mostrar consejos para progresar
+2457	Pino
+2458	Dominada
+2459	Practicar
+2460	Músculos, últimos 7 días
+2461	Delante
+2462	Cómo vas hoy respecto a tus objetivos.
+2463	Se actualiza solo cuando registras.
+2464	TU OBJETIVO DIARIO
+2465	Calorías y macros
+2466	Actividad de entreno de los últimos siete días
+2467	Tu semana de entreno de un vistazo.
+2468	Actividad de entreno
+2469	últimos 7 días
+2470	Solo cuentan los registros guardados. El volumen es una comparación aproximada y varía según el ejercicio.
+2471	CENTRO DE ENTRENO
+2472	Tu resumen de entreno
+2473	Registrar entreno
+2474	Ver ideas de recetas
+2475	Seguir
+2476	Cómo se reparten las calorías de hoy entre tus comidas.
+2477	Solo se muestran las comidas con registros guardados.
+2478	RESUMEN DE NUTRICIÓN
+2479	Calorías por comida
+2480	Tus últimos check-ins de sueño, energía y agujetas.
+2481	Así te valoras tú, no es una valoración médica.
+2482	Tus últimos check-ins
+2483	El peso que has registrado. Los valores sueltos suben y bajan con el agua y la hora del día.
+2484	PROGRESO CORPORAL
+2485	Historial de peso
+2486	Un breve resumen de tus registros guardados.
+2487	Check-ins de recuperación
+2488	Esto solo muestra tus datos. No cambia ni borra nada.
+2489	RESUMEN DE DATOS
+2490	Tu actividad en MFit
+2491	Calorías
+2492	Registros de
+2493	Estos valores son estimaciones.
+2494	Aún no hay registros de nutrición de {}.
+2495	Aún no hay comidas registradas de {}.
+2496	Aún no hay check-ins de recuperación guardados.
+2497	Ø sueño
+2498	Ø energía
+2499	Ø agujetas
+2500	Aún no hay registros de peso. Puedes registrar tu peso en el perfil.
+2501	Historial de peso con {} mediciones
+2502	Una medición guardada hasta ahora.
+2503	Curl nórdico de isquiotibiales
+2504	Pon algo blando bajo las rodillas y sujeta los pies. Baja despacio, frena con las manos y empuja para volver.
+2505	Lleva las rodillas al pecho y despega despacio la pelvis del suelo. Baja sin balancearte.
+2506	Superior A
+2507	Pecho, espalda y brazos
+2508	Desde la suspensión activa, sube sin balancearte hasta pasar la barbilla por encima de la barra. Baja despacio.
+2509	Flexiones pseudo planche
+2510	Manos a la altura de las costillas bajas, dedos algo hacia fuera. Mantén los hombros por delante de las manos.
+2511	Fondos
+2512	Mantén los hombros bajos, inclínate un poco hacia delante y baja solo hasta donde le guste a tus hombros.
+2513	Remo australiano con pausa
+2514	Cuerpo recto, pecho a la barra. Junta los omóplatos dos segundos arriba y baja despacio.
+2515	Elevaciones en W boca abajo
+2516	Túmbate boca abajo, brazos en W. Junta primero los omóplatos y luego levanta brazos y codos. Aguanta un segundo, cuello largo.
+2517	Cadera alta. Baja la cabeza por delante de las manos con control, codos hacia atrás en ángulo.
+2518	Piernas a noventa grados. Toca despacio el suelo con un talón. La zona lumbar sigue abajo.
+2519	Inferior A
+2520	Piernas y core
+2521	Pistol squats asistidas
+2522	Agárrate a un poste o al marco de una puerta. Baja despacio, rodilla alineada con la punta del pie.
+2523	Zancadas hacia atrás
+2524	Da un paso largo hacia atrás hasta que la rodilla de atrás casi toque el suelo. Sube empujando con el talón delantero.
+2525	Gemelos a una pierna
+2526	Punta del pie en un escalón. Baja bien el talón y luego sube del todo. Aguanta un momento.
+2527	Estira despacio el brazo y la pierna contrarios. La pelvis sigue quieta. Aguanta un momento.
+2528	Crunches inversos
+2529	Superior B
+2530	Espalda, hombros y skills
+2531	Tuck front lever
+2532	Brazos rectos, rodillas cerca del pecho, espalda paralela al suelo. Lleva los omóplatos atrás y abajo.
+2533	Flexiones con agarre cerrado
+2534	Manos juntas bajo el pecho, codos pegados al cuerpo.
+2535	Remo escapular
+2536	Cuélgate inclinado bajo la barra con los brazos rectos. Junta solo los omóplatos y aguanta dos segundos.
+2537	Elevaciones en T boca abajo
+2538	Túmbate boca abajo, brazos en cruz, pulgares arriba. Junta los omóplatos, levanta los brazos y aguanta un segundo.
+2539	Flexiones declinadas
+2540	Pies sobre algo estable y elevado. Mantén el cuerpo en línea recta.
+2541	Cuélgate con los brazos rectos. Lleva los omóplatos abajo y atrás para que el cuerpo suba un poco.
+2542	Pino, pecho hacia la pared
+2543	Acércate a la pared solo hasta donde puedas bajar con seguridad. Empuja el suelo.
+2544	Elevación de rodillas sentado
+2545	Siéntate en el borde de un banco y agárrate. Lleva las rodillas al pecho y baja los pies despacio.
+2546	Inferior B
+2547	Piernas, glúteos y core
+2548	Pie de atrás en el banco. Baja en dos o tres segundos. El pie delantero sigue bien apoyado.
+2549	Peso muerto rumano a una pierna
+2550	Lleva la cadera atrás hasta que espalda y pierna trasera formen una línea. Mantén la rodilla de apoyo algo doblada.
+2551	Baja los talones despacio, luego sube del todo y aguanta un segundo.
+2552	Estira despacio el brazo y la pierna contrarios. La zona lumbar sigue abajo.
+2553	Hoy es día de descanso. Es cuando tu cuerpo se hace más fuerte.
+2554	Recuperación. Va bien un paseo o la rutina de noche.
+2555	Primero
+2556	min con figura y voz
+2557	Tu propio ejercicio, p. ej., bíceps
+2558	Sácale más partido
+2559	Romboides
+2560	En cada ejercicio marcado, junta primero los omóplatos y luego muévete. Aguantar dos segundos vale más que muchas repeticiones.
+2561	Progresar
+2562	Cuando llegues al número más alto en todas las series, pasa a una variante más difícil o haz más repeticiones.
+2563	a 120 segundos. MFit los pone en cada ejercicio.
+2564	Corto y suave antes de entrenar. Deja los estiramientos largos para después o para los días de descanso.
+2565	a 9 horas de sueño, suficiente proteína y mucha agua.
+2566	Extra de romboides
+2567	Tuyo
+2568	A partir de ahora, este ejercicio está en tu plan cada semana en este día.
+2569	Añadir a {}
+2570	Quitar del plan
+2571	Revisa series y repeticiones, p. ej., 3 y 8–12.
+2572	está en el plan
+2573	Guardado
+2574	Hasta 8 ejercicios propios por día.
+2575	Este ejercicio ya está en ese día.
+2576	Ejercicio propio
+2577	Tu plan de 4 días está activo
+2578	Nuevo plan
+2579	días de calistenia
+2580	Con estiramientos antes de cada entreno y trabajo extra para tus romboides.
+2581	Usar este plan
+2582	HERRAMIENTA DE GIMNASIO MFIT
+2583	Muestra qué discos poner a cada lado de la barra. Calcula con discos estándar.
+2584	El peso objetivo no puede ser menor que la barra.
+2585	No sale exacto con discos estándar. Por lado: {}. Sobra: {} kg.
+2586	Por lado: {}. Peso total: {} kg.
+2587	sin discos
+2588	Jalapeños
+2589	Kebab
+2590	Pan, dürüm o caja
+2591	Base
+2592	Carne y más
+2593	Kebab de pollo
+2594	Carne de kebab
+2595	Salsa
+2596	Salsa de yogur
+2597	Bol
+2598	Arroz, proteína, verduras
+2599	Acompañamiento
+2600	Hamburguesa

@@ -60,7 +60,7 @@ main .m2-water button{box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 3px 0 colo
 .m2-quick button:nth-child(1){--q:#ff9a4d!important}.m2-quick button:nth-child(2){--q:#b592ff!important}.m2-quick button:nth-child(3){--q:#4db8ff!important}.m2-quick button:nth-child(5){--q:#ff6b8b!important}.m2-quick button:nth-child(6){--q:#ffd34d!important}.m2-quick button:nth-child(7){--q:#8f9dff!important}.m2-quick button:nth-child(8){--q:#4be0b5!important}
 /* training: active rest breathes */
 .z-run .z-fig{animation:fxFloat 5s ease-in-out infinite}
-.z-run[data-p=work]{background:radial-gradient(80% 45% at 50% 34%,color-mix(in srgb,var(--accent) 20%,var(--bg)),var(--bg))}.z-run[data-p=rest]{background:radial-gradient(80% 45% at 50% 34%,color-mix(in srgb,var(--c-water) 20%,var(--bg)),var(--bg))}
+.z-run[data-p=work]{background:radial-gradient(80% 45% at 50% 34%,color-mix(in srgb,var(--accent) 20%,var(--bg)),var(--bg))}.z-run[data-p=work]{color:var(--text)}.z-run[data-p=work] .z-bot button.main{background:var(--accent);color:var(--on-accent)}.z-run[data-p=rest]{background:radial-gradient(80% 45% at 50% 34%,color-mix(in srgb,var(--c-water) 20%,var(--bg)),var(--bg))}
 .b-new>*{animation:fxPop .7s .15s cubic-bezier(.2,1.6,.4,1) backwards}@keyframes fxPop{from{transform:scale(.2) rotate(-25deg);opacity:0}}
 @media(prefers-reduced-motion:reduce){body::before,*,*::before,*::after{animation:none!important;transition:none!important}}
 .mfit-reduced-motion *,.mfit-reduced-motion *::before,.mfit-reduced-motion *::after,.mfit-reduced-motion::before{animation:none!important}

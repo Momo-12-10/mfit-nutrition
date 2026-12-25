@@ -1,0 +1,370 @@
+5721	Hora del snack
+5722	Hora de beber
+5723	Hora de entrenar
+5724	Hora de revisar el diario
+5725	Añadir un recordatorio
+5726	Enviar mensaje de prueba
+5727	Si ya has registrado algo, el mensaje solo te felicita brevemente. Tu móvil lo comprueba por sí mismo. El servidor solo conoce las horas.
+5728	No ha funcionado.
+5729	Desactiva las notificaciones y vuelve a activarlas.
+5730	En camino. Llegará en un momento.
+5731	Este dispositivo no está registrado.
+5732	Espera un minuto.
+5733	No se han podido enviar las horas. Comprueba tu internet.
+5734	Recordatorio quitado
+5735	¿Ya has desayunado? Regístralo rápido.
+5736	Hora de almorzar. Regístralo después.
+5737	¿Te apetece un snack?
+5738	Hora de cenar. Regístralo después.
+5739	Bebe un vaso de agua.
+5740	¿Falta algo en el diario de hoy?
+5741	¿Listo para entrenar? Con diez minutos también vale.
+5742	Solo 10 minutos
+5743	¿Sin tiempo? Solo 10 minutos
+5744	5 ejercicios, 2 rondas, sin material. Y listo.
+5745	Muy suave
+5746	Otros ejercicios
+5747	Hazlo tan fácil como quieras. Para si algo duele.
+5748	Hoy te conviene más descansar.
+5749	10 minutos: cuerpo entero
+5750	10 minutos: tren superior
+5751	10 minutos: piernas
+5752	10 minutos: abdominales
+5753	10 minutos: muy suave
+5754	Tu comodín
+5755	{} día seguido
+5756	{} días seguidos
+5757	Si te olvidas de un día, el comodín salva tu racha. Funciona una vez por semana y nunca dos veces seguidas.
+5758	Ya usado esta semana. El lunes tendrás uno nuevo.
+5759	Tu comodín de esta semana está listo.
+5760	Cada día con un registro cuenta para la racha. Descansar de entrenar no la perjudica.
+5761	Tu entreno se ha movido dentro de esta semana.
+5762	Te has saltado un entreno
+5763	Te has saltado {} entrenos
+5764	No pasa nada. Así aún cabe en esta semana:
+5765	Mover
+5766	Dejarlo así
+5767	Entreno movido
+5768	Vuelta suave
+5769	Hoy menos series y menos peso.
+5770	Menos series y menos peso durante {} días más.
+5771	¡Qué bien tenerte de vuelta!
+5772	Tu pausa ha durado {} días. Empieza algo más suave y pronto estarás como antes. Después de una fiebre, espera a llevar unos días bien.
+5773	Empezar suave
+5774	Seguir como siempre
+5775	La vuelta suave está activada
+5776	Permite pegar. O escribe el número.
+5777	No hay ningún número de pasos en el portapapeles.
+5778	{} pasos pegados
+5779	Pegar del portapapeles
+5780	iPhone: tus pasos con un toque
+5781	Pasos de tu iPhone
+5782	Una app web no puede leer Apple Health. Con la app Atajos es rápido igualmente. Solo hay que configurarlo una vez.
+5783	Abre «Atajos» y toca +.
+5784	Busca «Salud» y elige la acción que busca muestras.
+5785	Pon el tipo «Pasos», la fecha de inicio «hoy» y agrupa por día.
+5786	Añade la acción «Copiar al portapapeles».
+5787	Llama al atajo «Pasos» y añádelo a tu pantalla de inicio.
+5788	A partir de ahí:
+5789	Toca el atajo, abre MFit y toca «Pegar» en tus pasos.
+5790	Las acciones se llaman algo distinto según tu versión de iOS. MFit solo recibe el número que pegas.
+5791	Ir a los pasos
+5792	Monstruo del Sofá
+5793	Quiere que sigas sentado.
+5794	Dragón Dormilón
+5795	Solo cinco minutos más, dice. Desde hace años.
+5796	Pulpo Excusas
+5797	Ocho brazos y una excusa en cada uno.
+5798	Gruñón, la Nube de Lluvia
+5799	Con este tiempo no se puede salir.
+5800	Tragapantallas
+5801	Solo un vídeo más. O veinte.
+5802	Calcetín Apestoso
+5803	Si no te lo pones, crece.
+5804	Gólem del Lunes
+5805	Pesado, gris y siempre aquí demasiado pronto.
+5806	Duende Galletero
+5807	Te roba la motivación, no las galletas.
+5808	¡Derrotado! El próximo llega el lunes.
+5809	Puntos de vida: {} de {}
+5810	{} de {} puntos de vida
+5811	Golpes esta semana
+5812	Cada día de entreno golpea con 8, cada serie con 1. Desde el día 6, los días ya no cuentan. Descansar forma parte.
+5813	Entrenar ahora
+5814	Llamar a amigos
+5815	Jefe derrotado
+5816	Jefe de la semana
+5817	Batalla contra el jefe
+5818	Aurora boreal
+5819	Sol de tarde
+5820	Océano
+5821	Estrellas
+5822	Primavera
+5823	Fuego
+5824	Bosque
+5825	Noche
+5826	Chicle
+5827	Héroe dorado
+5828	De la tienda
+5829	Te faltan {} monedas. ¡Sigue entrenando!
+5830	Fuego ya es tuyo
+5831	Hielo ya es tuyo
+5832	Bosque ya es tuyo
+5833	Noche ya es tuyo
+5834	Chicle ya es tuyo
+5835	Héroe dorado ya es tuyo
+5836	Aurora boreal ya es tuyo
+5837	Sol de tarde ya es tuyo
+5838	Océano ya es tuyo
+5839	Estrellas ya es tuyo
+5840	Primavera ya es tuyo
+5841	Conjuntos para tu figura
+5842	Fondos
+5843	10 monedas por cada día de entreno, 20 por cada semana completa, 15 por cada insignia, 40 por cada jefe. Aquí no hay dinero real.
+5844	monedas
+5845	Toca otra vez
+5846	Monedas · Tienda
+5847	Sala de trofeos
+5848	Toca un trofeo. Desliza para girar.
+5849	Tras tu primer entreno habrá algo aquí.
+5850	¡Nuevo récord!
+5851	Antes: {} kg
+5852	Antes: {} rep.
+5853	Antes: {} s
+5854	Primer jefe
+5855	10 jefes
+5856	jefe
+5857	jefes
+5858	Recuerda comer, beber y registrar varias veces al día. Tú eliges las horas.
+5859	Un entreno corto sin material cuando falta tiempo.
+5860	Un rival nuevo cada semana. A solas o con amigos.
+5861	Monedas y tienda
+5862	Entrena y consigue conjuntos y fondos.
+5863	Tus insignias en 3D.
+5864	Tu mes en vídeo
+5865	En la última página del resumen del mes.
+5866	Comodín de racha
+5867	Como vídeo
+5868	Se está creando tu vídeo. Deja la app abierta un momento.
+5869	¡Hecho! El vídeo está solo en tu móvil.
+5870	Compartir vídeo
+5871	Vídeo guardado
+5872	No se ha podido compartir el vídeo.
+5873	Tu móvil no puede crear el vídeo. Usa la imagen.
+5874	Para las notificaciones, el servidor guarda el tipo y la hora de tus recordatorios, el idioma y la dirección del dispositivo.
+5875	Elegir
+5876	Recordatorio del desayuno
+5877	Quitar desayuno
+5878	Recordatorio del almuerzo
+5879	Quitar almuerzo
+5880	Recordatorio del snack
+5881	Quitar snack
+5882	Recordatorio de la cena
+5883	Quitar cena
+5884	Recordatorio de beber
+5885	Quitar beber
+5886	Recordatorio de revisar el diario
+5887	Quitar revisión del diario
+5888	Recordatorio de entrenar
+5889	Quitar entreno
+5890	Diseño de temporada
+5891	Automático
+5892	Verano
+5893	Otoño
+5894	Invierno
+5895	Todo crece. Tú también.
+5896	Abre la ventana, que entre aire fresco, y a por ello.
+5897	El sol se apunta. ¿Y tú?
+5898	Hoy sería un buen día para salir.
+5899	Bebe lo suficiente y busca algo de sombra.
+5900	Entrena temprano o tarde, descansa a mediodía.
+5901	Sol en la cara, fuerza en los brazos.
+5902	El helado sabe el doble de bien después de entrenar.
+5903	Caen las hojas, tu racha no.
+5904	Fuera todo se llena de color. Sal a pasear.
+5905	Estar a gusto es bueno. Un poco de ejercicio antes, mejor.
+5906	La lluvia es entrenar con ducha incluida.
+5907	Feliz Pascua
+5908	Feliz Halloween
+5909	Diseños para cada estación
+5910	Primavera, verano y otoño llegan solos. O elígelos en los ajustes.
+5911	Tu compañero
+5912	Una criaturita que crece con cada día de entreno.
+5913	Elige un huevo. Tu compañero crece con cada día de entreno. En las pausas te espera contento y nunca se pone enfermo.
+5914	Elegir este huevo
+5915	¡Se mueve!
+5916	Toca el huevo
+5917	Toca el huevo tres veces.
+5918	¡Dos veces más!
+5919	¡Una vez más!
+5920	¿Cómo se va a llamar?
+5921	Saludar
+5922	Acariciar
+5923	Bebé
+5924	Peque
+5925	Travieso
+5926	Deportista
+5927	Campeón
+5928	Leyenda
+5929	Cinta
+5930	Capa
+5931	Corona
+5932	Salió del huevo
+5933	{} días
+5934	Habéis llegado a lo más alto. ¡Qué equipo!
+5935	Cómo crece
+5936	Nombre y aspecto
+5937	Solo cuentan los días de entreno, no la comida ni el peso. Las pausas no le importan.
+5938	Chis… está durmiendo.
+5939	Mostrar en la página de inicio
+5940	¡Se mueve un huevo!
+5941	Consigue tu compañero
+5942	Durmiendo a pierna suelta. ¿Tú también pronto?
+5943	¡Genial! Ese entreno nos ha sentado bien a los dos.
+5944	¡Hoy estamos de muy buen humor!
+5945	¿Lo notas? Estamos creciendo.
+5946	¡Qué bien verte!
+5947	Los días de descanso son para crecer.
+5948	Espero encantado. Avísame cuando empieces.
+5949	Juntos es más divertido.
+5950	¿Unas sentadillas? ¿O un mimo?
+5951	¡{} ha crecido!
+5952	1 día de entreno más hasta Peque
+5953	{} días de entreno más hasta Peque
+5954	1 día de entreno más hasta Travieso
+5955	{} días de entreno más hasta Travieso
+5956	1 día de entreno más hasta Deportista
+5957	{} días de entreno más hasta Deportista
+5958	1 día de entreno más hasta Campeón
+5959	{} días de entreno más hasta Campeón
+5960	1 día de entreno más hasta Leyenda
+5961	{} días de entreno más hasta Leyenda
+5962	Para empezar
+5963	Mixto
+5964	Fuerza máxima
+5965	Ser más atlético
+5966	Más en forma
+5967	Mucha energía
+5968	p. ej., sentadilla
+5969	Buscar favoritos
+5970	Buscar…
+5971	Ganar músculo despacio
+5972	Fuerza y figura
+5973	Peso (según tu edad)
+5974	La barra de arriba y todas las tarjetas
+5975	Todo ordenado: nada sobresale y los textos son más cortos.
+5976	Amigos, novedades
+5977	Personalizar inicio
+5978	Arrastra las tarjetas por el asa para ordenarlas. Sin marca, quedan ocultas.
+5979	Volver al original
+5980	Siempre visible
+5981	Entreno y calorías
+5982	Mi programa
+5983	Compañero
+5984	Ahorro de batería
+5985	Sin nieve, sin movimiento y con menos sombras. También ayuda a los móviles antiguos.
+5986	El ahorro de batería está activado
+5987	El ahorro de batería está desactivado
+5988	¿Cómo has dormido?
+5989	Tu sueño
+5990	Regular
+5991	Mal
+5992	Hoy tómatelo con algo más de calma. Lo que más ayuda es acostarse antes esta noche.
+5993	¡Va realmente bien!
+5994	Una hora fija para acostarte lo hace más fácil.
+5995	MFit te recuerda acostarte y por la mañana te pregunta cómo has dormido.
+5996	Recordatorio de noche
+5997	Desactivar recordatorio de sueño
+5998	Los adolescentes suelen necesitar de 8 a 10 horas de sueño; los adultos, de 7 a 9.
+5999	Elige una hora.
+6000	Recordatorio de sueño a las {}
+6001	Guardado. Ahora activa las notificaciones.
+6002	El recordatorio de sueño está desactivado
+6003	Hora de dormir. Deja el móvil y que descanses.
+6004	Hora de dormir
+6005	Recordatorio de dormir
+6006	Quitar dormir
+6007	Duelo
+6008	24 horas
+6009	Reta a un amigo. Quien haga más en 24 horas gana 25 monedas.
+6010	Retar a un amigo
+6011	te reta
+6012	¡Has ganado!
+6013	Tu amigo ha sido más fuerte
+6014	Empate
+6015	Terminado sin resultado
+6016	Te toca
+6017	Esperando el resultado
+6018	Aceptar
+6019	No, gracias
+6020	¡Duelo ganado!
+6021	Invita primero a un amigo a tu grupo.
+6022	¿A quién?
+6023	Retar
+6024	Los dos tenéis 24 horas y un intento. Hacerlo limpio vale más que hacer muchas. Para si duele.
+6025	Ya tienes un duelo con este amigo.
+6026	Reto enviado. Ahora te toca a ti.
+6027	Tu resultado cuenta: {} rep.
+6028	Tu resultado cuenta: {} s
+6029	Equipo contra equipo
+6030	A partir de 3 personas, MFit divide tu grupo en dos equipos cada semana.
+6031	⚡ Rayo
+6032	🌩️ Trueno
+6033	Cuenta la media de puntos del equipo. El lunes hay equipos nuevos.
+6034	Vuestros compañeros
+6035	Entrena con amigos
+6036	Crea un grupo o pega una invitación
+6037	Invita a tus amigos
+6038	Aún estás solo en el grupo
+6039	Tengo una invitación
+6040	Apodo, días de entreno, minutos, series, racha, nivel, compañero, duelos y tus últimos entrenos
+6041	Pon el móvil bajo la cara. Abajo, en cada repetición, toca la pantalla con la nariz.
+6042	Sujeta el móvil delante de ti y toca abajo en cada sentadilla.
+6043	Toca para empezar y otra vez cuando pares.
+6044	Sujeta el móvil delante de ti y toca arriba en cada repetición.
+6045	Contador
+6046	Contar en voz alta
+6047	Tu mejor marca: {} rep.
+6048	Tu mejor marca: {} s
+6049	Haz solo las que puedas hacer limpias.
+6050	Toca aquí
+6051	¡Aguanta!
+6052	Contar
+6053	Guardar como entreno
+6054	Enviar resultado
+6055	rep. · ¡Nueva marca!
+6056	s · ¡Nueva marca!
+6057	Contador: flexiones
+6058	Contador: sentadillas
+6059	Contador: plancha
+6060	Contador: crunches
+6061	Ruleta de la suerte
+6062	Girar
+6063	Una vez al día. Una pequeña tarea y 5 monedas.
+6064	Hecho, coger 5 monedas
+6065	¡Hecho! Mañana puedes volver a girar.
+6066	🔥 30 segundos de plancha
+6067	🦵 10 sentadillas
+6068	💧 Un vaso de agua
+6069	🌤️ 5 minutos al aire libre
+6070	🧘 Estira la espalda
+6071	💪 8 flexiones, vale en la pared
+6072	🦩 1 minuto sobre una pierna
+6073	🎵 Baila una canción
+6074	Revisión de técnica
+6075	Grábate de lado. Luego compárate con la figura.
+6076	Tu vídeo
+6077	Grabar o elegir un vídeo
+6078	Cámara lenta
+6079	A media velocidad
+6080	Fíjate en
+6081	El vídeo se queda en tu móvil. MFit no lo guarda ni lo envía.
+6082	Elige un vídeo.
+6083	Este vídeo no se puede reproducir.
+6084	Figura, inicio
+6085	Cuerpo recto como una tabla
+6086	Codos en ángulo hacia atrás, no abiertos
+6087	Pecho casi hasta el suelo
+6088	Los talones no se levantan
+6089	Rodillas en dirección a las puntas
+6090	La espalda sigue larga

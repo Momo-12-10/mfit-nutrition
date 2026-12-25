@@ -1,0 +1,440 @@
+3061	Resumen del progreso
+3062	Coach inteligente
+3063	Informe semanal
+3064	Resumen de entreno
+3065	Resumen de datos
+3066	Sección
+3067	Registro
+3068	Valor
+3069	Sueño / energía
+3070	Recuperación Pro
+3071	Estrés / cómo te sientes
+3072	El informe mensual {} está listo.
+3073	Almacenamiento lleno. Exporta una copia.
+3074	NUTRICIÓN INTELIGENTE
+3075	¿Qué más encaja en tu día?
+3076	Ideas según lo que has comido hoy y tus objetivos.
+3077	CLAVES DE LA SEMANA
+3078	Tu análisis semanal
+3079	BÚSQUEDA RÁPIDA
+3080	Encuentra todo rápido
+3081	Busca alimento, ejercicio o sección…
+3082	BIBLIOTECA DE COMIDAS
+3083	Comidas guardadas
+3084	Guarda los alimentos de hoy y vuelve a añadirlos después con un toque.
+3085	Guardar comida actual
+3086	SUEÑO Y RECUPERACIÓN
+3087	p. ej., entrené tarde
+3088	Calidad del sueño (1–10)
+3089	Guardar sueño
+3090	CONTROL DE DATOS
+3091	Copia ampliada
+3092	Guarda los datos adicionales de MFit junto con todo lo demás guardado en este dispositivo. El archivo se queda contigo.
+3093	Descargar copia completa
+3094	NUTRICIÓN SEMANAL
+3095	Nutrición semana a semana
+3096	Skyr con plátano
+3097	Quark desnatado con frutos rojos
+3098	Yogur con muesli
+3099	g de carbohidratos
+3100	g de grasa
+3101	Regístralo en tu diario
+3102	Introduce un nombre y registra antes algo de comida de hoy.
+3103	Aún no hay comidas guardadas.
+3104	No se puede acceder a tus datos de comida.
+3105	Has registrado {} entrenos. Usa la tendencia como guía.
+3106	Registra comida y entrenos para crear tu resumen semanal.
+3107	Ø kcal
+3108	Ø carbohidratos
+3109	Ø grasa
+3110	Barra / mancuerna
+3111	Polea / máquina
+3112	Mancuernas / máquina
+3113	Mancuernas / polea
+3114	Polea / mancuerna
+3115	Barra
+3116	Barra / máquina
+3117	Crunch en polea
+3118	Revisa la duración y la calidad del sueño.
+3119	Calidad
+3120	Aún no hay datos de sueño.
+3121	Introduce un objetivo de sueño válido.
+3122	Busca alimentos o ejercicios.
+3123	Sin resultados.
+3124	Copia no guardada.
+3125	Copia creada. Guarda bien el archivo.
+3126	¿Restaurar los datos de MFit de esta copia? Se reemplazan los registros con el mismo nombre.
+3127	Error al restaurar
+3128	HOY
+3129	No se ha podido guardar.
+3130	Registros del
+3131	También se copian {} registros más.
+3132	Añadir estos {} registros a hoy
+3133	¿Añadir {} registros de ayer a hoy? Lo que ya hay se queda.
+3134	Caminar suave
+3135	Camina despacio y deja que se calme la respiración.
+3136	Deja bajar suavemente el talón al suelo.
+3137	Parte posterior del muslo
+3138	Inclínate desde la cadera con la espalda larga.
+3139	Flexores de cadera
+3140	Bascula la pelvis un poco hacia atrás sin arquear la espalda.
+3141	Pecho y hombro
+3142	Abre el brazo suelto y estira solo con suavidad.
+3143	Baja el ritmo y respira con calma.
+3144	Estira los dos lados igual, sin rebotes.
+3145	Parte delantera del muslo
+3146	Lleva con cuidado el talón hacia el glúteo.
+3147	Dobla un poco la pierna e inclínate desde la cadera.
+3148	Cadera
+3149	Una zancada corta y suave para la parte delantera de la cadera.
+3150	Respira con calma
+3151	Relaja los hombros y respira de forma regular.
+3152	Apoya el antebrazo en la pared y gira un poco el pecho hacia el otro lado.
+3153	Apoya los brazos en algo y baja suavemente el pecho hacia el suelo.
+3154	Posición suave de media rodilla, pelvis erguida.
+3155	Mueve la columna despacio y sin dolor.
+3156	VUELTA A LA CALMA Y MOVILIDAD
+3157	Elige un programa.
+3158	Paso 1 de
+3159	h {} min
+3160	Actividad GPX
+3161	Ritmo {} guardado. El archivo en sí no se ha subido.
+3162	No se ha podido leer el archivo GPX.
+3163	ACTIVIDADES LOCALES
+3164	MFIT PERFORMANCE
+3165	Mi semana de entreno
+3166	La constancia crece paso a paso.
+3167	Mi progreso de entreno con MFit Performance.
+3168	No se ha podido compartir la imagen
+3169	Fase de competición
+3170	Día de descanso marcado
+3171	p. ej., zapatilla de correr
+3172	Recordarme revisar a los {} km.
+3173	VOLUNTARIO
+3174	SEMANAS
+3175	reto semanal
+3176	Objetivo de entreno común por semana
+3177	Se fija en el plan de entreno
+3178	Movilidad
+3179	Días de descanso
+3180	Actividades GPX
+3181	Datos de salud, añadidos por elección propia
+3182	Sueño {} h
+3183	Síntoma
+3184	Informe MFit para el entrenador
+3185	Periodo: {} a
+3186	Creado
+3187	Creado en este dispositivo con MFit Performance. Antes de compartirlo, comprueba que quieres pasar todo lo que contiene.
+3188	Imprimir / guardar como PDF
+3189	No hay registros en el periodo elegido.
+3190	Navegación de secciones
+3191	Más detalles del diario
+3192	Ajustes del panel
+3193	Campo
+3194	Equilibrio muscular
+3195	Importar archivo GPX
+3196	Compartir progreso
+3197	Análisis corporal
+3198	Registro de sueño
+3199	Tendencia de recuperación
+3200	Objetivos semanales
+3201	Hitos
+3202	días de informe
+3203	Semana de nutrición
+3204	Temporizador de movilidad
+3205	Crea tu propio plan semanal
+3206	Registro sencillo de series
+3207	Biblioteca de ejercicios
+3208	Tendencia de fuerza y récords
+3209	Tu cardio y tu carga de entreno aparecen aquí cuando los registres.
+3210	Se va llenando con tus registros.
+3211	PREPARACIÓN MFIT
+3212	General
+3213	Elige tu deporte y empieza el programa.
+3214	Calentamiento terminado
+3215	Se acabó el tiempo. Toca «Siguiente» para el próximo paso.
+3216	Camina o trota suave y sube poco a poco
+3217	Mueve cadera, tobillos, espalda alta y hombros con control
+3218	Sentadillas suaves, zancadas y core
+3219	Técnica de carrera y cambios de dirección
+3220	Talones al glúteo, rodillas arriba y cambios suaves de dirección
+3221	Específico del deporte
+3222	Sprints cortos cada vez más rápidos y toques de balón
+3223	Series ligeras de calentamiento
+3224	Empieza muy ligero y sube paso a paso
+3225	Específico del movimiento
+3226	Acelera paso a paso, pero aún sin esprintar
+3227	CONTROL DE CARGA MFIT
+3228	Anota cuánto has entrenado y lo duro que te ha parecido (RPE 1–10): 1 = muy fácil, 10 = a tope. Carga de entreno = minutos × RPE. Es una guía aproximada, no una medición médica.
+3229	RPE (1–10)
+3230	Carga semanal: {} puntos
+3231	puntos de carga
+3232	min × RPE {} =
+3233	Aún no hay sesiones.
+3234	Entreno de hipertrofia
+3235	Series efectivas clásicas
+3236	Repeticiones controladas
+3237	Última serie cerca de tu límite, aún con buena técnica
+3238	Gana músculo con series exigentes, buena técnica y progreso gradual.
+3239	Entreno de fuerza-resistencia
+3240	Entreno en circuito
+3241	Superseries de grupos musculares que combinan
+3242	Ritmo constante, descansos cortos
+3243	Series más largas con peso ligero o medio. La buena técnica y el movimiento fluido importan más que la velocidad.
+3244	Entreno de fuerza máxima
+3245	Pocas repeticiones buenas
+3246	Descansos largos entre series
+3247	Pequeños aumentos cuando tu técnica es sólida
+3248	Trabajo de fuerza con control y suficiente recuperación. Sin tests de 1RM ni repeticiones forzadas.
+3249	Entreno de fuerza reactiva
+3250	Series cortas de saltos
+3251	Variantes de lanzamiento e impulso
+3252	Recuperación completa entre series
+3253	Movimientos cortos y explosivos con caídas silenciosas y estables. Para en cuanto saltes menos o caigas peor.
+3254	Entreno para principiantes
+3255	Aprende la técnica con poca resistencia
+3256	Básicos de cuerpo entero
+3257	Sube paso a paso
+3258	Para empezar: aprende los movimientos, contrólalos y añade carga poco a poco.
+3259	Entreno combinado
+3260	Mezcla de ganar músculo y fuerza básica
+3261	Variedad durante la semana
+3262	Planifica tu recuperación
+3263	Una mezcla equilibrada. Cada entreno tiene su propio enfoque, así no aprietas en todo a la vez.
+3264	Press inclinado con mancuernas
+3265	Sentadilla goblet
+3266	Mancuerna
+3267	Curl femoral sentado
+3268	Barra / peso corporal
+3269	Jalón al pecho o dominada asistida
+3270	Máquina / mancuerna
+3271	Bisagra de cadera / peso muerto rumano
+3272	Salto con contramovimiento
+3273	Salto de longitud sin carrera con caída estable
+3274	Pogos bajos / saltos de tobillo
+3275	Pase de pecho con balón medicinal
+3276	Balón medicinal
+3277	Lanzamiento con giro de balón medicinal
+3278	Flexión explosiva sobre superficie elevada
+3279	Fase inicial
+3280	Afianza tu técnica y tu rutina.
+3281	Fase de progresión
+3282	Sube despacio, al ritmo de tu recuperación.
+3283	Check-in regular
+3284	Cada 6–8 semanas, revisa tu progreso, tu motivación y cómo lo llevas, y adapta el plan si hace falta.
+3285	Afianza la técnica y encuentra el peso adecuado.
+3286	Añade con cuidado repeticiones o series.
+3287	Compara tu progreso y sigue con un plan adaptado.
+3288	meses
+3289	Crea una base con buena técnica.
+3290	Haz poco a poco más.
+3291	Cambia el enfoque y revisa tu progreso.
+3292	Mantén la carga estable, recupera bien y vuelve a planificar.
+3293	Asienta técnica, rutina y recuperación.
+3294	Sube la carga despacio y varía los ejercicios.
+3295	Revisa el progreso y planifica el siguiente bloque de entreno.
+3296	No se ha podido mostrar el plan.
+3297	No se ha podido crear el plan de entreno.
+3298	Revisa tus opciones e inténtalo de nuevo. Tus datos de entreno guardados están a salvo.
+3299	Plan de entreno MFit
+3300	Sin especificar
+3301	Recuperación y movimiento suave.
+3302	Planifica tu entreno según tu recuperación.
+3303	Ganar músculo
+3304	Ganar fuerza
+3305	Fuerza-resistencia
+3306	Atletismo y potencia
+3307	Forma física general
+3308	Ver fases de entreno
+3309	Cuidar rodilla / ligamento cruzado
+3310	días de plan de entreno
+3311	Guardar plan
+3312	Nueva variante
+3313	Adapta cuánto y con qué intensidad entrenas al deporte que ya haces y a tu recuperación.
+3314	Pies más o menos a la anchura de los hombros, puntas algo hacia fuera. Dobla cadera y rodillas con control, rodillas alineadas con las puntas. Los talones no se levantan. Baja solo hasta donde estés estable.
+3315	Sujeta la mancuerna cerca del pecho. Activa el core, baja con control y sube apoyando todo el pie.
+3316	Sentadilla con barra
+3317	espalda alta
+3318	Apoya bien la barra, activa el core y baja hasta una profundidad que controles. Apréndela con poco peso y buena supervisión.
+3319	Sentadilla frontal
+3320	Apoya la barra en la parte delantera de los hombros y sujétala con los brazos cruzados. Codos altos y torso erguido.
+3321	Sentadilla a cajón
+3322	Peso corporal / barra
+3323	Siéntate atrás con control en un cajón adecuado, para un momento y levántate sin balancearte.
+3324	Peso corporal / mancuernas
+3325	Pie de atrás elevado, pierna delantera firme, baja con control. Entrena los dos lados.
+3326	Da un paso lo bastante largo, mantén el torso firme y baja con control. La rodilla delantera sigue la dirección de las puntas.
+3327	Subidas al cajón
+3328	Sube a algo bajo y estable. Empuja con la pierna de arriba y no te impulses con el pie de atrás.
+3329	Mantén la espalda en el respaldo, dobla las rodillas con control y no las estires de golpe.
+3330	Ajusta el rodillo y luego estira y dobla las rodillas con control.
+3331	Mantén la cadera en el asiento y lleva el rodillo hacia abajo con control.
+3332	Barra / mancuernas
+3333	Dobla un poco las rodillas, lleva la cadera atrás y mantén el peso cerca del cuerpo. Espalda neutra.
+3334	Peso muerto
+3335	Peso cerca del cuerpo, espalda neutra, core firme. Sube con control. Aprende primero la técnica con poco peso.
+3336	Omóplatos en el banco, barbilla algo recogida. Sube la cadera sin arquear demasiado la zona lumbar.
+3337	Túmbate boca arriba con los pies apoyados y sube la cadera hasta alinearla con el torso.
+3338	Elevación de gemelos de pie
+3339	Máquina / peso corporal
+3340	Sube sobre la punta de los pies, aguanta un momento y baja los talones con control.
+3341	Omóplatos juntos, pies firmes en el suelo. Baja el peso al pecho con control y empuja sin rebotar.
+3342	Pon el banco algo inclinado, baja las mancuernas con control y empuja por encima del pecho.
+3343	Ajusta el asiento y los agarres, mantén los omóplatos firmes y empuja de forma pareja.
+3344	Mantén el cuerpo en línea, manos más o menos bajo los hombros. Baja el pecho con control y empuja el suelo.
+3345	Mantén los codos algo doblados y junta los brazos en arco delante de ti.
+3346	Saca el pecho y lleva la barra por delante hacia la parte alta del pecho.
+3347	Barra de dominadas
+3348	Sube desde una suspensión controlada sin balancearte. Usa ayuda si la necesitas.
+3349	Mantén el pecho apoyado, lleva los codos atrás y mueve los omóplatos con control.
+3350	Siéntate erguido, lleva el agarre al abdomen y no eches el torso hacia atrás.
+3351	Apóyate con una mano, mantén la espalda firme y lleva la mancuerna a la cadera.
+3352	Activa el core y empuja las mancuernas por encima de la cabeza sin arquear la espalda.
+3353	Sube los brazos a los lados hasta la altura de los hombros, algo doblados. Sin balanceo.
+3354	Aperturas inversas
+3355	Inclínate con el torso firme y abre los brazos a los lados con control.
+3356	Mantén los codos cerca del cuerpo y flexiona sin balancearte.
+3357	Palmas enfrentadas, codos quietos, flexiona con control.
+3358	Mantén los codos pegados al cuerpo y empuja los antebrazos hacia abajo con control.
+3359	Mancuerna / polea
+3360	Mantén los brazos quietos junto a la cabeza y dobla y estira los codos con control.
+3361	Antebrazos en el suelo, cuerpo en línea, abdomen y glúteos firmes. Que no se hunda la cadera.
+3362	Aprieta el abdomen y separa un poco los omóplatos del suelo. No tires del cuello.
+3363	Enrolla la pelvis hacia arriba y sube las rodillas sin mucho impulso.
+3364	Giros rusos
+3365	oblicuos
+3366	Peso corporal / balón medicinal
+3367	Siéntate erguido y firme, gira el torso con control y sin tirones de la zona lumbar.
+3368	Extensiones de espalda
+3369	Cadera firme en el apoyo, mueve el torso con control y no te extiendas de más.
+3370	Paseo del granjero
+3371	Trapecio
+3372	Lleva los pesos a los lados, camina erguido y mantén el core firme.
+3373	Solo si puedes saltar y caer con seguridad. Salta con explosividad y cae en silencio y estable.
+3374	Salta con explosividad y cae estable sobre los dos pies.
+3375	Lanza el balón con fuerza hacia delante desde el pecho y recógelo con control.
+3376	Muslo delantero
+3377	Cuádriceps femoral
+3378	Interior del muslo
+3379	Grupo aductor
+3380	Pecho medio
+3381	Pecho inferior
+3382	Músculo trapecio
+3383	Músculos romboides
+3384	Hombro delantero
+3385	Hombro lateral
+3386	Abdominales y core
+3387	Recto abdominal (six-pack)
+3388	banco inclinado
+3389	Elegir músculo
+3390	Vista anatómica de los músculos, delante y detrás
+3391	Músculo principal
+3392	VISTA TRASERA
+3393	Vista frontal y trasera, músculos elegidos en color
+3394	Dibujo del ejercicio
+3395	Mueve el peso con control, mantente estable y no te balancees. Elige una variante que puedas hacer con seguridad.
+3396	ATLAS MUSCULAR
+3397	Músculos más usados
+3398	Dibujo original de MFit
+3399	simplificado
+3400	El mapa muscular muestra de forma aproximada qué músculos trabajan. Te ayuda a aprender, pero no es una medición médica.
+3401	Registrar ejercicio
+3402	Añadir al plan de entreno
+3403	Ningún ejercicio encaja. Prueba otro grupo muscular o cambia la búsqueda.
+3404	Ejercicio elegido: {}. Introduce un peso adecuado a tu técnica.
+3405	Crea primero tu plan de 7 días. Luego podrás añadir el ejercicio directamente.
+3406	Introduce primero el nombre de un ejercicio.
+3407	Ejercicio guardado y añadido al primer día de entreno.
+3408	Ejercicio guardado. Crea un plan para añadirlo a un día de entreno.
+3409	También encontrarás tus ejercicios propios al principio de la biblioteca.
+3410	Elegido
+3411	series × {} rep. Elige un peso con el que mantengas buena técnica.
+3412	Tu plan de entreno está guardado en este dispositivo.
+3413	No se ha podido guardar el plan en este dispositivo.
+3414	No se ha podido cargar tu plan guardado.
+3415	Todo lo demás de la app está bien. Solo tienes que crear una nueva semana de entreno.
+3416	Logo de MFit
+3417	Abrir perfil
+3418	Mi perfil
+3419	Abrir menú
+3420	Menú
+3421	Cerrar menú
+3422	Introducción, tres pasos
+3423	p. ej., fútbol, gimnasio, natación
+3424	Nutrición y actividad de entreno de los últimos siete días
+3425	Registro de los últimos siete días
+3426	p. ej., skyr, avena, Coke Zero
+3427	Sugerencias de productos
+3428	EAN-13 / EAN
+3429	del envase
+3430	p. ej., pollo, frutos rojos, pasta…
+3431	p. ej., champiñones, cebolla, aceitunas
+3432	Acceso rápido a fitness
+3433	Vista anatómica de los músculos por delante y por detrás
+3434	p. ej., sentadilla, press de banca, remo
+3435	p. ej., sentadilla o subidas al cajón
+3436	Iniciar sesión o crear cuenta
+3437	p. ej., fútbol, gimnasio
+3438	Color de acento
+3439	Opcional
+3440	NUTRICIÓN
+3441	ENTRENO
+3442	PROGRESO
+3443	MENÚ RÁPIDO MFIT
+3444	Tu menú
+3445	Ajustes de la app
+3446	Pantalla, manejo, privacidad y más
+3447	Datos personales y objetivos
+3448	Versión
+3449	ANTES DE EMPEZAR
+3450	Confirmación rápida
+3451	Antes de usar MFit, abre la información y confirma los dos puntos.
+3452	Condiciones de uso
+3453	Política de privacidad
+3454	Aviso legal
+3455	Acepto las condiciones de uso.
+3456	He leído la política de privacidad.
+3457	Nota
+3458	Los textos legales son todavía borradores, y el aviso legal y la política de privacidad contienen datos de ejemplo. Antes de usar la app públicamente, hay que sustituir los datos y un abogado debe revisar los textos.
+3459	Confirmar y abrir MFit
+3460	Si no estás de acuerdo, no puedes usar MFit. El consentimiento aparte para el almacenamiento opcional en la nube no se ve afectado.
+3461	No tienes conexión. Todo lo de este dispositivo sigue funcionando. La búsqueda en internet está limitada por ahora.
+3462	PASO 1 DE
+3463	TE DAMOS LA BIENVENIDA
+3464	Tu lugar para mejorar.
+3465	MFit reúne comida, entreno y recuperación. Tú decides lo que introduces.
+3466	Registra alimentos, comidas y nutrición.
+3467	Controla entrenos, series, pesos y progreso.
+3468	Resumen
+3469	Mira tus tendencias y cómo vas.
+3470	Saltar introducción
+3471	PASO 2 DE
+3472	TU PERFIL
+3473	Estos datos son opcionales. Puedes cambiarlos después en tu perfil. Las estimaciones no son consejo médico.
+3474	Volumen limpio
+3475	Mantener peso / recomposición
+3476	Perder grasa
+3477	Ganar músculo / subir de peso
+3478	Poco movimiento
+3479	Deportes
+3480	PASO 3 DE
+3481	En este dispositivo
+3482	Tus registros se guardan primero en este navegador.
+3483	La nube es opcional
+3484	La copia en la nube solo se hace si inicias sesión y la empiezas tú.
+3485	Puedes cambiarlo cuando quieras
+3486	Encontrarás tu perfil, objetivos y ajustes más tarde en el menú. Puedes exportar tus datos.
+3487	Las calorías y los valores nutricionales son estimaciones. La app funciona también sin perfil.
+3488	Empezar con MFit
+3489	Empezar sin perfil
+3490	Historial de registro
+3491	Mira cada día y retrocede.
+3492	de 1 días registrados
+3493	Tu progreso
+3494	Registro
+3495	días registrados
+3496	Tus últimos 7 días
+3497	Nutrición registrada
+3498	Aún no hay datos
+3499	Historial de peso en el perfil
+3500	Sueño, energía y agujetas

@@ -1,0 +1,480 @@
+3941	Pan rallado
+3942	Sémola
+3943	Salvado de avena
+3944	Salvado de trigo
+3945	Germen de trigo
+3946	Copos de avena
+3947	Copos de avena instantáneos
+3948	Gachas con leche
+3949	Gachas con agua
+3950	Overnight oats con yogur
+3951	Gachas con plátano
+3952	Muesli sin azúcar
+3953	Muesli de frutas
+3954	Muesli de chocolate
+3955	Muesli crujiente
+3956	Muesli proteico
+3957	Granola
+3958	Copos de maíz
+3959	Copos de maíz azucarados
+3960	Arroz inflado con chocolate
+3961	Bolitas de cereal con chocolate
+3962	Cereales con canela
+3963	Almohaditas de trigo integral
+3964	Copos de trigo integral
+3965	Espelta inflada
+3966	Arroz inflado
+3967	Bircher muesli con yogur
+3968	Tortitas
+3969	Tortitas proteicas
+3970	Gofre
+3971	Crepes al natural
+3972	Crepes con mermelada
+3973	Torrijas
+3974	Bol de açaí
+3975	Smoothie bowl
+3976	Pudin de chía con leche
+3977	Panecillo blanco
+3978	Panecillo Kaiser
+3979	Panecillo artesano
+3980	Panecillo Kornspitz
+3981	Panecillo con amapola
+3982	Trenza con amapola
+3983	Barrita de pan salada
+3984	Panecillo con pipas de calabaza
+3985	Baguette
+3986	Chapata
+3987	Pan pita
+3988	Naan
+3989	Focaccia
+3990	Pan mixto de trigo y centeno
+3991	Pan negro
+3992	Pan rústico
+3993	Pan de centeno
+3994	Pan de masa madre
+3995	Pan integral
+3996	Pan integral de espelta
+3997	Pan con pipas de calabaza
+3998	Pan de nueces
+3999	Pan de frutos secos
+4000	Pumpernickel
+4001	Pan blanco
+4002	Pan de molde
+4003	Pan de molde integral
+4004	Pan de molde con mantequilla
+4005	Pan de sándwich
+4006	Pan de molde de espelta
+4007	Pan crujiente de centeno
+4008	Pan crujiente con sésamo
+4009	Biscote
+4010	Tortita de arroz
+4011	Tortita de arroz con chocolate
+4012	Tortita de maíz
+4013	Tortita de espelta
+4014	Tortilla de trigo para wrap
+4015	Tortilla integral para wrap
+4016	Tortilla de maíz
+4017	Wrap proteico
+4018	Bagel
+4019	Bagel integral
+4020	Pan de hamburguesa
+4021	Pan brioche
+4022	Pan de perrito
+4023	Cruasán
+4024	Cruasán de mantequilla
+4025	Cruasán de chocolate
+4026	Cruasán de brioche
+4027	Pan de leche
+4028	Cruasán de frutos secos
+4029	Hojaldre de quark
+4030	Hojaldre de mermelada
+4031	Caña de crema
+4032	Rollo de canela
+4033	Colines
+4034	Baguette de hierbas
+4035	Bruschetta
+4036	Leche entera 3,5 %
+4037	Leche 1,5 %
+4038	Leche desnatada
+4039	Leche sin lactosa 1,5 %
+4040	Leche proteica
+4041	Suero de mantequilla
+4042	Kéfir
+4043	Leche agria
+4044	Ayran
+4045	Suero de leche
+4046	Cacao con leche
+4047	Cacao light
+4048	Yogur natural 3,6 %
+4049	Yogur natural 1 %
+4050	Yogur desnatado 0,1 %
+4051	Yogur griego 10 %
+4052	Yogur griego 2 %
+4053	Yogur griego 0 %
+4054	Skyr natural
+4055	Skyr de vainilla
+4056	Skyr de fresa
+4057	Skyr de arándanos
+4058	Yogur de frutas
+4059	Yogur de frutas bajo en grasa
+4060	Yogur de vainilla
+4061	Pudin de chocolate
+4062	Pudin de vainilla
+4063	Arroz con leche en tarrina
+4064	Quark 20 %
+4065	Quark 40 %
+4066	Crema de quark con vainilla
+4067	Queso cottage light
+4068	Nata agria 15 %
+4069	Crème fraîche
+4070	Nata para montar 36 %
+4071	Nata para cocinar 15 %
+4072	Nata para café 10 %
+4073	Leche condensada azucarada
+4074	Mascarpone
+4075	Helado de vainilla
+4076	Helado de chocolate
+4077	Helado de fresa
+4078	Sorbete
+4079	Helado proteico
+4080	Yogur helado
+4081	Gouda
+4082	Edam
+4083	Emmental
+4084	Queso de montaña
+4085	Tilsit
+4086	Cheddar
+4087	Queso mantequilla
+4088	Queso light 30 %
+4089	Mozzarella
+4090	Mozzarella light
+4091	Mozzarella de búfala
+4092	Burrata
+4093	Feta
+4094	Queso de pastor
+4095	Feta light
+4096	Halloumi
+4097	Queso para asar
+4098	Parmesano
+4099	Grana Padano
+4100	Camembert 45 %
+4101	Brie
+4102	Gorgonzola
+4103	Queso azul
+4104	Queso de cabra tierno
+4105	Queso de oveja curado
+4106	Queso raclette
+4107	Queso crema entero
+4108	Queso crema light
+4109	Queso fresco granulado
+4110	Ricotta
+4111	Queso fundido
+4112	Queso fundido light
+4113	Crema de quark Liptauer
+4114	Queso agrio Quargel
+4115	Huevo cocido
+4116	Huevo crudo
+4117	Huevo frito
+4118	Huevos revueltos
+4119	Clara de huevo
+4120	Yema de huevo
+4121	Tortilla francesa
+4122	Tortilla con queso
+4123	Huevos con jamón
+4124	Crema de huevo para untar
+4125	Pechuga de pollo cruda
+4126	Pechuga de pollo a la plancha
+4127	Muslo de pollo sin piel
+4128	Muslo de pollo con piel
+4129	Alitas de pollo fritas
+4130	Pollo asado con piel
+4131	Carne picada de pollo
+4132	Tiras de pollo a la plancha
+4133	Nuggets de pollo
+4134	Pollo frito empanado
+4135	Alitas de pollo marinadas
+4136	Pechuga de pavo cruda
+4137	Pechuga de pavo a la plancha
+4138	Carne picada de pavo
+4139	Escalope de pavo sin empanar
+4140	Pechuga de pato con piel
+4141	Ganso asado
+4142	Filete magro de ternera
+4143	Solomillo de ternera
+4144	Entrecot
+4145	Escalope de ternera crudo
+4146	Carne picada de ternera
+4147	Carne picada magra de ternera 5 %
+4148	Ternera cocida (Tafelspitz)
+4149	Ternera cocida
+4150	Gulash de ternera
+4151	Rosbif
+4152	Escalope de ternera blanca sin empanar
+4153	Cecina (beef jerky)
+4154	Steak tartar
+4155	Hígado de ternera
+4156	Escalope de cerdo crudo
+4157	Solomillo de cerdo
+4158	Chuleta de cerdo
+4159	Cerdo asado
+4160	Panceta de cerdo
+4161	Carne picada mixta
+4162	Pulled pork
+4163	Costillas
+4164	Cordero
+4165	Chuleta de cordero
+4166	Carne de ciervo
+4167	Lomo de corzo
+4168	Conejo
+4169	Jamón cocido con hueso
+4170	Jamón para sándwich
+4171	Jamón de pavo
+4172	Jamón de pollo
+4173	Jamón de granja
+4174	Prosciutto
+4175	Panceta curada (Speck)
+4176	Beicon frito
+4177	Jamón ahumado
+4178	Salchicha Extrawurst
+4179	Fiambre de salchicha de pavo
+4180	Salchicha de Cracovia
+4181	Salami
+4182	Salami de pavo
+4183	Salami Kantwurst
+4184	Salchicha seca Landjäger
+4185	Cabanossi
+4186	Pastel de carne (Leberkäse)
+4187	Pastel de carne de pavo
+4188	Salchicha de Frankfurt
+4189	Salchicha de Frankfurt de pavo
+4190	Salchicha Debreziner
+4191	Salchicha con queso (Käsekrainer)
+4192	Bratwurst
+4193	Bratwurst de pollo
+4194	Salchichas de Berna
+4195	Salchicha blanca
+4196	Morcilla
+4197	Paté de hígado
+4198	Embutido para untar
+4199	Filete de salmón crudo
+4200	Salmón a la plancha
+4201	Salmón ahumado
+4202	Salmón salvaje
+4203	Trucha
+4204	Trucha ahumada
+4205	Lucioperca
+4206	Carpa
+4207	Trucha alpina
+4208	Bacalao
+4209	Abadejo
+4210	Platija
+4211	Dorada
+4212	Lubina
+4213	Fletán
+4214	Panga
+4215	Atún fresco
+4216	Atún al natural
+4217	Atún en aceite escurrido
+4218	Caballa ahumada
+4219	Sardinas en aceite
+4220	Arenque
+4221	Arenque en escabeche
+4222	Arenque matjes
+4223	Anchoas
+4224	Palitos de pescado
+4225	Pescado rebozado
+4226	Gambas
+4227	Mejillones
+4228	Calamar
+4229	Calamares fritos
+4230	Surimi
+4231	Nigiri de salmón
+4232	Maki de pepino
+4233	Maki de salmón
+4234	California roll
+4235	Crema de salmón para untar
+4236	Lentejas rojas cocidas
+4237	Lentejas rojas crudas
+4238	Lentejas crudas
+4239	Lentejas de montaña cocidas
+4240	Garbanzos cocidos
+4241	Alubias rojas cocidas
+4242	Alubias blancas cocidas
+4243	Alubias negras cocidas
+4244	Ensalada de alubias con aceite de pipas de calabaza
+4245	Alubias en salsa de tomate
+4246	Edamame
+4247	Soja cocida
+4248	Tofu natural
+4249	Tofu ahumado
+4250	Tofu sedoso
+4251	Tempeh
+4252	Seitán
+4253	Soja texturizada seca
+4254	Picada vegana
+4255	Bratwurst vegana
+4256	Escalope vegano
+4257	Hamburguesa vegana
+4258	Falafel
+4259	Hummus
+4260	Ensalada de lentejas
+4261	Bebida de avena
+4262	Bebida de avena barista
+4263	Bebida de almendra sin azúcar
+4264	Bebida de almendra azucarada
+4265	Bebida de soja sin azúcar
+4266	Bebida de soja azucarada
+4267	Bebida de coco
+4268	Bebida de arroz
+4269	Bebida de guisante
+4270	Yogur de soja natural
+4271	Yogur de soja con fruta
+4272	Yogur de coco
+4273	Lonchas de queso vegano
+4274	Leche de coco
+4275	Leche de coco light
+4276	Crema de avena para cocinar
+4277	Crema de soja para cocinar
+4278	Almendras
+4279	Nueces
+4280	Avellanas
+4281	Anacardos
+4282	Pistachos
+4283	Cacahuetes tostados
+4284	Cacahuetes salados
+4285	Nueces de macadamia
+4286	Nueces de Brasil
+4287	Piñones
+4288	Mezcla de frutos secos y pasas
+4289	Mezcla de frutos secos
+4290	Pipas de girasol
+4291	Pipas de calabaza
+4292	Sésamo
+4293	Semillas de chía
+4294	Linaza
+4295	Semillas de cáñamo peladas
+4296	Semillas de amapola
+4297	Coco rallado
+4298	Trozos de coco fresco
+4299	Castañas asadas
+4300	Cáscara de psyllium
+4301	Crema de almendras
+4302	Crema de anacardos
+4303	Tahini
+4304	Crema de cacao y avellanas
+4305	Crema proteica de chocolate
+4306	Mermelada
+4307	Fruta para untar 75 %
+4308	Crema de ciruela (Powidl)
+4309	Miel
+4310	Sirope de arce
+4311	Sirope de agave
+4312	Azúcar
+4313	Azúcar glas
+4314	Mermelada de arándanos rojos
+4315	Crema vegetal vegana
+4316	Guacamole
+4317	Tzatziki
+4318	Crema de hierbas
+4319	Crema de pipas de calabaza
+4320	Mantequilla
+4321	Mantequilla light
+4322	Margarina
+4323	Margarina light
+4324	Mantequilla clarificada
+4325	Aceite de oliva
+4326	Aceite de colza
+4327	Aceite de girasol
+4328	Aceite de pipas de calabaza
+4329	Aceite de linaza
+4330	Aceite de coco
+4331	Aceite de sésamo
+4332	Manteca de cerdo
+4333	Manteca con chicharrones
+4334	Kétchup
+4335	Kétchup bajo en azúcar
+4336	Mayonesa 80 %
+4337	Mostaza suave
+4338	Mostaza picante
+4339	Salsa barbacoa
+4340	Salsa agridulce
+4341	Salsa de chile dulce
+4342	Salsa de soja
+4343	Salsa teriyaki
+4344	Sriracha
+4345	Salsa Worcestershire
+4346	Salsa de tomate
+4347	Salsa arrabbiata
+4348	Tomate troceado en lata
+4349	Concentrado de tomate
+4350	Pesto verde
+4351	Pesto rojo
+4352	Salsa boloñesa
+4353	Salsa carbonara
+4354	Salsa holandesa
+4355	Salsa de carne
+4356	Salsa de setas
+4357	Salsa de curry
+4358	Aliño de yogur
+4359	Aliño César
+4360	Aliño balsámico
+4361	Vinagre de manzana
+4362	Salsa de ajo
+4363	Salsa rosa
+4364	Salsa tártara
+4365	Salsa mexicana
+4366	Salsa de queso
+4367	Rábano picante con manzana
+4368	Wiener Schnitzel de ternera
+4369	Wiener Schnitzel de cerdo
+4370	Cordon bleu
+4371	Escalope de pavo empanado
+4372	Spätzle con queso
+4373	Tortita Kaiserschmarrn
+4374	Strudel de manzana
+4375	Strudel de quark
+4376	Knödel dulce con amapola
+4377	Knödel de albaricoque
+4378	Knödel de ciruela
+4379	Knödel de quark
+4380	Fideos con amapola
+4381	Bollitos dulces rellenos
+4382	Suflé de Salzburgo
+4383	Tarta Sacher
+4384	Tarta Linzer
+4385	Pastel Esterházy
+4386	Milhojas de vainilla
+4387	Berlina de mermelada de albaricoque
+4388	Medialunas de vainilla
+4389	Pan de jengibre
+4390	Rosbif con cebolla
+4391	Gulash de Szeged
+4392	Gulash de patata
+4393	Pasta con repollo
+4394	Pasta con jamón
+4395	Salteado tirolés
+4396	Ragú de pulmón de ternera
+4397	Pimientos rellenos
+4398	Filetes de carne picada
+4399	Rollitos de repollo
+4400	Arroz con carne
+4401	Tortilla campesina
+4402	Espinacas con huevo frito y patatas
+4403	Ñoquis con huevo
+4404	Lentejas con panceta
+4405	Sopa con tiras de crepe
+4406	Sopa con albóndigas de sémola
+4407	Sopa con albóndigas de hígado
+4408	Caldo de ternera
+4409	Crema de ajo
+4410	Crema de calabaza
+4411	Panecillo de Leberkäse
+4412	Panecillo de escalope
+4413	Panecillo de embutido
+4414	Panecillo de jamón
+4415	Tabla de fiambres (Brettljause)
+4416	Ñoquis con queso (Kasnocken)
+4417	Schlutzkrapfen (pasta rellena)
+4418	Pizza margarita
+4419	Pizza de salami
+4420	Pizza de jamón

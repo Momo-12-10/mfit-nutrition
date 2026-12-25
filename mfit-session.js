@@ -44,7 +44,7 @@ let voices=[],uttr=null,sayTimer=0,heard=false,failed=0;
 const loadVoices=()=>{try{voices=speechSynthesis.getVoices()||[];}catch(e){}};
 if('speechSynthesis' in window){loadVoices();try{speechSynthesis.addEventListener('voiceschanged',loadVoices);}catch(e){speechSynthesis.onvoiceschanged=loadVoices;}}
 const LG=()=>window.mfitLang?.()||'de';
-function voice(){if(!voices.length)loadVoices();const L=LG(),g=voices.filter(v=>new RegExp('^'+L+'([-_]|$)','i').test(v.lang)),best={de:/AT/i,en:/GB/i,ru:/RU/i}[L];const good=g.find(v=>/premium|enhanced|erweitert|улучш/i.test(v.name+v.voiceURI));if(good)return good;return g.find(v=>best.test(v.lang)&&v.localService)||g.find(v=>/[-_](DE|US)/i.test(v.lang)&&v.localService)||g.find(v=>v.localService)||g[0]||null;}
+function voice(){if(!voices.length)loadVoices();const L=LG(),g=voices.filter(v=>new RegExp('^'+L+'([-_]|$)','i').test(v.lang)),best={de:/AT/i,en:/GB/i,ru:/RU/i,es:/ES/}[L]||/^$/;const good=g.find(v=>/premium|enhanced|erweitert|улучш/i.test(v.name+v.voiceURI));if(good)return good;return g.find(v=>best.test(v.lang)&&v.localService)||g.find(v=>/[-_](DE|US)/i.test(v.lang)&&v.localService)||g.find(v=>v.localService)||g[0]||null;}
 const V=window.mfitVoice;
 function say(t,test){
  if(test||opt().voice){const back=()=>phone(t,test);if(V?.say(t,back)){if(test)setTimeout(()=>{if(V.playing())test(true);},900);return;}}

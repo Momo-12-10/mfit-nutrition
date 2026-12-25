@@ -6046,6 +6046,8 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.ru={
 "Eigenmarken nach Laden":"Марки магазинов",
 "Die Produktliste lädt noch. Tippe gleich noch einmal.":"Список продуктов ещё загружается. Нажми ещё раз через момент.",
 "Billa, Spar, Hofer, Lidl und Penny: Du findest sie beim Eintragen unter „Alle“.":"Billa, Spar, Hofer, Lidl и Penny: ищи их в разделе «Все», когда записываешь еду.",
+"Jetzt auch auf Spanisch":"Теперь и на испанском",
+"Die ganze App spricht Spanisch. Umstellen kannst du sie in den Einstellungen.":"Всё приложение доступно на испанском. Язык можно сменить в настройках.",
 "Neue 3D-Figuren":"Новые 3D-фигуры",
-"Echte Haut, Frisur, Sportschuhe und klarere Muskeln, bei jeder Übung.":"Живая кожа, причёска, кроссовки и более чёткие мышцы в каждом упражнении."
+"Natürliche Haut, Frisur, Sportschuhe und klarere Muskeln, bei jeder Übung.":"Живая кожа, причёска, кроссовки и более чёткие мышцы в каждом упражнении."
 };

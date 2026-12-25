@@ -6049,6 +6049,8 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.en={
 "Eigenmarken nach Laden":"Store brands by shop",
 "Die Produktliste lädt noch. Tippe gleich noch einmal.":"The product list is still loading. Tap again in a moment.",
 "Billa, Spar, Hofer, Lidl und Penny: Du findest sie beim Eintragen unter „Alle“.":"Billa, Spar, Hofer, Lidl and Penny: find them under “All” when you log food.",
+"Jetzt auch auf Spanisch":"Now in Spanish too",
+"Die ganze App spricht Spanisch. Umstellen kannst du sie in den Einstellungen.":"The whole app speaks Spanish. You can switch in the settings.",
 "Neue 3D-Figuren":"New 3D figures",
-"Echte Haut, Frisur, Sportschuhe und klarere Muskeln, bei jeder Übung.":"Real skin, hair, trainers and clearer muscles, in every exercise."
+"Natürliche Haut, Frisur, Sportschuhe und klarere Muskeln, bei jeder Übung.":"Natural skin, hair, trainers and clearer muscles, in every exercise."
 };
