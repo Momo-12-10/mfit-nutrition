@@ -213,7 +213,7 @@
 4893	{} : planifié
 4894	{} : enregistré
 4895	Démarrer {}
-4896	{} : fait
+4896	{} fait
 4897	{} à faire
 4898	depuis
 4899	{} depuis {}
@@ -228,12 +228,12 @@
 4908	Dernier changement
 4909	Changement sur les mesures affichées
 4910	Évolution de {} à {} kg
-4911	{} groupes musculaires sur {} en une semaine
+4911	{} sur {} groupes musculaires en une semaine
 4912	– à –
 4913	p. ex.
 4914	HISTORIQUE
 4915	OBJECTIF DE RÉCUPÉRATION
-4916	EN FORME
+4916	FIT
 4917	INDIVIDUEL
 4918	PRIVÉ
 4919	Privé

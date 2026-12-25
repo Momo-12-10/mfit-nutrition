@@ -30,7 +30,7 @@
 30	Rappels
 31	Tes check-ins
 32	Historique
-33	Poids
+33	Poids du corps
 34	Données et sauvegarde
 35	Sauvegarder et restaurer
 36	Conseils nutrition
@@ -85,7 +85,7 @@
 85	Quantité bue (ml)
 86	Vitamines et minéraux (facultatif)
 87	Repas
-88	Petit-déjeuner
+88	Petit-déj
 89	Déjeuner
 90	Dîner
 91	En-cas
@@ -160,7 +160,7 @@
 160	Date
 161	Séries
 162	Répétitions par série
-163	Charge (kg)
+163	Poids (kg)
 164	Enregistrer la séance
 165	Modèles de séance
 166	Minuteur de repos
@@ -219,7 +219,7 @@
 219	Nutrition sportive
 220	Voir des idées
 221	Accueil
-222	Suivi
+222	Noter
 223	Courses
 224	Fitness
 225	Rien pour l’instant.

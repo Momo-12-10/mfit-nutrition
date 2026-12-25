@@ -266,7 +266,7 @@
 1766	Construis technique, tension du corps et force, étape par étape.
 1767	Séances principales
 1768	Priorité gainage
-1769	Technique du handstand
+1769	Handstand
 1770	Cette semaine : {} exercices sur {} faits
 1771	Progression gainage
 1772	ton niveau actuel

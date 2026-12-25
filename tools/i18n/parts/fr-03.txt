@@ -242,7 +242,7 @@
 1292	Push
 1293	Pull
 1294	Exercice repris de ton programme
-1295	Ingrédients vers la liste de courses
+1295	Ingrédients sur la liste
 1296	Pas encore d’ingrédients enregistrés pour cette recette.
 1297	Ingrédients ajoutés.
 1298	Petits pas. Grands changements.
@@ -420,7 +420,7 @@
 1470	Jour précédent
 1471	Jour suivant
 1472	objectif en kcal
-1473	Code-barres
+1473	Scanner
 1474	Composer l’assiette
 1475	au-dessus de l’objectif
 1476	Boissons et autres
