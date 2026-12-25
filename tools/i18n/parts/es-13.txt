@@ -1,0 +1,380 @@
+5341	Una repetición más o algo más de peso. Cada músculo unas dos veces por semana.
+5342	Come lo suficiente
+5343	Con el estómago vacío no crece nada. Tres comidas y uno o dos snacks.
+5344	Reparte la proteína durante el día
+5345	Tu objetivo: {} g al día.
+5346	De 7 a 9 horas; adolescentes, de 8 a 10.
+5347	El único suplemento que de verdad hace algo aquí.
+5348	Las barras son una estimación aproximada. Los resultados suelen verse tras 8 a 12 semanas. Ningún suplemento crea músculo de la noche a la mañana.
+5349	Bien demostrado
+5350	Bien demostrado si te falta proteína
+5351	Bien demostrado para el rendimiento
+5352	Efecto pequeño
+5353	Solo en entrenos largos
+5354	Solo si te falta
+5355	Necesario si eres vegano
+5356	Solo sin pescado
+5357	Casi siempre innecesario
+5358	Incierto
+5359	¿Falta algo?
+5360	Añadir un ingrediente
+5361	Amigos
+5362	Grupo de amigos
+5363	Invitación a un grupo
+5364	te ha enviado sus resultados.
+5365	Comparaos cada semana y mira qué entrenan los demás.
+5366	Tus amigos ven
+5367	Apodo, días de entreno, minutos, series, racha, nivel y tus últimos entrenos
+5368	Nadie ve
+5369	Comida, peso, fotos, dolores, suplementos, correo
+5370	Tu apodo
+5371	Mostrar también qué entreno he hecho
+5372	Crear un grupo
+5373	Solo entra quien tiene el enlace. Puedes salir cuando quieras y tus resultados se borran.
+5374	Grupo creado. Ahora invita a tus amigos.
+5375	Ya estás en este grupo
+5376	Ya estás en un grupo. ¿Cambiar al nuevo?
+5377	El máximo son 30 amigos.
+5378	Resultados actualizados
+5379	Pegar una invitación
+5380	Pegar otra invitación
+5381	Sin conexión ahora mismo. Ves los últimos resultados guardados.
+5382	El modo en vivo aún no está activado. Hasta entonces, enviaos los resultados por enlace.
+5383	Este grupo está lleno. Caben 20 personas.
+5384	Este grupo no acepta tus resultados. Sal y vuelve a entrar.
+5385	El servidor no responde. Ves los últimos resultados guardados.
+5386	Únete a mi grupo de MFit y veamos quién va en cabeza esta semana:
+5387	Mis resultados de esta semana en MFit:
+5388	Compartir enlace
+5389	Puntos
+5390	te anima
+5391	De momento solo estás tú. Envía el enlace a tus amigos.
+5392	Clasificación
+5393	Pegar el enlace de un amigo
+5394	Qué hacen los demás
+5395	Nadie ha registrado nada en los últimos días.
+5396	Animar
+5397	Ánimo enviado
+5398	Ánimo guardado. Tu amigo lo verá con tu próximo enlace.
+5399	Los resultados se actualizan solos cuando alguien abre la app.
+5400	20 puntos por día de entreno, máximo 5 días. Más 1 punto por cada 10 minutos hasta 40, y 20 por tu objetivo semanal. Descansar forma parte.
+5401	Nombre y ajustes
+5402	Ocultar amigos
+5403	Salir del grupo y borrar mis resultados
+5404	¿Salir del grupo de verdad? Tus entrenos se quedan en tu app.
+5405	Has salido del grupo
+5406	Esto necesita internet. Inténtalo más tarde.
+5407	Una clasificación para ti y tus amigos: ¿quién entrena más esta semana y qué hacen los demás?
+5408	Abrir clasificación
+5409	Clasificación de esta semana
+5410	ha entrenado hoy
+5411	Reto de Año Nuevo
+5412	Reto de Año Nuevo {}
+5413	Reto de Año Nuevo: {} de 30
+5414	Reto de Año Nuevo {}: estás dentro
+5415	Día {} de 30
+5416	{} de 30 hechos
+5417	de 30 hechos
+5418	30 días, 30 pequeñas tareas
+5419	Empieza mañana
+5420	Quedan {} días
+5421	Unos minutos cada día. Si te saltas un día, no pasa nada.
+5422	. Unos minutos cada día. Si te saltas un día, no pasa nada.
+5423	Me apunto
+5424	Hecho hoy
+5425	Ver todos los días
+5426	Los 30 hechos. ¡Qué comienzo de año!
+5427	El próximo reto empieza el 1 de enero.
+5428	Ahora mismo estás cuidando una zona. Sáltate lo que duela y da un paseo en su lugar.
+5429	Toca un día para marcarlo. Puedes recuperar los días que te faltan. Desde 24 días consigues la insignia.
+5430	Terminar reto
+5431	Reto terminado
+5432	¡Genial! Empieza el 1 de enero.
+5433	¡Genial! Marca ya tu primera tarea.
+5434	Da un paseo de 20 minutos
+5435	Haz 3 × 10 sentadillas
+5436	Bebe hoy suficiente agua
+5437	Estira 5 minutos
+5438	Haz 3 × 8 flexiones, de rodillas si quieres
+5439	Deja el móvil una hora antes de dormir
+5440	Come verdura en dos comidas
+5441	Haz hoy un entreno completo
+5442	Respira con calma 3 minutos
+5443	Aguanta una plancha 3 × 30 segundos
+5444	Usa hoy siempre las escaleras
+5445	Desayuna con mucha proteína
+5446	Haz 3 × 10 zancadas por pierna
+5447	Día de descanso: hoy muévete suave
+5448	¡Mitad del camino! Haz tu ejercicio favorito
+5449	Entrena con tu canción favorita
+5450	Estira cadera y piernas 5 minutos
+5451	Haz hoy una serie más de lo normal
+5452	Cocina hoy algo nuevo
+5453	Muévete 15 minutos al aire libre
+5454	Día de descanso: duerme muy bien
+5455	Haz 3 × 15 puentes de glúteos
+5456	Entrena o pasea con alguien
+5457	Aguanta la plancha lateral 3 × 20 segundos por lado
+5458	Escribe qué te resulta ya más fácil
+5459	Levántate y muévete un poco cada hora
+5460	Haz 3 × 10 flexiones o la versión fácil
+5461	Estira 10 minutos
+5462	Lo has logrado: elige tu objetivo para febrero
+5463	1 ejercicio subido
+5464	{} ejercicios subidos
+5465	Porque la última vez lo hiciste todo.
+5466	Hoy mejor déjalo igual
+5467	Tu check-in dice: con calma. Podrás subir la próxima vez.
+5468	{} ejercicios están listos para más
+5469	Subir todo
+5470	Listo para el siguiente paso: {}
+5471	Más repeticiones apenas aportan fuerza aquí. El ejercicio más difícil sí.
+5472	Cambiar
+5473	Subido. Solo mientras tu técnica siga limpia.
+5474	Volver a lo de la última vez
+5475	Subir automáticamente al empezar
+5476	Incluir fotos de comida
+5477	Las fotos se quedan solo en este móvil. Puedes incluirlas en la copia desde los ajustes.
+5478	Copia creada: {} registros/ajustes y {} fotos guardados. Guarda el archivo en un lugar seguro.
+5479	Copia creada: {} registros/ajustes y {} foto guardados. Guarda el archivo en un lugar seguro.
+5480	Tus datos han vuelto. No se han podido guardar {} fotos porque el almacenamiento está lleno.
+5481	El archivo ocupa más de 300 MB y no se ha abierto.
+5482	(tú)
+5483	Racha
+5484	ayer
+5485	Días entrenados
+5486	Correr {} km
+5487	Caminar {} km
+5488	Ciclismo {} km
+5489	Natación {} km
+5490	No enviar nada
+5491	Entonces MFit no habla con ningún servidor. Todo se queda en este móvil.
+5492	¿Qué va adónde?
+5493	Comida, peso, entrenos, fotos, check-ins
+5494	Todo lo que introduces se guarda solo en esta app en tu móvil.
+5495	Se queda en el móvil
+5496	Búsqueda de productos y código de barras
+5497	El término de búsqueda o el código de barras va a Open Food Facts. Nada más sobre ti.
+5498	Solo cuando buscas en internet
+5499	Apodo y datos de entreno. Los ve cualquiera con el enlace del grupo.
+5500	Solo si te apuntas
+5501	Copia en la nube
+5502	Solo cuando la inicias
+5503	Horas y una dirección del dispositivo para el mensaje. No tus registros.
+5504	Solo si los activas
+5505	Entrada de voz en el coach
+5506	Tu grabación puede ir a Apple o Google para convertirse en texto.
+5507	Solo cuando tocas el micrófono
+5508	Sin anuncios, sin rastreadores, sin cookies. Al cargar la app, GitHub ve tu dirección de internet, como cualquier web.
+5509	Política de privacidad completa
+5510	«No enviar nada» está activado, así que la búsqueda en internet está desactivada.
+5511	«No enviar nada» está activado, así que la entrada de voz está desactivada.
+5512	«No enviar nada» está activado, así que los recordatorios con la app cerrada están desactivados.
+5513	«No enviar nada» está activado, así que el inicio de sesión y la nube están desactivados.
+5514	«No enviar nada» está activado. Tú mismo envías tus resultados por enlace.
+5515	Esto necesita internet, porque primero se borran tus datos del servidor. Inténtalo de nuevo.
+5516	¿Activar «No enviar nada»? Entonces no funcionarán la búsqueda en internet, la nube, el grupo en vivo ni la entrada de voz.
+5517	Entonces habrá una copia de tus registros en tu cuenta MFit. Antes se cifra en tu móvil. Sin tu contraseña o código de rescate nadie puede leerla, ni siquiera el operador.
+5518	Cifrada
+5519	Tu copia se cierra con llave en tu móvil. Solo tú puedes abrirla.
+5520	Olvidé o quiero cambiar la contraseña de la copia
+5521	¿Poner una contraseña nueva y un código de rescate nuevo? MFit hace enseguida una copia nueva desde este móvil. La contraseña y el código antiguos dejarán de funcionar.
+5522	Cifrar copia
+5523	Tus datos se cifran ya en tu móvil. Después nadie puede leerlos, ni siquiera el operador de la app.
+5524	Contraseña aparte para la copia
+5525	Al menos 10 caracteres. Usa una distinta de la de inicio de sesión y deja que tu móvil la guarde.
+5526	La contraseña necesita al menos 10 caracteres.
+5527	Esta contraseña es demasiado fácil de adivinar.
+5528	Las dos contraseñas no coinciden.
+5529	Tu código de rescate
+5530	Si olvidas la contraseña, este código abre tu copia.
+5531	Escríbelo ahora en papel.
+5532	Copiar código
+5533	Código copiado
+5534	Aquí no se puede copiar. Escribe el código a mano.
+5535	Para comprobar: los últimos 4 caracteres
+5536	Anotado, guardar ahora
+5537	El código se muestra solo una vez. Sin la contraseña y sin el código nadie puede abrir la copia, ni siquiera nosotros. Los datos de tu móvil se conservan siempre.
+5538	Aún no es correcto. Mira otra vez el código.
+5539	Abrir copia
+5540	Esta copia está cifrada. Introduce la contraseña de la copia o tu código de rescate.
+5541	Contraseña o código de rescate
+5542	¿Has perdido ambos? Crea una copia nueva
+5543	¿Has perdido ambos? Entonces esta copia ya no se puede abrir. Si aún tienes un móvil con los datos, haz allí una copia nueva.
+5544	No coincide. Revisa la contraseña o el código de rescate.
+5545	La copia antigua en la nube se reemplaza por los datos de este móvil. Después se pierde para siempre. ¿Continuar?
+5546	El cifrado no funciona en este navegador. No se ha enviado nada.
+5547	La copia en la nube está dañada.
+5548	Guardado cifrado en la nube ({} registros/ajustes locales). Los datos locales están vinculados a esta cuenta.
+5549	¡Hola! Qué bien que estés aquí.
+5550	Tres preguntas rápidas y todo queda listo para ti.
+5551	¡Vamos!
+5552	Puedes cambiarlo cuando quieras.
+5553	Ganar músculo
+5554	Más resistencia
+5555	Estar en forma
+5556	¿Cada cuánto quieres entrenar?
+5557	Mejor poco, pero cada semana.
+5558	veces por semana
+5559	Un buen comienzo. Siempre puedes hacer más después.
+5560	Dos veces bastan para ganar fuerza.
+5561	Un término medio genial. Deja tiempo para recuperarte.
+5562	¡Muy bien! Perfecto para un plan de tren superior/inferior.
+5563	¡Grandes planes! Cuida bien el sueño y el descanso.
+5564	Eso es mucho. Planea al menos un día de descanso de verdad.
+5565	Un poco sobre ti
+5566	MFit lo usa para calcular más o menos cuánta energía necesitas. Todo es opcional y solo en tu móvil.
+5567	Altura en cm
+5568	Seguir sin datos
+5569	Introduce una edad de 14 a 100.
+5570	Introduce tu altura en cm, p. ej., 178.
+5571	Introduce tu peso en kg, p. ej., 72.
+5572	MFit se está preparando para ti
+5573	Tu objetivo está fijado
+5574	Tu espacio está listo
+5575	Tu gasto de energía está calculado
+5576	Tu semana está planificada
+5577	Los ejercicios están listos
+5578	Todo se queda en tu móvil
+5579	¡Ya está todo listo!
+5580	kcal al día, estimación aproximada
+5581	g de proteína al día
+5582	A tu edad, MFit no planifica comer menos. Muévete mucho y come hasta saciarte. Si quieres perder peso, habla con tus padres y con un médico.
+5583	¡Te damos la bienvenida al equipo!
+5584	Has conseguido tu primera insignia y el conjunto «Rayo» para tu figura.
+5585	Enséñame la app
+5586	Prefiero explorar por mi cuenta
+5587	Tu día
+5588	Mira de un vistazo qué toca hoy: entreno, comida y agua.
+5589	Busca un alimento o escanea el código de barras. MFit hace las cuentas.
+5590	Planes, ejercicios 3D y temporizadores. Toca empezar y MFit te guía.
+5591	Tus gráficos, insignias y la clasificación con amigos.
+5592	Con el botón más añades cualquier cosa en dos toques.
+5593	¿Preguntas?
+5594	El coach te ayuda con todo, también a encontrar cosas.
+5595	Novedades
+5596	MFit está ahora en la
+5597	Genial, seguir
+5598	Nuevo comienzo
+5599	Un primer inicio más bonito, con recorrido. Puedes volver a verlo en los ajustes.
+5600	Inicio sencillo
+5601	Muestra solo lo esencial. Lo demás está a un toque.
+5602	Ficha de emergencia
+5603	🚑 Ficha de emergencia
+5604	Alergias y contacto de emergencia con un toque.
+5605	Semana suave
+5606	MFit nota cuándo tu cuerpo necesita una semana más tranquila.
+5607	Diario del ciclo
+5608	Opcional y solo en tu móvil.
+5609	Copia automática
+5610	Una vez por semana, cifrada. Actívala en tu cuenta.
+5611	Nube cifrada
+5612	Solo tú puedes abrir tu copia.
+5613	Un interruptor y MFit deja de hablar con cualquier servidor.
+5614	Clasificación con amigos
+5615	¿Quién entrena más esta semana?
+5616	30 pequeñas tareas desde el 1 de enero.
+5617	Escanear un suplemento
+5618	Haz una foto y MFit calcula las pastillas.
+5619	Informar de un problema
+5620	Escribe brevemente qué no funciona. MFit lo convierte en un mensaje. Envíaselo a quien te dio la app.
+5621	¿Qué ha pasado?
+5622	p. ej., No pasa nada cuando toco empezar.
+5623	Esto se envía también
+5624	Sin registros, sin nombre, sin correo.
+5625	Enviar mensaje
+5626	Una captura de pantalla ayuda mucho.
+5627	Escribe brevemente qué ha pasado.
+5628	Aquí no se puede copiar. Haz una captura de pantalla.
+5629	Llamar al contacto de emergencia
+5630	Alergias
+5631	Medicación
+5632	Enfermedades y avisos
+5633	Número de emergencias en toda Europa
+5634	Ambulancia en Austria
+5635	En caso de duda, llama siempre. Esta ficha solo se ve con el móvil desbloqueado. Introduce todo también en los
+5636	Datos médicos
+5637	de tu iPhone (app Salud). Quien te ayude puede abrirlos incluso con el móvil bloqueado.
+5638	Rellena solo lo que importa. Se queda en tu móvil.
+5639	Tu nombre
+5640	¿A quién hay que llamar?
+5641	p. ej., mamá
+5642	Número de teléfono
+5643	p. ej., frutos secos, picadura de abeja
+5644	p. ej., inhalador para el asma
+5645	p. ej., asma
+5646	El número de teléfono aún no es correcto.
+5647	Ficha de emergencia guardada
+5648	Menos series, mismos ejercicios. El lunes, vuelta a lo normal.
+5649	¿Toca una semana suave?
+5650	Has entrenado a tope 5 semanas seguidas. Una semana más tranquila deja que tu cuerpo se ponga al día.
+5651	Tus check-ins llevan días bajos. Tómate esta semana con algo más de calma.
+5652	Sí, por favor
+5653	Buena idea. MFit reduce tus series esta semana.
+5654	Estás en una semana suave. Después puedes volver a subir.
+5655	Calambres
+5656	Cansancio
+5657	Dolor de cabeza
+5658	Irritabilidad
+5659	Mucha energía
+5660	Día {}
+5661	Anota cuándo empieza tu regla y cómo te sientes. Con el tiempo verás tu propio patrón.
+5662	Se queda en tu móvil
+5663	Ni tus amigos ni el informe para el entrenador ven nada de esto.
+5664	No sirve como anticonceptivo
+5665	Tampoco para quedarte embarazada. Es demasiado impreciso para eso.
+5666	Activar
+5667	Día {} de tu ciclo
+5668	Desde {}
+5669	Introduce cuándo empezó tu última regla.
+5670	Sin registros desde hace más de 3 meses
+5671	Si la regla tarda tanto en venir, ve al médico. Mucho entreno y muy poca comida pueden ser una causa.
+5672	Hasta ahora han sido unos {} días. En unos meses será más preciso.
+5673	Tu ciclo suele durar de {} a {} días. Tu próxima regla llegará más o menos entre el {} y el {}.
+5674	La regla ha empezado hoy
+5675	O en otro día
+5676	¿Cómo va hoy?
+5677	Puedes entrenar en cualquier fase, según te siente bien. Si tienes un dolor muy fuerte o un sangrado muy abundante, habla con un médico. Este diario no sirve como método anticonceptivo.
+5678	Desactivar y borrar todo
+5679	Elige una fecha hasta hoy.
+5680	Ya hay un registro en esas fechas.
+5681	Registro borrado
+5682	¿Borrar todos los registros del diario del ciclo?
+5683	La página de inicio muestra entonces solo tu día, comida, entreno y agua. Todo lo demás sigue ahí, toca «Ver más».
+5684	Inicio sencillo activado
+5685	Vuelves a verlo todo
+5686	Ver menos
+5687	Ayuda y cosas prácticas
+5688	Recorrido rápido por la app
+5689	Volver a ver el primer inicio
+5690	¡Objetivo semanal cumplido!
+5691	entrenos esta semana
+5692	Te damos la bienvenida
+5693	Rayo
+5694	Regalo de bienvenida
+5695	Copia automática cada semana
+5696	Última copia: {}
+5697	En pausa: otro móvil hizo la última copia. Carga primero los datos de la nube o haz una copia a mano.
+5698	En pausa: este móvil tiene muchos menos datos que la última copia. Haz una copia a mano si es correcto.
+5699	La copia automática está en pausa.
+5700	¿Hacer copias automáticas? Una vez por semana, MFit envía todos tus registros cifrados a tu cuenta, incluidos los datos de salud. Puedes desactivarlo cuando quieras.
+5701	Solo cuando la inicias o activas la automática
+5702	Leve
+5703	Fuerte
+5704	Notificaciones
+5705	MFit te recuerda comer, beber y registrar. Incluso con la app cerrada.
+5706	Añádela primero a tu pantalla de inicio
+5707	En iPhone, las notificaciones solo funcionan si MFit está instalada como app. Necesitas iOS 16.4 o posterior.
+5708	Así se hace
+5709	Las notificaciones están activadas
+5710	Activar notificaciones
+5711	{} al día
+5712	Tu móvil te pedirá permiso.
+5713	¿Cada cuánto?
+5714	Pocas · {}
+5715	Normal · {}
+5716	Muchas · {}
+5717	¿Todo registrado?
+5718	Hora del desayuno
+5719	Hora del almuerzo
+5720	Hora de la cena
