@@ -1,0 +1,400 @@
+1601	iki haftadır veya daha uzun süredir işaretli. İyileşmiyorsa bir doktora veya fizyoterapiste git.
+1602	Kaydedildi. MFit antrenmanlarını buna göre ayarlar.
+1603	Harika, her şey normale döndü.
+1604	Otel odası antrenmanı
+1605	Odada üst vücut
+1606	Göğüs, omuz, karın
+1607	Sessiz bacak
+1608	Sessiz, zıplama yok
+1609	dakika merkez bölge
+1610	Buna her zaman vakit var
+1611	Seyahat modu
+1612	Yakında salon yok mu? MFit ekipmanlı egzersizleri ekipmansız, zıplamasız ve sessiz olanlarla değiştirir.
+1613	Seyahat modu açık
+1614	Sen kapatana kadar tüm antrenmanlar için
+1615	Ne zamana kadar? (isteğe bağlı)
+1616	Hemen başla
+1617	Tarih geçmişte kalmış.
+1618	Seyahat modu açık. İyi yolculuklar!
+1619	Seyahat modu kapalı.
+1620	Bugüne uygun
+1621	Egzersizleri değiştir
+1622	Şu an korunan
+1623	Diz, omuz, sırt
+1624	Açık
+1625	Bitiş:
+1626	Sen kapatana kadar
+1627	Otel odasında antrenman
+1628	Maç
+1629	Takım antrenmanı
+1630	Etkinlik
+1631	Kuvvet antrenmanı
+1632	Pzt
+1633	Sal
+1634	Çar
+1635	Per
+1636	Cum
+1637	Cmt
+1638	Paz
+1639	Antrenman günü
+1640	Etkinliği sil
+1641	Maç günü planından
+1642	Planlanan: dinlenme günü
+1643	Planlandı
+1644	Kayıtlı antrenman yok.
+1645	kcal, {} g protein kaydedildi
+1646	Etkinlik ekle
+1647	Günü aç
+1648	Etkinlik silindi
+1649	Geri al
+1650	ör. iç saha maçı
+1651	Saat (biliyorsan)
+1652	Açıklama
+1653	Lütfen bir gün seç.
+1654	Etkinlik kaydedildi
+1655	Antrenmanı düzenle
+1656	Süre (dakika)
+1657	Egzersiz ekle
+1658	Antrenmanı sil
+1659	tekrar / sn
+1660	Yaptığın egzersizleri ekle.
+1661	Antrenman silindi
+1662	Lütfen en az bir egzersiz ekle.
+1663	Antrenman güncellendi
+1664	Antrenman eklendi
+1665	Yarın
+1666	İtiş + amuda kalkma temelleri
+1667	Kollarını düz tut. Kürek kemiklerini kontrollü şekilde birbirinden uzaklaştır ve yaklaştır.
+1668	Duvarda amuda kalkma
+1669	göğüs duvara dönük
+1670	Sadece kontrol edebildiğin kadar yukarı yürü. Eller omuz genişliğinde, kollar düz, omuzlardan yukarı it. 2–3 dakika dinlen.
+1671	Dip bekleyişi
+1672	Kendini barların üzerinde tut. Kollar düz, boyun uzun, omuzlar sabit. Omuzların yukarı kayınca veya titremeye başlayınca dur.
+1673	Vücudunu düz tut, karnını ve kalçanı sık, dirsekler açıyla geriye.
+1674	Kalça yukarıda, başını kontrollü şekilde ellerinin arasına indir. Omuzların ağrıyorsa bunu atla.
+1675	Sırt üstü uzan, dizler bükülü. Nefes verirken pelvisini hafifçe yatır ve belini yere bastır. Her tekrarı yaklaşık 3 saniye tut.
+1676	Sırt üstü uzan, dizler bükülü. Hafifçe sıkılaş ve pelvisini oynatmadan ayaklarını sırayla birkaç santimetre kaldır.
+1677	Dizler bükülü, omuzlarını çok az kaldır. Belini yerde tut ve nefes almaya devam et. Sırtın kalkar kalkmaz hareketi kolaylaştır.
+1678	Çekiş + muscle-up hazırlığı
+1679	Destekli aktif asılma
+1680	Barı kavra ve yükün bir kısmını almak için ayaklarını hafifçe bir kutuya veya yere koy. Omuzlarını kulaklarına çekmeden çalıştır. Ağrırsa dur.
+1681	Scapular barfiks
+1682	Kollarını düz tut ve sadece kürek kemiklerini oynatarak vücudunu hafifçe kaldır.
+1683	Temiz barfiks
+1684	Sallanmadan yukarı çek. Sadece kontrol ettiğin tekrarları say ve 2 tekrar daha yapabilecekken dur.
+1685	Patlayıcı barfiks
+1686	Hızlı çek ama sadece formunun izin verdiği kadar. Tükenene kadar gitme.
+1687	Australian row
+1688	Vücudunu düz tut ve göğsünü kontrollü şekilde bara çek.
+1689	Asılı diz çekme
+1690	Dizlerini sallanmadan kaldır. Tutuşun veya omuzların yorulunca dur.
+1691	Dead bug topuk dokunuşu
+1692	Sırt üstü uzan, bacaklar 90 derece havada. Bir topuğunu yavaşça yere değdir ve geri getir. Belini yerde tut ve sadece kontrol edebildiğin kadar in.
+1693	Farmer hold / farmer carry
+1694	İki hafif dambıl al. Dik dur, sıkı kavra ve yavaşça yürü ya da tut. Omuzlar gevşek, bilekler düz. Tutuşun bırakmadan önce yere koy.
+1695	Bacak + merkez bölge dengesi
+1696	Bulgarian split squat
+1697	her bacak
+1698	Arka ayağını alçak bir basamağa koy. 2–3 saniyede in, ön diz ayağınla aynı hizada. Vücut ağırlığıyla başla ve sadece dengeli ve ağrısız olduğun kadar in.
+1699	Kutuya destekli pistol squat
+1700	Bir elinle sabit bir şeye tutun ve yüksek bir kutuya veya sehpaya otur. Dizinin ve ayağının sabit kaldığı bir yükseklik seç. Derinliği zorlama.
+1701	Nordic curl
+1702	destekli, kısmi hareket
+1703	Dizlerinin altını iyice yumuşat ve ayaklarını sabitle. Sadece biraz öne eğil, ellerinle kendini tut ve geri it. Yalnızca ayakların sağlamsa ve hiçbir yerin ağrımıyorsa yap.
+1704	Bir korkuluğa veya duvara hafifçe tutun. Topuklarını indir, parmak uçlarına yüksel ve 1 saniye tut. Zıplatma.
+1705	Dört ayak üzerinde, çapraz kol ve bacağını yavaşça uzat. Pelvisini sabit tut ve belini çukurlaştırma. Kısa süre tut ve geri dön.
+1706	Dizler üzerinde yan plank
+1707	sn her taraf
+1708	Ön kolun omzunun altında, dizler bükülü yerde. Kalçanı kaldır, baş ve gövdeyi aynı hizada tut ve nefes almaya devam et. Formun bozulunca dur.
+1709	Sırt üstü uzan, bacaklar 90 derece havada. Bir topuğunu yavaşça yere değdir ve geri getir. Sadece belin yerde kaldığı kadar in.
+1710	Amuda kalkma tekniği + vücut gerginliği
+1711	Pike bekleyişi
+1712	Eller ve ayaklar yerde, kalça yukarıda. Omuzlar aktif, kollar düz.
+1713	Yüksek plank
+1714	Eller omuzların altında, kollar düz, karın ve kalça hafif sıkı.
+1715	Ancak dinlenmişsen ve güvenle inebiliyorsan tekrar yap. Duvara daha fazla yaklaşmak için kendini zorlama.
+1716	Yüksek plankta kürek kemiklerini kontrollü oynat. Dirsekler düz kalır.
+1717	Çapraz kol ve bacağını yavaşça uzat. Belini yerde tut.
+1718	Üst vücut + merkez bölge
+1719	Barfiks
+1720	Sallanmadan temiz tekrarlar, 2 tekrar yedekte kalsın.
+1721	Vücudunu aynı hizada tut ve kontrollü in.
+1722	Halkada row
+1723	Vücudunu düz tut, halkaları göğsüne çek ve yavaşça geri dön.
+1724	Nefes verirken pelvisini hafifçe yatır ve belini yere bastır.
+1725	Topuğunu yavaşça indir ve geri getir. Sadece sırtın sabit kaldığı kadar.
+1726	Dizler bükülü, omuzlarını hafifçe kaldır. Bel yerde kalır. Kontrolü kaybedince seti bitir.
+1727	Lastikle parmak açma
+1728	Parmak uçlarına hafif bir lastik tak. Parmaklarını lastiğe karşı yavaşça aç ve kontrollü geri dön. Yanması gerekmez.
+1729	Hafif teknik ve mobilite
+1730	Hafif tut ve omuzlarını yorma.
+1731	L-sit hazırlığı
+1732	Ayaklarınla yerden veya bir basamaktan destek al. Omuzlarını kaldırma.
+1733	El bileği ve omuz mobilitesi
+1734	Yumuşak, ağrısız hareket. Son noktalara zorlama.
+1735	Hafif hareket
+1736	Yürüyüş veya hafif mobilite. Ek kuvvet çalışması yok.
+1737	Kuvvet veya beceri antrenmanı gerekmez. Yürüyüş veya hafif hareket isteğe bağlı.
+1738	Seviye
+1739	her biri 3 saniye tutuş
+1740	Sırt üstü uzan, dizler bükülü. Nefes verirken pelvisini hafifçe yatır, belin yere yaklaşsın. Nefes almaya devam et.
+1741	Sırt üstü uzan, bir ayağını yavaşça birkaç santimetre kaldır ve geri koy. Pelvis ve sırt sabit kalır.
+1742	Bacaklar 90 derece havada. Bir topuğunu yavaşça yere indir ve geri getir. Sadece sırtın sabit kaldığı kadar.
+1743	saniye
+1744	Dizler bükülü, omuzlar yerden hafif kalkık, bel yerde. Nefes almaya devam et. İleride önce bir bacağını, sonra ikisini uzat.
+1745	Antrenmana kaydet
+1746	Tamam
+1747	Tamamlandı olarak işaretle
+1748	Bu günü sıfırla
+1749	Bacak + merkez bölge
+1750	yaklaşık 40–55 dakika
+1751	Isınma
+1752	dakika
+1753	hafif yürüyüş veya bisiklet, sonra 10 hafif squat, 8 vücut ağırlığıyla hip hinge ve 10 baldır kaldırma.
+1754	saniye bacak egzersizleri için, merkez bölge için 45–60 saniye. Önce bacaklar, sonra bird dog, yan plank ve dead bug. Kontrollü kal ve her seti yaklaşık 2 temiz tekrar kala bitir. Ağrırsa dur.
+1755	Bugün toparlanma günü. Hiçbir şeyi telafi etmen gerekmiyor.
+1756	Tutuş ve el gücü
+1757	Hedef: daha uzun tutmak ve asılmak. Kontrollü kal ve tutuşun bırakana kadar zorlama.
+1758	Henüz uzun asılamıyorsan ayaklarını bir kutuya koy ve ihtiyacın kadar destek al. İki set de sağlam olunca 2–5 saniye ekle.
+1759	Farmer hold / carry
+1760	Hafif dambıllar, dik duruş, düz bilekler, sabit omuzlar. Güvenle yere koyabileceğin bir ağırlık seç.
+1761	Parmak açma
+1762	Parmaklarını hafif bir lastiğe karşı aç. Bu, tutuşunun karşıt kaslarını çalıştırır.
+1763	Tutuş setleri arasında 60–90 saniye dinlen. Omzun, dirseğin veya bileğin ağrırsa dur. Uzun veya tek kol asılmayı zorlama.
+1764	Antrenman günü seç
+1765	KİŞİSEL ANTRENMAN PLANIN
+1766	Tekniği, vücut gerginliğini ve gücü adım adım geliştir.
+1767	Ana antrenmanlar
+1768	Merkez bölge odağı
+1769	Amuda kalkma tekniği
+1770	Bu hafta: {} / {} egzersiz tamam
+1771	Merkez bölge ilerlemesi
+1772	şu anki seviyen
+1773	Seviye 1'den başlarsın. Ancak tam kontrol sendeyse ve hile yapmıyorsan bir üste geç.
+1774	Şu anki seviye
+1775	Önemli teknik kuralı
+1776	Hollow hold'da belin kalkar kalkmaz hareketi kısalt veya seti bitir. Nefesini tutma. Yalnızca güvenle inebiliyorsan ve omuzların, boynun ve bileklerin ağrımıyorsa amuda kalk. Omuzların sabit değilken dip yapma.
+1777	Kalistenik ve merkez bölge antrenman planı
+1778	Antrenman planı yükleniyor …
+1779	Süreli, kısa dinlenmelerle
+1780	Her dakika yeni bir görev
+1781	Yapabildiğin kadar çok tur
+1782	Hollow hold
+1783	Tüm vücut, ekipmansız
+1784	Kısa ve yoğun
+1785	Zıplamalı squat
+1786	Kuvvet EMOM
+1787	Bacak ve merkez bölge
+1788	Klasik
+1789	Büyük, yavaş daireler. Yarısında yön değiştir.
+1790	Gövdenden dön, kalça öne bakmaya devam eder.
+1791	İleri geri gevşek sallan. Dengen bozulursa tutun.
+1792	Dizler kalça hizasına, gövde dik.
+1793	Yavaşça ve sadece iyi hissettiğin kadar derine.
+1794	Büyük bir adım at ve arka dizini yavaşça indir.
+1795	Nefesinle hareket et: sırtını yuvarla, sonra hafifçe çukurlaştır.
+1796	Kollar düz. Sadece kürek kemiklerin oynar.
+1797	Ayak bileklerinden küçük, yaylı zıplamalar.
+1798	Kalçanı iyice geriye it, dizler yumuşak. Yaylanma.
+1799	Topuğunu kalçana getir, diz aşağı baksın.
+1800	Kalçanı sık ve hafifçe öne it.
+1801	Arka topuk yerde kalır, diz düz.
+1802	Kollarını genişçe aç, omuzlar aşağıda, yavaş nefes al.
+1803	Topuklarının üzerine otur, kollar uzun, alnını yere koy.
+1804	Ayak tabanları birleşik, dizlerin kendiliğinden düşsün.
+1805	Kalça yerde kalır. Sadece sırtına iyi geldiği kadar yüksel.
+1806	Eller sehpada, kalça dizlerin üzerinde. Göğsünü yavaşça aşağı bırak.
+1807	Kolunu göğsünün önünden hafifçe çek. Omuz aşağıda kalsın.
+1808	Elini başının arkasına koy, dirseğini hafifçe ortaya çek.
+1809	Dört ayak üzerinde, bir kolunu tavana aç ve gözlerinle elini takip et.
+1810	Sırtını duvara yasla. Kollarını yavaşça kaldır, inerken kürek kemiklerini sık.
+1811	Avuçlar yerde, ağırlığını yavaşça öne ver.
+1812	Topuklar yerde. Dirseklerinle dizlerini hafifçe dışa it.
+1813	Yavaşça sağa sola, diğer bacak düz kalsın.
+1814	Bir ayak bileğini diğer dizine koy ve uyluğunu kendine çek.
+1815	Üst vücudu esnet
+1816	Üst vücut günlerinden önce
+1817	Kol çevirme
+1818	Kedi-inek
+1819	Göğüs omurgası dönüşü
+1820	Kanat esnetme
+1821	Göğüs esnetme
+1822	Arka omuz esnetme
+1823	Triceps esnetme
+1824	El bileği esnetme
+1825	Kobra
+1826	Çocuk pozu
+1827	Duvar meleği
+1828	Alt vücudu esnet
+1829	Alt vücut günlerinden önce
+1830	Bacak sallama
+1831	Derin çömelme
+1832	Kalça fleksörü esnetme
+1833	Yana lunge
+1834	Arka bacak esnetme
+1835	Ön bacak esnetme
+1836	Kelebek
+1837	Kalça esnetme
+1838	Baldır esnetme
+1839	Gövde döndürme
+1840	Futbol ısınması
+1841	Bacaklar ve ayak bilekleri
+1842	Ayakta diz çekme
+1843	Pogo zıplama
+1844	Antrenman sonu esneme
+1845	Antrenmandan sonra
+1846	Sırtını gevşet
+1847	Uzun süre oturduktan sonra
+1848	Akşam programı
+1849	Sakin, uykudan önce
+1850	Programı düzenle
+1851	Kendi programım
+1852	ör. futboldan sonra
+1853	Programın
+1854	Programı sil
+1855	daha kısa
+1856	daha uzun
+1857	yukarı
+1858	İstediğin egzersizlere yukarıdan dokun.
+1859	En fazla 15 egzersiz.
+1860	eklendi
+1861	Program silindi
+1862	Programım
+1863	Önce şu anki antrenmanını bitir.
+1864	Kendi programın
+1865	Figür her hareketi gösterir, koç da seslenir.
+1866	Koç sesi açık
+1867	Sesi dene
+1868	Gerilme hissetmelisin, asla ağrı değil.
+1869	Koşu aralıkları
+1870	Ses sana ne zaman hızlı, ne zaman yavaş koşacağını söyler
+1871	Maç kondisyonu
+1872	Hızlı
+1873	Hafif koşu
+1874	Sprint gücü
+1875	Sprint
+1876	Başlangıç
+1877	Tempo dakikaları
+1878	Tempolu
+1879	bir dakika
+1880	dakika
+1881	Isınma koşusu
+1882	Isınma koşusu. {}, rahat ve yavaş.
+1883	Sohbet edebilecek kadar rahat.
+1884	Son tur.
+1885	Soğuma
+1886	Güçlüydü. Şimdi hafif bir soğuma.
+1887	Yavaş nefes al ve nabzının düşmesini bekle.
+1888	Ekranını açık tut, mesela bir kol bandında.
+1889	Şu an koruduğun: {}. Hızlı koşu orayı zorlar, bugün atlaman daha iyi.
+1890	Isınma ve soğuma
+1891	Kendi aralıklarım
+1892	Duyabiliyor musun?
+1893	Ses çalışıyor. Duymuyorsan sesi yükselt ve yandaki sessiz düğmesini kontrol et.
+1894	Telefonun şu anda sesi çalmıyor. MFit'i tamamen kapatıp yeniden aç. Bip sesleri ve sayaç yine de çalışır.
+1895	Çalış (sn)
+1896	Zorladığı yer:
+1897	En az bir egzersiz ekle.
+1898	En fazla 12 egzersiz.
+1899	Hazırlan
+1900	Tur {} /
+1901	Tur
+1902	Koç sesi
+1903	Bitir
+1904	Dinlenme, sırada
+1905	tekrar, sonra sonraki dakikaya kadar dinlen
+1906	Sonraki
+1907	Tur tamam ({})
+1908	Şimdi başla
+1909	Turu geri al
+1910	Atla
+1911	Başlıyoruz.
+1912	İlk egzersiz
+1913	Dinlen. Sırada
+1914	Başla.
+1915	Taraf değiştir.
+1916	Taraf değiştir
+1917	On saniye kaldı.
+1918	Birazdan devam ediyoruz.
+1919	Koç sesi açık.
+1920	Tur {} tamam.
+1921	Bitti. Harika koşu!
+1922	Kilometre (isteğe bağlı)
+1923	Kaydetme
+1924	Bitti mi bile?
+1925	Başardın!
+1926	Koşmaya devam et
+1927	Bu koşuyu kaydetmeden çıkılsın mı?
+1928	Lütfen mesafeyi kontrol et.
+1929	Koşu kaydedildi: {} dk
+1930	Hazırsın. Şimdi gerçekten başlıyoruz.
+1931	Bitti. Aferin.
+1932	Antrenmana hazır
+1933	dk tamam
+1934	Bitti. Harika iş!
+1935	{} dk içinde
+1936	Bir tur daha ekle
+1937	Bu antrenmanı kaydetmeden çıkılsın mı?
+1938	Bulut yüklenemedi. İnternetini kontrol et ve sayfayı yenile.
+1939	Giriş yapıldı
+1940	Dikkat: bu cihazdaki veriler başka bir hesaba ait. Burada yedekleme. Önce doğru bulut yedeğini geri yükle.
+1941	Giriş yapıldı. İlk yüklemeden önce lütfen bu cihazdaki verilerin sana ait olduğunu onayla.
+1942	Giriş yapılan hesap: {}. Bu cihazdaki veriler bu hesaba bağlı.
+1943	MFit kullanıcısı
+1944	E-posta veya şifre yanlış.
+1945	Lütfen önce e-postandaki bağlantıyı onayla.
+1946	Bu e-postanın zaten bir hesabı var. Lütfen giriş yap.
+1947	Çok fazla deneme. Lütfen birkaç dakika bekle.
+1948	Sunucuya ulaşılamıyor. İnternetini kontrol et ve tekrar dene.
+1949	Bu e-posta adresi geçerli değil.
+1950	Şifre çok zayıf.
+1951	Bir saniye …
+1952	Güvenli geri yükleme kullanılamıyor. Lütfen uygulamayı güncelle.
+1953	Lütfen bir e-posta ve en az 8 karakterli bir şifre gir.
+1954	Lütfen gizlilik politikasını oku ve sağlık verilerinin isteğe bağlı işlenmesini açıkça onayla.
+1955	Girdiğin sağlık verilerinin GDPR Madde 9(2)(a) uyarınca işlenmesine ve isteğe bağlı olarak bulutta saklanmasına açık rıza.
+1956	Hesap oluşturuldu ve giriş yapıldı.
+1957	Lütfen e-postandaki bağlantıyı onayla. Sonra giriş yapabilirsin.
+1958	Lütfen e-postanı ve şifreni gir.
+1959	Giriş yapıldı ama bu cihazdaki veriler başka bir hesaba ait. Doğru yedeği geri yükleyene kadar yükleme engellenir.
+1960	Lütfen önce e-postanı gir.
+1961	Bu adresin bir hesabı varsa şifreyi sıfırlamak için bir bağlantı gönderdik.
+1962	Lütfen önce giriş yap.
+1963	Buluta yüklemeden önce sağlık verilerinin işlenmesini açıkça kabul etmen gerekir.
+1964	Yükleme engellendi: bu cihazdaki veriler başka bir hesaba ait. Önce bu hesabın bulut yedeğini geri yükle.
+1965	Bu cihazdaki veriler henüz bir hesaba bağlı değil. Şu hesaba bağlanıp orada yedeklensin mi: {}?
+1966	Bu cihazda MFit verisi bulunamadı.
+1967	Seçtiğin sağlık verileri için GDPR Madde 9(2)(a) uyarınca açık rıza.
+1968	Bulut yedeği kaydedildi ama hesabınla bağlantı kaydedilemedi. Lütfen bir dahaki sefere tekrar onayla.
+1969	Bulut yedeği kaydedildi ({} öğe). Bu cihazdaki veriler bu hesaba bağlı.
+1970	UYARI: bu, MFit hesabını ve bulut yedeğini kalıcı olarak siler. Bu cihazdaki veriler kalır. Devam edilsin mi?
+1971	Onaylamak için tam olarak şunu yaz: LÖSCHEN
+1972	İptal edildi. Hiçbir şey değişmedi.
+1973	Hesabın silindiğinden emin olamıyoruz.
+1974	MFit hesabın ve bulut verilerin silindi. Bu cihazdaki veriler hâlâ burada.
+1975	Bu hesabın bulut verileri bu cihaza yüklensin mi? Buradaki MFit verilerinin yerine geçer. MFit önce bir güvenlik yedeği alır.
+1976	Bu hesabın henüz bulut yedeği yok.
+1977	Bulut yedeği geçersiz.
+1978	Bulut yedeği yüklendi, tarihi: {}. MFit yeniden başlıyor …
+1979	Bulut şu anda kullanılamıyor
+1980	Lütfen önce bir yiyecek adı gir.
+1981	Kaydedilemedi. Lütfen depolama alanını kontrol et.
+1982	favorilerden çıkar
+1983	Henüz kayıtlı favori yok.
+1984	Kayıtlı favoriler
+1985	Henüz önceki kayıt yok.
+1986	HIZLI GİRİŞİN
+1987	Favori yiyecekler
+1988	Sık kullandığın yiyecekleri şablon olarak kaydet ve daha hızlı ekle.
+1989	Ana menü
+1990	VERİLERİN
+1991	Raporlar ve yedek
+1992	Kayıtlarına bak veya onları yedekle.
+1993	CSV olarak aylık rapor
+1994	JSON olarak veri yedeği
+1995	Aylık rapor şu anda kullanılamıyor.
+1996	Yedekleme şu anda kullanılamıyor.
+1997	Favorilerde veya son yiyeceklerde ara
+1998	Favori yiyeceklerde ara
+1999	Bölümleri yönet
+2000	Tümünü kapat

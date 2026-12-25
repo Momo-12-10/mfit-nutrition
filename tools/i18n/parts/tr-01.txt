@@ -90,7 +90,7 @@
 90	Akşam yemeği
 91	Ara öğün
 92	İçecek
-93	Kaydı sakla
+93	Kaydet
 94	Hazır yiyecekler
 95	İyi beslen. Daha güçlü ol.
 96	Yeni yemekler bul, favorilerini kaydet ve her güne fikir edin.

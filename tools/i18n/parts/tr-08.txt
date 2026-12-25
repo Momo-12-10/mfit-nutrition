@@ -1,0 +1,400 @@
+2801	Daha az porsiyon
+2802	Daha çok porsiyon
+2803	Malzemeler
+2804	Hazırlanışı
+2805	Alışveriş listesine ekle
+2806	Porsiyon başına değerler, malzemelerden hesaplanır. Pirinç ve makarna kuru tartılır.
+2807	Plana ekle
+2808	Plandan çıkarıldı
+2809	planlandı: {}
+2810	Bunu yedim
+2811	Önce bir öğün planla.
+2812	malzeme listede
+2813	Yemek planı
+2814	Su ekle
+2815	Vücut ölçüleri
+2816	Adım ekle
+2817	Kendi esneme programım
+2818	Amuda kalkmayı öğren
+2819	Barfiksi öğren
+2820	Muscle-up'ı öğren
+2821	L-sit'i öğren
+2822	Futbol programları
+2823	Koşu veya kardiyo ekle
+2824	Güç gelişimi
+2825	Kas haritası
+2826	Yedek oluştur
+2827	Günlük hedefi değiştir
+2828	Hesap ve giriş
+2829	Koç
+2830	Yardım
+2831	Özellikler
+2832	Geçmiş antrenmanlar
+2833	Arama
+2834	Egzersiz, yiyecek veya özellik
+2835	MFit'te ara
+2836	Popüler
+2837	“{}” için bir şey bulunamadı. Daha kısa bir kelime dene.
+2838	MFIT SEZON PLANLAYICI
+2839	Son
+2840	Taslak kaydedilemedi.
+2841	Geçen sefer her seti {} kg ile yaptın.
+2842	Geçen sefer her seti yaptın.
+2843	Ses çalmıyor. Ses seviyesini ve sessiz düğmesini kontrol et.
+2844	Selam, ben koçunum. Hadi başlayalım!
+2845	ısınma seti
+2846	kilo
+2847	virgül
+2848	Zaten süren bir antrenman var.
+2849	Aç
+2850	Antrenmanı küçült
+2851	Seçenekler:
+2852	dinlenme ancak şundan sonra:
+2853	Süperset
+2854	{} egzersizin hepsi
+2855	iki egzersiz de
+2856	Öneri
+2857	Sadece formun iyi kalırsa.
+2858	Nasıl yapılır
+2859	Sonuncuyu sil
+2860	İlk egzersizini ekle. MFit geçen sefer ne yaptığını gösterir.
+2861	Devam et.
+2862	Dinlenme bitti
+2863	Lütfen önce şunu gir: {}.
+2864	bir değer
+2865	Devam et.
+2866	Dinlenme, {} saniye. Sırada
+2867	Harika. Tüm setler bitti.
+2868	Tarayıcın konuşamıyor.
+2869	Koç sesi kapalı
+2870	Isınma seti: sayılmaz
+2871	Normal set
+2872	Bu antrenman iptal edilsin mi? Setlerin kaydedilmez.
+2873	Antrenman iptal edildi
+2874	Daha önce yapılanlar
+2875	Egzersiz veya kas ara
+2876	Egzersiz ara
+2877	Listede alternatif yok. Yukarıdan bir egzersiz ara.
+2878	ör. koltuk 4'te
+2879	Kaldır
+2880	Süperseti kaldır
+2881	Süperset, eşi:
+2882	Süperset: sırayla yap, sonra dinlen
+2883	Süperset kaldırıldı
+2884	yaptığın setler dahil?
+2885	Yerine gelen:
+2886	Alternatifler:
+2887	Önce en az bir seti işaretle.
+2888	Antrenmanı bitir
+2889	Yeni kişisel rekor
+2890	geçen seferden fazla
+2891	açık {} kaydedilmeyecek.
+2892	set
+2893	set
+2894	Kaydedilemedi. Antrenmanın hâlâ taslak olarak duruyor.
+2895	Serbest amuda kalkma
+2896	Eller omuz genişliğinde, kalça yukarıda, baş kolların arasında. Yeri kendinden uzağa it.
+2897	Vücudun neredeyse düz olana kadar ayaklarını duvarda yukarı yürüt. Kaburgalar içeride, kalça sıkı.
+2898	Aynı pozisyon ama daha uzun tut. Eller duvara olabildiğince yakın.
+2899	Amudda omuz silkme
+2900	Kollarını düz tut. Omuzlarını kulaklarına doğru it ve yavaşça bırak.
+2901	Göğüs duvara dönük, sonra ayaklarını sırayla çek. Dengeyi parmaklarınla sağlarsın.
+2902	Hafifçe tekmeleyip kalk ve tut. Güvenle çıkabilmek için önce yana dönmeyi çalış.
+2903	Aktif asılma
+2904	Bardan asıl ve omuzlarını aşağı çek.
+2905	Kollarını düz tut. Sadece kürek kemiklerin aşağı iner.
+2906	Vücut tahta gibi sert. Göğsünü bara çek.
+2907	Negatif barfiks
+2908	Yukarı çık veya zıpla, sonra 5 saniyede in.
+2909	Hareketsiz asılmadan başla ve çeneni barın üstüne çıkar. Sallanmak yok.
+2910	Her tekrar tam: tam asılmadan çenen barın üstüne gelene kadar.
+2911	Muscle-up
+2912	Temel budur. 8 temiz barfiks yapabilince devam et.
+2913	Omuzlarını aşağıda tut ve sadece iyi hissettiğin kadar in.
+2914	Göğsün bara değene kadar olabildiğince hızlı çek. Uzun dinlen.
+2915	Düz barda dip
+2916	Kendini düz bir barın üzerinde tut. Hafifçe öne eğil. Dengeyi bacakların sağlar.
+2917	Negatif muscle-up
+2918	Yukarıdan başla ve geçişten geçerek yavaşça asılmaya in.
+2919	Kalçan bara yakınken patlayıcı çek, sonra göğsünü hızla barın üzerine al.
+2920	L-sit
+2921	Destek duruşu
+2922	Kollar kilitli, omuzlar kulaklardan uzakta.
+2923	Tuck L-sit
+2924	Dizlerini göğsüne çek ve tut. Sırtını olabildiğince düz tut.
+2925	bir bacak düz
+2926	Bir bacağını uzat, diğerini çekili tut. Taraf değiştir.
+2927	İki bacak da kalça hizasında düz. Kendini yukarı it.
+2928	Dizler düz, ayak parmakları uzatılmış.
+2929	Tam otuz saniye. Nefes almaya devam et.
+2930	sn tut
+2931	temiz tekrar
+2932	temiz tekrar
+2933	Dinlenmiş ve ısınmışken çalış. Omzun, dirseğin veya bileğin ağrırsa dur.
+2934	en iyi setin
+2935	Kayıtlarına göre bu hedefe ulaştın.
+2936	Son seviyeyi geri al
+2937	tamam. Harika!
+2938	çalış
+2939	Çalıştırdığın kasları gösteren D figür. Döndürmek için kaydır.
+2940	Sayılan setler. Sadece yardımcı olan kaslar yarım sayılır.
+2941	Neredeyse hiç çalışmayan: {}.
+2942	Bir sonraki antrenmanından sonra hangi kasların çalıştığını görürsün.
+2943	ör. antrenman, bir hareket
+2944	MFIT İYİ OLUŞ
+2945	Boyun
+2946	Kas
+2947	Bir yerin çok ağrıyorsa, ağrı aniden başladıysa, geçmiyorsa veya artıyorsa ya da zor hareket edebiliyorsan bir doktora git. Acil durumda acil numarayı ara.
+2948	Bu kayıt silinsin mi?
+2949	Bugün maç günü
+2950	Yarın maç günü
+2951	2 gün sonra maç günü
+2952	Hepsi (yaklaşık {} dk)
+2953	atlanıyor
+2954	Bacak setlerinin yarısı, zıplama yok.
+2955	Check-in'in düşüktü. Bugün setlerin yarısı yeter.
+2956	Setlerin yarısı
+2957	Önce ısın
+2958	dakika, figür ve sesle
+2959	Alt vücut
+2960	Yaklaşık 3 dakika, figür ve sesle
+2961	Antrenmanım
+2962	Şablonu düzenle
+2963	ör. üst vücut
+2964	Tekrar veya süre
+2965	İlk egzersizlerini ekle.
+2966	Şablon silindi
+2967	Şablon kaydedildi
+2968	Görünüm ve kullanım
+2969	Tasarım, dil ve uygulamanın davranışı
+2970	İçme ve yeme hatırlatıcıları
+2971	Gizlilik ve veriler
+2972	Gizlilik, yedek ve depolama
+2973	MFit hakkında
+2974	Yükleme, durum ve sürüm
+2975	Ayarlara dön
+2976	Depolama neredeyse dolu. Lütfen önce bir yedek al.
+2977	Skyr kasesi
+2978	Skyr, orman meyveleri ve yulaf
+2979	Protein + karbonhidrat
+2980	Tavuk, pirinç ve sebze
+2981	Yumurtalı tost
+2982	Yumurta, tam buğday tost ve salatalık
+2983	Protein + karbonhidrat + yağ
+2984	Muzlu quark
+2985	Yağsız quark, muz ve fıstık ezmesi
+2986	Mercimekli dürüm
+2987	Mercimek, dürüm ekmeği ve sebze
+2988	Bitkisel protein + karbonhidrat
+2989	● Antrenman başlangıcı:
+2990	ANTRENMAN PRO
+2991	Canlı antrenman
+2992	Bir antrenman başlat ve her seti ekle. Sayfayı yenilesen de kaybolmaz.
+2993	Henüz egzersiz eklenmedi.
+2994	saniye ayarlandı
+2995	KİŞİSEL REKORLAR
+2996	Kişisel rekorlar ve güç
+2997	En yüksek ağırlıkların, tahmini 1RM ve nasıl değiştikleri.
+2998	Güç gelişimi:
+2999	En az iki farklı günde çalıştığın bir egzersiz seç.
+3000	VÜCUT ANALİZİ
+3001	Vücut ve gelişim
+3002	Kilo ve ölçüler: tek tek günler değil, gidişat.
+3003	Son kilo
+3004	Son bel ölçüsü
+3005	Ölçümler
+3006	Vücut ölçülerini aç
+3007	Verileri dışa aktar
+3008	Vücut ağırlığı iner çıkar, bu normaldir. Sadece sana yardımcı oluyorsa ve iyi geliyorsa ölç.
+3009	TOPARLANMA PRO
+3010	Toparlanma ve yük
+3011	ör. çok futbol, uzun okul günü …
+3012	Uyku, enerji ve kas ağrısına ek olarak stres ve nasıl hissettiğin hakkında kısa bir not.
+3013	Stres (1–10)
+3014	Nasıl hissediyorsun (1–10)
+3015	BESLENME PRO
+3016	Bugün daha ne uyar?
+3017	Bugünkü kayıtlarına ve hedeflerine göre bir yol gösterici. Her şeyi tam tutturman gerekmez.
+3018	Açlığın, antrenmanın ve nasıl hissettiğin tek bir sayıdan daha önemlidir.
+3019	AKILLI ALIŞVERİŞ
+3020	Tüm ürünlerin ve malzemelerin tek alışveriş listesinde. Eski Pro kayıtları da orada.
+3021	PANELİN
+3022	Ana sayfayı özelleştir
+3023	Ana sayfandaki bölümleri göster veya gizle. Seçimin bu cihaza kaydedilir.
+3024	Her bölümü istediğin zaman geri getirebilirsin.
+3025	AYLIK PERFORMANS
+3026	Aylık rapor
+3027	Kaydettiğin beslenme, antrenman ve toparlanma verilerini CSV dosyası olarak dışa aktar.
+3028	Aylık raporu dışa aktar
+3029	Tüm Pro verilerini yedekle
+3030	Dosya doğrudan cihazında oluşturulur.
+3031	Kaydedilemedi. Antrenmanın hâlâ taslak olarak duruyor. Lütfen depolama alanını kontrol et.
+3032	dakika. Setlerin antrenman geçmişinde.
+3033	Dinlenme bitti. Sonraki sete hazır mısın?
+3034	Dinleniyor …
+3035	Sayaç duraklatıldı
+3036	saniye ayarlandı.
+3037	{} için ağırlıklı en az iki farklı gün gerekir.
+3038	bu egzersiz
+3039	tahmini 1RM {} kg
+3040	Güç gidişatı, kilogram: {}
+3041	Antrenman ağırlığı
+3042	Tahmini 1RM
+3043	her günün en iyi seti
+3044	En iyi ağırlık: {} kg
+3045	kg ({} × {})
+3046	Henüz kişisel rekor yok. Birkaç egzersiz kaydet.
+3047	Tüm kişisel rekorların tek yerde. Sadece aynı iyi formla yapılan aynı egzersizi karşılaştır.
+3048	Güç grafiği için henüz ağırlık yok.
+3049	{}: son ağırlığın öncekinden yüksek. Formunu koru.
+3050	Son egzersiz: {}. Ağırlığı ve tekrarları birkaç antrenman boyunca karşılaştır ve sadece formun sağlamsa artır.
+3051	Geçmişin ilk antrenmanından sonra görünür.
+3052	Henüz kilo yok. Kilonu profiline ekleyebilirsin.
+3053	Lütfen 1 ile 10 arasında değerler gir.
+3054	Son check-in: stres
+3055	Nasıl hissediyorsun
+3056	Henüz ek check-in yok.
+3057	Stres
+3058	/ hedefin
+3059	Bugün kaydedilen
+3060	Sonraki öğünün için fikir
+3061	Gelişim özeti
+3062	Akıllı koç
+3063	Haftalık rapor
+3064	Antrenman özeti
+3065	Veri özeti
+3066	Bölüm
+3067	Kayıt
+3068	Değer
+3069	Uyku / enerji
+3070	Toparlanma Pro
+3071	Stres / nasıl hissediyorsun
+3072	Aylık rapor hazır: {}.
+3073	Depolama dolu. Lütfen bir yedek al.
+3074	AKILLI BESLENME
+3075	Gününe başka ne uyar?
+3076	Bugün yediklerine ve hedeflerine göre fikirler.
+3077	HAFTALIK BAKIŞ
+3078	Haftalık analizin
+3079	HIZLI ARAMA
+3080	Her şeyi hızlıca bul
+3081	Yiyecek, egzersiz veya bölüm ara…
+3082	ÖĞÜN KİTAPLIĞI
+3083	Kayıtlı öğünler
+3084	Bugünkü yiyecekleri kaydet ve sonra tek dokunuşla tekrar ekle.
+3085	Şu anki öğünü kaydet
+3086	UYKU VE TOPARLANMA
+3087	ör. geç antrenman
+3088	Uyku kalitesi (1–10)
+3089	Uykuyu kaydet
+3090	VERİ KONTROLÜ
+3091	Genişletilmiş yedek
+3092	Ek MFit verilerini bu cihazdaki diğer her şeyle birlikte yedekler. Dosya sende kalır.
+3093	Tam yedeği indir
+3094	HAFTALIK BESLENME
+3095	Haftadan haftaya beslenme
+3096	Muzlu skyr
+3097	Orman meyveli yağsız quark
+3098	Müslili yoğurt
+3099	g karb.
+3100	g yağ
+3101	Lütfen günlüğüne kaydet
+3102	Önce bir ad gir ve bugün için yiyecek kaydet.
+3103	Henüz kayıtlı öğün yok.
+3104	Yemek verilerine erişilemiyor.
+3105	{} antrenman kaydı girdin. Gidişatı yol gösterici olarak kullan.
+3106	Haftalık özetin için yemek ve antrenman kaydet.
+3107	Ø kcal
+3108	Ø karbonhidrat
+3109	Ø yağ
+3110	Halter / dambıl
+3111	Kablo / makine
+3112	Dambıl / makine
+3113	Dambıl / kablo
+3114	Kablo / dambıl
+3115	Halter
+3116	Halter / makine
+3117	Kablo crunch
+3118	Lütfen uyku süresini ve kalitesini kontrol et.
+3119	Kalite
+3120	Henüz uyku verisi yok.
+3121	Lütfen geçerli bir uyku hedefi gir.
+3122	Yiyecek veya egzersiz ara.
+3123	Sonuç yok.
+3124	Yedek kaydedilmedi.
+3125	Yedek oluşturuldu. Dosyayı güvende tut.
+3126	MFit verileri bu yedekten geri yüklensin mi? Aynı adlı kayıtların yerine geçer.
+3127	Geri yükleme başarısız
+3128	BUGÜN
+3129	Kaydedilemedi.
+3130	Kayıtlar, tarih:
+3131	{} kayıt daha kopyalanır.
+3132	Bu {} kaydı bugüne ekle
+3133	Dünden {} kayıt bugüne eklensin mi? Var olanlar kalır.
+3134	Hafif yürüyüş
+3135	Yavaş yürü ve nefesinin sakinleşmesini bekle.
+3136	Topuğunu yavaşça yere bırak.
+3137	Uyluğun arkası
+3138	Kalçandan öne eğil, sırtını uzun tut.
+3139	Kalça fleksörleri
+3140	Pelvisini hafifçe geriye yatır, belini çukurlaştırma.
+3141	Göğüs ve omuz
+3142	Kolunu gevşekçe aç ve sadece hafifçe esnet.
+3143	Yavaşla ve sakin nefes al.
+3144	İki tarafı da eşit esnet, yaylanma.
+3145	Uyluğun önü
+3146	Topuğunu dikkatlice kalçana doğru getir.
+3147	Bacağını hafifçe bük ve kalçandan eğil.
+3148	Kalça eklemi
+3149	Kalçanın önü için kısa, yumuşak bir lunge.
+3150	Sakin nefes al
+3151	Omuzlarını gevşet ve düzenli nefes al.
+3152	Ön kolunu duvara koy ve göğsünü hafifçe diğer yana çevir.
+3153	Kollarını bir yere daya ve göğsünü yavaşça yere doğru indir.
+3154	Yumuşak yarım diz çökme pozisyonu, pelvis dik.
+3155	Omurganı yavaşça ve ağrısız hareket ettir.
+3156	SOĞUMA VE MOBİLİTE
+3157	Bir program seç.
+3158	Adım 1 /
+3159	sa {} dk
+3160	GPX aktivitesi
+3161	Tempo {} kaydedildi. Dosyanın kendisi yüklenmedi.
+3162	GPX dosyası okunamadı.
+3163	YEREL AKTİVİTELER
+3164	MFIT PERFORMANCE
+3165	Antrenman haftam
+3166	İstikrar adım adım büyür.
+3167	MFit Performance ile antrenman gelişimim.
+3168	Resim paylaşılamadı
+3169	Müsabaka dönemi
+3170	Dinlenme günü işaretlendi
+3171	ör. koşu ayakkabısı
+3172	{} km olunca kontrolü hatırlat.
+3173	İSTEĞE BAĞLI
+3174	HAFTA
+3175	haftalık meydan okuma
+3176	Haftalık ortak antrenman hedefi
+3177	Antrenman planında belirlenir
+3178	Mobilite
+3179	Dinlenme günleri
+3180	GPX aktiviteleri
+3181	İsteğe bağlı eklenen sağlık verileri
+3182	Uyku {} sa
+3183	Şikâyet
+3184	MFit antrenör raporu
+3185	Dönem: {} –
+3186	Oluşturulma
+3187	MFit Performance içinde bu cihazda oluşturuldu. Paylaşmadan önce içindeki her şeyi vermek istediğinden emin ol.
+3188	Yazdır / PDF olarak kaydet
+3189	Seçilen dönemde kayıt yok.
+3190	Bölüm menüsü
+3191	Diğer günlük detayları
+3192	Panel ayarları
+3193	Alan
+3194	Kas dengesi
+3195	GPX dosyası içe aktar
+3196	Gelişimi paylaş
+3197	Vücut analizi
+3198	Uyku kaydı
+3199	Toparlanma gidişatı
+3200	Haftalık hedefler
