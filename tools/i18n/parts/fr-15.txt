@@ -7,3 +7,5 @@
 6483	Toute l’appli parle français. Tu peux changer la langue dans les réglages.
 6487	Bouge comme une vraie personne
 6488	Les personnages respirent, clignent des yeux et soulèvent pour de vrai : descendre lentement, pousser fort.
+6489	Un vrai athlète
+6490	Un corps athlétique, et aucune répétition n'est exactement la même, comme chez un humain.

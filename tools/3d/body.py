@@ -11,7 +11,19 @@ def tgt(n,w):
         if l[0]=='#' or not l.strip(): continue
         a=l.split(); V[int(a[0])]+=w*np.array([float(x) for x in a[1:4]])
 for e in ['caucasian','african','asian']: tgt(e+'-male-young',1/3)
-tgt('universal-male-young-maxmuscle-averageweight',.62); tgt('universal-male-young-averagemuscle-averageweight',.38)
+# an athletic man: strong shoulders and back, narrow waist, little fat (all shapes are CC0 from MakeHuman)
+def shape(n,w):
+    import os
+    f=D+'targets/'+n+'.target'
+    if not os.path.exists(f): raise SystemExit('missing '+f)
+    for l in open(f):
+        if l[0]=='#' or not l.strip(): continue
+        a=l.split(); V[int(a[0])]+=w*np.array([float(x) for x in a[1:4]])
+import json as _j,os as _o
+SH=_j.loads(_o.environ.get('SHAPE','null')) or {'macrodetails/universal-male-young-maxmuscle-averageweight':.75,'macrodetails/universal-male-young-maxmuscle-minweight':.25,
+ 'torso/torso-muscle-pectoral-incr':.75,'torso/torso-muscle-dorsi-incr':.75,'torso/torso-vshape-incr':.75,'neck/neck-scale-horiz-incr':.25,'neck/neck-scale-depth-incr':.2,'stomach/stomach-tone-incr':.5,
+ **{'armslegs/%s-%s-incr'%(s,k):v for s in 'lr' for k,v in {'upperarm-muscle':.6,'upperarm-shoulder-muscle':.65,'lowerarm-muscle':.5,'upperleg-muscle':.55,'lowerleg-muscle':.6}.items()}}
+for k,v in SH.items(): shape(k,v)
 sk=json.load(open(D+'rigs/default.mhskel')); W=json.load(open(D+'rigs/default_weights.mhw'))['weights']
 J={k:V[v].mean(0) for k,v in sk['joints'].items()}
 B=sk['bones']; head=lambda b:J[B[b]['head']]; tail=lambda b:J[B[b]['tail']]

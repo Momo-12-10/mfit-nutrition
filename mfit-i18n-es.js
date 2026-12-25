@@ -6638,6 +6638,8 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.es={
 "Dieser Browser speichert nichts. Öffne MFit in Safari oder Chrome, nicht im privaten Modus.":"Este navegador no guarda nada. Abre MFit en Safari o Chrome, no en modo privado.",
 "Bewegt sich wie ein Mensch":"Se mueve como una persona",
 "Die Figuren atmen, blinzeln und heben echt: langsam ablassen, kräftig hochdrücken.":"Las figuras respiran, parpadean y levantan de verdad: bajar despacio, subir con fuerza.",
+"Ein echter Athlet":"Un auténtico atleta",
+"Sportlicher Körper, und keine Wiederholung ist mehr genau gleich, wie bei einem Menschen.":"Cuerpo atlético, y ninguna repetición es exactamente igual, como en una persona.",
 "Heute auf einen Blick":"Hoy de un vistazo",
 "Dein heutiges Training":"Tu entreno de hoy",
 "Starte deine Einheit direkt von hier.":"Empieza tu sesión directamente desde aquí.",

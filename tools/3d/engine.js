@@ -91,7 +91,7 @@ if(vP.z>.045&&abs(vP.x)<.13&&vP.y>.95&&vP.y<1.42){float ax=abs(vP.x),y=vP.y;
  g+=(GS(y+ax*.12,1.222,.0088)+GS(y+ax*.10,1.168,.0088)+GS(y+ax*.08,1.112,.0088)*.75)*sd*re*.62;
  g+=GS(ax,.070+.09*max(y-1.10,0.),.0125)*smoothstep(1.,1.06,y)*(1.-smoothstep(1.21,1.26,y))*.65;
  float hi=(GS(y+ax*.1,1.195,.016)+GS(y+ax*.1,1.14,.016))*GS(ax,.034,.022)*re;
- diffuseColor.rgb*=1.-min(g,1.)*vec3(.24,.30,.33)*(1.-step(.5,on.x))+hi*.05;}
+ diffuseColor.rgb*=1.-min(g,1.)*vec3(.29,.36,.39)*(1.-step(.5,on.x))+hi*.05;}
 if(vM>.5){float up=smoothstep(sy.y-.030,sy.y-.0285,vP.y);diffuseColor.rgb*=1.-.35*(smoothstep(sy.y-.0325,sy.y-.031,vP.y)-smoothstep(sy.y-.0305,sy.y-.029,vP.y));diffuseColor.rgb=mix(diffuseColor.rgb,diffuseColor.rgb*1.35+.012,up*.6);
  float hm=smoothstep(sy.x+.0125,sy.x+.0135,vP.y)-smoothstep(sy.x+.0145,sy.x+.0155,vP.y);diffuseColor.rgb*=1.-.4*hm;
  float sx=vP.z-sy.z,stp=(1.-smoothstep(.0085,.0095,abs(sx)))*step(.085,abs(vP.x))*(1.-up)*smoothstep(sy.x+.014,sy.x+.0155,vP.y);diffuseColor.rgb=mix(diffuseColor.rgb,sc,stp*.95);}
@@ -105,7 +105,7 @@ if(hon>.5&&vP.y>ho.x-.24){vec3 e=vec3(abs(vP.x)-ey.x,vP.y-ey.y,vP.z-ey.z);
  #endif
 }`).replace('#include <roughnessmap_fragment>','#include <roughnessmap_fragment>\nroughnessFactor=mix(roughnessFactor,.72,gHair);roughnessFactor=mix(roughnessFactor,.12,gEye);{float t=1.-step(.5,vM);roughnessFactor=mix(.84,roughnessFactor+(ns(vP*140.)-.5)*.16,t);}').replace('#include <normal_fragment_maps>',`#include <normal_fragment_maps>
 {float px=length(fwidth(vP));float cl=max(step(.5,vM),on.x>.5&&vW.x>0.&&vW.w>0.?1.:0.);float H=0.;
- if(cl>.5){H=(ns(vP*vec3(34.,15.,34.)+vec3(0.,ns(vP*9.)*2.,0.))-.5)*.0042+sin(vP.y*2600.)*.00004*smoothstep(.0012,.0004,px);}
+ if(cl>.5){H=(ns(vP*vec3(34.,15.,34.)+vec3(0.,ns(vP*9.)*2.,0.))-.5)*.0026+sin(vP.y*2600.)*.00004*smoothstep(.0012,.0004,px);}
  else{float a=(ns(vP*620.)-.5)*.00016*smoothstep(.0016,.0004,px)+(ns(vP*70.)-.5)*.0004,b=vH>-.01?(ns(vec3(vP.x*520.,vP.y*130.,vP.z*210.))-.5)*.0014*smoothstep(.0035,.0008,px):0.;H=mix(a,b,smoothstep(.55,1.,gHair))*(1.-gEye);}
  vec3 dx=dFdx(-vViewPosition),dy=dFdy(-vViewPosition);vec3 R1=cross(dy,normal),R2=cross(normal,dx);float dt=dot(dx,R1);vec3 gr=sign(dt)*(dFdx(H)*R1+dFdy(H)*R2);if(abs(dt)>1e-12)normal=normalize(abs(dt)*normal-gr);}`).replace('#include <lights_fragment_end>',`#include <lights_fragment_end>
 #if NUM_DIR_LIGHTS > 0
@@ -284,13 +284,17 @@ export class Viewer{
   if(pl.gait){const u=s/per%1;t=(1-Math.cos(u*2*Math.PI))/2;dir=u<.5?1:-1;eff=.5;con=.5;}
   else if(pl.still||o.hold){const u=s/4.4*2*Math.PI;t=(1-Math.cos(u*(pl.still?1:.8)))/2;dir=Math.sin(u)>0?1:-1;eff=.6+.25*Math.sin(s*1.7);con=.7+.05*Math.sin(s*7.3);}
   else if(pl.air){/* a jump: push off, fly, land softly, wait */const u=s/per%1,q=per<1,f=q?.36:.17,x=u<f?u/f:u<2*f?1-(u-f)/f:-1;t=x<0?0:1-Math.pow(1-Math.pow(x,1.35),2);dir=u<f?1:u<2*f?-1:0;this.dip=x<0?Math.sin(Math.PI*Math.min(1,(u-2*f)/(q?.28:.26)))*(q?.018:.045):0;con=t;eff=x<0?.5:1-t*.5;}
-  else{const quick=per<1.4,w=quick?[.46,.03,.48]:pl.up>0?[.36,.09,.47]:pl.up<0?[.48,.06,.38]:[.42,.08,.42],u=s/per%1,[a,b,c]=w;
-   if(u<a){t=J(u/a);dir=1;}else if(u<a+b){t=1;dir=0;}else if(u<a+b+c){t=1-J((u-a-b)/c);dir=-1;}else{t=0;dir=0;}
+  else{const quick=per<1.4,rep=Math.floor(s/per),R=k=>{const x=Math.sin((rep+1)*12.9898+k*78.233)*43758.5453;return x-Math.floor(x);},
+    /* no two repetitions are the same: a little faster, slower, deeper */
+    v0=(R(1)-.5)*.07,w=quick?[.46,.03,.48]:pl.up>0?[.35+v0*.5,.07+R(2)*.05,.47+v0*.6]:pl.up<0?[.47+v0,.025+R(2)*.05,.36-v0*.5]:[.41+v0*.6,.05+R(2)*.05,.42-v0*.5],u=s/per%1,[a,b,c]=w,top=1-(quick?0:R(3)*.045),
+    /* the hard point: after the start the weight slows down for a moment before it goes on */
+    heavy=(this.m.props||[]).some(p=>/barbell|dumbbell|pullbar|pbars/.test(p.t))?.030:.014,H=x=>{x=Math.max(0,Math.min(1,x));const q=J(x);return q+heavy*Math.sin(Math.PI*2*q)*Math.sin(Math.PI*x);};
+   const E1=pl.up>=0?H:J,E2=pl.up>=0?J:H;if(u<a){t=E1(u/a)*top;dir=1;}else if(u<a+b){t=top;dir=0;}else if(u<a+b+c){t=(1-E2((u-a-b)/c))*top;dir=-1;}else{t=0;dir=0;}
    const lift=pl.up>=0?dir>0:dir<0;con=pl.up>=0?t:1-t;eff=lift?.35+.65*Math.sin(Math.PI*t):.25+.35*Math.sin(Math.PI*t);}
   /* breath: out while lifting, in while lowering */
   const bf=pl.still||o.hold||pl.gait?Math.sin(s*2*Math.PI/(pl.gait?2.4:4.4)):-(pl.up>=0?1:-1)*(2*t-1)*.75;this.bf=(this.bf??bf)+(bf-(this.bf??bf))*.12;
   const k=Math.floor(s/3.7),bt=s-k*3.7-(.6+2.4*((k*.618)%1)),bl=o.calm?0:Math.max(0,1-Math.abs(bt-.08)/.08);
-  L.set(this.bf,con,eff,Math.min(1,bl*1.4));this.at(t,dir,s);return t;
+  this.eff=eff;L.set(this.bf,con,eff,Math.min(1,bl*1.4));this.at(t,dir,s);return t;
  }
  at(t,dir,s){const D=dir||0,mv=s!==undefined,q=lerp(this.A,this.B,t),k=this.m.arc;
   if(mv){const w=Math.sin(Math.PI*t),c=x=>Math.max(0,Math.min(1,x)),l=(a,b,u)=>lerp(a,b,u);
@@ -298,6 +302,13 @@ export class Viewer{
    if(!this.pl.gait&&!this.pl.still){const A=this.A,B=this.B;if(A.spine)q.spine=l(A.spine,B.spine,c(t+D*.05*w));if(A.head!==undefined)q.head=l(A.head,B.head,c(t-D*.09*w));}
    q.spine=(q.spine||[0,0,0]).slice();q.spine[0]-=this.bf*.9;q.spine[2]+=Math.sin(s*.83)*.35;q.look=Math.sin(s*.47)*2.2+Math.sin(s*1.13)*.9;q.head=(q.head||0)+Math.sin(s*.71)*.8;
    if(q.hip&&!this.pl.still){q.hip=q.hip.slice();q.hip[0]+=Math.sin(s*.9)*.0025;}
+   if(this.m===MOVES.stand&&q.hip){const x=Math.sin(s*.55)*.75+Math.sin(s*.23)*.25;q.hip=[x*.022,q.hip[1]-.004*x*x,q.hip[2]];q.roll=(q.roll||0)+x*1.5;q.spine[2]-=x*2.1;}
+   /* left and right are never exactly together, and under load the body works and trembles a little */
+   if(!this.pl.gait&&!this.pl.air){const e=this.eff||0,P=this.m.props||[],free=!P.length||P.some(p=>p.t==='dumbbell'&&p.one!=='mid'),n=(a,b)=>Math.sin(s*a+b)*.6+Math.sin(s*a*1.71+b*2.3)*.4;
+    if(!this.m.b?.armR&&q.arm?.at&&!this.pl.still&&P.some(p=>p.t==='dumbbell'&&!p.one)){const u=c(t-D*.035*w+.008*n(1.3,1)),A=lerp(this.A,this.B,u).arm;if(A){const kk=this.m.arc,h=Math.sin(Math.PI*u);q.armR=kk?{...A,at:A.at.map((v,i)=>v+kk[i]*h)}:A;}}
+    if(free&&q.arm?.at&&(P.length||this.pl.far>.5)&&!/box|wall/.test(P.map(p=>p.t).join())){const j=a=>({...a,at:[a.at[0]+n(2.1,.4)*.003,a.at[1]+n(1.7,2)*.003+Math.sin(s*57)*.0009*e,a.at[2]+n(1.9,4)*.004]});if(this.A.arm&&this.A.arm.at[1]>.3||P.length)q.arm=j(q.arm);}
+    if(this.B.hip&&this.A.hip&&Math.abs(this.B.hip[1]-this.A.hip[1])>.15&&q.hip){q.hip=[q.hip[0]+.007*w*n(1.1,3),q.hip[1]+Math.sin(s*51)*.0007*e,q.hip[2]+.004*n(.8,1)];q.roll=(q.roll||0)+.7*w*n(.9,2);
+     /* the hips start first when standing up, the chest follows */if(this.pl.up<0&&D<0)q.pitch=(q.pitch||0)+3.2*w;}}
    if(this.pl.air&&this.dip){q.hip=q.hip.slice();q.hip[1]-=this.dip;}
    if(this.m.swing&&q.legR?.fk){q.legR={...q.legR,fk:[q.legR.fk[0],q.legR.fk[1]+this.m.swing*w,q.legR.fk[2]]};}
    if(this.pl.gait){/* the foot that comes forward is lifted, hips rise over the standing leg and turn, arms swing against the legs */

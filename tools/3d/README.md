@@ -2,7 +2,7 @@
 
 - `moves.js`: zwei Körperhaltungen je Übung, Geräte, Muskeln, Kamerawinkel und Zuordnung der Übungsnamen.
 - `engine.js`: Figur, Gelenkberechnung, Geräte, Anzeige (three.js, MIT).
-- `body.py`: erzeugt `models/mfit-body.bin` aus dem MakeHuman-Grundkörper (CC0).
+- `body.py`: erzeugt den Körper aus MakeHuman (CC0, github.com/makehumancommunity/makehuman, Ordner `mh`), sportliche Form über `SH`. Danach `detail.py`, Ergebnis nach `models/mfit-body.bin`.
 - `detail.py`: verstärkt die Muskeln und rechnet weiche Schatten ein (einmal, nach `body.py`).
 - `gen.cjs`, `hero.cjs`: rendern `img/ex` und die freigestellten Bilder (danach beschneiden, `img/hero`). `WORK` ist der Ordner mit `m3d.js` (Bündel), `body.bin` und `shot3d.html`.
 

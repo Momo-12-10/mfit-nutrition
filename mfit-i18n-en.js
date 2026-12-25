@@ -6061,5 +6061,7 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.en={
 "Bei schlechtem Internet oder vollem Handy lädt die App jetzt von selbst neu.":"With slow internet or a full phone, the app now reloads by itself.",
 "Dieser Browser speichert nichts. Öffne MFit in Safari oder Chrome, nicht im privaten Modus.":"This browser saves nothing. Open MFit in Safari or Chrome, not in private mode.",
 "Bewegt sich wie ein Mensch":"Moves like a real person",
-"Die Figuren atmen, blinzeln und heben echt: langsam ablassen, kräftig hochdrücken.":"The figures breathe, blink and lift for real: lower slowly, push up strongly."
+"Die Figuren atmen, blinzeln und heben echt: langsam ablassen, kräftig hochdrücken.":"The figures breathe, blink and lift for real: lower slowly, push up strongly.",
+"Ein echter Athlet":"A real athlete",
+"Sportlicher Körper, und keine Wiederholung ist mehr genau gleich, wie bei einem Menschen.":"An athletic body, and no two reps are exactly the same, just like a person."
 };

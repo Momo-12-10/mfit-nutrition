@@ -74,6 +74,9 @@ def normals(p):
 amt=np.clip(1-1.6*g('hand','fingA','fingB','thumb','foot','toe','head')-g('neck')*.5,0,1)*(info[:,0]==0); amt=smooth(np.bincount(inv,amt)/cnt,6); seam=np.bincount(inv,(info[:,0]!=0).astype(float))>0; fall=seam.astype(float)
 for _ in range(4): fall=np.maximum(fall,(L@fall)*.9)
 amt=amt*(1-np.clip(fall*1.3,0,1)); amt[seam]=0
+# armpits: hidden while the arm hangs, visible when it is lifted: no strong relief and no baked shadow there
+jl=np.array(h['R'])[names.index('arm.L')]; dp=np.linalg.norm((np.abs(P)*[1,0,0]+P*[0,1,1]-(jl+[-.022,-.085,-.005]))*[1,.75,1],axis=1); pit=1-np.clip((dp-.055)/.075,0,1); pit=smooth(pit*pit*(3-2*pit),3); amt=amt*(1-pit*.95)
+P=P+(smooth(P,14)-P)*(pit*.8)[:,None]; nr=normals(P)
 nr=normals(P); d=smooth(P,1)-smooth(P,30); dn=(d*nr).sum(1); lim=lambda v,c:np.tanh(v/c)*c
 # stomach and chest lines, drawn into the front of the body
 ax,y,front=np.abs(P[:,0]),P[:,1],np.clip((nr[:,2]-.25)/.4,0,1); S=lambda a,b,v:np.clip((v-a)/(b-a),0,1)**2*(3-2*np.clip((v-a)/(b-a),0,1)); gs=lambda v,c,w:np.exp(-((v-c)/w)**2)
@@ -105,7 +108,7 @@ with tempfile.TemporaryDirectory() as D:
     out=subprocess.run([D+'/a'],input=struct.pack('<II',n,t)+Y.astype('<f4').tobytes()+M.astype('<f4').tobytes()+T.astype('<i4').tobytes(),stdout=subprocess.PIPE,check=True).stdout
 ao=np.frombuffer(out,'<f4'); ao=smooth(np.bincount(inv,ao)/cnt,2)[inv]
 # arms hang close to the body only in the rest pose: keep that shadow light
-v=np.clip(ao,.25,1)**.9; v=1-(1-v)*.8; v=v*(1-.2*np.clip(c,0,1))*(1-.13*np.clip(-ab[inv],0,1))+.05*np.clip(-c,0,1); info[:,3]=np.clip(v*235,30,255)
+v=np.clip(ao,.25,1)**.9; v=1-(1-v)*.8*(1-pit[inv]*.92); v=v*(1-.2*np.clip(c,0,1)*(1-pit[inv]))*(1-.13*np.clip(-ab[inv],0,1))+.05*np.clip(-c,0,1); info[:,3]=np.clip(v*235,30,255)
 h['detail']=1; j=json.dumps(h,separators=(',',':')).encode(); j+=b' '*((4-(4+len(j))%4)%4); r=struct.pack('<I',len(j))+j
 def put(a):
     global r

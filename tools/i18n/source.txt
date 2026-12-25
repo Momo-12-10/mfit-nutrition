@@ -6486,3 +6486,5 @@
 6486	This browser saves nothing. Open MFit in Safari or Chrome, not in private mode.
 6487	Moves like a real person	Bewegt sich wie ein Mensch
 6488	The figures breathe, blink and lift for real: lower slowly, push up strongly.
+6489	A real athlete	Ein echter Athlet
+6490	An athletic body, and no two reps are exactly the same, just like a person.
