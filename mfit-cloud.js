@@ -133,7 +133,8 @@
   data.__mfit_health_data_consent={version:'1.0',acceptedAt:new Date().toISOString(),purpose:'Ausdrückliche Einwilligung nach Art. 9 Abs. 2 lit. a DSGVO für die von dir ausgewählten Gesundheitsdaten.'};
   if(!window.mfitVault)throw Error('Die Verschlüsselung wurde nicht geladen. Bitte die App neu öffnen. Es wurde nichts gesendet.');
   const row=await fullRow();
-  if(row&&(!filled(data)||JSON.stringify(data).length<cloudSize(row.data)*.5)){
+  const l=last(),mine=!!(row&&l&&Date.parse(l.t)===Date.parse(row.updated_at));/* this phone wrote the copy itself */
+  if(row&&(!filled(data)&&!mine||JSON.stringify(data).length<cloudSize(row.data)*.5)){
    const a=await choose('Halt, in der Cloud ist mehr','<p>In deinem Konto liegt eine Sicherung vom '+day(row.updated_at)+'.</p><p>Sie enthält viel mehr als dieses Handy. Wenn du jetzt sicherst, ist sie weg.</p>','Alten Stand laden','Trotzdem ersetzen');
    if(a==='yes')return load(row);if(a!=='no')throw Error('Abgebrochen. Es wurde nichts geändert.');
   }

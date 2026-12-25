@@ -27,13 +27,13 @@ await A.waitForFunction(()=>!document.getElementById('mfitCloudRekey').hidden);a
 const D=await phone();await dn(D);await D.waitForSelector('#vaP');for(const old of [PW,RC]){await D.fill('#vaP',old);await D.click('#vaF [type=submit]');await D.waitForTimeout(200);await D.waitForFunction(()=>document.querySelector('#vaF [type=submit]')?.textContent==='Öffnen',null,{timeout:15000});assert.ok(await D.isVisible('#vaP'));}
 await D.fill('#vaP',RC2);nav=reload(D);await D.click('#vaF [type=submit]');await nav;
 /* another phone with the old key cannot overwrite in silence, it asks */
-await B.waitForTimeout(3000);await B.evaluate(()=>{document.getElementById('mfitHealthConsent').checked=true;});await up(B);await B.waitForSelector('#vaP');assert.equal(writes,3);
+await B.waitForTimeout(3000);await B.evaluate(()=>{document.getElementById('mfitHealthConsent').checked=true;});await up(B);await B.waitForSelector('[data-no]');assert.equal(writes,3);await B.click('[data-no]');/* v281: a phone without entries is stopped first */await B.waitForSelector('#vaP');assert.equal(writes,3);
 /* everything lost: a new copy only after a yes */
 B.yes=false;await B.click('#m2Sheet [data-new]');assert.ok(await B.isVisible('#vaP'));B.yes=true;await B.click('#m2Sheet [data-new]');await setup(B,'Ganz neu 123456');for(let i=0;i<60&&writes<4;i++)await B.waitForTimeout(100);assert.equal(writes,4);
 /* manipulated copy is refused, data on the phone stays */
 const good=JSON.stringify(DB),t=DB.data.__mfit_box.c;DB.data.__mfit_box.c=(t[0]==='A'?'B':'A')+t.slice(1);await dn(B);await B.waitForSelector('#vaP');await B.fill('#vaP','Ganz neu 123456');await B.click('#vaF [type=submit]');await st(B,'beschädigt');assert.equal(await B.evaluate(()=>localStorage.mfit_probe),'geheimes Gewicht 81,5');DB=JSON.parse(good);
 /* server away: the message says so, key is not switched */
-down=true;const before=await A.evaluate(()=>localStorage.__mfit_cloud_key_v1);await A.evaluate(()=>{mfitCloudRekey()});await setup(A,'Noch ein neues 1');await st(A,'Keine Verbindung');assert.equal(await A.evaluate(()=>localStorage.__mfit_cloud_key_v1),before);down=false;
+down=true;const before=await A.evaluate(()=>localStorage.__mfit_cloud_key_v1);await A.evaluate(()=>{mfitCloudRekey()});await A.click('[data-no]');await setup(A,'Noch ein neues 1');await st(A,'Keine Verbindung');assert.equal(await A.evaluate(()=>localStorage.__mfit_cloud_key_v1),before);down=false;
 /* old open copies still load and are replaced by a locked one */
 DB={user_id:'x',updated_at:'2026-12-01T10:00:00Z',data:{mfit_probe:'alt und offen'}};const E=await phone();nav=reload(E);await dn(E);await nav;assert.equal(await E.evaluate(()=>localStorage.mfit_probe),'alt und offen');await E.waitForTimeout(3000);await E.evaluate(()=>{document.getElementById('mfitHealthConsent').checked=true;});await up(E);await setup(E,'Abcdefgh 2027');await st(E,'Verschlüsselt');assert.ok(!JSON.stringify(DB).includes('offen'));
 assert.ok(await E.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));assert.deepEqual(errors,[]);console.log('v262 ok');
