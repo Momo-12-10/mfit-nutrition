@@ -9,6 +9,35 @@ def take(d,c):
 X=take('<i2',n*3).reshape(n,3)/8192.; N=take('i1',n*3).reshape(n,3)/127.; si=take('u1',n*4).reshape(n,4); sw=take('u1',n*4).reshape(n,4); info=take('u1',n*4).reshape(n,4); T=take('<u2',t*3).reshape(t,3).astype(int)
 names=h['names']; W=np.zeros((n,len(names))); np.add.at(W,(np.arange(n)[:,None],si),sw/255.)
 g=lambda *k:sum(W[:,i] for i,q in enumerate(names) if q.split('.')[0] in k)
+# rounder skull and shoulders: long edges are split and the new points lie on the curved surface
+def refine(X,N,si,sw,info,T,pick,ln):
+    W=np.zeros((len(X),len(names)));np.add.at(W,(np.arange(len(X))[:,None],si),sw/255.);ok=pick(X,W)&(info[:,0]==0);E={};nx=[];nn=[];nw=[];ni=[]
+    def mid(a,b):
+        k=(min(a,b),max(a,b))
+        if k not in E:
+            m=(X[a]+X[b])/2;pr=lambda i:m-N[i]*np.dot(m-X[i],N[i]);p=m*.35+.65*(pr(a)+pr(b))/2;q=N[a]+N[b];E[k]=len(X)+len(nx);nx.append(p);nn.append(q/np.linalg.norm(q));nw.append((W[a]+W[b])/2);v=info[a].copy();v[2]=(int(info[a][2])+int(info[b][2]))//2;v[1]=info[a][1] if info[a][2]>=info[b][2] else info[b][1];ni.append(v)
+        return E[k]
+    pos={};
+    for i,p in enumerate(np.round(X*4096).astype(int)):pos.setdefault(tuple(p),[]).append(i)
+    cut=lambda a,b:ok[a] and ok[b] and len(pos[tuple(np.round(X[a]*4096).astype(int))])==1 and len(pos[tuple(np.round(X[b]*4096).astype(int))])==1 and np.linalg.norm(X[a]-X[b])>ln
+    out=[]
+    for a,b,c in T:
+        m=[mid(p,q) if cut(p,q) else None for p,q in((a,b),(b,c),(c,a))];k=sum(x is not None for x in m)
+        if k==0:out.append((a,b,c))
+        elif k==3:ab,bc,ca=m;out+=[(a,ab,ca),(ab,b,bc),(ca,bc,c),(ab,bc,ca)]
+        else:
+            v=[a,b,c]
+            while (m[0] is None) if k==1 else (m[2] is not None):v=v[1:]+v[:1];m=m[1:]+m[:1]
+            a2,b2,c2=v
+            if k==1:out+=[(a2,m[0],c2),(m[0],b2,c2)]
+            else:ab,bc=m[0],m[1];out+=[(ab,b2,bc),(a2,ab,bc),(a2,bc,c2)]
+    W=np.vstack([W,nw]);o=np.argsort(-W,1)[:,:4];w=np.take_along_axis(W,o,1);w/=w.sum(1)[:,None];q=np.round(w*255).astype(int);q[:,0]+=255-q.sum(1)
+    return np.vstack([X,nx]),np.vstack([N,nn]),o.astype('u1'),q.astype('u1'),np.vstack([info,ni]).astype('u1'),np.array(out)
+ih=names.index('head');ty=X[:,1].max()
+for _ in range(2):X,N,si,sw,info,T=refine(X,N,si,sw,info,T,lambda X,W:(W[:,ih]>.55)&((X[:,1]>ty-.085)|(X[:,2]<X[W[:,ih]>.9][:,2].mean()+.01)&(X[:,1]>ty-.2)),.0105)
+soft=[names.index(k) for k in names if k.split('.')[0] in('clav','arm','fore','foreT','shin','thigh')]
+X,N,si,sw,info,T=refine(X,N,si,sw,info,T,lambda X,W:W[:,soft].sum(1)>.6,.017)
+n,t=len(X),len(T);h['n'],h['t']=n,t;assert n<65535;print('refined',n,t);W=np.zeros((n,len(names)));np.add.at(W,(np.arange(n)[:,None],si),sw/255.)
 # weld doubles so that seams stay closed
 _,inv=np.unique(np.round(X*4096).astype(int),axis=0,return_inverse=True); inv=inv.ravel(); m=inv.max()+1; cnt=np.bincount(inv)
 P=np.stack([np.bincount(inv,X[:,k])/cnt for k in range(3)],1); F=inv[T]; F=F[(F[:,0]!=F[:,1])&(F[:,1]!=F[:,2])&(F[:,0]!=F[:,2])]
@@ -20,7 +49,9 @@ def normals(p):
     f=np.cross(p[F[:,1]]-p[F[:,0]],p[F[:,2]]-p[F[:,0]]); q=np.zeros_like(p)
     for k in range(3): np.add.at(q,F[:,k],f)
     return q/(np.linalg.norm(q,axis=1)[:,None]+1e-12)
-amt=np.clip(1-1.6*g('hand','fingA','fingB','thumb','foot','toe','head')-g('neck')*.5,0,1)*(info[:,0]==0); amt=smooth(np.bincount(inv,amt)/cnt,6)
+amt=np.clip(1-1.6*g('hand','fingA','fingB','thumb','foot','toe','head')-g('neck')*.5,0,1)*(info[:,0]==0); amt=smooth(np.bincount(inv,amt)/cnt,6); seam=np.bincount(inv,(info[:,0]!=0).astype(float))>0; fall=seam.astype(float)
+for _ in range(4): fall=np.maximum(fall,(L@fall)*.9)
+amt=amt*(1-np.clip(fall*1.3,0,1)); amt[seam]=0
 nr=normals(P); d=smooth(P,1)-smooth(P,30); dn=(d*nr).sum(1); lim=lambda v,c:np.tanh(v/c)*c
 # stomach and chest lines, drawn into the front of the body
 ax,y,front=np.abs(P[:,0]),P[:,1],np.clip((nr[:,2]-.25)/.4,0,1); S=lambda a,b,v:np.clip((v-a)/(b-a),0,1)**2*(3-2*np.clip((v-a)/(b-a),0,1)); gs=lambda v,c,w:np.exp(-((v-c)/w)**2)
