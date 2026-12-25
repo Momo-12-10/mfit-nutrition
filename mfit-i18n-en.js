@@ -6084,5 +6084,12 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.en={
 "Angemeldet. Auf diesem Handy sind mehr Einträge als in der Cloud. Tippe auf „Lokale Daten in Cloud sichern“, damit sie sicher sind.":"Signed in. This phone has more entries than the cloud. Tap “Back up to the cloud” to keep them safe.",
 "Halt, in der Cloud ist mehr":"Wait, the cloud has more",
 "Sie enthält viel mehr als dieses Handy. Wenn du jetzt sicherst, ist sie weg.":"It has much more in it than this phone. If you back up now, it will be gone.",
-"Trotzdem ersetzen":"Replace anyway"
+"Trotzdem ersetzen":"Replace anyway",
+"Mann":"Man",
+"Frau":"Woman",
+"Figur wählen":"Choose figure",
+"Passend zur Jahreszeit":"Matches the season",
+"Die Figur konnte nicht geladen werden. Prüfe dein Internet.":"The figure couldn't be loaded. Check your internet.",
+"Mann oder Frau":"Man or woman",
+"Unter „Meine Figur“ kannst du jetzt auch eine sportliche Frau wählen. Alle Übungen und Bilder passen sich an.":"Under “My figure” you can now also choose an athletic woman. All exercises and pictures change with her."
 };

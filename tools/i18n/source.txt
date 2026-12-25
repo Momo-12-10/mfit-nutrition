@@ -6509,3 +6509,10 @@
 6509	Wait, the cloud has more	Halt, in der Cloud ist mehr
 6510	It has much more in it than this phone. If you back up now, it will be gone.
 6511	Replace anyway	Trotzdem ersetzen
+6512	Man	Mann
+6513	Woman	Frau
+6514	Choose figure	Figur wählen
+6515	Matches the season	Passend zur Jahreszeit
+6516	The figure couldn't be loaded. Check your internet.
+6517	Man or woman	Mann oder Frau
+6518	Under “My figure” you can now also choose an athletic woman. All exercises and pictures change with her.

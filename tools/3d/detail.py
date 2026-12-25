@@ -73,7 +73,8 @@ def normals(p):
     return q/(np.linalg.norm(q,axis=1)[:,None]+1e-12)
 amt=np.clip(1-1.6*g('hand','fingA','fingB','thumb','foot','toe','head')-g('neck')*.5,0,1)*(info[:,0]==0); amt=smooth(np.bincount(inv,amt)/cnt,6); seam=np.bincount(inv,(info[:,0]!=0).astype(float))>0; fall=seam.astype(float)
 for _ in range(4): fall=np.maximum(fall,(L@fall)*.9)
-amt=amt*(1-np.clip(fall*1.3,0,1)); amt[seam]=0
+amt=amt*(1-np.clip(fall*1.3,0,1)); amt[seam]=0; FEM=h.get('fem')
+if FEM: amt=amt*.62
 # armpits: hidden while the arm hangs, visible when it is lifted: no strong relief and no baked shadow there
 jl=np.array(h['R'])[names.index('arm.L')]; dp=np.linalg.norm((np.abs(P)*[1,0,0]+P*[0,1,1]-(jl+[-.022,-.085,-.005]))*[1,.75,1],axis=1); pit=1-np.clip((dp-.055)/.075,0,1); pit=smooth(pit*pit*(3-2*pit),3); amt=amt*(1-pit*.95)
 P=P+(smooth(P,14)-P)*(pit*.8)[:,None]; nr=normals(P)
@@ -83,6 +84,7 @@ ax,y,front=np.abs(P[:,0]),P[:,1],np.clip((nr[:,2]-.25)/.4,0,1); S=lambda a,b,v:n
 rect=S(.955,1.0,y)*(1-S(1.255,1.285,y)); ab=-gs(P[:,0],0,.009)*S(.97,1.02,y)*(1-S(1.36,1.40,y))*1.0
 for q,k in((1.215,1.),(1.160,1.),(1.105,.75)): ab-=gs(y+ax*.10,q,.0085)*(1-S(.058,.075,ax))*k*rect
 ab-=gs(ax,.074+.10*np.clip(y-1.10,0,.2),.010)*S(.99,1.05,y)*(1-S(1.22,1.27,y))*.9
+if FEM: ab=(-gs(P[:,0],0,.010)*S(1.0,1.05,y)*(1-S(1.17,1.21,y))-gs(ax,.066+.10*np.clip(y-1.10,0,.2),.012)*S(1.02,1.07,y)*(1-S(1.15,1.19,y))*.8)*.8
 ab=smooth(ab*front*amt,1)
 G=P+nr*(amt*lim(dn*.6,.005)+ab*.0022)[:,None]          # shape
 Gn=normals(P+nr*(amt*lim(dn*1.8,.013)+ab*.0058)[:,None])# light: stronger than the shape, like a normal map

@@ -1,10 +1,10 @@
 /* MFit v254: winter and Christmas look. 1 December to 6 January Christmas, then frost until the end of February.
-   New key: mfit_winter_v254 auto|on|off. Only looks, no data. */
+   New key: mfit_winter_v254 auto|off. Only looks, no data. */
 (function(){
 'use strict';
 const KEY='mfit_winter_v254',root=document.documentElement;
-const cfg=()=>{let v='';try{v=localStorage.getItem(KEY)}catch(e){}return ['on','off'].includes(v)?v:'auto';};
-function season(d=new Date()){const c=cfg(),m=d.getMonth(),n=d.getDate();if(c==='off')return '';if(m===11||(m===0&&n<=6))return 'xmas';if(m<2)return 'frost';return c==='on'?'frost':'';}
+const cfg=()=>{let v='';try{v=localStorage.getItem(KEY)}catch(e){}return v==='off'?v:'auto';};
+function season(d=new Date()){const c=cfg(),m=d.getMonth(),n=d.getDate();if(c==='off')return '';if(m===11||(m===0&&n<=6))return 'xmas';if(m<2)return 'frost';return '';}
 const calm=()=>matchMedia('(prefers-reduced-motion:reduce)').matches||document.body?.classList.contains('mfit-reduced-motion');
 function apply(){const s=season();if(s)root.dataset.winter=s;else delete root.dataset.winter;if(document.body){decorate();snow();}window.mfitLookChanged?.();}
 if(season())root.dataset.winter=season();
@@ -38,7 +38,7 @@ function greet(d=new Date()){if(root.dataset.winter!=='xmas')return null;const m
 const LINES=['Draußen kalt, drinnen stark.','Kekse genießen, Training genießen. Beides geht.','Schneeflocken fangen zählt als Aufwärmen.','Winterkörper heißt: stark und gut eingepackt.','Auch der Schneemann hat klein angefangen.','Warm anziehen, warm machen, loslegen.'];
 function line(k){if(!root.dataset.winter)return null;const n=Number(k.slice(-2));return n%2?null:LINES[(n/2)%LINES.length];}
 /* ---------- choice in the settings ---------- */
-function setting(){const s=document.getElementById('mfitThemeMode');if(!s||document.getElementById('mfitWinterMode'))return;s.insertAdjacentHTML('afterend','<label for="mfitWinterMode">Winter-Design</label><select id="mfitWinterMode"><option value="auto">Automatisch im Winter</option><option value="on">Immer an</option><option value="off">Aus</option></select>');const w=document.getElementById('mfitWinterMode');w.value=cfg();w.addEventListener('change',()=>{try{localStorage.setItem(KEY,w.value)}catch(e){}apply();window.mfitUI?.refresh();});}
+function setting(){const s=document.getElementById('mfitThemeMode');if(!s||document.getElementById('mfitWinterMode'))return;s.insertAdjacentHTML('afterend','<label for="mfitWinterMode">Winter-Design</label><select id="mfitWinterMode"><option value="auto">Automatisch im Winter</option><option value="off">Aus</option></select>');const w=document.getElementById('mfitWinterMode');w.value=cfg();w.addEventListener('change',()=>{try{localStorage.setItem(KEY,w.value)}catch(e){}apply();window.mfitUI?.refresh();});}
 document.addEventListener('DOMContentLoaded',()=>{setting();setTimeout(apply,50);});
 window.mfitWinter={season:()=>root.dataset.winter||'',lights,scene,greet,line,HAT,apply};
 })();

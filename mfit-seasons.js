@@ -1,10 +1,12 @@
 /* MFit v265: spring (March to May), summer (June to August), autumn (September to November). Winter stays in mfit-winter.js.
-   New key: mfit_season_v265 auto|spring|summer|autumn|winter|off. Only looks, no data. */
+   v282: a season look only comes in its own months, it can only be switched off. Key: mfit_season_v265 auto|off. Only looks, no data. */
 (function(){
 'use strict';
-const KEY='mfit_season_v265',WKEY='mfit_winter_v254',root=document.documentElement,W=window.mfitWinter,old={...W},ALL=['auto','spring','summer','autumn','winter','off'];
-const get=k=>{try{return localStorage.getItem(k)||''}catch(e){return ''}},cfg=()=>{const v=get(KEY);if(ALL.includes(v))return v;return {on:'winter',off:'off'}[get(WKEY)]||'auto';};
-function season(d=new Date()){if(root.dataset.winter)return '';const c=cfg(),m=d.getMonth();if(['spring','summer','autumn'].includes(c))return c;return c!=='auto'||m<2||m>10?'':m<5?'spring':m<8?'summer':'autumn';}
+const KEY='mfit_season_v265',WKEY='mfit_winter_v254',root=document.documentElement,W=window.mfitWinter,old={...W},ALL=['auto','off'];
+/* older choices (always spring, always winter …) become automatic, and the winter switch follows */
+try{const v=localStorage.getItem(KEY);if(v&&!ALL.includes(v)){localStorage.setItem(KEY,'auto');localStorage.setItem(WKEY,'auto');}else if(localStorage.getItem(WKEY)==='on')localStorage.setItem(WKEY,'auto');}catch(e){}
+const get=k=>{try{return localStorage.getItem(k)||''}catch(e){return ''}},cfg=()=>{const v=get(KEY);if(ALL.includes(v))return v;return !v&&get(WKEY)==='off'?'off':'auto';};
+function season(d=new Date()){if(root.dataset.winter)return '';const c=cfg(),m=d.getMonth();return c!=='auto'||m<2||m>10?'':m<5?'spring':m<8?'summer':'autumn';}
 const paint=()=>{const s=season();if(s)root.dataset.season=s;else delete root.dataset.season;return s;},now=()=>root.dataset.season||'';paint();
 const calm=()=>matchMedia('(prefers-reduced-motion:reduce)').matches||root.classList.contains('mfit-reduced-motion')||document.body?.classList.contains('mfit-reduced-motion');
 /* Easter Sunday (Gauss) */
@@ -43,9 +45,9 @@ function apply(){old.apply();paint();if(document.body){decorate();air();}}
 W.lights=()=>old.lights()||garland();W.scene=()=>old.scene()||scene();W.greet=d=>old.greet(d)||greet(d);W.line=k=>old.line(k)||line(k);W.apply=apply;
 
 /* ---------- one choice for the whole year; the old winter switch follows ---------- */
-function choose(v){if(!ALL.includes(v))return;try{localStorage.setItem(KEY,v);localStorage.setItem(WKEY,{auto:'auto',winter:'on'}[v]||'off');}catch(e){}apply();window.mfitUI?.refresh();}
+function choose(v){if(!ALL.includes(v))return;try{localStorage.setItem(KEY,v);localStorage.setItem(WKEY,v);}catch(e){}apply();window.mfitUI?.refresh();}
 function setting(){const w=document.getElementById('mfitWinterMode');if(!w||document.getElementById('mfitSeasonMode'))return;w.hidden=true;w.style.display='none';const l=document.querySelector('label[for=mfitWinterMode]');if(l){l.hidden=true;l.style.display='none';}
- w.insertAdjacentHTML('afterend','<label for="mfitSeasonMode">Jahreszeiten-Design</label><select id="mfitSeasonMode"><option value="auto">Automatisch</option><option value="spring">Frühling</option><option value="summer">Sommer</option><option value="autumn">Herbst</option><option value="winter">Winter</option><option value="off">Aus</option></select>');const s=document.getElementById('mfitSeasonMode');s.value=cfg();s.addEventListener('change',()=>choose(s.value));w.addEventListener('change',()=>{try{localStorage.removeItem(KEY)}catch(e){}s.value=cfg();apply();window.mfitUI?.refresh();});}
+ w.insertAdjacentHTML('afterend','<label for="mfitSeasonMode">Jahreszeiten-Design</label><select id="mfitSeasonMode"><option value="auto">Passend zur Jahreszeit</option><option value="off">Aus</option></select>');const s=document.getElementById('mfitSeasonMode');s.value=cfg();s.addEventListener('change',()=>choose(s.value));w.addEventListener('change',()=>{try{localStorage.removeItem(KEY)}catch(e){}s.value=cfg();apply();window.mfitUI?.refresh();});}
 document.addEventListener('DOMContentLoaded',()=>{setting();setTimeout(apply,60);});
 /* the day can change while the app is open */
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&season()!==now())apply();});

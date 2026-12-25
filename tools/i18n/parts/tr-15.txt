@@ -609,3 +609,10 @@
 6509	Dur, bulutta daha fazlası var
 6510	İçinde bu telefondakinden çok daha fazlası var. Şimdi yedeklersen o yedek silinir.
 6511	Yine de değiştir
+6512	Erkek
+6513	Kadın
+6514	Figür seç
+6515	Mevsime uygun
+6516	Figür yüklenemedi. İnternetini kontrol et.
+6517	Erkek ya da kadın
+6518	“Figürüm” bölümünde artık atletik bir kadını da seçebilirsin. Tüm egzersizler ve resimler buna uyar.

@@ -6081,5 +6081,12 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.ru={
 "Angemeldet. Auf diesem Handy sind mehr Einträge als in der Cloud. Tippe auf „Lokale Daten in Cloud sichern“, damit sie sicher sind.":"Вход выполнен. На этом телефоне записей больше, чем в облаке. Нажми «Сохранить данные в облако», чтобы сохранить их.",
 "Halt, in der Cloud ist mehr":"Стоп, в облаке данных больше",
 "Sie enthält viel mehr als dieses Handy. Wenn du jetzt sicherst, ist sie weg.":"В ней намного больше, чем на этом телефоне. Если сохранить сейчас, она пропадёт.",
-"Trotzdem ersetzen":"Всё равно заменить"
+"Trotzdem ersetzen":"Всё равно заменить",
+"Mann":"Мужчина",
+"Frau":"Женщина",
+"Figur wählen":"Выбрать фигуру",
+"Passend zur Jahreszeit":"По времени года",
+"Die Figur konnte nicht geladen werden. Prüfe dein Internet.":"Не удалось загрузить фигуру. Проверь интернет.",
+"Mann oder Frau":"Мужчина или женщина",
+"Unter „Meine Figur“ kannst du jetzt auch eine sportliche Frau wählen. Alle Übungen und Bilder passen sich an.":"В разделе «Моя фигура» теперь можно выбрать и спортивную женщину. Все упражнения и картинки изменятся."
 };

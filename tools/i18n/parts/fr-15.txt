@@ -30,3 +30,10 @@
 6509	Attends, le cloud en contient plus
 6510	Elle contient bien plus que ce téléphone. Si tu sauvegardes maintenant, elle sera perdue.
 6511	Remplacer quand même
+6512	Homme
+6513	Femme
+6514	Choisir le personnage
+6515	Selon la saison
+6516	Le personnage n’a pas pu être chargé. Vérifie ta connexion.
+6517	Homme ou femme
+6518	Dans « Mon personnage », tu peux maintenant aussi choisir une femme sportive. Tous les exercices et images s’adaptent.

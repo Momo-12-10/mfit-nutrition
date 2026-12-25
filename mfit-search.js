@@ -23,7 +23,7 @@ function find(text){
  const q=n(text).split(' ').filter(Boolean);if(!q.length)return [];const G=[];
  const add=(name,l,f)=>{if(l.length)G.push({name,best:l[0].s,items:l.map(y=>f(y.x))});};
  add('Funktionen',top(C,q,x=>[x[0],x[1]],6),x=>({t:x[0],s:x[3],run:x[2]}));
- const lib=window.mfitSession.library();add('Übungen',top(lib,q,x=>[x.name,x.muscle+' '+x.eq],6),x=>({t:x.name,s:x.muscle,img:'./img/ex/'+(window.mfit3D?.find(x.name)||'stand')+'-1.webp',run:()=>window.mfitOpen3D(x.name,x.muscle)}));
+ const lib=window.mfitSession.library();add('Übungen',top(lib,q,x=>[x.name,x.muscle+' '+x.eq],6),x=>({t:x.name,s:x.muscle,img:''+mfitImg()+'ex/'+(window.mfit3D?.find(x.name)||'stand')+'-1.webp',run:()=>window.mfitOpen3D(x.name,x.muscle)}));
  const R=window.mfitRecipes?.data||{};add('Rezepte',top(Object.values(R),q,x=>[x.r.name,x.r.desc+' '+x.r.diet],4),x=>({t:x.r.name,s:num(x.r.kcal)+' kcal · '+x.r.min+' Min.',img:x.r.image,run:()=>window.mfitRecipes.detail(x.r.name)}));
  const fo=F.search(text,5).map(x=>({x,s:rate(q,x.name)||1}));add('Lebensmittel',fo,x=>({t:x.name,s:num(x.kcal)+' kcal je 100 '+x.unit,run:()=>window.mfitFood.show(x)}));
  const br=(window.mfitProducts?.search(text,4)||[]).map(x=>({x,s:.6}));add('Markenprodukte',br,x=>({t:x.name,s:(x.brand?x.brand+' · ':'')+num(x.kcal)+' kcal je 100 '+x.unit,run:()=>window.mfitFood.show(x)}));

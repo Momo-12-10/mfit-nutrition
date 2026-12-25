@@ -419,3 +419,10 @@
 6509	Espera, en la nube hay más
 6510	Contiene mucho más que este móvil. Si guardas ahora, se perderá.
 6511	Reemplazar igualmente
+6512	Hombre
+6513	Mujer
+6514	Elegir figura
+6515	Según la estación
+6516	No se pudo cargar la figura. Revisa tu conexión.
+6517	Hombre o mujer
+6518	En «Mi figura» ahora también puedes elegir a una mujer atlética. Todos los ejercicios e imágenes se adaptan.

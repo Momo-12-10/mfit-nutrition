@@ -1,4 +1,5 @@
-import numpy as np, json, struct, gzip
+import numpy as np, json, struct, gzip, os
+FEM=os.environ.get('SEX')=='female' # SEX=female builds the woman
 D='mh/makehuman/data/'
 V=[];G={};cur=None
 for l in open(D+'3dobjs/base.obj'):
@@ -10,7 +11,7 @@ def tgt(n,w):
     for l in open(D+'targets/macrodetails/'+n+'.target'):
         if l[0]=='#' or not l.strip(): continue
         a=l.split(); V[int(a[0])]+=w*np.array([float(x) for x in a[1:4]])
-for e in ['caucasian','african','asian']: tgt(e+'-male-young',1/3)
+for e in ['caucasian','african','asian']: tgt(e+('-female-young' if FEM else '-male-young'),1/3)
 # an athletic man: strong shoulders and back, narrow waist, little fat (all shapes are CC0 from MakeHuman)
 def shape(n,w):
     import os
@@ -23,6 +24,9 @@ import json as _j,os as _o
 SH=_j.loads(_o.environ.get('SHAPE','null')) or {'macrodetails/universal-male-young-maxmuscle-averageweight':.75,'macrodetails/universal-male-young-maxmuscle-minweight':.25,
  'torso/torso-muscle-pectoral-incr':.75,'torso/torso-muscle-dorsi-incr':.75,'torso/torso-vshape-incr':.75,'neck/neck-scale-horiz-incr':.25,'neck/neck-scale-depth-incr':.2,'stomach/stomach-tone-incr':.5,
  **{'armslegs/%s-%s-incr'%(s,k):v for s in 'lr' for k,v in {'upperarm-muscle':.6,'upperarm-shoulder-muscle':.65,'lowerarm-muscle':.5,'upperleg-muscle':.55,'lowerleg-muscle':.6}.items()}}
+if FEM: SH=_j.loads(_o.environ.get('SHAPE','null')) or {'macrodetails/universal-female-young-maxmuscle-averageweight':.42,'macrodetails/universal-female-young-averagemuscle-averageweight':.33,'macrodetails/universal-female-young-averagemuscle-minweight':.25,
+ 'torso/torso-muscle-dorsi-incr':.08,'stomach/stomach-tone-incr':.45,'buttocks/buttocks-volume-incr':.3,
+ **{'armslegs/%s-%s-incr'%(q,k):v for q in 'lr' for k,v in {'upperarm-muscle':.1,'upperarm-shoulder-muscle':.1,'lowerarm-muscle':.05,'upperleg-muscle':.4,'lowerleg-muscle':.25}.items()}}
 for k,v in SH.items(): shape(k,v)
 sk=json.load(open(D+'rigs/default.mhskel')); W=json.load(open(D+'rigs/default_weights.mhw'))['weights']
 J={k:V[v].mean(0) for k,v in sk['joints'].items()}
@@ -119,6 +123,30 @@ fn=np.cross(X[tri[:,1]]-X[tri[:,0]],X[tri[:,2]]-X[tri[:,0]]); N2=np.zeros_like(X
 for k in range(3): np.add.at(N2,tri[:,k],fn)
 N2/=np.linalg.norm(N2,axis=1)[:,None]+1e-9; N[ids]=N2[ids]
 print('verts',len(X))
+if FEM: # she always wears a sports top: the front is plain cloth, smoothed like a firm bra
+    ed=defaultdict(set)
+    key=np.unique(np.round(X*4096).astype(int),axis=0,return_inverse=True)[1].ravel()
+    for t in tri:
+        for k in range(3): ed[key[t[k]]]|={key[t[(k+1)%3]],key[t[(k+2)%3]]}
+    m=key.max()+1; P=np.stack([np.bincount(key,X[:,k])/np.bincount(key) for k in range(3)],1); a=np.abs(P[:,0])
+    armk=np.bincount(key,w[:,[i for i,q in enumerate(names) if q.split('.')[0] in('arm','fore','foreT','hand')]].sum(1))/np.bincount(key)
+    sm=lambda v,a,b:np.clip((v-a)/(b-a),0,1)**2*(3-2*np.clip((v-a)/(b-a),0,1))
+    # the tips are replaced by a smooth round surface (both sides alike), then everything is relaxed a little
+    import scipy.sparse as sp, scipy.sparse.linalg as sl
+    c=(P[:,1]>1.15)&(P[:,1]<1.38)&(a>.04)&(a<.15)&(armk<.3); tip=P[np.where(c)[0][np.argmax(P[c][:,2])]].copy(); tip[0]=abs(tip[0]); print('tip',np.round(tip,3))
+    dd=np.linalg.norm((np.c_[a,P[:,1:]]-tip)*[1,1,.6],axis=1); hole=(dd<.056)&(P[:,2]>.04)
+    rw,cl,vl=[],[],[]
+    for i in range(m):
+        l=sorted(ed[i]-{i}); rw+=[i]*(len(l)+1); cl+=l+[i]; vl+=[-1/len(l)]*len(l)+[1] if l else [0]
+    Lp=sp.csr_matrix((vl,(rw,cl)),(m,m)); L2=(Lp@Lp).tocsr(); q=np.where(hole)[0]; o_=np.where(~hole)[0]
+    for k in range(3): P[q,k]=.72*sl.spsolve(Lp[q][:,q].tocsc(),-Lp[q][:,o_]@P[o_,k])+.28*sl.spsolve(L2[q][:,q].tocsc(),-L2[q][:,o_]@P[o_,k])
+    k1=sm(P[:,1],1.12,1.17)*(1-sm(P[:,1],1.36,1.42))*(P[:,2]>.03)*(1-sm(a,.15,.18))*(armk<.3)
+    q=np.where(k1>0)[0]; Lk=[np.array(sorted(ed[i])) for i in q]
+    for it in range(30):
+        d=np.array([P[l].mean(0) for l in Lk])-P[q]; P[q]+=d*(k1[q]*.5)[:,None]
+    X=P[key]; fn=np.cross(X[tri[:,1]]-X[tri[:,0]],X[tri[:,2]]-X[tri[:,0]]); Nn=np.zeros((m,3))
+    for k in range(3): np.add.at(Nn,key[tri[:,k]],fn)
+    Nn/=np.linalg.norm(Nn,axis=1)[:,None]+1e-9; z=k1[key]>0; N[z]=Nn[key[z]]
 w[w.sum(1)==0,idx['pelvis']]=1; w/=w.sum(1)[:,None]
 o=np.argsort(-w,1)[:,:4]; ww=np.take_along_axis(w,o,1); ww/=ww.sum(1)[:,None]
 R={n:((h-[0,ymin,0])*scale) for n,h in heads.items()}
@@ -152,7 +180,7 @@ M[:,12]=np.clip(wi('thigh')*1.6,0,1)*band(y,.555,.60,.86,.92)*S(-.15,.25,n[:,2])
 M[:,13]=np.clip(wi('thigh')*1.6,0,1)*band(y,.55,.60,.79,.84)*S(.05,.4,-n[:,2])
 M[:,14]=np.clip(wi('shin')*1.4,0,1)*band(y,.20,.28,.44,.5)*S(-.1,.3,-n[:,2])
 reg=M.argmax(1); mv=M.max(1)
-out={'n':len(X),'t':len(tri),'names':names,'R':[[round(float(q),4) for q in R[k]] for k in names]}
+out={**({'fem':1} if FEM else {}),'n':len(X),'t':len(tri),'names':names,'R':[[round(float(q),4) for q in R[k]] for k in names]}
 hd=json.dumps(out,separators=(',',':')).encode(); hd+=b' '*((4-len(hd)%4)%4)
 buf=struct.pack('<I',len(hd))+hd
 buf+=np.round(X*8192).astype('<i2').tobytes(); buf+=b'\0'*((4-len(buf)%4)%4)

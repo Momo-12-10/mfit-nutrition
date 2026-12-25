@@ -64,13 +64,14 @@ function map(){
  }else if(seen)paint();
 }
 function draw(){if(!v)return;v.az=az;v.el=5;v.draw();}
+let shown=null;
 async function paint(){
- const s=workoutLogs.length+'|'+(workoutLogs.at(-1)?.id||'')+'|'+U.todayKey();if(busy||s===sig)return;busy=true;
+ const s=workoutLogs.length+'|'+(workoutLogs.at(-1)?.id||'')+'|'+U.todayKey()+'|'+window.mfitWoman();if(busy||s===sig)return;busy=true;
  try{
   const {m,buf}=await mfit3D.load(),sc=scores(m),b=el.querySelector('.k-map'),heat={};Object.keys(sc).forEach(r=>heat[r]=Math.min(1,sc[r]/12));
   const list=MAIN.map(r=>[mfit3D.NAMES[r],sc[r]||0]).sort((a,b)=>b[1]-a[1]),none=list.filter(x=>x[1]<2).map(x=>x[0]);
   el.querySelector('.k-bars').innerHTML=list.some(x=>x[1])?list.filter(x=>x[1]).slice(0,6).map(x=>'<div><span>'+x[0]+'</span><i style="--w:'+Math.min(100,x[1]/Math.max(12,list[0][1])*100)+'%"></i><b>'+num(x[1],1)+'</b></div>').join('')+'<p class="m2-fine">Gewertete Sätze. Muskeln, die nur mithelfen, zählen halb.</p>'+(none.length&&none.length<MAIN.length?'<p>Kaum trainiert: '+none.slice(0,4).join(', ')+'.</p>':''):'<p class="m2-empty">Nach deinem nächsten Training siehst du hier, welche Muskeln dran waren.</p>';
-  if(!v){v=new m.Viewer(el.querySelector('canvas'),buf);v.size(b.clientWidth,b.clientHeight);}
+  if(!v){v=new m.Viewer(el.querySelector('canvas'),buf);v.size(b.clientWidth,b.clientHeight);}else if(shown!==buf)v.body(buf);shown=buf;
   v.load('stand',[],[]);v.fig.heat(heat);v.at(0);draw();sig=s;
  }catch(e){el.querySelector('.k-map').hidden=true;}finally{busy=false;}
 }
