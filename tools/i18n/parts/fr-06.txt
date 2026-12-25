@@ -286,7 +286,7 @@
 2686	Conseils basés sur tes entrées. Pas un diagnostic médical.
 2687	Tout est calculé sur ton appareil.
 2688	Ton bilan de la semaine
-2689	JOURS : BILAN
+2689	JOURS DE BILAN
 2690	Tes chiffres de la semaine apparaissent après tes premières entrées.
 2691	Aperçu de la récupération
 2692	BILAN RÉCUPÉRATION

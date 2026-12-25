@@ -1,0 +1,400 @@
+3321	Box squat
+3322	Poids du corps / barre
+3323	Assieds-toi en arrière sur une box adaptée en contrôlant, marque une courte pause et relève-toi sans balancer.
+3324	Poids du corps / haltères
+3325	Pied arrière surélevé, jambe avant stable, descends en contrôlant. Entraîne les deux côtés.
+3326	Fais un pas assez grand, garde le buste stable et descends en contrôlant. Le genou avant suit les orteils.
+3327	Step-ups
+3328	Monte sur un support bas et stable. Pousse avec la jambe du haut et ne saute pas avec le pied arrière.
+3329	Garde le dos contre le dossier, plie les genoux en contrôlant et ne les verrouille pas d’un coup.
+3330	Règle le coussin, puis tends et plie les genoux en contrôlant.
+3331	Garde les hanches sur le siège et tire le coussin vers le bas en contrôlant.
+3332	Barre / haltères
+3333	Fléchis un peu les genoux, pousse les hanches en arrière et garde la charge près du corps. Dos neutre.
+3334	Soulevé de terre
+3335	Charge près du corps, dos neutre, tronc serré. Relève-toi en contrôlant. Apprends d’abord la technique avec une charge légère.
+3336	Omoplates sur le banc, menton légèrement rentré. Pousse les hanches vers le haut sans trop cambrer le bas du dos.
+3337	Allonge-toi sur le dos, pieds à plat, et lève les hanches jusqu’à les aligner avec le buste.
+3338	Mollets debout
+3339	Machine / poids du corps
+3340	Monte sur l’avant des pieds, tiens un instant et redescends les talons en contrôlant.
+3341	Omoplates serrées, pieds bien au sol. Descends la charge vers la poitrine en contrôlant et repousse sans rebond.
+3342	Incline légèrement le banc, descends les haltères en contrôlant et pousse au-dessus de la poitrine.
+3343	Règle le siège et les poignées, garde les omoplates stables et pousse régulièrement.
+3344	Garde le corps aligné, mains à peu près sous les épaules. Descends la poitrine en contrôlant et repousse le sol.
+3345	Garde les coudes légèrement fléchis et ramène les bras devant toi en arc de cercle.
+3346	Sors la poitrine et tire la barre devant toi vers le haut des pectoraux.
+3347	Barre de traction
+3348	Monte depuis une suspension contrôlée, sans élan. Aide-toi si besoin.
+3349	Garde la poitrine contre le coussin, tire les coudes en arrière et bouge les omoplates en contrôlant.
+3350	Assieds-toi droit, tire la poignée vers le ventre et ne jette pas le buste en arrière.
+3351	Appuie-toi d’une main, garde le dos stable et tire l’haltère vers la hanche.
+3352	Contracte le tronc et pousse les haltères au-dessus de la tête sans cambrer.
+3353	Lève les bras sur les côtés jusqu’à hauteur d’épaules, légèrement fléchis. Sans élan.
+3354	Écarté inversé
+3355	Penche-toi en avant, buste stable, et ouvre les bras sur les côtés en contrôlant.
+3356	Garde les coudes près du corps et fléchis sans élan.
+3357	Paumes face à face, coudes immobiles, fléchis en contrôlant.
+3358	Garde les coudes le long du corps et pousse les avant-bras vers le bas en contrôlant.
+3359	Haltère / poulie
+3360	Garde les bras immobiles près de la tête, puis plie et tends les coudes en contrôlant.
+3361	Avant-bras au sol, corps aligné, abdos et fessiers serrés. Ne laisse pas tomber les hanches.
+3362	Contracte les abdos et décolle légèrement les omoplates du sol. Ne tire pas sur la nuque.
+3363	Enroule le bassin vers le haut et lève les genoux sans trop d’élan.
+3364	Russian twists
+3365	obliques
+3366	Poids du corps / medicine ball
+3367	Assieds-toi droit et stable, tourne le buste en contrôlant, sans à-coups dans le bas du dos.
+3368	Extensions du dos
+3369	Hanches stables sur le coussin, bouge le buste en contrôlant et sans hyperextension.
+3370	Marche du fermier
+3371	Trapèzes
+3372	Porte les charges le long du corps, marche droit et garde le tronc serré.
+3373	Seulement si tu peux sauter et te réceptionner en sécurité. Saute de façon explosive et atterris en silence, bien stable.
+3374	Saute de façon explosive et atterris bien stable sur les deux pieds.
+3375	Lance le ballon de façon explosive devant toi depuis la poitrine et rattrape-le en contrôlant.
+3376	Avant de la cuisse
+3377	Quadriceps fémoral
+3378	Intérieur de la cuisse
+3379	Adducteurs
+3380	Milieu des pectoraux
+3381	Bas des pectoraux
+3382	Muscle trapèze
+3383	Muscles rhomboïdes
+3384	Avant d’épaule
+3385	Côté d’épaule
+3386	Abdos et tronc
+3387	Grand droit (tablettes)
+3388	banc incliné
+3389	Choisir un muscle
+3390	Aperçu anatomique des muscles, face et dos
+3391	Muscle principal
+3392	VUE DE DOS
+3393	Vue de face et de dos, muscles choisis en couleur
+3394	Dessin de l’exercice
+3395	Bouge la charge en contrôlant, reste stable et sans élan. Choisis une variante que tu peux faire en sécurité.
+3396	ATLAS DES MUSCLES
+3397	Muscles principaux sollicités
+3398	Dessin original MFit
+3399	simplifié
+3400	La carte musculaire montre à peu près quels muscles travaillent. Elle t’aide à apprendre, mais ce n’est pas une mesure médicale.
+3401	Noter l’exercice
+3402	Ajouter au programme
+3403	Aucun exercice correspondant. Essaie un autre groupe musculaire ou change ta recherche.
+3404	Exercice choisi : {}. Saisis une charge adaptée à ta technique.
+3405	Crée d’abord ton programme sur 7 jours. Tu pourras ensuite ajouter l’exercice directement.
+3406	Saisis d’abord un nom d’exercice.
+3407	Exercice enregistré et ajouté au premier jour d’entraînement.
+3408	Exercice enregistré. Crée un programme pour l’ajouter à un jour.
+3409	Tu trouves aussi tes propres exercices en haut de la bibliothèque.
+3410	Choisi
+3411	séries × {} rép. Choisis une charge qui te permet de garder une bonne technique.
+3412	Ton programme est enregistré sur cet appareil.
+3413	Le programme n’a pas pu être enregistré sur cet appareil.
+3414	Ton programme enregistré n’a pas pu être chargé.
+3415	Tout le reste de l’appli va bien. Crée simplement une nouvelle semaine.
+3416	Logo MFit
+3417	Ouvrir le profil
+3418	Mon profil
+3419	Ouvrir le menu
+3420	Menu
+3421	Fermer le menu
+3422	Introduction, trois étapes
+3423	p. ex. football, salle, natation
+3424	Nutrition et entraînement des sept derniers jours
+3425	Suivi des sept derniers jours
+3426	p. ex. skyr, flocons d’avoine, Coke Zero
+3427	Suggestions de produits
+3428	EAN-13 / EAN
+3429	de l’emballage
+3430	p. ex. poulet, fruits rouges, pâtes …
+3431	p. ex. champignons, oignons, olives
+3432	Accès rapide fitness
+3433	Aperçu anatomique des muscles, face et dos
+3434	p. ex. squat, développé couché, rowing
+3435	p. ex. squat ou step-ups
+3436	Se connecter ou créer un compte
+3437	p. ex. football, salle
+3438	Couleur d’accent
+3439	Facultatif
+3440	NUTRITION
+3441	ENTRAÎNEMENT
+3442	PROGRÈS
+3443	MENU RAPIDE MFIT
+3444	Ton menu
+3445	Réglages de l’appli
+3446	Affichage, commandes, confidentialité et plus
+3447	Informations personnelles et objectifs
+3448	Version
+3449	AVANT DE COMMENCER
+3450	Petite confirmation
+3451	Avant d’utiliser MFit, ouvre les informations et confirme les deux points.
+3452	Conditions d’utilisation
+3453	Politique de confidentialité
+3454	Mentions légales
+3455	J’accepte les conditions d’utilisation.
+3456	J’ai lu la politique de confidentialité.
+3457	Remarque
+3458	Les textes juridiques sont encore des brouillons, et les mentions légales ainsi que la politique de confidentialité contiennent des données d’exemple. Avant une utilisation publique de l’appli, les informations doivent être remplacées et les textes vérifiés par un avocat.
+3459	Confirmer et ouvrir MFit
+3460	Sans ton accord, tu ne peux pas utiliser MFit. Le consentement séparé pour le stockage cloud facultatif n’est pas concerné.
+3461	Tu es hors ligne. Tout ce qui est sur cet appareil marche encore. La recherche en ligne est limitée pour le moment.
+3462	ÉTAPE 1 SUR
+3463	BIENVENUE
+3464	Ton endroit pour progresser.
+3465	MFit réunit nutrition, entraînement et récupération. C’est toi qui décides ce que tu saisis.
+3466	Note aliments, repas et nutrition.
+3467	Garde une trace des séances, séries, charges et progrès.
+3468	Aperçu
+3469	Vois tes tendances et où tu en es.
+3470	Passer l’introduction
+3471	ÉTAPE 2 SUR
+3472	TON PROFIL
+3473	Ces informations sont facultatives. Tu peux les modifier plus tard dans ton profil. Les estimations ne sont pas un avis médical.
+3474	Prise de masse sèche
+3475	Maintenir le poids / recomposition
+3476	Perdre du gras
+3477	Prendre du muscle / du poids
+3478	Peu de mouvement
+3479	Sports
+3480	ÉTAPE 3 SUR
+3481	Sur cet appareil
+3482	Tes entrées sont d’abord enregistrées dans ce navigateur.
+3483	Le cloud est facultatif
+3484	Une sauvegarde cloud n’a lieu que si tu te connectes et que tu la lances toi-même.
+3485	Tu peux changer ça à tout moment
+3486	Tu trouveras plus tard ton profil, tes objectifs et les réglages dans le menu. Tu peux exporter tes données.
+3487	Calories et valeurs nutritionnelles sont des estimations. L’appli marche aussi sans profil.
+3488	Démarrer MFit
+3489	Commencer sans profil
+3490	Historique du suivi
+3491	Regarde chaque jour et reviens en arrière.
+3492	sur 1 jour noté
+3493	Tes progrès
+3494	Suivi
+3495	jours suivis
+3496	Tes 7 derniers jours
+3497	Nutrition notée
+3498	Pas encore de données
+3499	Historique du poids dans le profil
+3500	Sommeil, énergie et courbatures
+3501	Tes données apparaissent ici dès que tu les notes.
+3502	Voir les détails ↗
+3503	APERÇUS MFIT
+3504	Ton coach
+3505	Des conseils basés sur tes propres entrées.
+3506	Tes entrées restent sur cet appareil.
+3507	Ouvrir l’entraînement ↗
+3508	JOURS
+3509	Chaque entrée t’aide à mieux te connaître.
+3510	JOUR CHOISI
+3511	CALORIES
+3512	Objectif du jour : 2 800 kcal
+3513	Objectif : 150 g
+3514	PAS
+3515	Objectif du jour : 8 000 pas
+3516	MFit ne compte les pas que si tu l’autorises.
+3517	Sucres du jour
+3518	Dont sucres ajoutés (estimation)
+3519	Sucres libres, miel et jus inclus (estimation)
+3520	Sucres naturels (calculés)
+3521	Repère : moins de 50 g de sucres libres/ajoutés
+3522	g est un repère approximatif pour 2 000 kcal, pas ta limite personnelle. Moins de 25 g de sucres libres est idéal. Le sucre des fruits entiers et du lait nature ne compte pas comme sucre ajouté, mais le miel et les jus comptent comme sucres libres. Les données produits peuvent varier.
+3523	Avant l’entraînement : 1–3 heures avant, mange quelque chose que tu digères bien, avec des glucides et un peu de protéines.
+3524	Vitamine C
+3525	Vitamine D
+3526	Calcium
+3527	Fer
+3528	Magnésium
+3529	Potassium
+3530	Zinc
+3531	Seul ce que tu as noté est additionné.
+3532	Pas encore d’eau notée.
+3533	Aliment ou boisson
+3534	Valeurs nutritionnelles pour ta quantité
+3535	Calories (kcal)
+3536	Protéines (g)
+3537	Glucides (g)
+3538	Lipides (g)
+3539	Fibres, sucres et quantité bue
+3540	Fibres (g)
+3541	Sucres totaux (g)
+3542	Sucres ajoutés (g)
+3543	Vitamine C (mg)
+3544	Vitamine D (µg)
+3545	Calcium (mg)
+3546	Fer (mg)
+3547	Magnésium (mg)
+3548	Potassium (mg)
+3549	Zinc (mg)
+3550	Vitamine B12 (µg)
+3551	Code-barres et taille du paquet
+3552	Code-barres (EAN)
+3553	Retenir
+3554	Les données produits viennent d’Open Food Facts quand elles sont disponibles et peuvent être incomplètes. En cas de doute, fie-toi à l’emballage.
+3555	STUDIO REPAS MFIT
+3556	Ajouter ton propre produit
+3557	Produits
+3558	Prix approximatifs pour des tailles de paquet courantes. Choisis ton supermarché et MFit estime le coût de tes courses. Ce ne sont pas des prix en temps réel. Promos, marques et tailles varient.
+3559	Le total repose sur des prix approximatifs.
+3560	jours de menu
+3561	Équilibré et pratique
+3562	Moins gras
+3563	Plus énergétique et plus gras
+3564	Petit budget
+3565	repas plus copieux
+3566	touche pour choisir
+3567	Produits laitiers / protéines de lait
+3568	Lactose (sucre du lait)
+3569	Gluten / maladie cœliaque
+3570	Soja
+3571	Poisson
+3572	Fruits de mer
+3573	Viande en général
+3574	Poulet / dinde
+3575	Ingrédients riches en fructose
+3576	Ingrédients riches en histamine
+3577	Ingrédients riches en FODMAP
+3578	Important : ceci est un filtre général pour les menus, pas un régime médical. L’appli ne peut pas garantir ta sécurité en cas de diabète, de maladie cœliaque, d’allergies ou de problèmes avec l’histamine ou les FODMAP. Parle de ton alimentation et de tes glucides avec un médecin ou un diététicien.
+3579	LABO D’ENTRAÎNEMENT MFIT
+3580	Ton entraînement. Un plan clair.
+3581	Crée ton plan de la semaine, trouve les bons exercices et suis tes progrès.
+3582	Créer le plan de la semaine
+3583	Voir le plan de la semaine
+3584	Enregistrer ton exercice
+3585	Voir l’historique
+3586	Quel type d’entraînement veux-tu ?
+3587	Résistance
+3588	Développement de la force
+3589	Explosivité
+3590	Débuter et s’habituer
+3591	Combinaison
+3592	un peu de tout
+3593	Que veux-tu atteindre ?
+3594	Prendre plus de muscle
+3595	Améliorer l’endurance de force
+3596	Devenir plus athlétique et explosif
+3597	Être en meilleure forme partout
+3598	Combien de temps veux-tu te donner ?
+3599	Dès que c’est raisonnable
+3600	Séances de musculation par semaine
+3601	Répartition des séances
+3602	Haut du corps / bas du corps
+3603	Push / pull / jambes
+3604	Matériel
+3605	Salle de sport
+3606	Machines et poulie
+3607	Créer mon programme de 7 jours
+3608	Note d’entraînement
+3609	Un programme de 7 jours ne veut pas dire sept jours durs. Les jours de repos sont voulus. Augmente pas à pas et garde une bonne technique. Ne teste pas ton maximum à une répétition sans personne, et ne fais des exercices de saut que si tu te réceptionnes en sécurité et que quelqu’un t’encadre.
+3610	BIBLIOTHÈQUE D’EXERCICES
+3611	Découvrir des exercices
+3612	Choisis un exercice, parcours par muscle ou enregistre le tien.
+3613	CHOISIR UN GROUPE MUSCULAIRE
+3614	Commence par la zone du corps, puis choisis des muscles précis.
+3615	Créer ton propre exercice
+3616	Nom de l’exercice
+3617	Groupe musculaire principal
+3618	Abdos / tronc
+3619	Bande élastique
+3620	Enregistrer l’exercice
+3621	Toutes les images et tous les modèles 3D ont été créés pour MFit.
+3622	Touche un programme pour choisir son premier exercice.
+3623	Haut
+3624	Les modèles sont un point de départ. Change-les comme tu veux.
+3625	Séries, 7 derniers jours
+3626	Tes dernières charges et tes records.
+3627	Tes séries des 7 derniers jours.
+3628	Note ton sommeil et si tu te sens reposé. C’est un repère, pas une évaluation médicale.
+3629	Avant l’entraînement (environ 1–3 heures) : des glucides faciles à digérer et un peu de protéines. Après : un repas normal avec protéines et glucides. Adapte le moment et la quantité à ta faim, à la durée de l’entraînement et à ce que tu digères bien.
+3630	CENTRE DE CONTRÔLE MFIT
+3631	Les réglages les plus importants au même endroit.
+3632	Commandes et retours
+3633	Vibrer à la fin du minuteur
+3634	Si ton téléphone et ton navigateur le permettent, MFit vibre brièvement à la fin du repos.
+3635	Moins d’animations
+3636	Moins d’animations dans l’appli.
+3637	Plus de contraste
+3638	Contraste plus fort, plus facile à lire.
+3639	Texte plus grand
+3640	Agrandit les textes principaux de l’appli.
+3641	Tes réglages sont enregistrés sur cet appareil.
+3642	SYSTÈME MFIT
+3643	État de l’appli et installation
+3644	Utilise, vérifie et mets à jour MFit comme appli web.
+3645	Connexion
+3646	Vérification …
+3647	Mode hors ligne
+3648	Installation
+3649	Appli dans le navigateur
+3650	Relancer la vérification
+3651	MFit fonctionne dans ton navigateur. Pour l’utiliser comme une appli, ajoute la page à ton écran d’accueil depuis le menu du navigateur.
+3652	Chargement de la vérification …
+3653	L’installation dépend de ton navigateur et de ton appareil. MFit est une appli web sur GitHub Pages, pas une appli de l’App Store ou de Google Play.
+3654	Données et contrôle
+3655	Vois ce qui est enregistré sur cet appareil et comment le sauvegarder.
+3656	Mémoire locale
+3657	Modèle de données
+3658	Cet appareil
+3659	Vérifier la mémoire
+3660	Supprimer les données MFit locales
+3661	Télécharge une sauvegarde avant de supprimer. Ceci supprime seulement les données MFit de ce navigateur sur cet appareil. Il existe un compte MFit avec sauvegarde manuelle dans le cloud, mais pas de synchronisation automatique.
+3662	À propos de MFit Performance
+3663	Appli web
+3664	MFit est un site que tu peux installer (PWA), pas encore une appli de l’App Store ou de Google Play.
+3665	Données produits
+3666	Contient des données de
+3667	disponibles sous la
+3668	Tes données
+3669	Ton profil, tes repas, tes entraînements et tes progrès sont enregistrés dans ce navigateur. Il existe un compte MFit avec sauvegarde manuelle dans le cloud, mais pas de synchronisation automatique.
+3670	Interfaces externes
+3671	La recherche de produits peut envoyer des codes-barres et des termes de recherche à Open Food Facts. Le scanner de codes-barres est intégré. Des images de recettes peuvent être chargées depuis d’autres serveurs.
+3672	MFIT PERSONNEL
+3673	Ton profil
+3674	Tes informations personnelles, tes objectifs et tes propres progrès.
+3675	CLOUD MFIT
+3676	Ton compte MFit
+3677	Connecte-toi pour garder aussi une sauvegarde dans ton compte cloud privé.
+3678	Adresse e-mail
+3679	Mot de passe
+3680	Mot de passe oublié ?
+3681	Consentement explicite pour les données de santé
+3682	J’accepte volontairement et explicitement que les données de santé que je saisis dans MFit (p. ex. poids, nutrition, entraînement, récupération et douleurs) soient traitées pour les fonctions de l’appli et enregistrées dans mon compte Supabase seulement après que je l’ai lancé moi-même. Je peux retirer ce consentement pour l’avenir.
+3683	Ton cloud MFit
+3684	Sauvegarder dans le cloud
+3685	Charger depuis le cloud
+3686	Se déconnecter
+3687	Supprimer définitivement le compte MFit
+3688	Supprime ton compte Supabase et sa sauvegarde cloud. Les données de cet appareil restent pour l’instant. C’est définitif.
+3689	Supprimer compte et données cloud
+3690	La synchronisation est manuelle pour l’instant, c’est voulu. Une restauration remplace les données MFit de cet appareil, alors fais d’abord une sauvegarde si tu en as besoin.
+3691	Prise de masse sèche, lente
+3692	Muscle et force
+3693	Maintenir le poids
+3694	Recomposition, force et composition corporelle
+3695	Performance sportive et récupération
+3696	Endurance et énergie
+3697	Priorité force
+3698	Prendre du poids / du muscle
+3699	Gestion du poids (seulement avec un encadrement adapté à ton âge)
+3700	Saisis tes informations et calcule à peu près tes besoins.
+3701	Performance sombre
+3702	Performance claire
+3703	Comme mon téléphone
+3704	CHECK-IN MALIN
+3705	Te prévient si tu as bu moins que prévu à cette heure.
+3706	Te prévient si tu n’as pas encore noté ce repas.
+3707	Poids actuel (kg)
+3708	Suis les changements que la balance ne montre pas.
+3709	Taille (cm)
+3710	Poitrine (cm)
+3711	Bras (cm)
+3712	Cuisse (cm)
+3713	Enregistrer la mesure
+3714	Dernières mesures
+3715	Exporter en CSV
+3716	Conseil : mesure-toi dans des conditions semblables. Les valeurs isolées varient et ne disent rien, seules, de ta santé ou de ta forme.
+3717	CENTRE DE CONFIDENTIALITÉ
+3718	Vois et contrôle tes données MFit.
+3719	Tes données peuvent être enregistrées dans ce navigateur ou, si tu te connectes et sauvegardes toi-même, dans ton compte Supabase privé.
+3720	Compte MFit et cloud

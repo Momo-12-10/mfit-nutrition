@@ -1,0 +1,480 @@
+3721	Tu te connectes via Supabase Authentication. Les sauvegardes cloud ne sont envoyées que si tu les lances. La synchronisation est manuelle pour l’instant.
+3722	Services externes
+3723	Quand tu cherches un code-barres, le numéro est envoyé à Open Food Facts. Des images de recettes peuvent être chargées depuis d’autres serveurs.
+3724	Ton contrôle
+3725	Tu peux enregistrer tes données dans un fichier, les restaurer sur cet appareil ou supprimer tout ce que MFit a enregistré ici.
+3726	Supprimer les données MFit locales
+3727	Supprime tes entrées et réglages MFit de ce navigateur. Les sauvegardes déjà exportées ne sont pas concernées.
+3728	Remarque : ceci est un aperçu technique de la façon dont l’appli traite les données actuellement, pas un conseil juridique ni une politique de confidentialité complète.
+3729	Restaurer la dernière sauvegarde de sécurité
+3730	La sauvegarde contient tes repas, ton eau, tes entraînements, ton profil et tes courses. Elle n’est pas envoyée à un serveur.
+3731	Pomme
+3732	Poire
+3733	Banane
+3734	Orange
+3735	Mandarine
+3736	Clémentine
+3737	Pamplemousse
+3738	Citron
+3739	Pomélo
+3740	Kiwi
+3741	Kiwi jaune
+3742	Fraises
+3743	Framboises
+3744	Mûres
+3745	Myrtilles
+3746	Groseilles rouges
+3747	Cassis
+3748	Groseilles à maquereau
+3749	Airelles, fraîches
+3750	Raisin
+3751	Cerises douces
+3752	Griottes
+3753	Quetsches
+3754	Abricots
+3755	Pêche
+3756	Nectarine
+3757	Mangue
+3758	Papaye
+3759	Ananas
+3760	Pastèque
+3761	Melon miel
+3762	Melon cantaloup
+3763	Graines de grenade
+3764	Figues, fraîches
+3765	Fruit de la passion
+3766	Litchi
+3767	Kaki
+3768	Fruit du dragon
+3769	Physalis
+3770	Goyave
+3771	Avocat
+3772	Rhubarbe
+3773	Coing
+3774	Compote de pommes, sans sucre
+3775	Compote de pommes, sucrée
+3776	Compote d’abricots
+3777	Mélange de fruits rouges, surgelé
+3778	Ananas, en boîte
+3779	Pêche, en boîte
+3780	Raisins secs
+3781	Dattes, séchées
+3782	Dattes Medjool
+3783	Figues, séchées
+3784	Abricots, séchés
+3785	Pruneaux
+3786	Cranberries, séchées, sucrées
+3787	Mangue, séchée
+3788	Rondelles de pomme, séchées
+3789	Chips de banane
+3790	Baies de goji
+3791	Tomate
+3792	Tomates cerises
+3793	Concombre
+3794	Poivron rouge
+3795	Poivron jaune
+3796	Poivron vert
+3797	Carotte
+3798	Brocoli
+3799	Romanesco
+3800	Courgette
+3801	Aubergine
+3802	Épinards, frais
+3803	Épinards en branches, surgelés
+3804	Épinards à la crème
+3805	Blettes
+3806	Chou kale
+3807	Chou blanc
+3808	Chou rouge
+3809	Chou rouge, cuit
+3810	Choucroute
+3811	Chou chinois
+3812	Pak choï
+3813	Choux de Bruxelles
+3814	Chou-rave
+3815	Fenouil
+3816	Céleri branche
+3817	Céleri-rave
+3818	Poireau
+3819	Oignon
+3820	Oignon rouge
+3821	Oignon nouveau
+3822	Ail
+3823	Gingembre
+3824	Laitue
+3825	Laitue iceberg
+3826	Mâche
+3827	Roquette
+3828	Endive frisée
+3829	Radicchio
+3830	Jeunes pousses d’épinards
+3831	Radis
+3832	Radis blanc
+3833	Betterave
+3834	Betterave, cuite
+3835	Potimarron
+3836	Courge butternut
+3837	Asperges blanches
+3838	Asperges vertes
+3839	Haricots verts
+3840	Petits pois verts
+3841	Pois gourmands
+3842	Épi de maïs
+3843	Maïs, en boîte
+3844	Champignons de Paris
+3845	Cèpes
+3846	Girolles
+3847	Pleurotes
+3848	Shiitake
+3849	Artichaut
+3850	Cœurs d’artichaut, marinés
+3851	Panais
+3852	Persil racine
+3853	Patate douce
+3854	Gombo
+3855	Germes de soja
+3856	Pousses de bambou
+3857	Cornichon
+3858	Olives vertes
+3859	Olives noires
+3860	Tomates séchées à l’huile
+3861	Câpres
+3862	Kimchi
+3863	Légumes pour soupe
+3864	Mélange de légumes, surgelé
+3865	Légumes pour wok, surgelés
+3866	Persil
+3867	Ciboulette
+3868	Raifort, frais
+3869	Piment
+3870	Pommes de terre, crues
+3871	Pommes de terre au persil
+3872	Pommes de terre rôties
+3873	Pommes de terre sautées
+3874	Pommes frites
+3875	Frites au four
+3876	Frites de patate douce
+3877	Potatoes
+3878	Croquettes
+3879	Galettes de pommes de terre
+3880	Salade de pommes de terre à la vinaigrette
+3881	Salade de pommes de terre à la mayonnaise
+3882	Gratin de pommes de terre
+3883	Pomme de terre au four
+3884	Gnocchis
+3885	Gnocchis, poêlés
+3886	Riz basmati, cuit
+3887	Riz jasmin, cuit
+3888	Riz complet, cuit
+3889	Riz, cru
+3890	Riz basmati, cru
+3891	Riz complet, cru
+3892	Riz sauvage, cuit
+3893	Risotto
+3894	Riz au lait, cuit
+3895	Riz sauté à l’œuf
+3896	Riz à sushi, cuit
+3897	Pâtes, crues
+3898	Pâtes complètes, cuites
+3899	Pâtes complètes, crues
+3900	Nouilles aux œufs, cuites
+3901	Pâtes d’épeautre, cuites
+3902	Nouilles de riz, cuites
+3903	Vermicelles de soja, cuits
+3904	Nouilles mie, cuites
+3905	Pâtes de lentilles, cuites
+3906	Pâtes de pois chiches, cuites
+3907	Tortellinis au fromage, cuits
+3908	Tortellinis à la viande, cuits
+3909	Raviolis aux épinards
+3910	Spätzle, cuits
+3911	Quenelles autrichiennes (Nockerl)
+3912	Gnocchis allongés (Schupfnudeln)
+3913	Quenelle de pain
+3914	Quenelle de pommes de terre
+3915	Quenelle en serviette
+3916	Quenelle au lard
+3917	Quenelle aux épinards
+3918	Galette de pain au fromage (Kaspressknödel)
+3919	Couscous, cuit
+3920	Couscous, cru
+3921	Boulgour, cuit
+3922	Boulgour, cru
+3923	Quinoa, cuit
+3924	Quinoa, cru
+3925	Millet, cuit
+3926	Millet, cru
+3927	Sarrasin, cuit
+3928	Amarante, cuite
+3929	Polenta, cuite
+3930	Polenta, crue
+3931	Orge perlé, cuit
+3932	Épeautre vert, cuit
+3933	Blé Ebly, cuit
+3934	Farine de blé
+3935	Farine de blé complète
+3936	Farine d’épeautre
+3937	Farine de seigle
+3938	Farine d’amande, dégraissée
+3939	Farine de coco
+3940	Fécule de maïs
+3941	Chapelure
+3942	Semoule de blé
+3943	Son d’avoine
+3944	Son de blé
+3945	Germe de blé
+3946	Flocons d’avoine
+3947	Flocons d’avoine instantanés
+3948	Porridge au lait
+3949	Porridge à l’eau
+3950	Overnight oats au yaourt
+3951	Porridge à la banane
+3952	Muesli, sans sucre
+3953	Muesli aux fruits
+3954	Muesli au chocolat
+3955	Muesli croustillant
+3956	Muesli protéiné
+3957	Granola
+3958	Corn flakes
+3959	Corn flakes sucrés
+3960	Riz soufflé au chocolat
+3961	Boules de céréales au chocolat
+3962	Céréales à la cannelle
+3963	Coussinets de blé complet
+3964	Flocons de blé complet
+3965	Épeautre soufflé
+3966	Riz soufflé
+3967	Bircher muesli au yaourt
+3968	Pancakes
+3969	Pancakes protéinés
+3970	Gaufre
+3971	Crêpes nature
+3972	Crêpes à la confiture
+3973	Pain perdu
+3974	Açaí bowl
+3975	Smoothie bowl
+3976	Chia pudding au lait
+3977	Petit pain blanc
+3978	Petit pain Kaiser
+3979	Petit pain fait main
+3980	Petit pain Kornspitz
+3981	Petit pain au pavot
+3982	Tresse au pavot
+3983	Bâtonnet au sel
+3984	Petit pain aux graines de courge
+3985	Baguette
+3986	Ciabatta
+3987	Pain pita
+3988	Naan
+3989	Focaccia
+3990	Pain mixte blé et seigle
+3991	Pain noir
+3992	Pain de campagne
+3993	Pain de seigle
+3994	Pain au levain
+3995	Pain complet
+3996	Pain d’épeautre complet
+3997	Pain aux graines de courge
+3998	Pain aux noix
+3999	Pain aux fruits à coque
+4000	Pumpernickel
+4001	Pain blanc
+4002	Pain de mie
+4003	Pain de mie complet
+4004	Pain de mie au beurre
+4005	Pain de mie sandwich
+4006	Pain de mie d’épeautre
+4007	Pain croustillant de seigle
+4008	Pain croustillant au sésame
+4009	Biscotte
+4010	Galette de riz
+4011	Galette de riz au chocolat
+4012	Galette de maïs
+4013	Galette d’épeautre
+4014	Wrap de blé
+4015	Wrap de blé complet
+4016	Tortilla de maïs
+4017	Wrap protéiné
+4018	Bagel
+4019	Bagel complet
+4020	Pain à burger
+4021	Bun brioché
+4022	Pain à hot-dog
+4023	Croissant
+4024	Croissant au beurre
+4025	Croissant au chocolat
+4026	Croissant brioché
+4027	Pain au lait
+4028	Croissant aux noix
+4029	Feuilleté au fromage blanc
+4030	Feuilleté à la confiture
+4031	Cornet à la crème
+4032	Roulé à la cannelle
+4033	Gressins
+4034	Baguette aux herbes
+4035	Bruschetta
+4036	Lait entier 3,5 %
+4037	Lait 1,5 %
+4038	Lait écrémé
+4039	Lait sans lactose 1,5 %
+4040	Lait protéiné
+4041	Babeurre
+4042	Kéfir
+4043	Lait fermenté
+4044	Ayran
+4045	Petit-lait
+4046	Chocolat au lait chaud
+4047	Cacao allégé
+4048	Yaourt nature 3,6 %
+4049	Yaourt nature 1 %
+4050	Yaourt maigre 0,1 %
+4051	Yaourt grec 10 %
+4052	Yaourt grec 2 %
+4053	Yaourt grec 0 %
+4054	Skyr nature
+4055	Skyr vanille
+4056	Skyr fraise
+4057	Skyr myrtille
+4058	Yaourt aux fruits
+4059	Yaourt aux fruits allégé
+4060	Yaourt vanille
+4061	Pudding au chocolat
+4062	Pudding à la vanille
+4063	Riz au lait en pot
+4064	Fromage blanc 20 %
+4065	Fromage blanc 40 %
+4066	Crème de fromage blanc vanille
+4067	Cottage cheese allégé
+4068	Crème aigre 15 %
+4069	Crème fraîche
+4070	Crème à fouetter 36 %
+4071	Crème de cuisson 15 %
+4072	Crème à café 10 %
+4073	Lait concentré sucré
+4074	Mascarpone
+4075	Glace à la vanille
+4076	Glace au chocolat
+4077	Glace à la fraise
+4078	Sorbet
+4079	Glace protéinée
+4080	Yaourt glacé
+4081	Gouda
+4082	Edam
+4083	Emmental
+4084	Fromage de montagne
+4085	Tilsit
+4086	Cheddar
+4087	Butterkäse
+4088	Fromage allégé 30 %
+4089	Mozzarella
+4090	Mozzarella allégée
+4091	Mozzarella di bufala
+4092	Burrata
+4093	Feta
+4094	Fromage de berger
+4095	Feta allégée
+4096	Halloumi
+4097	Fromage à griller
+4098	Parmesan
+4099	Grana Padano
+4100	Camembert 45 %
+4101	Brie
+4102	Gorgonzola
+4103	Fromage bleu
+4104	Fromage de chèvre frais
+4105	Fromage de brebis à pâte dure
+4106	Fromage à raclette
+4107	Fromage frais entier
+4108	Fromage frais allégé
+4109	Fromage frais en grains
+4110	Ricotta
+4111	Fromage fondu
+4112	Fromage fondu allégé
+4113	Tartinade de fromage blanc Liptauer
+4114	Fromage de lait caillé Quargel
+4115	Œuf dur
+4116	Œuf cru
+4117	Œuf au plat
+4118	Œufs brouillés
+4119	Blanc d’œuf
+4120	Jaune d’œuf
+4121	Omelette nature
+4122	Omelette au fromage
+4123	Œufs au jambon
+4124	Tartinade aux œufs
+4125	Blanc de poulet, cru
+4126	Blanc de poulet, poêlé
+4127	Cuisse de poulet sans peau
+4128	Cuisse de poulet avec peau
+4129	Ailes de poulet, frites
+4130	Poulet rôti avec peau
+4131	Poulet haché
+4132	Émincé de poulet, poêlé
+4133	Nuggets de poulet
+4134	Poulet pané frit
+4135	Ailes de poulet marinées
+4136	Blanc de dinde, cru
+4137	Blanc de dinde, poêlé
+4138	Dinde hachée
+4139	Escalope de dinde nature
+4140	Magret de canard avec peau
+4141	Oie rôtie
+4142	Steak de bœuf maigre
+4143	Filet de bœuf
+4144	Entrecôte
+4145	Escalope de bœuf, crue
+4146	Bœuf haché
+4147	Bœuf haché maigre 5 %
+4148	Bœuf bouilli (Tafelspitz)
+4149	Bœuf, bouilli
+4150	Goulasch de bœuf
+4151	Rosbif
+4152	Escalope de veau nature
+4153	Bœuf séché (jerky)
+4154	Tartare de bœuf
+4155	Foie de veau
+4156	Escalope de porc, crue
+4157	Filet mignon de porc
+4158	Côte de porc
+4159	Rôti de porc
+4160	Poitrine de porc
+4161	Viande hachée mixte
+4162	Porc effiloché
+4163	Travers de porc
+4164	Agneau
+4165	Côtelette d’agneau
+4166	Viande de cerf
+4167	Selle de chevreuil
+4168	Lapin
+4169	Jambon à l’os
+4170	Jambon pour toast
+4171	Jambon de dinde
+4172	Jambon de poulet
+4173	Jambon fermier
+4174	Prosciutto
+4175	Lard (Speck)
+4176	Bacon, poêlé
+4177	Lard fumé maigre
+4178	Saucisson Extrawurst
+4179	Extrawurst de dinde
+4180	Saucisse de Cracovie
+4181	Salami
+4182	Salami de dinde
+4183	Salami Kantwurst
+4184	Saucisse sèche Landjäger
+4185	Cabanossi
+4186	Pain de viande (Leberkäse)
+4187	Pain de viande de dinde
+4188	Saucisse de Francfort
+4189	Saucisse de Francfort de dinde
+4190	Saucisse Debreziner
+4191	Saucisse au fromage (Käsekrainer)
+4192	Bratwurst
+4193	Bratwurst de poulet
+4194	Saucisses bernoises
+4195	Saucisse blanche
+4196	Boudin noir
+4197	Tartinade de foie
+4198	Saucisse à tartiner
+4199	Filet de saumon, cru
+4200	Saumon, poêlé

@@ -1,0 +1,470 @@
+2851	Options pour
+2852	repos seulement après
+2853	Superset
+2854	les {} exercices
+2855	les deux exercices
+2856	Suggestion
+2857	Seulement si ta technique reste bonne.
+2858	Exécution
+2859	Retirer la dernière
+2860	Ajoute ton premier exercice. MFit te montrera ce que tu as fait la dernière fois.
+2861	On continue.
+2862	Repos terminé
+2863	Saisis d’abord {}.
+2864	une valeur
+2865	On enchaîne.
+2866	Repos, {} secondes. Ensuite
+2867	Bravo. Toutes les séries sont faites.
+2868	Ton navigateur ne sait pas parler.
+2869	Voix du coach désactivée
+2870	Série d’échauffement : ne compte pas
+2871	Série normale
+2872	Abandonner cette séance ? Tes séries ne seront pas enregistrées.
+2873	Séance abandonnée
+2874	Déjà faits
+2875	Chercher un exercice ou un muscle
+2876	Chercher un exercice
+2877	Pas d’alternative dans la liste. Cherche un exercice plus haut.
+2878	p. ex. siège sur 4
+2879	Retirer
+2880	Défaire le superset
+2881	Superset avec
+2882	Superset : alterne, puis repos
+2883	Superset défait
+2884	avec les séries déjà faites ?
+2885	Remplacé par
+2886	Alternatives à
+2887	Coche d’abord au moins une série.
+2888	Terminer la séance
+2889	Nouveau record
+2890	de plus que la dernière fois
+2891	{} de côté.
+2892	série ouverte sera laissée
+2893	séries ouvertes seront laissées
+2894	Impossible d’enregistrer. Ta séance est toujours là comme brouillon.
+2895	Handstand libre
+2896	Mains à largeur d’épaules, hanches hautes, tête entre les bras. Repousse le sol.
+2897	Monte les pieds au mur jusqu’à ce que ton corps soit presque droit. Côtes rentrées, fessiers serrés.
+2898	Même position, mais tiens plus longtemps. Mains le plus près possible du mur.
+2899	Shrugs en handstand
+2900	Garde les bras tendus. Pousse les épaules vers les oreilles et relâche lentement.
+2901	Ventre face au mur, puis décolle un pied à la fois. Tu t’équilibres avec les doigts.
+2902	Monte avec un léger élan et tiens. Entraîne-toi d’abord à sortir sur le côté pour redescendre en sécurité.
+2903	Suspension active
+2904	Suspends-toi à la barre et tire les épaules vers le bas.
+2905	Garde les bras tendus. Seules les omoplates descendent.
+2906	Corps raide comme une planche. Tire la poitrine vers la barre.
+2907	Tractions négatives
+2908	Monte avec un pas ou un saut, puis descends en 5 secondes.
+2909	Pars d’une suspension immobile et passe le menton au-dessus de la barre. Sans élan.
+2910	Chaque répétition complète : bras tendus en bas, menton au-dessus de la barre en haut.
+2911	Muscle-up
+2912	C’est la base. Continue quand tu fais 8 tractions propres.
+2913	Garde les épaules basses et ne descends que tant que c’est agréable.
+2914	Tire aussi vite que possible jusqu’à ce que la poitrine touche la barre. Longs repos.
+2915	Dips à la barre droite
+2916	Tiens-toi en appui sur une barre droite. Penche-toi un peu en avant. Tes jambes t’équilibrent.
+2917	Muscle-ups négatifs
+2918	Commence en haut et descends lentement par la transition jusqu’à la suspension.
+2919	Tire de façon explosive, hanches près de la barre, puis passe vite la poitrine au-dessus.
+2920	L-sit
+2921	Appui tenu
+2922	Bras verrouillés, épaules loin des oreilles.
+2923	Tuck L-sit
+2924	Ramène les genoux à la poitrine et tiens. Garde le dos le plus droit possible.
+2925	une jambe tendue
+2926	Tends une jambe et garde l’autre groupée. Change de côté.
+2927	Les deux jambes tendues à hauteur de hanches. Pousse vers le haut.
+2928	Genoux tendus, pointes tirées.
+2929	Les trente secondes en entier. Continue de respirer.
+2930	s à tenir
+2931	répétition propre
+2932	rép. propres
+2933	Entraîne-toi reposé et échauffé. Arrête si l’épaule, le coude ou le poignet fait mal.
+2934	ta meilleure série
+2935	D’après ton journal, tu as atteint cet objectif.
+2936	Annuler le dernier niveau
+2937	réussi. Bravo !
+2938	t’exercer
+2939	D : personnage qui montre les muscles entraînés. Fais glisser pour tourner.
+2940	Séries qui comptent. Les muscles qui aident seulement comptent pour moitié.
+2941	Peu travaillés : {}.
+2942	Après ta prochaine séance, tu verras quels muscles ont travaillé.
+2943	p. ex. entraînement, un mouvement
+2944	BIEN-ÊTRE MFIT
+2945	Nuque
+2946	Muscle
+2947	Si une douleur est forte, apparaît d’un coup, ne passe pas ou empire, ou si tu peux à peine bouger, va voir un médecin. En cas d’urgence, appelle le numéro d’urgence.
+2948	Supprimer cette entrée ?
+2949	Aujourd’hui, c’est jour de match
+2950	Demain, c’est jour de match
+2951	Jour de match dans 2 jours
+2952	Tout (env. {} min)
+2953	supprimé
+2954	Moitié moins de séries de jambes, pas de sauts.
+2955	Ton check-in était bas. La moitié des séries suffit aujourd’hui.
+2956	Moitié moins de séries
+2957	D’abord s’échauffer
+2958	minutes avec personnage et voix
+2959	Bas du corps
+2960	Environ 3 minutes avec personnage et voix
+2961	Ma séance
+2962	Modifier le modèle
+2963	p. ex. haut du corps
+2964	Répétitions ou durée
+2965	Ajoute tes premiers exercices.
+2966	Modèle supprimé
+2967	Modèle enregistré
+2968	Apparence et commandes
+2969	Design, langue et comportement de l’appli
+2970	Rappels pour boire et manger
+2971	Confidentialité et données
+2972	Confidentialité, sauvegarde et mémoire
+2973	À propos de MFit
+2974	Installation, état et version
+2975	Retour aux réglages
+2976	Mémoire presque pleine. Exporte d’abord une sauvegarde.
+2977	Bowl de skyr
+2978	Skyr, fruits rouges et flocons d’avoine
+2979	Protéines + glucides
+2980	Poulet, riz et légumes
+2981	Toast à l’œuf
+2982	Œufs, toast complet et concombre
+2983	Protéines + glucides + lipides
+2984	Fromage blanc et banane
+2985	Fromage blanc maigre, banane et beurre de noix
+2986	Wrap aux lentilles
+2987	Lentilles, wrap et légumes
+2988	Protéines végétales + glucides
+2989	● Séance en cours depuis
+2990	ENTRAÎNEMENT PRO
+2991	Séance en direct
+2992	Lance une séance et ajoute chaque série. Tout reste là si tu recharges la page.
+2993	Pas encore d’exercices ajoutés.
+2994	secondes réglées
+2995	RECORDS PERSONNELS
+2996	Records et force
+2997	Tes charges les plus lourdes, ton 1RM estimé et leur évolution.
+2998	Progression de la force pour
+2999	Choisis un exercice que tu as fait au moins deux jours différents.
+3000	ANALYSE DU CORPS
+3001	Corps et progrès
+3002	Poids et mensurations : la tendance, pas des jours isolés.
+3003	Dernier poids
+3004	Dernier tour de taille
+3005	Mesures
+3006	Ouvrir les mensurations
+3007	Exporter les données
+3008	Le poids monte et descend, c’est normal. Mesure-toi seulement si ça t’aide et te fait du bien.
+3009	RÉCUPÉRATION PRO
+3010	Récupération et charge
+3011	p. ex. beaucoup de foot, longue journée d’école …
+3012	Une petite note sur le stress et ta forme, en plus du sommeil, de l’énergie et des courbatures.
+3013	Stress (1–10)
+3014	Forme du jour (1–10)
+3015	NUTRITION PRO
+3016	Qu’est-ce qui convient encore aujourd’hui ?
+3017	Un repère basé sur les entrées du jour et tes objectifs. Pas besoin de tout atteindre exactement.
+3018	Ta faim, ton entraînement et ton ressenti comptent plus que n’importe quel chiffre.
+3019	COURSES MALIGNES
+3020	Tous tes produits et ingrédients sont dans une seule liste de courses. Les anciennes entrées Pro y sont aussi.
+3021	TON TABLEAU DE BORD
+3022	Personnaliser l’accueil
+3023	Affiche ou masque des sections de ton accueil. Ton choix est enregistré sur cet appareil.
+3024	Tu peux réafficher n’importe quelle section à tout moment.
+3025	PERFORMANCE DU MOIS
+3026	Bilan du mois
+3027	Exporte tes données de nutrition, d’entraînement et de récupération en fichier CSV.
+3028	Exporter le bilan du mois
+3029	Sauvegarder les données Pro
+3030	Le fichier est créé directement sur ton appareil.
+3031	Impossible d’enregistrer. Ta séance est toujours là comme brouillon. Vérifie ta mémoire.
+3032	minutes. Tes séries sont dans ton historique d’entraînement.
+3033	Repos terminé. Prêt pour la série suivante ?
+3034	Repos en cours …
+3035	Minuteur en pause
+3036	secondes réglées.
+3037	Pour {}, il te faut au moins deux jours différents avec des charges.
+3038	cet exercice
+3039	1RM estimé {} kg
+3040	Évolution de la force pour {} en kilogrammes
+3041	Charge d’entraînement
+3042	1RM estimé
+3043	meilleure série de chaque jour
+3044	Meilleure charge : {} kg
+3045	kg ({} × {})
+3046	Pas encore de records. Note quelques exercices.
+3047	Tous tes records au même endroit. Compare seulement le même exercice, fait avec la même bonne technique.
+3048	Pas encore de charges pour un graphique de force.
+3049	{} : ta dernière charge est plus élevée que la précédente. Garde une bonne technique.
+3050	Dernier exercice : {}. Compare charge et répétitions sur plusieurs séances et n’augmente que si ta technique est solide.
+3051	Ton historique apparaît après ta première séance.
+3052	Pas encore de poids. Tu peux ajouter ton poids dans ton profil.
+3053	Saisis des valeurs entre 1 et 10.
+3054	Dernier check-in : stress
+3055	Forme du jour
+3056	Pas encore de check-in supplémentaire.
+3057	Stress
+3058	de ton objectif
+3059	Noté aujourd’hui
+3060	Idée pour ton prochain repas
+3061	Aperçu des progrès
+3062	Coach malin
+3063	Bilan de la semaine
+3064	Aperçu de l’entraînement
+3065	Aperçu des données
+3066	Section
+3067	Entrée
+3068	Valeur
+3069	Sommeil / énergie
+3070	Récupération Pro
+3071	Stress / forme du jour
+3072	Le bilan du mois {} est prêt.
+3073	Mémoire pleine. Exporte une sauvegarde.
+3074	NUTRITION MALIGNE
+3075	Qu’est-ce qui convient encore à ta journée ?
+3076	Des idées selon ce que tu as mangé aujourd’hui et tes objectifs.
+3077	APERÇU DE LA SEMAINE
+3078	Ton analyse de la semaine
+3079	RECHERCHE RAPIDE
+3080	Tout trouver vite
+3081	Chercher aliment, exercice ou section…
+3082	BIBLIOTHÈQUE DE REPAS
+3083	Repas enregistrés
+3084	Enregistre les aliments du jour et rajoute-les plus tard d’une seule touche.
+3085	Enregistrer le repas actuel
+3086	SOMMEIL ET RÉCUPÉRATION
+3087	p. ex. entraîné tard
+3088	Qualité du sommeil (1–10)
+3089	Enregistrer le sommeil
+3090	CONTRÔLE DES DONNÉES
+3091	Sauvegarde étendue
+3092	Sauvegarde les données MFit supplémentaires avec tout le reste de cet appareil. Le fichier reste chez toi.
+3093	Télécharger la sauvegarde complète
+3094	NUTRITION DE LA SEMAINE
+3095	Nutrition semaine par semaine
+3096	Skyr et banane
+3097	Fromage blanc maigre et fruits rouges
+3098	Yaourt et muesli
+3099	g de glucides
+3100	g de lipides
+3101	Note-le dans ton journal
+3102	Saisis un nom et note d’abord quelques aliments pour aujourd’hui.
+3103	Pas encore de repas enregistrés.
+3104	Impossible d’accéder à tes données d’aliments.
+3105	Tu as noté {} entrées d’entraînement. Prends la tendance comme repère.
+3106	Note repas et séances pour construire ton bilan de la semaine.
+3107	Ø kcal
+3108	Ø glucides
+3109	Ø lipides
+3110	Barre / haltère
+3111	Poulie / machine
+3112	Haltères / machine
+3113	Haltères / poulie
+3114	Poulie / haltère
+3115	Barre
+3116	Barre / machine
+3117	Crunch à la poulie
+3118	Vérifie la durée et la qualité du sommeil.
+3119	Qualité
+3120	Pas encore de données de sommeil.
+3121	Saisis un objectif de sommeil valide.
+3122	Cherche des aliments ou des exercices.
+3123	Aucun résultat.
+3124	Sauvegarde non enregistrée.
+3125	Sauvegarde créée. Garde le fichier en lieu sûr.
+3126	Restaurer les données MFit de cette sauvegarde ? Les entrées du même nom sont remplacées.
+3127	Échec de la restauration
+3128	AUJOURD’HUI
+3129	Impossible d’enregistrer.
+3130	Entrées du
+3131	{} autres entrées seront copiées aussi.
+3132	Ajouter ces {} entrées à aujourd’hui
+3133	Ajouter {} entrées d’hier à aujourd’hui ? Ce qui y est déjà reste.
+3134	Marche tranquille
+3135	Marche lentement et laisse ta respiration se calmer.
+3136	Laisse doucement descendre le talon vers le sol.
+3137	Arrière de la cuisse
+3138	Penche-toi à partir des hanches, garde le dos long.
+3139	Fléchisseurs de hanche
+3140	Bascule légèrement le bassin en arrière sans cambrer.
+3141	Pectoraux et épaule
+3142	Ouvre le bras souplement et étire en douceur.
+3143	Ralentis et respire calmement.
+3144	Étire les deux côtés de la même façon, sans à-coups.
+3145	Avant de la cuisse
+3146	Amène prudemment le talon vers la fesse.
+3147	Fléchis un peu la jambe et penche-toi à partir de la hanche.
+3148	Hanche
+3149	Une fente courte et douce pour l’avant de la hanche.
+3150	Respirer calmement
+3151	Relâche les épaules et respire régulièrement.
+3152	Pose l’avant-bras contre un mur et tourne un peu la poitrine à l’opposé.
+3153	Pose les bras sur un appui et descends doucement la poitrine vers le sol.
+3154	Position douce à un genou au sol, bassin droit.
+3155	Bouge la colonne lentement et sans douleur.
+3156	RETOUR AU CALME ET MOBILITÉ
+3157	Choisis un programme.
+3158	Étape 1 sur
+3159	h {} min
+3160	Activité GPX
+3161	Allure {} enregistrée. Le fichier lui-même n’a pas été envoyé.
+3162	Le fichier GPX n’a pas pu être lu.
+3163	ACTIVITÉS LOCALES
+3164	MFIT PERFORMANCE
+3165	Ma semaine d’entraînement
+3166	La régularité grandit pas à pas.
+3167	Mes progrès d’entraînement avec MFit Performance.
+3168	Impossible de partager l’image
+3169	Phase de compétition
+3170	Jour de repos marqué
+3171	p. ex. chaussures de course
+3172	Me rappeler de vérifier à {} km.
+3173	FACULTATIF
+3174	SEMAINES
+3175	défi de la semaine
+3176	Objectif d’entraînement commun par semaine
+3177	Se règle dans le programme d’entraînement
+3178	Mobilité
+3179	Jours de repos
+3180	Activités GPX
+3181	Données de santé, ajoutées par choix
+3182	Sommeil {} h
+3183	Symptôme
+3184	Rapport MFit pour le coach
+3185	Période : {} au
+3186	Créé
+3187	Créé sur cet appareil dans MFit Performance. Avant de le partager, vérifie que tu veux bien transmettre tout ce qu’il contient.
+3188	Imprimer / enregistrer en PDF
+3189	Aucune entrée dans la période choisie.
+3190	Navigation des sections
+3191	Plus de détails du journal
+3192	Réglages du tableau de bord
+3193	Champ
+3194	Équilibre musculaire
+3195	Importer un fichier GPX
+3196	Partager les progrès
+3197	Analyse du corps
+3198	Journal de sommeil
+3199	Tendance de récupération
+3200	Objectifs de la semaine
+3201	Étapes
+3202	jours de bilan
+3203	Semaine de nutrition
+3204	Minuteur de mobilité
+3205	Créer ton propre plan de la semaine
+3206	Saisie simple des séries
+3207	Bibliothèque d’exercices
+3208	Évolution de la force et records
+3209	Ton cardio et ta charge d’entraînement apparaissent ici dès que tu les notes.
+3210	Cette section se remplit au fil de tes entrées.
+3211	PRÉPARATION MFIT
+3212	Général
+3213	Choisis ton sport et lance le programme.
+3214	Échauffement terminé
+3215	Le temps est écoulé. Touche « Suivant » pour l’étape suivante.
+3216	Marche ou trottine doucement et accélère peu à peu
+3217	Bouge hanches, chevilles, haut du dos et épaules en contrôlant
+3218	Squats faciles, fentes et gainage
+3219	Gammes de course et changements de direction
+3220	Talons-fesses, montées de genoux et changements de direction doux
+3221	Spécifique au sport
+3222	Sprints courts de plus en plus rapides, plus des touches de balle
+3223	Séries d’échauffement légères
+3224	Commence très léger et augmente pas à pas
+3225	Spécifique au mouvement
+3226	Accélère pas à pas, mais ne sprinte pas encore
+3227	SUIVI DE CHARGE MFIT
+3228	Note combien de temps tu t’es entraîné et à quel point c’était dur (RPE 1–10) : 1 = très facile, 10 = à fond. Charge d’entraînement = minutes × RPE. C’est un repère, pas une mesure médicale.
+3229	RPE (1–10)
+3230	Charge de la semaine : {} points
+3231	points de charge
+3232	min × RPE {} =
+3233	Pas encore de séances.
+3234	Entraînement d’hypertrophie
+3235	Séries de travail classiques
+3236	Répétitions contrôlées
+3237	Dernière série proche de ta limite, toujours avec une bonne technique
+3238	Prends du muscle avec des séries exigeantes, une bonne technique et des progrès graduels.
+3239	Entraînement d’endurance de force
+3240	Entraînement en circuit
+3241	Supersets pour des groupes musculaires assortis
+3242	Rythme régulier, repos courts
+3243	Séries plus longues avec charge légère à moyenne. La technique et la fluidité comptent plus que la vitesse.
+3244	Entraînement de force maximale
+3245	Peu de répétitions, mais propres
+3246	Longs repos entre les séries
+3247	Petites augmentations quand ta technique est solide
+3248	Travail de force avec contrôle et assez de récupération. Pas de tests 1RM ni de répétitions forcées.
+3249	Entraînement de force réactive
+3250	Courtes séries de sauts
+3251	Variantes de lancers et de poussées
+3252	Récupération complète entre les séries
+3253	Mouvements courts et explosifs avec réceptions silencieuses et stables. Arrête dès que tes sauts baissent ou que ta réception se dégrade.
+3254	Entraînement débutant
+3255	Apprendre la technique avec une résistance légère
+3256	Bases pour le corps entier
+3257	Augmenter pas à pas
+3258	Pour bien démarrer : apprends les mouvements, contrôle-les et ajoute de la charge peu à peu.
+3259	Entraînement combiné
+3260	Mélange de prise de muscle et de force de base
+3261	De la variété sur la semaine
+3262	Prévois ta récupération
+3263	Un mélange équilibré. Chaque séance a sa propre priorité, pour ne pas tout pousser à la fois.
+3264	Développé incliné haltères
+3265	Goblet squat
+3266	Haltère
+3267	Leg curl assis
+3268	Barre / poids du corps
+3269	Tirage vertical ou traction assistée
+3270	Machine / haltère
+3271	Hip hinge / soulevé de terre roumain
+3272	Saut avec contre-mouvement
+3273	Saut en longueur sans élan avec réception stable
+3274	Pogos bas / sauts de chevilles
+3275	Passe poitrine au medicine ball
+3276	Medicine ball
+3277	Lancer en rotation au medicine ball
+3278	Pompe explosive sur support surélevé
+3279	Phase de démarrage
+3280	Installe ta technique et ta routine.
+3281	Phase de progression
+3282	Progresse lentement, au rythme de ta récupération.
+3283	Check-in régulier
+3284	Toutes les 6–8 semaines, vérifie tes progrès, ta motivation et comment tu supportes l’entraînement, et adapte le programme si besoin.
+3285	Consolide ta technique et trouve la bonne charge.
+3286	Ajoute prudemment des répétitions ou des séries.
+3287	Compare tes progrès et continue avec un programme adapté.
+3288	mois
+3289	Construis une base avec une bonne technique.
+3290	Fais-en un peu plus, pas à pas.
+3291	Change de priorité et vérifie tes progrès.
+3292	Garde une charge stable, récupère bien et planifie à nouveau.
+3293	Installe technique, routine et récupération.
+3294	Augmente lentement la charge et varie tes exercices.
+3295	Fais le point sur tes progrès et planifie le prochain bloc.
+3296	Impossible d’afficher le programme.
+3297	Impossible de créer le programme.
+3298	Vérifie tes choix et réessaie. Tes données d’entraînement enregistrées sont en sécurité.
+3299	Programme d’entraînement MFit
+3300	Non précisé
+3301	Récupération et mouvement léger.
+3302	Organise ta séance autour de ta récupération.
+3303	Prise de muscle
+3304	Gagner en force
+3305	Endurance de force
+3306	Athlétisme et explosivité
+3307	Forme générale
+3308	Afficher les phases
+3309	Ménager genou / ligament croisé
+3310	jours de programme
+3311	Enregistrer le programme
+3312	Nouvelle variante
+3313	Adapte la quantité et l’intensité à ton sport actuel et à ta récupération.
+3314	Pieds à peu près à largeur d’épaules, orteils légèrement vers l’extérieur. Fléchis hanches et genoux en contrôlant, genoux alignés avec les orteils. Les talons restent au sol. Ne descends que tant que tu es stable.
+3315	Tiens l’haltère près de la poitrine. Contracte le tronc, descends en contrôlant et remonte en poussant sur tout le pied.
+3316	Squat à la barre
+3317	haut du dos
+3318	Pose la barre de façon sûre, contracte le tronc et descends jusqu’à une profondeur que tu contrôles. Apprends avec une charge légère et un bon encadrement.
+3319	Front squat
+3320	Pose la barre sur l’avant des épaules et tiens-la bras croisés. Garde les coudes hauts et le buste droit.

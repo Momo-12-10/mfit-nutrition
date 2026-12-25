@@ -1,0 +1,480 @@
+4201	Saumon fumé
+4202	Saumon sauvage
+4203	Truite
+4204	Truite fumée
+4205	Sandre
+4206	Carpe
+4207	Omble
+4208	Cabillaud
+4209	Lieu noir
+4210	Plie
+4211	Dorade
+4212	Bar
+4213	Flétan
+4214	Pangasius
+4215	Thon, frais
+4216	Thon au naturel
+4217	Thon à l’huile, égoutté
+4218	Maquereau, fumé
+4219	Sardines à l’huile
+4220	Hareng
+4221	Hareng mariné
+4222	Hareng matjes
+4223	Anchois
+4224	Bâtonnets de poisson
+4225	Poisson pané en beignet
+4226	Crevettes
+4227	Moules
+4228	Calamar
+4229	Calamars, frits
+4230	Surimi
+4231	Nigiri au saumon
+4232	Maki au concombre
+4233	Maki au saumon
+4234	California roll
+4235	Tartinade au saumon
+4236	Lentilles corail, cuites
+4237	Lentilles corail, crues
+4238	Lentilles, crues
+4239	Lentilles de montagne, cuites
+4240	Pois chiches, cuits
+4241	Haricots rouges, cuits
+4242	Haricots blancs, cuits
+4243	Haricots noirs, cuits
+4244	Salade de haricots à l’huile de courge
+4245	Baked beans
+4246	Edamame
+4247	Graines de soja, cuites
+4248	Tofu nature
+4249	Tofu fumé
+4250	Tofu soyeux
+4251	Tempeh
+4252	Seitan
+4253	Protéines de soja texturées, sèches
+4254	Haché végan
+4255	Bratwurst végane
+4256	Escalope végane
+4257	Steak végan pour burger
+4258	Falafel
+4259	Houmous
+4260	Salade de lentilles
+4261	Boisson à l’avoine
+4262	Boisson à l’avoine barista
+4263	Boisson aux amandes, sans sucre
+4264	Boisson aux amandes, sucrée
+4265	Boisson au soja, sans sucre
+4266	Boisson au soja, sucrée
+4267	Boisson à la coco
+4268	Boisson au riz
+4269	Boisson aux pois
+4270	Yaourt au soja nature
+4271	Yaourt au soja aux fruits
+4272	Yaourt à la coco
+4273	Tranches de fromage végan
+4274	Lait de coco
+4275	Lait de coco allégé
+4276	Crème d’avoine de cuisson
+4277	Crème de soja de cuisson
+4278	Amandes
+4279	Noix de Grenoble
+4280	Noisettes
+4281	Noix de cajou
+4282	Pistaches
+4283	Cacahuètes, grillées
+4284	Cacahuètes, salées
+4285	Noix de macadamia
+4286	Noix du Brésil
+4287	Pignons de pin
+4288	Mélange étudiant
+4289	Mélange de noix
+4290	Graines de tournesol
+4291	Graines de courge
+4292	Sésame
+4293	Graines de chia
+4294	Graines de lin
+4295	Graines de chanvre, décortiquées
+4296	Graines de pavot
+4297	Noix de coco râpée
+4298	Morceaux de coco, frais
+4299	Marrons grillés
+4300	Psyllium
+4301	Purée d’amandes
+4302	Purée de noix de cajou
+4303	Tahini
+4304	Pâte à tartiner chocolat noisettes
+4305	Pâte à tartiner chocolat protéinée
+4306	Confiture
+4307	Préparation de fruits 75 %
+4308	Confit de prunes (Powidl)
+4309	Miel
+4310	Sirop d’érable
+4311	Sirop d’agave
+4312	Sucre
+4313	Sucre glace
+4314	Confiture d’airelles
+4315	Tartinade de légumes végane
+4316	Guacamole
+4317	Tzatziki
+4318	Tartinade aux herbes
+4319	Tartinade aux graines de courge
+4320	Beurre
+4321	Beurre allégé
+4322	Margarine
+4323	Margarine allégée
+4324	Beurre clarifié
+4325	Huile d’olive
+4326	Huile de colza
+4327	Huile de tournesol
+4328	Huile de pépins de courge
+4329	Huile de lin
+4330	Huile de coco
+4331	Huile de sésame
+4332	Saindoux
+4333	Saindoux aux grattons
+4334	Ketchup
+4335	Ketchup, moins de sucre
+4336	Mayonnaise 80 %
+4337	Moutarde douce
+4338	Moutarde forte
+4339	Sauce barbecue
+4340	Sauce aigre-douce
+4341	Sauce sweet chili
+4342	Sauce soja
+4343	Sauce teriyaki
+4344	Sriracha
+4345	Sauce Worcestershire
+4346	Sauce tomate
+4347	Sauce arrabbiata
+4348	Tomates concassées en boîte
+4349	Concentré de tomate
+4350	Pesto vert
+4351	Pesto rouge
+4352	Sauce bolognaise
+4353	Sauce carbonara
+4354	Sauce hollandaise
+4355	Jus de viande
+4356	Sauce aux champignons
+4357	Sauce curry
+4358	Sauce salade au yaourt
+4359	Sauce César
+4360	Vinaigrette balsamique
+4361	Vinaigre de cidre
+4362	Sauce à l’ail
+4363	Sauce cocktail
+4364	Sauce tartare
+4365	Salsa
+4366	Sauce au fromage
+4367	Raifort aux pommes
+4368	Escalope viennoise, veau
+4369	Escalope viennoise, porc
+4370	Cordon bleu
+4371	Escalope de dinde panée
+4372	Spätzle au fromage
+4373	Crêpe épaisse Kaiserschmarrn
+4374	Strudel aux pommes
+4375	Strudel au fromage blanc
+4376	Brioche vapeur au pavot
+4377	Quenelles aux abricots
+4378	Quenelles aux prunes
+4379	Quenelles de fromage blanc
+4380	Nouilles au pavot
+4381	Brioches fourrées (Buchteln)
+4382	Soufflé de Salzbourg
+4383	Sachertorte
+4384	Tarte de Linz
+4385	Tranche Esterházy
+4386	Mille-feuille à la vanille
+4387	Beignet à la confiture d’abricots
+4388	Croissants à la vanille
+4389	Pain d’épices
+4390	Rosbif aux oignons
+4391	Goulasch de Szeged
+4392	Goulasch de pommes de terre
+4393	Pâtes au chou
+4394	Pâtes au jambon
+4395	Poêlée tyrolienne
+4396	Ragoût de mou de veau
+4397	Poivrons farcis
+4398	Boulettes de viande plates
+4399	Feuilles de chou farcies
+4400	Riz à la viande
+4401	Omelette paysanne
+4402	Épinards, œuf au plat et pommes de terre
+4403	Quenelles aux œufs
+4404	Lentilles au lard
+4405	Soupe aux lamelles de crêpe
+4406	Soupe aux quenelles de semoule
+4407	Soupe aux quenelles de foie
+4408	Bouillon de bœuf clair
+4409	Velouté d’ail
+4410	Velouté de courge
+4411	Petit pain au Leberkäse
+4412	Petit pain à l’escalope
+4413	Petit pain au saucisson
+4414	Petit pain au jambon
+4415	Assiette froide (Brettljause)
+4416	Quenelles au fromage (Kasnocken)
+4417	Schlutzkrapfen (pâtes farcies)
+4418	Pizza Margherita
+4419	Pizza au salami
+4420	Pizza au jambon
+4421	Pizza aux champignons
+4422	Pizza hawaïenne
+4423	Pizza au thon
+4424	Pizza quatre fromages
+4425	Part de pizza
+4426	Spaghettis bolognaise
+4427	Spaghettis carbonara
+4428	Spaghettis aglio e olio
+4429	Penne arrabbiata
+4430	Pâtes à la sauce tomate
+4431	Pâtes au pesto
+4432	Pâtes au thon
+4433	Lasagnes bolognaise
+4434	Lasagnes aux légumes
+4435	Gratin de pâtes
+4436	Mac and cheese
+4437	Salade de pâtes
+4438	Chili con carne
+4439	Chili sin carne
+4440	Poulet et riz
+4441	Poulet, riz et légumes
+4442	Curry de poulet et riz
+4443	Butter chicken
+4444	Poulet tikka masala
+4445	Curry thaï au lait de coco
+4446	Curry de légumes
+4447	Curry de lentilles
+4448	Dal de lentilles
+4449	Soupe de lentilles
+4450	Minestrone
+4451	Soupe de tomates
+4452	Soupe goulasch
+4453	Soupe de poulet aux vermicelles
+4454	Ramen
+4455	Pho
+4456	Soupe miso
+4457	Nouilles sautées au poulet
+4458	Nouilles sautées aux légumes
+4459	Pad thaï
+4460	Poulet aigre-doux et riz
+4461	Nem
+4462	Rouleau de printemps
+4463	Gyoza
+4464	Bibimbap
+4465	Poké bowl au saumon
+4466	Burrito à la viande
+4467	Burrito aux haricots
+4468	Taco à la viande hachée
+4469	Quesadilla
+4470	Nachos au fromage
+4471	Fajita au poulet
+4472	Moussaka
+4473	Gyros
+4474	Souvlaki
+4475	Paella
+4476	Ratatouille
+4477	Chakchouka
+4478	Quiche lorraine
+4479	Tarte flambée
+4480	Börek au fromage
+4481	Börek à la viande
+4482	Gratin de légumes
+4483	Curry de poisson
+4484	Saumon aux légumes
+4485	Steak frites
+4486	Bœuf Stroganoff
+4487	Salade de couscous
+4488	Salade de quinoa
+4489	Salade de poulet
+4490	Salade César au poulet
+4491	Salade grecque
+4492	Salade de thon
+4493	Salade caprese
+4494	Salade mixte sans sauce
+4495	Salade mixte avec sauce
+4496	Salade de chou
+4497	Coleslaw
+4498	Salade de concombre
+4499	Salade de tomates
+4500	Salade de saucisson
+4501	Salade de riz
+4502	Hamburger
+4503	Cheeseburger
+4504	Double cheeseburger
+4505	Burger au poulet
+4506	Burger végétarien
+4507	Hot-dog
+4508	Hot-dog Bosna
+4509	Kebab dans le pain
+4510	Kebab dürüm
+4511	Assiette kebab
+4512	Falafel dans le pain
+4513	Box kebab frites
+4514	Club sandwich
+4515	Sandwich au thon
+4516	Croque jambon fromage
+4517	Wrap au poulet
+4518	Chips
+4519	Chips allégées
+4520	Chips de lentilles
+4521	Chips tortilla
+4522	Soufflés à la cacahuète
+4523	Bâtonnets salés
+4524	cracker
+4525	Popcorn salé
+4526	Popcorn sucré
+4527	Popcorn sans matière grasse
+4528	Pois au wasabi
+4529	Chips de légumes
+4530	En-cas d’algues
+4531	Chocolat au lait
+4532	Chocolat noir 70 %
+4533	Chocolat 85 %
+4534	Chocolat blanc
+4535	Chocolat aux noisettes
+4536	Barre chocolatée caramel
+4537	Barre chocolatée cacahuète
+4538	Barre gaufrette chocolat
+4539	Barre à la coco
+4540	Gaufrettes napolitaines
+4541	Oursons gélifiés
+4542	Réglisse
+4543	Marshmallows
+4544	Bonbons durs
+4545	Petit-beurre
+4546	Biscuit complet
+4547	Biscuit au chocolat
+4548	Biscuit à l’avoine
+4549	Biscuit fourré au cacao
+4550	Cookie au chocolat
+4551	Brownie
+4552	Muffin au chocolat
+4553	Muffin aux myrtilles
+4554	Donut glacé
+4555	Gâteau marbré
+4556	Cheesecake
+4557	Gâteau au fromage blanc
+4558	Gâteau aux carottes
+4559	Gâteau aux pommes
+4560	Gâteau aux fruits
+4561	Forêt-Noire
+4562	Tiramisu
+4563	Panna cotta
+4564	Mousse au chocolat
+4565	Banana bread
+4566	Tranche à la banane
+4567	Petit gâteau au punch
+4568	Banane au chocolat
+4569	Baklava
+4570	Barre de muesli
+4571	Barre aux noix
+4572	Barre dattes et noix
+4573	Whey protéine en poudre
+4574	Whey isolate en poudre
+4575	Caséine en poudre
+4576	Protéine végane en poudre
+4577	Protéine de pois en poudre
+4578	Shake protéiné à l’eau
+4579	Shake protéiné au lait 1,5 %
+4580	Boisson protéinée prête à boire
+4581	Barre protéinée
+4582	Barre protéinée, peu de sucre
+4583	Chips protéinées
+4584	Cookie protéiné
+4585	Gainer en poudre
+4586	Maltodextrine
+4587	Gel énergétique
+4588	Barre énergétique
+4589	Créatine monohydrate
+4590	Eau minérale
+4591	Thé, sans sucre
+4592	Infusion aux fruits, sans sucre
+4593	Thé sucré
+4594	Café noir
+4595	Expresso
+4596	Café allongé au lait
+4597	Cappuccino
+4598	Melange viennois
+4599	Latte macchiato
+4600	Flat white
+4601	Café glacé à la glace vanille
+4602	Boisson au café en gobelet
+4603	Chocolat chaud
+4604	Chai latte
+4605	Matcha latte
+4606	Cola
+4607	Cola zéro
+4608	Cola light
+4609	Soda à l’orange
+4610	Soda à l’orange, sans sucre
+4611	Limonade
+4612	Limonade aux herbes
+4613	Limonade aux herbes, sans sucre
+4614	Tonic
+4615	Bitter lemon
+4616	Thé glacé pêche
+4617	Thé glacé citron
+4618	Thé glacé, sans sucre
+4619	Boisson énergisante, sans sucre
+4620	Jus de pomme
+4621	Jus de pomme à l’eau pétillante
+4622	Jus d’orange
+4623	Jus multivitaminé
+4624	Jus de raisin
+4625	Jus de tomate
+4626	Jus de carotte
+4627	Nectar de groseille
+4628	Nectar d’abricot
+4629	Jus de sureau à l’eau
+4630	Eau de coco
+4631	Smoothie fruits rouges
+4632	Smoothie mangue
+4633	Smoothie vert
+4634	Milk-shake vanille
+4635	Milk-shake chocolat
+4636	Kombucha
+4637	Sirop, dilué 1:7
+4638	Bière sans alcool
+4639	Bière de malt
+4640	Milka au lait des Alpes
+4641	Milka noisettes entières
+4642	Lila Pause fraise
+4643	Toblerone lait
+4644	Ritter Sport lait des Alpes
+4645	Ritter Sport nougat
+4646	Ritter Sport noisettes entières
+4647	Ritter Sport massepain
+4648	Ritter Sport yaourt
+4649	Lindt Lindor lait
+4650	Lindt Excellence 70 %
+4651	Lindt Excellence 85 %
+4652	Lapin Or Lindt lait
+4653	Barre Kinder
+4654	Kinder Chocolat
+4655	Kinder Surprise
+4656	Bonbons Nimm2
+4657	Bonbons Werther’s Original
+4658	Barre de muesli Corny chocolat
+4659	Corny Big cacahuète chocolat
+4660	Barre Nussini
+4661	Barre Knoppers NussRiegel
+4662	Biscuits Oreo
+4663	Petit-beurre Leibniz
+4664	Gaufrettes napolitaines Manner
+4665	Gaufrettes complètes Manner
+4666	Gaufrettes citron Manner
+4667	Casali rhum coco
+4668	Casali bananes au chocolat
+4669	Boule de Mozart
+4670	Boule de Mozart Mirabell
+4671	Chocolat au lait Bensdorp
+4672	Barre Bobby
+4673	Marrons au chocolat Heindl
+4674	Guimauve au chocolat Niemetz
+4675	Gaufrette Manner Tortenecken
+4676	Haribo Oursons d’Or
+4677	Haribo frites acidulées
+4678	Haribo rouleaux de réglisse
+4679	Trolli vers luisants acidulés
+4680	Katjes lapin aux oreilles vertes
