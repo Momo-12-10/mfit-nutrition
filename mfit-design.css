@@ -10,13 +10,13 @@
  --bg:#0b0d0e;--surface:#16191b;--surface2:#202427;--line:#2b3034;--text:#f3f5f4;--muted:#a0a8aa;
  --panel:var(--surface);--panel2:var(--surface2);
  --accent-text:var(--accent,#a8ee3c);--on-accent:#12190a;
- --c-kcal:#ff8f45;--c-protein:#ff6f8f;--c-carbs:#f6c744;--c-fat:#b497ff;--c-water:#4db8ff;
+ --c-kcal:#ff8f45;--c-protein:#ff6f8f;--c-carbs:#f6c744;--c-fat:#b497ff;--c-fiber:#5fd08a;--c-water:#4db8ff;
  --display:"Sofia Sans Condensed","Arial Narrow",system-ui,sans-serif;--body:"Sofia Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
  --r:20px;--r-s:13px;--gap:12px;--navh:64px;color-scheme:dark;
 }
 html[data-mfit-theme="light"]{
  --bg:#eef0ee;--surface:#fff;--surface2:#eceeed;--line:#dadedc;--text:#14181a;--muted:#59625f;--accent-text:#3f6d00;
- --c-kcal:#d95f12;--c-protein:#d43a60;--c-carbs:#a67a00;--c-fat:#7355d6;--c-water:#0b7bc4;color-scheme:light;
+ --c-kcal:#d95f12;--c-protein:#d43a60;--c-carbs:#a67a00;--c-fat:#7355d6;--c-fiber:#1f8a4c;--c-water:#0b7bc4;color-scheme:light;
 }
 html[data-mfit-theme="light"][data-accent="blau"]{--accent-text:#0b69a8}
 html[data-mfit-theme="light"][data-accent="orange"]{--accent-text:#a84a00}
