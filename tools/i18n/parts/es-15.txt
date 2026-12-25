@@ -394,3 +394,5 @@
 6486	Este navegador no guarda nada. Abre MFit en Safari o Chrome, no en modo privado.
 6482	Ahora también en francés
 6483	Toda la app habla francés. Puedes cambiar el idioma en los ajustes.
+6487	Se mueve como una persona
+6488	Las figuras respiran, parpadean y levantan de verdad: bajar despacio, subir con fuerza.
