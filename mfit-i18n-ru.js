@@ -6053,5 +6053,8 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.ru={
 "Neue 3D-Figuren":"Новые 3D-фигуры",
 "Natürliche Haut, Frisur, Sportschuhe und klarere Muskeln, bei jeder Übung.":"Живая кожа, причёска, кроссовки и более чёткие мышцы в каждом упражнении.",
 "Figuren noch schöner":"Фигуры стали ещё лучше",
-"Neue Frisur, weichere Muskelfarben und genauere Haltung, zum Beispiel bei der Seitstütze.":"Новая причёска, более мягкие цвета мышц и точная техника, например в боковой планке."
+"Neue Frisur, weichere Muskelfarben und genauere Haltung, zum Beispiel bei der Seitstütze.":"Новая причёска, более мягкие цвета мышц и точная техника, например в боковой планке.",
+"MFit startet zuverlässiger":"MFit запускается надёжнее",
+"Bei schlechtem Internet oder vollem Handy lädt die App jetzt von selbst neu.":"При медленном интернете или заполненной памяти приложение само загрузится снова.",
+"Dieser Browser speichert nichts. Öffne MFit in Safari oder Chrome, nicht im privaten Modus.":"Этот браузер ничего не сохраняет. Открой MFit в Safari или Chrome, не в приватном режиме."
 };

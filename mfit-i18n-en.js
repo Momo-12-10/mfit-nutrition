@@ -6056,5 +6056,8 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.en={
 "Neue 3D-Figuren":"New 3D figures",
 "Natürliche Haut, Frisur, Sportschuhe und klarere Muskeln, bei jeder Übung.":"Natural skin, hair, trainers and clearer muscles, in every exercise.",
 "Figuren noch schöner":"Even better figures",
-"Neue Frisur, weichere Muskelfarben und genauere Haltung, zum Beispiel bei der Seitstütze.":"New haircut, softer muscle colours and more accurate form, for example in the side plank."
+"Neue Frisur, weichere Muskelfarben und genauere Haltung, zum Beispiel bei der Seitstütze.":"New haircut, softer muscle colours and more accurate form, for example in the side plank.",
+"MFit startet zuverlässiger":"MFit starts more reliably",
+"Bei schlechtem Internet oder vollem Handy lädt die App jetzt von selbst neu.":"With slow internet or a full phone, the app now reloads by itself.",
+"Dieser Browser speichert nichts. Öffne MFit in Safari oder Chrome, nicht im privaten Modus.":"This browser saves nothing. Open MFit in Safari or Chrome, not in private mode."
 };

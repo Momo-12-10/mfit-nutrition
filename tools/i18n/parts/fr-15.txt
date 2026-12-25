@@ -1,2 +1,5 @@
 6480	Des personnages encore plus beaux
 6481	Nouvelle coiffure, couleurs de muscles plus douces et posture plus juste, par exemple en gainage latéral.
+6484	MFit démarre de façon plus fiable
+6485	Avec un internet lent ou un téléphone plein, l'app se recharge maintenant toute seule.
+6486	Ce navigateur n'enregistre rien. Ouvre MFit dans Safari ou Chrome, pas en navigation privée.

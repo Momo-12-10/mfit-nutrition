@@ -9,7 +9,7 @@ const all=()=>{const v=read('mfit_challenges_v231',[]);return Array.isArray(v)?v
 const DAY=/^\d{4}-\d{2}-\d{2}$/,txt=(s,n)=>String(s??'').replace(/[\u0000-\u001f<>]/g,'').trim().slice(0,n);
 const span=c=>Math.round((mfitParseDate(c.e)-mfitParseDate(c.s))/864e5)+1;
 function clean(c){return c&&typeof c==='object'&&/^[a-z0-9]{4,16}$/.test(c.i)&&Object.hasOwn(TYPES,c.t)&&DAY.test(c.s)&&DAY.test(c.e)&&c.e>=c.s&&span(c)<=62&&c.g>=1&&c.g<=TYPES[c.t][2];}
-const pid=()=>{let v=localStorage.getItem('mfit_friend_id_v231');if(!/^[a-z0-9]{6,12}$/.test(v||'')){v=Array.from(crypto.getRandomValues(new Uint8Array(8)),x=>(x%36).toString(36)).join('');localStorage.setItem('mfit_friend_id_v231',v);}return v;},myName=()=>txt(localStorage.getItem('mfit_friend_name_v231'),24);
+const pid=()=>{let v=localStorage.getItem('mfit_friend_id_v231');if(!/^[a-z0-9]{6,12}$/.test(v||'')){v=Array.from(crypto.getRandomValues(new Uint8Array(8)),x=>(x%36).toString(36)).join('');try{localStorage.setItem('mfit_friend_id_v231',v)}catch(e){}}return v;},myName=()=>txt(localStorage.getItem('mfit_friend_name_v231'),24);
 function auto(c){
  const inn=x=>x.date>=c.s&&x.date<=c.e&&x.date<=todayKey(),w=workoutLogs.filter(inn),ev=read('mfit_endurance_v210',[]),e=(Array.isArray(ev)?ev:[]).filter(x=>x&&inn(x)),reps=r=>w.filter(x=>r.test(x.exercise)&&(!x.unit||x.unit==='Wdh.')).reduce((s,x)=>s+(+x.sets||1)*(+x.reps||0),0);
  if(c.t==='days')return new Set([...w,...e].map(x=>x.date)).size;
