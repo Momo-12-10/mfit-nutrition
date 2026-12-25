@@ -392,3 +392,5 @@
 6484	MFit arranca con más seguridad
 6485	Con internet lento o el móvil lleno, la app ahora se recarga sola.
 6486	Este navegador no guarda nada. Abre MFit en Safari o Chrome, no en modo privado.
+6482	Ahora también en francés
+6483	Toda la app habla francés. Puedes cambiar el idioma en los ajustes.

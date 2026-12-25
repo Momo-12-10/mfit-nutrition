@@ -6631,6 +6631,11 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.es={
 "Natürliche Haut, Frisur, Sportschuhe und klarere Muskeln, bei jeder Übung.":"Piel natural, peinado, zapatillas y músculos más claros, en cada ejercicio.",
 "Figuren noch schöner":"Figuras aún mejores",
 "Neue Frisur, weichere Muskelfarben und genauere Haltung, zum Beispiel bei der Seitstütze.":"Nuevo peinado, colores musculares más suaves y una postura más precisa, por ejemplo en la plancha lateral.",
+"Jetzt auch auf Französisch":"Ahora también en francés",
+"Die ganze App spricht Französisch. Umstellen kannst du sie in den Einstellungen.":"Toda la app habla francés. Puedes cambiar el idioma en los ajustes.",
+"MFit startet zuverlässiger":"MFit arranca con más seguridad",
+"Bei schlechtem Internet oder vollem Handy lädt die App jetzt von selbst neu.":"Con internet lento o el móvil lleno, la app ahora se recarga sola.",
+"Dieser Browser speichert nichts. Öffne MFit in Safari oder Chrome, nicht im privaten Modus.":"Este navegador no guarda nada. Abre MFit en Safari o Chrome, no en modo privado.",
 "Heute auf einen Blick":"Hoy de un vistazo",
 "Dein heutiges Training":"Tu entreno de hoy",
 "Starte deine Einheit direkt von hier.":"Empieza tu sesión directamente desde aquí.",
@@ -6724,7 +6729,5 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.es={
 "Gute Übungen für die Beine:":"Buenos ejercicios para las piernas:",
 "Training, etwa":"Entreno, unos",
 "ca.":"unos",
-"Kurze Tour":"Recorrido rápido",
-"Jetzt auch auf Französisch":"Ahora también en francés",
-"Die ganze App spricht Französisch. Umstellen kannst du sie in den Einstellungen.":"Toda la app habla francés. Puedes cambiar el idioma en los ajustes."
+"Kurze Tour":"Recorrido rápido"
 };

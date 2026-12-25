@@ -2,7 +2,7 @@
 
 Gearbeitet wird im Zweig `sprache/xx` (von `main` aus). Nach `main` kommt nur eine vollständige Sprache, bei der alle Tests bestanden sind. Keine Datenbank ändern, nichts nutzen, das Geld kostet.
 
-1. `git fetch`, dann den Zweig `sprache/xx` auschecken oder von `origin/main` neu anlegen. `source.txt` nicht neu ausgeben, solange die Sprache in Arbeit ist, sonst ändern sich die Nummern. Gibt es `mfit-i18n-xx.js` schon, ist die Sprache fertig.
+1. `git fetch`, dann den Zweig `sprache/xx` auschecken oder von `origin/main` neu anlegen.. Gibt es `mfit-i18n-xx.js` schon, ist die Sprache fertig.
 2. `tools/i18n/source.txt` in Blöcken von etwa 400 Zeilen lesen. Spalten: Nummer, Englisch, bei kurzen Texten Deutsch als Hilfe für den Sinn.
 3. Jeden Block selbst übersetzen und als `tools/i18n/parts/xx-01.txt`, `xx-02.txt` … speichern: `Nummer<Tab>Übersetzung`, eine Zeile pro Text. Kein Übersetzungsdienst, kein Skript, das Wörter ersetzt. Nach jeweils 4 Blöcken committen und pushen. Vorhandene Teile weiterverwenden.
 4. `tools/i18n/parts/xx-meta.json` anlegen (Beispiel unten).

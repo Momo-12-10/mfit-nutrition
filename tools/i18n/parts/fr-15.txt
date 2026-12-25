@@ -3,3 +3,5 @@
 6484	MFit démarre de façon plus fiable
 6485	Avec un internet lent ou un téléphone plein, l'app se recharge maintenant toute seule.
 6486	Ce navigateur n'enregistre rien. Ouvre MFit dans Safari ou Chrome, pas en navigation privée.
+6482	Maintenant aussi en français
+6483	Toute l’appli parle français. Tu peux changer la langue dans les réglages.

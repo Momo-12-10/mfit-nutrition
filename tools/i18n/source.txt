@@ -6475,12 +6475,12 @@
 6475	Billa, Spar, Hofer, Lidl and Penny: find them under “All” when you log food.
 6476	Now in Spanish too	Jetzt auch auf Spanisch
 6477	The whole app speaks Spanish. You can switch in the settings.
-6478	Now in French too	Jetzt auch auf Französisch
-6479	The whole app speaks French. You can switch in the settings.
-6480	New 3D figures	Neue 3D-Figuren
-6481	Natural skin, hair, trainers and clearer muscles, in every exercise.
-6482	Even better figures	Figuren noch schöner
-6483	New haircut, softer muscle colours and more accurate form, for example in the side plank.
+6478	New 3D figures	Neue 3D-Figuren
+6479	Natural skin, hair, trainers and clearer muscles, in every exercise.
+6480	Even better figures	Figuren noch schöner
+6481	New haircut, softer muscle colours and more accurate form, for example in the side plank.
+6482	Now in French too	Jetzt auch auf Französisch
+6483	The whole app speaks French. You can switch in the settings.
 6484	MFit starts more reliably	MFit startet zuverlässiger
 6485	With slow internet or a full phone, the app now reloads by itself.
 6486	This browser saves nothing. Open MFit in Safari or Chrome, not in private mode.

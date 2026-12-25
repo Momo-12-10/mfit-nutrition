@@ -18,7 +18,8 @@ function texts(){
 }
 if(cmd==='export'){
  const t=texts(),by=new Map();for(const k in t){const e=String(t[k]);if(!by.has(e))by.set(e,[]);by.get(e).push(k);}
- const l=[...by].map(([e,keys],i)=>({n:i+1,e,keys}));fs.writeFileSync(P('source.json'),JSON.stringify(l));
+ /* a number belongs to its English text for ever: known texts keep theirs, new ones go to the end */
+ const old=fs.existsSync(P('source.json'))?JSON.parse(read(P('source.json'))):[],num=new Map(old.map(x=>[x.e,x.n]));let top=old.reduce((a,x)=>Math.max(a,x.n),0);const l=[...by].map(([e,keys])=>({n:num.get(e)||++top,e,keys})).sort((a,b)=>a.n-b.n);fs.writeFileSync(P('source.json'),JSON.stringify(l));
  fs.writeFileSync(P('source.txt'),l.map(x=>x.n+'\t'+flat(x.e)+(x.e.length<26&&x.keys[0]!==x.e?'\t'+flat(x.keys[0]):'')).join('\n')+'\n');console.log(l.length+' texts, '+l.reduce((a,x)=>a+x.e.length,0)+' characters');
 }else if(cmd==='check'||cmd==='build'){
  if(!/^[a-z]{2}$/.test(lang||''))throw Error('language code missing');const src=JSON.parse(read(P('source.json'))),got=new Map(),bad=[];
