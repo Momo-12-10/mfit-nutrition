@@ -1,0 +1,450 @@
+5161	Comment manges-tu ?
+5162	As-tu 18 ans ou plus ?
+5163	Oui
+5164	Non
+5165	Je suis malade, enceinte, j’allaite ou je prends des médicaments
+5166	Demande d’abord conseil
+5167	Les compléments peuvent mal se combiner avec des maladies et des médicaments. Parles-en d’abord à ton médecin ou à ton pharmacien. C’est pourquoi je ne propose rien ici.
+5168	Dis-moi d’abord si tu as 18 ans
+5169	Avant 18 ans, tu n’en as pas besoin
+5170	Avant 18 ans, ton corps grandit encore. Les pédiatres conseillent la prudence avec la créatine, la caféine et les boosters. Une alimentation normale suffit pour prendre du muscle. Si tu veux quand même prendre quelque chose, parles-en à tes parents et à un médecin.
+5171	Tes protéines : {} g sur {} par jour en moyenne. Il y a de la place pour plus, de préférence par l’alimentation.
+5172	Tes protéines : {} g sur {} par jour en moyenne. C’est bien.
+5173	Pourrait t’aider
+5174	Je ne vois rien dont tu aies besoin pour ton objectif en ce moment. C’est une bonne nouvelle !
+5175	Seulement si tu en as vraiment besoin
+5176	Garde ton argent
+5177	Informations générales, pas un avis médical. Sources : Institut fédéral allemand d’évaluation des risques (BfR), EFSA et Australian Institute of Sport. Si tu fais de la compétition, prends uniquement des produits testés contre le dopage.
+5178	Protéine en poudre
+5179	Pratique si tu n’arrives pas à prendre assez de protéines avec des aliments normaux. Ce n’est pas mieux que le fromage blanc, les œufs ou les haricots.
+5180	Une portion selon l’emballage, environ 25 g
+5181	Créatine
+5182	Le complément le mieux étudié. Aide un peu pour les séries courtes et dures et les sprints.
+5183	3 g par jour, créatine monohydrate pure
+5184	En hiver, ta peau ne produit presque pas de vitamine D ici. C’est utile si tu sors peu. Une prise de sang montre si tu en as besoin.
+5185	20 µg (800 UI) par jour au maximum
+5186	Vitamine B12
+5187	Présente presque uniquement dans les aliments d’origine animale. Si tu es végan, tu dois te supplémenter.
+5188	Demande la quantité à un médecin ou à un diététicien
+5189	Caféine
+5190	Te rend plus alerte et aide pour l’endurance. Mais elle perturbe le sommeil, donc pas le soir.
+5191	200 mg en une fois et 400 mg par jour au maximum, café compris
+5192	Électrolytes
+5193	Seulement pour les séances longues et avec beaucoup de transpiration, de plus de 90 minutes. Sinon, l’eau suffit.
+5194	Selon l’emballage, pendant l’effort
+5195	Jus de betterave
+5196	Contient du nitrate et peut aider un peu pour l’endurance.
+5197	Un verre, 2 à 3 heures avant
+5198	Oméga-3
+5199	Seulement si tu ne manges presque pas de poisson. Du poisson une ou deux fois par semaine suffit. L’huile d’algues convient aux végans.
+5200	Selon l’emballage, 1,5 g par jour au maximum
+5201	N’aide que si tu manques de magnésium. Les noix, les céréales complètes et les haricots en contiennent beaucoup.
+5202	250 mg par jour au maximum, en deux prises
+5203	Seulement après une prise de sang et avec un médecin. En excès, c’est nocif.
+5204	Uniquement selon l’avis de ton médecin
+5205	Seulement si un test montre une carence.
+5206	6,5 mg par jour au maximum
+5207	Inutile si tu manges assez de protéines.
+5208	Booster pré-entraînement
+5209	Souvent très riche en caféine, avec des mélanges peu clairs.
+5210	Brûleurs de graisse
+5211	Ils ne marchent pas et peuvent être dangereux.
+5212	Boosters de testostérone
+5213	Ils ne marchent pas ou sont contaminés. N’y touche pas.
+5214	Je mange de tout
+5215	Le complément le mieux étudié. Aide un peu pour les séries courtes et dures et les sprints. À prendre chaque jour, à n’importe quel moment. Tu pèseras un peu plus, car tes muscles stockent de l’eau.
+5216	3 g de créatine par jour, soit 3,4 g de créatine monohydrate (3400 mg)
+5217	25 µg par jour au maximum, idéalement vérifie la quantité avec un médecin
+5218	Selon l’emballage, 1,5 g par jour au maximum, alimentation comprise
+5219	Seulement si tu ne prends presque pas de produits laitiers ni d’eau riche en calcium.
+5220	500 mg par jour au maximum
+5221	Un peu de fruits et de légumes t’en donne assez. N’évite pas les courbatures.
+5222	250 mg par jour au maximum
+5223	Acide folique
+5224	Présent dans les légumes verts et les haricots. Important avant et pendant la grossesse, alors avec un médecin.
+5225	200 µg par jour au maximum
+5226	Iode
+5227	Le sel iodé et le poisson suffisent en général. En cas de problèmes de thyroïde, seulement avec un médecin.
+5228	100 µg par jour au maximum
+5229	Sélénium
+5230	Seulement si tu en manques. En excès, c’est toxique.
+5231	40 µg par jour au maximum
+5232	Vitamine K2
+5233	Souvent vendue avec la vitamine D, mais le bénéfice en plus n’est pas clairement prouvé. Avec des anticoagulants, seulement avec un médecin.
+5234	25 µg par jour au maximum
+5235	Multivitamines
+5236	Ne remplace pas les légumes. Si tu manges varié, tu n’en as pas besoin.
+5237	Selon l’emballage, ne pas combiner avec d’autres vitamines
+5238	Collagène
+5239	Pas encore bien prouvé pour les tendons et les articulations.
+5240	Selon l’emballage
+5241	Citrulline
+5242	Censée améliorer la circulation sanguine. Le bénéfice en musculation est faible et incertain.
+5243	BCAA et EAA
+5244	Glutamine et HMB
+5245	Ne font presque rien chez les sportifs en bonne santé.
+5246	Bêta-alanine
+5247	N’agit qu’à partir de 4 g par jour. Mais l’institut allemand des risques conseille de rester sous 1,2 g, car la peau peut picoter.
+5248	Ashwagandha
+5249	L’institut allemand des risques met en garde contre elle, surtout pour les enfants, les femmes enceintes et les personnes ayant des problèmes de foie.
+5250	Quel est ton objectif ?
+5251	Plus de force
+5252	Rester en bonne santé
+5253	Trois choses comptent le plus : manger assez, assez de protéines et en faire un peu plus chaque semaine.
+5254	Ici, c’est la force par rapport à ton poids qui compte. Technique, repos et sommeil t’emmènent plus loin que n’importe quelle gélule.
+5255	Séries lourdes, longs repos et beaucoup de sommeil sont la base.
+5256	Courir régulièrement et manger assez de glucides fait le plus.
+5257	Mange bien avant le match et bois assez. Tu le sentiras plus que n’importe quel complément.
+5258	Mange varié, bouge, dors. En général, c’est tout ce qu’il te faut.
+5259	À partir de 18 ans
+5260	Combien de comprimés ?
+5261	Le plus important pour ton objectif
+5262	Tous les autres
+5263	Voir tous les compléments
+5264	Aucun complément n’est obligatoire. Informations générales pour adultes en bonne santé, pas un avis médical. Ne prends jamais plus que ce qui est indiqué sur l’emballage. Sources : Institut fédéral allemand d’évaluation des risques (BfR), Verbraucherzentrale, EFSA et Australian Institute of Sport. Si tu fais de la compétition, prends uniquement des produits testés contre le dopage.
+5265	Quelle quantité par comprimé ou gélule l’emballage indique-t-il ?
+5266	p. ex. 750
+5267	p. ex. 10
+5268	p. ex. 100
+5269	UI
+5270	Noter comme ça
+5271	Un seul comprimé dépasse déjà la limite. Choisis plutôt un produit moins dosé ou demande à un pharmacien.
+5272	Ce serait beaucoup. Vérifie encore le chiffre ou prends une poudre.
+5273	1 comprimé par jour, soit {} {}.
+5274	{} comprimés par jour, soit {} {}.
+5275	1 comprimé par jour au maximum, soit {} {}.
+5276	{} comprimés par jour au maximum, soit {} {}.
+5277	1 comprimé en une fois au maximum, soit {} {}.
+5278	{} comprimés en une fois au maximum, soit {} {}.
+5279	{} comprimés par jour au maximum, soit {} {}. En deux prises.
+5280	Scanner l’emballage
+5281	Modifier les infos
+5282	Tu m’as dit que tu es malade, enceinte, que tu allaites ou prends des médicaments. Dans ce cas, je ne calcule aucune quantité. Demande à un médecin ou à un pharmacien.
+5283	Prends en photo le tableau avec les quantités, en général au dos. MFit le lit et calcule combien de comprimés conviennent.
+5284	Photographier le tableau
+5285	Choisir une photo
+5286	Bien au-dessus et de très près
+5287	Beaucoup de lumière, sans reflets
+5288	Seulement le tableau, sans arrière-plan
+5289	La photo est lue uniquement sur ton téléphone, puis effacée. La première fois, MFit télécharge environ 6 Mo pour ça. Le code-barres est envoyé à Open Food Facts. Seulement pour les compléments alimentaires, pas pour les médicaments.
+5290	MFit lit l’emballage …
+5291	Ça prend quelques secondes.
+5292	La première fois, il te faut internet pour ça.
+5293	Impossible de lire la photo.
+5294	Recherche du produit …
+5295	Les quantités de ce produit manquent. Prends le tableau en photo.
+5296	Produit introuvable. Prends le tableau en photo.
+5297	L’appareil photo n’est pas disponible.
+5298	On dirait un médicament
+5299	Ici, je ne calcule rien
+5300	Pour les médicaments, suis uniquement ton médecin et la notice. En cas de doute, demande à un pharmacien.
+5301	Scanner un autre emballage
+5302	Rien reconnu
+5303	Je n’ai pu lire aucune quantité. Rapproche-toi, ajoute de la lumière et photographie seulement le tableau.
+5304	Réessayer
+5305	Saisir moi-même
+5306	Voici ce que j’ai lu
+5307	Compare les chiffres avec l’emballage.
+5308	N’y touche pas
+5309	L’emballage indique « {} ». Ça peut être dangereux et compte en partie comme dopage.
+5310	{} : je ne calcule pas de quantité avant 18 ans. Parles-en à tes parents et à un médecin.
+5311	Même un seul, c’est trop
+5312	{} : {} {}, la limite recommandée est de {} {}. Demande un produit moins dosé à un pharmacien.
+5313	Respecte l’emballage
+5314	Il n’y a pas de limite officielle pour ça.
+5315	comprimé par jour
+5316	comprimés par jour
+5317	C’est ce que dit l’emballage, et c’est bon.
+5318	Moins que sur l’emballage, sinon ça fait trop.
+5319	Il ne faut pas en prendre plus.
+5320	Moins de 18 ans : parles-en d’abord à tes parents.
+5321	Du fer seulement après une prise de sang et avec un médecin.
+5322	Caféine : 200 mg en une fois au maximum et pas le soir. Le café compte aussi.
+5323	{} sur {} {} par jour au maximum
+5324	{} sur {} {} par jour au maximum · avec ta liste
+5325	Attention
+5326	L’emballage indique « {} ». Demande d’abord à un pharmacien.
+5327	Ces quantités sont pour autant de comprimés
+5328	L’emballage indique : comprimés par jour
+5329	Contenu
+5330	Ajouter à ma liste
+5331	Ajouter une autre photo
+5332	Une aide au calcul, pas un avis médical. L’emballage fait toujours foi. Limites de l’Institut fédéral allemand d’évaluation des risques (BfR) pour adultes en bonne santé.
+5333	1 comprimé
+5334	{} comprimés
+5335	Vitamine B6
+5336	Vitamine E
+5337	Vitamine K1
+5338	Les meilleurs compléments pour ton objectif
+5339	Comment prendre du muscle au plus vite
+5340	En faire un peu plus chaque semaine
+5341	Une répétition de plus ou un peu plus de charge. Chaque muscle environ deux fois par semaine.
+5342	Manger assez
+5343	Rien ne pousse le ventre vide. Trois repas et un ou deux en-cas.
+5344	Répartir les protéines sur la journée
+5345	Ton objectif : {} g par jour.
+5346	7 à 9 heures, 8 à 10 pour les ados.
+5347	Le seul complément qui apporte vraiment quelque chose ici.
+5348	Les barres sont une estimation approximative. En général, on voit des résultats après 8 à 12 semaines. Aucun complément ne construit du muscle du jour au lendemain.
+5349	Bien prouvé
+5350	Bien prouvé si tu manques de protéines
+5351	Bien prouvé pour la performance
+5352	Petit effet
+5353	Seulement pour les longues séances
+5354	Seulement en cas de carence
+5355	Nécessaire si tu es végan
+5356	Seulement sans poisson
+5357	Le plus souvent inutile
+5358	Incertain
+5359	Il manque quelque chose ?
+5360	Ajouter un ingrédient
+5361	Amis
+5362	Groupe d’amis
+5363	Invitation dans un groupe
+5364	t’a envoyé ses résultats.
+5365	Comparez-vous chaque semaine et vois ce que font les autres.
+5366	Tes amis voient
+5367	Surnom, jours d’entraînement, minutes, séries, jours de suite, niveau et tes dernières séances
+5368	Personne ne voit
+5369	Repas, poids, photos, douleurs, compléments, e-mail
+5370	Ton surnom
+5371	Montrer aussi quelle séance j’ai faite
+5372	Créer un groupe
+5373	Seules les personnes avec le lien peuvent entrer. Tu peux partir à tout moment et tes résultats sont alors supprimés.
+5374	Groupe créé. Invite maintenant tes amis.
+5375	Tu es déjà dans ce groupe
+5376	Tu es déjà dans un groupe. Passer au nouveau ?
+5377	30 amis au maximum.
+5378	Résultats mis à jour
+5379	Coller une invitation
+5380	Coller une autre invitation
+5381	Pas de connexion pour le moment. Tu vois les derniers résultats enregistrés.
+5382	Le mode en direct n’est pas encore activé. En attendant, envoyez-vous vos résultats par lien.
+5383	Ce groupe est complet. Il accueille 20 personnes.
+5384	Ce groupe n’accepte pas tes résultats. Quitte-le et rejoins-le à nouveau.
+5385	Le serveur ne répond pas. Tu vois les derniers résultats enregistrés.
+5386	Rejoins mon groupe MFit et voyons qui est en tête cette semaine :
+5387	Mes résultats de la semaine dans MFit :
+5388	Partager le lien
+5389	Points
+5390	t’encourage
+5391	Tu es la seule personne ici pour l’instant. Envoie le lien à tes amis.
+5392	Classement
+5393	Coller le lien d’un ami
+5394	Ce qu’ils font
+5395	Personne n’a rien noté ces derniers jours.
+5396	Encourager
+5397	Encouragement envoyé
+5398	Encouragement enregistré. Ton ami le verra avec ton prochain lien.
+5399	Les résultats se mettent à jour tout seuls dès que quelqu’un ouvre l’appli.
+5400	20 points par jour d’entraînement, 5 jours au maximum. Plus 1 point par 10 minutes jusqu’à 40, et 20 pour ton objectif de la semaine. Le repos en fait partie.
+5401	Nom et réglages
+5402	Masquer les amis
+5403	Quitter le groupe et supprimer mes résultats
+5404	Vraiment quitter le groupe ? Tes séances restent dans ton appli.
+5405	Tu as quitté le groupe
+5406	Il faut internet pour ça. Réessaie plus tard.
+5407	Un classement pour toi et tes amis : qui s’entraîne le plus cette semaine, et que font les autres ?
+5408	Ouvrir le classement
+5409	Classement de la semaine
+5410	s’est entraîné aujourd’hui
+5411	Défi du Nouvel An
+5412	Défi du Nouvel An {}
+5413	Défi du Nouvel An : {} sur 30
+5414	Défi du Nouvel An {} : tu participes
+5415	Jour {} sur 30
+5416	{} sur 30 faits
+5417	sur 30 faits
+5418	30 jours, 30 petites missions
+5419	Ça commence demain
+5420	Encore {} jours
+5421	Quelques minutes chaque jour. Rater un jour n’est pas grave.
+5422	. Quelques minutes chaque jour. Rater un jour n’est pas grave.
+5423	Je participe
+5424	Fait aujourd’hui
+5425	Voir tous les jours
+5426	Les 30 sont faits. Quel début d’année !
+5427	Le prochain défi commence le 1er janvier.
+5428	Tu ménages quelque chose en ce moment. Saute tout ce qui fait mal et va plutôt marcher.
+5429	Touche un jour pour le cocher. Tu peux rattraper les jours manqués. À partir de 24 jours, tu reçois le badge.
+5430	Arrêter le défi
+5431	Défi arrêté
+5432	Super ! Ça commence le 1er janvier.
+5433	Super ! Coche tout de suite ta première mission.
+5434	Va marcher 20 minutes
+5435	Fais 3 × 10 squats
+5436	Bois assez d’eau aujourd’hui
+5437	Étire-toi 5 minutes
+5438	Fais 3 × 8 pompes, sur les genoux si tu veux
+5439	Range ton téléphone une heure avant de dormir
+5440	Mange des légumes à deux repas
+5441	Fais une séance complète aujourd’hui
+5442	Respire calmement pendant 3 minutes
+5443	Tiens le gainage 3 × 30 secondes
+5444	Prends toujours l’escalier aujourd’hui
+5445	Prends un petit-déjeuner riche en protéines
+5446	Fais 3 × 10 fentes par jambe
+5447	Jour de repos : bouge juste en douceur aujourd’hui
+5448	À mi-chemin ! Fais ton exercice préféré
+5449	Entraîne-toi sur ta chanson préférée
+5450	Étire hanches et jambes 5 minutes
+5451	Fais une série de plus que d’habitude aujourd’hui
+5452	Cuisine quelque chose de nouveau aujourd’hui
+5453	Bouge 15 minutes à l’air frais
+5454	Jour de repos : dors vraiment bien
+5455	Fais 3 × 15 ponts fessiers
+5456	Entraîne-toi ou va marcher avec quelqu’un
+5457	Tiens le gainage latéral 3 × 20 secondes par côté
+5458	Écris ce qui te paraît déjà plus facile
+5459	Lève-toi et bouge un peu toutes les heures
+5460	Fais 3 × 10 pompes ou la version plus facile
+5461	Étire-toi 10 minutes
+5462	Tu as réussi : choisis ton objectif pour février
+5463	1 exercice augmenté
+5464	{} exercices augmentés
+5465	Parce que tu as tout réussi la dernière fois.
+5466	Mieux vaut garder pareil aujourd’hui
+5467	Ton check-in dit : vas-y doucement. Tu pourras augmenter la prochaine fois.
+5468	{} exercices sont prêts pour plus
+5469	Tout augmenter
+5470	Prêt pour l’étape suivante : {}
+5471	Ici, plus de répétitions n’apporte presque plus de force. L’exercice plus dur, si.
+5472	Remplacer
+5473	Augmenté. Seulement tant que ta technique reste propre.
+5474	Comme la dernière fois
+5475	Augmenter automatiquement au départ
+5476	Inclure les photos de repas
+5477	Les photos restent uniquement sur ce téléphone. Tu peux les inclure dans la sauvegarde via les réglages.
+5478	Sauvegarde créée : {} entrées/réglages et {} photos enregistrés. Garde le fichier en lieu sûr.
+5479	Sauvegarde créée : {} entrées/réglages et {} photo enregistrés. Garde le fichier en lieu sûr.
+5480	Tes données sont de retour. {} photos n’ont pas pu être enregistrées, car la mémoire est pleine.
+5481	Le fichier dépasse 300 Mo et n’a pas été ouvert.
+5482	(toi)
+5483	Jours de suite
+5484	hier
+5485	Jours entraînés
+5486	Course {} km
+5487	Marche {} km
+5488	Vélo {} km
+5489	Natation {} km
+5490	Ne rien envoyer
+5491	MFit ne parle alors à aucun serveur. Tout reste sur ce téléphone.
+5492	Qu’est-ce qui va où ?
+5493	Repas, poids, séances, photos, check-ins
+5494	Tout ce que tu saisis est enregistré uniquement dans cette appli sur ton téléphone.
+5495	Reste sur le téléphone
+5496	Recherche de produits et code-barres
+5497	Le terme de recherche ou le numéro du code-barres va à Open Food Facts. Rien d’autre sur toi.
+5498	Seulement si tu cherches en ligne
+5499	Surnom et données d’entraînement. Toute personne avec le lien du groupe peut les voir.
+5500	Seulement si tu participes
+5501	Sauvegarde cloud
+5502	Seulement si tu la lances
+5503	Heures et une adresse d’appareil pour le message. Pas tes entrées.
+5504	Seulement si tu les actives
+5505	Saisie vocale dans le coach
+5506	Ton enregistrement peut aller chez Apple ou Google pour être transformé en texte.
+5507	Seulement si tu touches le micro
+5508	Pas de pub, pas de traceurs, pas de cookies. Au chargement de l’appli, GitHub voit ton adresse internet, comme pour tout site web.
+5509	Politique de confidentialité complète
+5510	« Ne rien envoyer » est activé, donc la recherche en ligne est désactivée.
+5511	« Ne rien envoyer » est activé, donc la saisie vocale est désactivée.
+5512	« Ne rien envoyer » est activé, donc les rappels quand l’appli est fermée sont désactivés.
+5513	« Ne rien envoyer » est activé, donc la connexion et le cloud sont désactivés.
+5514	« Ne rien envoyer » est activé. Tu envoies tes résultats toi-même par lien.
+5515	Il faut internet pour ça, car tes données sont d’abord supprimées du serveur. Réessaie.
+5516	Activer « Ne rien envoyer » ? La recherche en ligne, le cloud, le groupe en direct et la saisie vocale ne marcheront plus.
+5517	Une copie de tes entrées se trouve alors dans ton compte MFit. Elle est d’abord chiffrée sur ton téléphone. Sans ton mot de passe ou ton code de secours, personne ne peut la lire, même pas l’exploitant.
+5518	Chiffré
+5519	Ta sauvegarde est verrouillée sur ton téléphone. Toi seul peux l’ouvrir.
+5520	Mot de passe de sauvegarde oublié ou à changer
+5521	Définir un nouveau mot de passe et un nouveau code de secours ? MFit fait tout de suite une nouvelle sauvegarde de ce téléphone. L’ancien mot de passe et l’ancien code ne marcheront plus.
+5522	Chiffrer la sauvegarde
+5523	Tes données sont verrouillées directement sur ton téléphone. Ensuite, personne ne peut les lire, même pas l’exploitant de l’appli.
+5524	Mot de passe à part pour la sauvegarde
+5525	Au moins 10 caractères. Prends-en un différent de celui de connexion et laisse ton téléphone l’enregistrer.
+5526	Le mot de passe doit avoir au moins 10 caractères.
+5527	Ce mot de passe est trop facile à deviner.
+5528	Les deux mots de passe ne correspondent pas.
+5529	Ton code de secours
+5530	Si tu oublies le mot de passe, ce code ouvre ta sauvegarde.
+5531	Note-le maintenant sur papier.
+5532	Copier le code
+5533	Code copié
+5534	La copie ne marche pas ici. Écris le code.
+5535	Pour vérifier : les 4 derniers caractères
+5536	C’est noté, sauvegarder maintenant
+5537	Le code ne s’affiche qu’une seule fois. Sans le mot de passe et sans le code, personne ne peut ouvrir la sauvegarde, même pas nous. Les données sur ton téléphone restent toujours.
+5538	Ce n’est pas encore ça. Regarde encore le code.
+5539	Ouvrir la sauvegarde
+5540	Cette sauvegarde est chiffrée. Saisis ton mot de passe de sauvegarde ou ton code de secours.
+5541	Mot de passe ou code de secours
+5542	Les deux perdus ? Créer une nouvelle sauvegarde
+5543	Les deux perdus ? Alors cette sauvegarde ne peut plus être ouverte. Si tu as encore un téléphone avec les données, fais une nouvelle sauvegarde là-bas.
+5544	Ça ne correspond pas. Vérifie le mot de passe ou le code de secours.
+5545	L’ancienne sauvegarde dans le cloud est remplacée par les données de ce téléphone. Elle est alors perdue définitivement. Continuer ?
+5546	Le chiffrement ne marche pas dans ce navigateur. Rien n’a été envoyé.
+5547	La sauvegarde cloud est endommagée.
+5548	Enregistré chiffré dans le cloud ({} entrées/réglages locaux). Les données locales sont liées à ce compte.
+5549	Salut ! Contents de te voir.
+5550	Trois petites questions et tout est réglé pour toi.
+5551	C’est parti !
+5552	Tu peux le changer à tout moment.
+5553	Prendre du muscle
+5554	Plus d’endurance
+5555	Rester en forme
+5556	Combien de fois veux-tu t’entraîner ?
+5557	Mieux vaut peu, mais chaque semaine.
+5558	fois par semaine
+5559	Un bon début. Tu pourras toujours en faire plus.
+5560	Deux fois suffisent pour devenir plus fort.
+5561	Un excellent milieu. Il reste assez de temps pour récupérer.
+5562	Costaud ! Parfait pour un programme haut/bas du corps.
+5563	Grands projets ! Fais bien attention au sommeil et au repos.
+5564	C’est beaucoup. Prévois au moins un vrai jour de repos.
+5565	Encore un mot sur toi
+5566	MFit calcule avec ça à peu près combien d’énergie il te faut. Tout est facultatif et reste sur ton téléphone.
+5567	Taille en cm
+5568	Continuer sans infos
+5569	Saisis un âge de 14 à 100 ans.
+5570	Saisis ta taille en cm, p. ex. 178.
+5571	Saisis ton poids en kg, p. ex. 72.
+5572	MFit se prépare pour toi
+5573	Ton objectif est réglé
+5574	Ton espace est réglé
+5575	Tes besoins en énergie sont calculés
+5576	Ta semaine est planifiée
+5577	Les exercices sont prêts
+5578	Tout reste sur ton téléphone
+5579	Tout est prêt !
+5580	kcal par jour, estimation approximative
+5581	g de protéines par jour
+5582	À ton âge, MFit ne prévoit pas de manger moins. Bouge beaucoup et mange à ta faim. Si tu veux perdre du poids, parles-en à tes parents et à un médecin.
+5583	Bienvenue dans l’équipe !
+5584	Tu as reçu ton premier badge et la tenue « Éclair » pour ton personnage.
+5585	Montre-moi l’appli
+5586	Je regarde par moi-même
+5587	Ta journée
+5588	Vois en un coup d’œil ce qui est prévu : entraînement, repas et eau.
+5589	Cherche un aliment ou scanne le code-barres. MFit fait les calculs.
+5590	Programmes, exercices 3D et minuteurs. Touche Démarrer et MFit te guide.
+5591	Tes graphiques, tes badges et le classement entre amis.
+5592	Avec le plus, tu ajoutes tout en deux touches.
+5593	Des questions ?
+5594	Le coach t’aide pour tout, même pour trouver quelque chose.
+5595	Quoi de neuf
+5596	MFit est maintenant en
+5597	Super, continuer
+5598	Nouveau départ
+5599	Un plus beau premier démarrage avec visite guidée. Tu peux la revoir dans les réglages.
+5600	Accueil simple
+5601	N’affiche que l’essentiel. Le reste est à une touche.
+5602	Fiche d’urgence
+5603	🚑 Fiche d’urgence
+5604	Allergies et contact d’urgence d’une seule touche.
+5605	Semaine légère
+5606	MFit remarque quand ton corps a besoin d’une semaine plus calme.
+5607	Journal du cycle
+5608	Facultatif et seulement sur ton téléphone.
+5609	Sauvegarde automatique
+5610	Une fois par semaine, chiffrée. Active-la dans ton compte.

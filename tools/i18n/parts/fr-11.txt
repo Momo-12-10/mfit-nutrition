@@ -1,0 +1,480 @@
+4681	Bonbons à mâcher Maoam
+4682	Bandes à mâcher Fritt
+4683	Sucette Chupa Chups
+4684	Popcorn, salé
+4685	Popcorn micro-ondes, beurre
+4686	Barbe à papa
+4687	Amandes caramélisées
+4688	Chips Kelly’s Classic
+4689	Chips Kelly’s paprika
+4690	Bâtonnets salés Soletti
+4691	Chips Funny-frisch paprika
+4692	Chips Funny-frisch salées
+4693	Soufflés cacahuète Funny-frisch
+4694	Cheetos fromage
+4695	Galette de riz chocolat
+4696	Cacahuètes, grillées et salées
+4697	Cacahuètes au wasabi
+4698	Mini salami
+4699	Magnum amande
+4700	Magnum double caramel
+4701	Cornetto fraise
+4702	Glace Twister
+4703	Glace Capri
+4704	Glace Kinder Bueno
+4705	Glace Snickers
+4706	Sandwich glacé Oreo
+4707	Boule de glace au lait
+4708	Boule de glace aux fruits
+4709	Café glacé à la chantilly
+4710	Frites McDonald’s
+4711	McToast jambon fromage
+4712	Chausson aux pommes McDonald’s
+4713	Döner kebab
+4714	Döner dürüm
+4715	Lahmacun
+4716	Pide au fromage
+4717	Petit pain Leberkäse
+4718	Currywurst avec sauce
+4719	Pizza Margherita au restaurant
+4720	Pizza au salami au restaurant
+4721	Pizza prosciutto au restaurant
+4722	Bubble tea au lait
+4723	Churros au sucre
+4724	Donut au glaçage chocolat
+4725	Dr. Oetker Ristorante thon
+4726	Bâtonnets de poisson Iglo
+4727	Épinards à la crème Iglo
+4728	Lasagnes bolognaise, surgelées
+4729	Croquettes, surgelées
+4730	Potatoes, surgelées
+4731	Nems, surgelés
+4732	Raviolis sauce tomate, en boîte
+4733	Nouilles instantanées Yum Yum, préparées
+4734	Cup Noodles, préparées
+4735	Brioche vapeur, surgelée
+4736	Quenelles aux abricots, surgelées
+4737	Kaiserschmarrn, tout prêt
+4738	Strudel aux pommes, surgelé
+4739	Strudel au fromage blanc, surgelé
+4740	Spätzle au fromage, tout prêts
+4741	Thé glacé Rauch pêche
+4742	Barre Barebells
+4743	Barre protéinée Corny
+4744	Ehrmann High Protein Pudding
+4745	Milbona High Protein Pudding
+4746	Yaourt riche en protéines
+4747	Riz au lait riche en protéines
+4748	Chips protéinées, paquet
+4749	gousse
+4750	tranche
+4751	boule
+4752	cuillère à café
+4753	cuillère à soupe
+4754	assiette
+4755	bol
+4756	shake
+4757	tasse
+4758	barre
+4759	carré
+4760	rangée
+4761	triangle
+4762	morceaux
+4763	bonbon
+4764	biscuit
+4765	3 gaufrettes
+4766	dragée
+4767	bande
+4768	sucette
+4769	Moyen
+4770	15 cm
+4771	grand
+4772	sachet
+4773	Fruits secs
+4774	Pains et viennoiseries
+4775	Lait et yaourt
+4776	Volaille
+4777	Bœuf et veau
+4778	Porc et gibier
+4779	Saucisses et jambon
+4780	Poisson et fruits de mer
+4781	Légumineuses et soja
+4782	Laits végétaux et alternatives
+4783	Noix et graines
+4784	Tartinades et produits sucrants
+4785	Matières grasses et huiles
+4786	Sauces et dips
+4787	Cuisine autrichienne
+4788	Plats
+4789	Fast-food et snacks
+4790	Douceurs
+4791	Nutrition sportive
+4792	Boissons
+4793	Chocolat et barres
+4794	Douceurs autrichiennes
+4795	Chips et snacks
+4796	Glaces
+4797	Fast-food
+4798	Surgelés et plats préparés
+4799	Sodas et boissons énergisantes
+4800	Protéines et fitness
+4801	Dormir, c’est aussi s’entraîner.
+4802	Les muscles poussent au lit. Bonne nuit !
+4803	La meilleure série à faire maintenant : éteindre la lumière.
+4804	Tu auras besoin d’énergie demain. Au lit.
+4805	C’est fait. Personne ne peut te l’enlever.
+4806	Tu as assuré aujourd’hui. Maintenant, mange bien et détends-toi.
+4807	Beau travail. Commencer était le plus dur.
+4808	Fini pour aujourd’hui. Ton corps se reconstruit déjà.
+4809	Bien joué. Tu le sentiras demain.
+4810	Le repos fait partie du plan.
+4811	Aujourd’hui, on construit, on ne détruit pas.
+4812	Vas-y doucement. Demain, tu auras plus de réserve.
+4813	Jour de repos : une marche, du sommeil et de bons repas.
+4814	Aujourd’hui, ça compte. Fais confiance à ton entraînement.
+4815	Jour de match. Tête claire, jambes fraîches.
+4816	Échauffe-toi, respire, assure.
+4817	Content de te voir. Commencer petit suffit.
+4818	Nouveau départ ? Le jour parfait pour ça.
+4819	Juste une série. Après, on verra.
+4820	Tu ne repars pas de zéro.
+4821	Chaque pro a eu un premier jour.
+4822	Aujourd’hui, c’est le jour un. Souviens-t’en.
+4823	Commence léger. L’important, c’est de commencer.
+4824	Objectif de la semaine atteint. À partir d’ici, c’est du bonus.
+4825	Semaine dans la poche. Profites-en.
+4826	Objectif atteint. Tu es lancé.
+4827	La journée est à toi. Fonce.
+4828	D’abord l’eau, puis le monde.
+4829	Debout tôt. Ça va être une bonne journée.
+4830	Te lever était ta première série.
+4831	Vingt minutes valent mieux que zéro minute.
+4832	Ton téléphone peut attendre. L’haltère, non.
+4833	La bonne technique, c’est le nouveau lourd.
+4834	Une répétition de plus que la dernière fois. Ça suffit.
+4835	La motivation vient en faisant.
+4836	Pas besoin d’en avoir envie. Commence, c’est tout.
+4837	La force se construit les jours ordinaires.
+4838	Fais aujourd’hui quelque chose dont tu seras fier demain.
+4839	Il n’y a pas de moment parfait. Juste celui-ci.
+4840	Transpire aujourd’hui, souris demain.
+4841	Persévérer est ton superpouvoir.
+4842	Mets tes chaussures. Le reste suivra.
+4843	Encore un tour ? Court, ça compte aussi.
+4844	La journée n’est pas encore finie.
+4845	Dix minutes d’étirements et la soirée est sauvée.
+4846	Soirée forte, sommeil profond.
+4847	Une séance d’avance sur le toi d’hier.
+4848	C’était dur, et tu l’as fait.
+4849	Bois un coup d’eau, mange un peu, sois fier.
+4850	Encore une séance dans la poche.
+4851	Voilà à quoi ressemble la régularité.
+4852	Le toi de demain te dit merci.
+4853	kcal
+4854	g
+4855	kg
+4856	mg
+4857	µg
+4858	ml
+4859	km
+4860	cm
+4861	heures
+4862	km/h
+4863	m
+4864	h
+4865	t
+4866	x
+4867	janvier
+4868	février
+4869	mars
+4870	avril
+4871	mai
+4872	juin
+4873	juillet
+4874	août
+4875	septembre
+4876	octobre
+4877	novembre
+4878	décembre
+4879	{} sur {}
+4880	{} sur {} g
+4881	{} sur {} kcal
+4882	{} à {}
+4883	Retirer {}
+4884	Noter {}
+4885	{} : noté
+4886	Voir {}
+4887	Voir {} en 3D
+4888	Plus de {}
+4889	Moins de {}
+4890	plus
+4891	moins
+4892	Planifier {}
+4893	{} : planifié
+4894	{} : enregistré
+4895	Démarrer {}
+4896	{} : fait
+4897	{} à faire
+4898	depuis
+4899	{} depuis {}
+4900	{} kg depuis {}
+4901	{} · aujourd’hui
+4902	aujourd’hui
+4903	entraîné
+4904	prévu
+4905	Niveau {} sur {}
+4906	Niveau {}
+4907	Touche pour changer
+4908	Dernier changement
+4909	Changement sur les mesures affichées
+4910	Évolution de {} à {} kg
+4911	{} groupes musculaires sur {} en une semaine
+4912	– à –
+4913	p. ex.
+4914	HISTORIQUE
+4915	OBJECTIF DE RÉCUPÉRATION
+4916	EN FORME
+4917	INDIVIDUEL
+4918	PRIVÉ
+4919	Privé
+4920	facultatif
+4921	Performance
+4922	Ton {}
+4923	Bilan de {}
+4924	Haricots noirs
+4925	Farine
+4926	Spaghettis
+4927	Poulet
+4928	Triceps sural
+4929	Grand fessier
+4930	Anglais
+4931	Russe
+4932	Taille_cm
+4933	Poitrine_cm
+4934	Bras_cm
+4935	Cuisse_cm
+4936	Calories_kcal
+4937	Protéines_g
+4938	Glucides_g
+4939	Lipides_g
+4940	Volume_entraînement_kg
+4941	Valeur 1
+4942	Valeur 2
+4943	riche en protéines
+4944	riche en fibres
+4945	végétarien
+4946	végan
+4947	rapide
+4948	Produit trouvé : {}. {}{} Vérifie l’étiquette.
+4949	{} jours sur {} notés
+4950	{} / 250 XP jusqu’au niveau {}{} · séance 30 XP · nutrition 5 XP · check-in 10 XP
+4951	Évolution de {} à {} {}
+4952	mangé
+4953	{} séries sur {} faites
+4954	Ménager : {}
+4955	sur 10
+4956	Ouvre dans MFit ou colle-le là-bas sous « Coller le code » :
+4957	terminé
+4958	Place {} sur {}
+4959	Niveau {} réussi
+4960	Niveau {} sur {} réussi
+4961	, puis {}
+4962	puis
+4963	{} kg soulevés
+4964	soulevés
+4965	À une belle année {} !
+4966	{} : retiré
+4967	{} : ajouté
+4968	avec {}
+4969	et
+4970	{} planifié pour {}
+4971	Créer « {} »
+4972	Période : {} à {}
+4973	Repos {}
+4974	{} entrées de repas sur {} jours et {} jours d’entraînement notés. Les jours sans entrée ne comptent pas comme zéro.
+4975	{} pas ajoutés à la main.
+4976	Tout le bas du corps
+4977	Tous les pectoraux
+4978	Tout le dos
+4979	Toutes les épaules
+4980	Tous les bras
+4981	Tous les abdos et le tronc
+4982	S
+4983	l
+4984	Passes déc.
+4985	Avant
+4986	Avant des cuisses
+4987	Arrière d’épaule
+4988	Poignets
+4989	s
+4990	Choisir un fichier de sauvegarde
+4991	Noter {} tout de suite
+4992	Voix et musique
+4993	Musique et voix
+4994	Voix du coach pendant la séance
+4995	Comment t’entraînes-tu ?
+4996	Quelle voix ?
+4997	Voix naturelle
+4998	Voix du téléphone
+4999	Avec musique
+5000	Téléphone verrouillé
+5001	La musique continue et baisse quand la voix parle. Garde ton écran allumé.
+5002	La voix continue écran éteint. La musique des autres applis s’arrête.
+5003	Apple ne permet les deux à la fois qu’aux applis de l’App Store : la musique d’une autre appli et une voix sur un téléphone verrouillé.
+5004	Verrouille ton téléphone maintenant. La voix reparlera après neuf secondes.
+5005	Joyeux Noël
+5006	Bon réveillon
+5007	Bonne année
+5008	Froid dehors, fort dedans.
+5009	Profite des biscuits, profite de l’entraînement. Tu peux avoir les deux.
+5010	Attraper des flocons compte comme échauffement.
+5011	Un corps d’hiver, c’est fort et bien couvert.
+5012	Même le bonhomme de neige a commencé petit.
+5013	Couvre-toi, échauffe-toi, fonce.
+5014	Look d’hiver
+5015	Automatique en hiver
+5016	Toujours activé
+5017	Désactivé
+5018	Mon personnage
+5019	Héros de l’hiver
+5020	Maillot
+5021	Bonnet
+5022	Casquette
+5023	Combattant
+5024	Néon
+5025	Roi
+5026	dès le niveau {}
+5027	Seulement à Noël
+5028	Tenues
+5029	Encore 1 jour d’entraînement jusqu’au niveau {}
+5030	Encore {} jours d’entraînement jusqu’au niveau {}
+5031	Tu montes de niveau en t’entraînant. Le poids et la nourriture ne comptent pas ici.
+5032	Entraîne-toi et débloque des tenues
+5033	Niveau {} atteint
+5034	Niveau {} atteint. Nouvelle tenue : {}
+5035	Ton personnage. Glisse pour tourner.
+5036	Récupération musculaire
+5037	Encore en récupération : {}
+5038	Encore en récupération
+5039	Tous les muscles sont prêts.
+5040	À nouveau prêts : {}
+5041	À nouveau prêts
+5042	Aujourd’hui est un bon jour pour te reposer.
+5043	Voir sur le personnage
+5044	Personnage 3D avec tes muscles fatigués. Glisse pour tourner.
+5045	prêt
+5046	fatigué
+5047	Prêt demain
+5048	Prêt dans {} jours
+5049	Idéal aujourd’hui : {}.
+5050	Idéal aujourd’hui
+5051	Une estimation d’après tes séries des derniers jours. Ton ressenti compte plus.
+5052	Mini-jeux
+5053	Quiz d’exercices
+5054	Test de réaction
+5055	Quel muscle travaille ?
+5056	Es-tu rapide ?
+5057	{} sur 8
+5058	Quel muscle travaille le plus ici ?
+5059	Comment s’appelle cet exercice ?
+5060	Correct !
+5061	Pas tout à fait.
+5062	Résultat
+5063	Parfait ! Tu t’y connais.
+5064	Super ! Tu y étais presque.
+5065	Bon début. Encore un tour ?
+5066	Ton record : {}
+5067	Encore un tour
+5068	Réaction
+5069	Gauche ou droite
+5070	Touche pour commencer
+5071	Touche dès que la balle apparaît.
+5072	Touche le côté où la balle apparaît.
+5073	Attends …
+5074	Trop tôt !
+5075	Touche pour réessayer.
+5076	Mauvais côté
+5077	Touche pour l’essai suivant.
+5078	Rapide comme l’éclair !
+5079	Super !
+5080	Bien !
+5081	Ta moyenne sur 5 tours. Touche pour rejouer.
+5082	Tour {} sur 5
+5083	Record : {} ms
+5084	Nouveau record : {} ms
+5085	{} ms
+5086	Compare-toi seulement avec toi-même. Chaque téléphone mesure un peu différemment.
+5087	Surprise du jour
+5088	Touche pour déballer
+5089	Réussi ! Ta première.
+5090	Réussi ! Ça fait {} au total.
+5091	Go
+5092	Fais 10 squats, tout de suite.
+5093	Bois un grand verre d’eau.
+5094	Tiens le gainage 30 secondes.
+5095	Prends l’air 10 minutes.
+5096	Envoie un message gentil à quelqu’un que tu aimes bien.
+5097	Étire ton dos pendant trois minutes.
+5098	Tiens-toi une minute sur une jambe, puis sur l’autre.
+5099	Mange un fruit que tu aimes aujourd’hui.
+5100	Range ton téléphone 30 minutes avant de dormir ce soir.
+5101	Fais 5 pompes lentes avec ta meilleure technique.
+5102	Prends cinq grandes respirations et expire lentement à chaque fois.
+5103	Teste ta réaction.
+5104	Tu arrives à 6 sur 8 au quiz d’exercices ?
+5105	Danse sur une chanson qui te met de bonne humeur.
+5106	Prends une fois l’escalier au lieu de l’ascenseur aujourd’hui.
+5107	Range pendant cinq minutes. Ça compte aussi comme bouger.
+5108	Fais rouler tes épaules 20 fois.
+5109	Essaie une recette de l’appli aujourd’hui.
+5110	Note dans le calendrier comment tu te sens aujourd’hui.
+5111	Fais 20 jumping jacks.
+5112	Fais un bonhomme de neige ou marche dans le froid.
+5113	Bois un thé chaud et ne fais rien pendant dix minutes.
+5114	Appelle quelqu’un à qui tu n’as pas parlé depuis longtemps.
+5115	Va te promener parmi les lumières aujourd’hui.
+5116	Regarde ton personnage dans sa tenue de Noël.
+5117	Mange un biscuit et savoure-le vraiment.
+5118	Laisse tout de côté aujourd’hui et fête avec les gens que tu aimes.
+5119	Journal photo
+5120	Frigo
+5121	Photo
+5122	Voir la photo
+5123	Photo enregistrée
+5124	Photo supprimée
+5125	Supprimer la photo
+5126	Ajouter une photo
+5127	Toutes les photos
+5128	Impossible d’enregistrer la photo.
+5129	Prends tes repas en photo. Le bouton se trouve dans le journal, à côté de chaque repas.
+5130	Les photos restent uniquement sur ce téléphone. Elles ne font pas partie de la sauvegarde.
+5131	Touche ce que tu as à la maison.
+5132	Tu peux cuisiner ça
+5133	Huile, épices et sauces comptent comme disponibles.
+5134	Afficher plus
+5135	Il manque : {}
+5136	Tu as tout !
+5137	Touche quelques ingrédients plus haut.
+5138	Comment était ta journée ?
+5139	Note enregistrée
+5140	Note, p. ex. super entraînement
+5141	Très fatigué
+5142	Pas terrible
+5143	Super
+5144	Correct
+5145	Bien
+5146	Compléments
+5147	Conseils compléments
+5148	Mes compléments
+5149	Coche ce que tu prends, ou vérifie si tu as vraiment besoin de quelque chose.
+5150	De quoi ai-je besoin ?
+5151	Rien sur ta liste pour l’instant.
+5152	Quantité (facultatif)
+5153	p. ex. créatine
+5154	p. ex. 3 g
+5155	Ajouté
+5156	12 compléments au maximum.
+5157	Respecte la quantité indiquée sur l’emballage. Note aussi la protéine en poudre comme aliment, pour que les protéines comptent.
+5158	{} est sur ta liste
+5159	Entraînement, nourriture et sommeil d’abord.
+5160	Aucun complément n’est obligatoire. La plupart des gens atteignent leur objectif sans.
