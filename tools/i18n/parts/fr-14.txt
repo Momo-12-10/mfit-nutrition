@@ -1,0 +1,429 @@
+6051	Tiens bon !
+6052	Compter
+6053	Enregistrer comme séance
+6054	Envoyer le résultat
+6055	rép. · Nouveau record !
+6056	s · Nouveau record !
+6057	Compteur : pompes
+6058	Compteur : squats
+6059	Compteur : gainage
+6060	Compteur : crunchs
+6061	Roue de la chance
+6062	Tourner
+6063	Une fois par jour. Une petite mission et 5 pièces.
+6064	C’est fait, prendre 5 pièces
+6065	Fait ! Tu pourras tourner à nouveau demain.
+6066	🔥 30 secondes de gainage
+6067	🦵 10 squats
+6068	💧 Un verre d’eau
+6069	🌤️ 5 minutes dehors
+6070	🧘 Étire ton dos
+6071	💪 8 pompes, au mur ça va aussi
+6072	🦩 1 minute sur une jambe
+6073	🎵 Danse sur une chanson
+6074	Vérif technique
+6075	Filme-toi de côté. Puis compare-toi avec le personnage.
+6076	Ta vidéo
+6077	Filmer ou choisir une vidéo
+6078	Ralenti
+6079	Moitié moins vite
+6080	Fais attention à ça
+6081	La vidéo reste sur ton téléphone. MFit ne l’enregistre pas et ne l’envoie pas.
+6082	Choisis une vidéo.
+6083	Cette vidéo ne peut pas être lue.
+6084	Personnage, départ
+6085	Corps droit comme une planche
+6086	Coudes en biais vers l’arrière, pas écartés
+6087	Poitrine presque au sol
+6088	Les talons restent au sol
+6089	Les genoux suivent les orteils
+6090	Le dos reste long
+6091	Les hanches ne tombent pas
+6092	Coudes sous les épaules
+6093	Continue de respirer calmement
+6094	Buste droit
+6095	Le genou avant reste stable
+6096	Le genou arrière descend lentement
+6097	Pars d’une suspension immobile
+6098	D’abord les épaules vers le bas
+6099	Pas d’élan avec les jambes
+6100	Garde les épaules basses
+6101	Ne descends que tant que c’est agréable
+6102	Tends calmement les bras en haut
+6103	Courir 5 km
+6104	30 pompes
+6105	Première traction
+6106	Premier muscle-up
+6107	Programmes avec objectif
+6108	Trois séances par semaine. Toujours au moins un jour de repos entre elles.
+6109	De la marche à la course · {} semaines
+6110	D’une traite et proprement · {} semaines
+6111	Pas à pas jusqu’en haut · {} semaines
+6112	Pour tous ceux qui font 8 tractions propres · {} semaines
+6113	Arrêter le programme
+6114	Si une semaine est trop dure, refais-la simplement. Arrête si ça fait mal et demande à un médecin en cas de doute.
+6115	🏃 Courir 5 km
+6116	💪 30 pompes
+6117	🧗 Première traction
+6118	🤸 Premier muscle-up
+6119	Semaine {} sur {}
+6120	Séance {} sur 3 cette semaine
+6121	Fini pour aujourd’hui. Demain, c’est repos.
+6122	Tu as tout réussi. Énorme !
+6123	Commencer la séance
+6124	Refaire cette semaine
+6125	Aller au programme
+6126	Avec le nouveau programme, tu commences à la semaine 1. Changer ?
+6127	Vraiment arrêter le programme ?
+6128	Exercice de respiration
+6129	Inspire 4 secondes, expire 6 secondes. La longue expiration t’apaise.
+6130	Respire doucement par le nez. Si la tête te tourne, respire normalement.
+6131	Ça commence bientôt
+6132	Inspire
+6133	Expire
+6134	Bien joué
+6135	Plus à essayer
+6136	Pompes avec le nez
+6137	Tourner aujourd’hui
+6138	Mission à faire
+6139	Programmes
+6140	Choisir un objectif
+6141	Toi à côté du personnage
+6142	Réveil du matin
+6143	Après le lever
+6144	5 minutes pour se réveiller
+6145	Se calmer
+6146	Pour ton compagnon
+6147	Accessoires de la boutique
+6148	Adopte d’abord ton compagnon sur l’accueil.
+6149	Lunettes de soleil
+6150	Fleur
+6151	Écharpe
+6152	Casque audio
+6153	Chapeau de fête
+6154	Chapeau de magicien
+6155	Plage
+6156	Chambre
+6157	Espace
+6158	10 pièces par jour d’entraînement, 20 par semaine complète, 15 par badge, 40 par boss, 25 par duel gagné et 5 à la roue. Il n’y a pas d’argent réel ici.
+6159	Comment était ta semaine
+6160	Il n’y a pas encore d’entrées pour cette semaine.
+6161	C’était ta semaine
+6162	Ma semaine
+6163	Vaincu !
+6164	Semaine d’avant : {} kg
+6165	Apparence et commandes
+6166	Couleurs, langue, économie de batterie
+6167	Manger, boire, entraînement et sommeil
+6168	Sauvegarde, ne rien envoyer, supprimer
+6169	Version et installation
+6170	Les amis au même endroit
+6171	Tout en haut de l’accueil : classement, duels, équipes et compagnons de tes amis.
+6172	Compteur de pompes
+6173	Téléphone au sol, touche avec le nez.
+6174	Une petite mission et des pièces chaque jour.
+6175	5 km, 30 pompes, traction ou muscle-up.
+6176	Trier et masquer les cartes.
+6177	Accessoires pour ton compagnon
+6178	Chapeaux, lunettes et chambres contre tes pièces.
+6179	encore {} h
+6180	encore {} min
+6181	Pompes · encore {} h
+6182	Pompes · encore {} min
+6183	Pompes · terminé
+6184	Squats · encore {} h
+6185	Squats · encore {} min
+6186	Squats · terminé
+6187	Gainage · encore {} h
+6188	Gainage · encore {} min
+6189	Gainage · terminé
+6190	Crunchs · encore {} h
+6191	Crunchs · encore {} min
+6192	Crunchs · terminé
+6193	Courir 5 km · Semaine {}, séance {}
+6194	Programme commencé : Courir 5 km
+6195	Programme réussi : Courir 5 km
+6196	30 pompes · Semaine {}, séance {}
+6197	Programme commencé : 30 pompes
+6198	Programme réussi : 30 pompes
+6199	Première traction · Semaine {}, séance {}
+6200	Programme commencé : Première traction
+6201	Programme réussi : Première traction
+6202	Premier muscle-up · Semaine {}, séance {}
+6203	Programme commencé : Premier muscle-up
+6204	Programme réussi : Premier muscle-up
+6205	Afficher Coach
+6206	Déplacer Coach. Utilise les flèches du clavier.
+6207	Afficher Entraînement et calories
+6208	Déplacer Entraînement et calories. Utilise les flèches du clavier.
+6209	Afficher Mon programme
+6210	Déplacer Mon programme. Utilise les flèches du clavier.
+6211	Afficher Sommeil
+6212	Déplacer Sommeil. Utilise les flèches du clavier.
+6213	Afficher Amis
+6214	Déplacer Amis. Utilise les flèches du clavier.
+6215	Afficher Compagnon
+6216	Déplacer Compagnon. Utilise les flèches du clavier.
+6217	Afficher Boss de la semaine
+6218	Déplacer Boss de la semaine. Utilise les flèches du clavier.
+6219	Afficher Défi du Nouvel An
+6220	Déplacer Défi du Nouvel An. Utilise les flèches du clavier.
+6221	Afficher Repas
+6222	Déplacer Repas. Utilise les flèches du clavier.
+6223	Afficher Cette semaine
+6224	Déplacer Cette semaine. Utilise les flèches du clavier.
+6225	Afficher Mission de la semaine
+6226	Déplacer Mission de la semaine. Utilise les flèches du clavier.
+6227	Afficher Habitudes
+6228	Déplacer Habitudes. Utilise les flèches du clavier.
+6229	Afficher Compléments
+6230	Déplacer Compléments. Utilise les flèches du clavier.
+6231	Afficher Surprise du jour
+6232	Déplacer Surprise du jour. Utilise les flèches du clavier.
+6233	Les lunettes de soleil sont à toi
+6234	La fleur est à toi
+6235	L’écharpe est à toi
+6236	Le casque audio est à toi
+6237	Le chapeau de fête est à toi
+6238	Le chapeau de magicien est à toi
+6239	La plage est à toi
+6240	La chambre est à toi
+6241	L’espace est à toi
+6242	3 minutes avec personnage et voix
+6243	Plus d’analyses
+6244	Plus d’objectifs
+6245	Plus de bilans
+6246	Plus de recettes
+6247	Plus de produits
+6248	Tous les badges
+6249	Choisir une section
+6250	Encore pour aujourd’hui
+6251	Corps entier pour débuter
+6252	Aujourd’hui, tu récupères. Une marche te fait du bien.
+6253	Ton programme de départ
+6254	Lundi, mercredi et vendredi, tu entraînes tout ton corps, sans matériel. Quand tu te sens à l’aise, choisis un autre programme plus haut.
+6255	Trop dur ? Fais-les sur les genoux ou contre un mur.
+6256	Rangé
+6257	Accueil plus court, entraînement par thème et anciennes analyses derrière un seul bouton. Rien n’est perdu.
+6258	Début facile
+6259	Les nouveaux commencent avec un programme simple pour le corps entier.
+6260	Beaucoup plus fluide
+6261	Toutes les animations passent maintenant par la puce graphique. Ça économise aussi la batterie.
+6262	Emporte tes séances
+6263	Reprends tes séances passées depuis une autre appli. MFit connaît alors tout de suite tes charges et tes records.
+6264	Ouvre les réglages de l’autre appli et cherche
+6265	Enregistre le fichier CSV sur ton téléphone.
+6266	Choisis-le ici.
+6267	Choisir un fichier CSV
+6268	Plutôt coller du texte
+6269	Marche avec Hevy, Strong, FitNotes et d’autres applis qui exportent date, exercice, charge et répétitions. Le fichier reste sur ton appareil.
+6270	Le fichier est trop gros.
+6271	Coller du texte
+6272	Contenu du fichier CSV
+6273	Ce fichier est vide ou n’est pas un CSV.
+6274	MFit ne trouve aucune séance dans ce fichier. Prends l’export CSV avec toutes les séances.
+6275	Toutes ces séances sont déjà dans MFit.
+6276	Il n’y a pas de séances dans ce fichier.
+6277	Voici ce qu’on a trouvé
+6278	Charges dans le fichier
+6279	Kilogrammes
+6280	Livres (lbs)
+6281	Tes séries les plus lourdes
+6282	Tes exercices dans MFit
+6283	1 séance est déjà là et sera ignorée.
+6284	{} séances sont déjà là et seront ignorées.
+6285	1 ligne était incomplète.
+6286	{} lignes étaient incomplètes.
+6287	Tes entrées existantes restent telles quelles. Les pièces sont réservées aux séances faites dans MFit.
+6288	1 séance est maintenant dans MFit
+6289	{} séances sont maintenant dans MFit
+6290	Tes dernières charges sont prêtes pour ta prochaine séance.
+6291	MFit garde jusqu’à 4 000 entrées. Les plus anciennes n’ont plus de place.
+6292	Voir ma force
+6293	Annuler l’import
+6294	Import annulé
+6295	Venir d’une autre appli
+6296	Importer des séances de Hevy, Strong et autres
+6297	Importer des séances d’une autre appli
+6298	Importer des séances
+6299	Il y a mieux à faire
+6300	1 exercice
+6301	depuis {} semaines
+6302	depuis {} jours
+6303	depuis {} semaines à {}
+6304	depuis {} jours à {}
+6305	pas de nouveau record depuis {} semaines
+6306	pas de nouveau record depuis {} jours
+6307	sans nouveau record. {} séances depuis.
+6308	Il y a mieux à faire : {}
+6309	Maximum estimé avec charge et répétitions
+6310	Ce qui te freine sans doute
+6311	Trop peu de sommeil
+6312	Tu dors en moyenne {} heures ces derniers temps. Les muscles poussent la nuit, et 8 à 9 heures aident le plus.
+6313	Ton corps est fatigué
+6314	Tu t’entraînes depuis longtemps sans semaine légère. Après, les progrès reviennent souvent tout seuls.
+6315	Pas assez souvent
+6316	Plus de protéines
+6317	Tu es à {} g par jour en moyenne. Environ {} g te conviennent bien.
+6318	Toujours le même défi
+6319	Tu fais presque les mêmes répétitions depuis des semaines. Ton corps s’y est habitué.
+6320	C’est l’heure d’un nouveau défi
+6321	Ça arrive à tout le monde. Un petit changement suffit souvent.
+6322	Plus lourd, moins de répétitions
+6323	Plus léger, plus de répétitions
+6324	Même exercice, mais lent
+6325	Tenir moins longtemps, une série de plus
+6326	Lent et propre
+6327	Moins par série, une série de plus
+6328	Nouveau défi : plus lourd et plus court.
+6329	Nouveau défi : plus léger et plus long.
+6330	Descends en 3 secondes, marque une pause en bas.
+6331	Des séries plus courtes, en pleine tension.
+6332	Plus de séries, mais jamais jusqu’à ta limite.
+6333	Commencer une semaine légère
+6334	À la prochaine séance
+6335	Ça va, ne plus afficher
+6336	Si quelque chose fait mal, n’augmente pas et fais-toi examiner.
+6337	C’est noté. MFit te le proposera à ta prochaine séance.
+6338	Tu progresses à nouveau !
+6339	Le nouveau défi est lancé. Tiens encore 2 semaines.
+6340	À la prochaine séance : {}
+6341	Terminé
+6342	Ici, tu avances déjà.
+6343	Rien ne stagne en ce moment. Continue !
+6344	Débloquer une stagnation
+6345	Coller une recette
+6346	Copie une recette d’un message ou d’un site. MFit trouve les ingrédients et calcule les valeurs nutritionnelles.
+6347	Recette
+6348	Calculer les valeurs
+6349	Voir un exemple
+6350	Colle d’abord une recette.
+6351	Aucun ingrédient trouvé. Mets-en un par ligne, p. ex. 200 g de riz.
+6352	Modifier la recette
+6353	Ta recette
+6354	Pour
+6355	Total
+6356	Ajouter un ingrédient
+6357	Enregistrer la recette
+6358	Supprimer la recette
+6359	Modifier le texte
+6360	Valeurs moyennes par portion. Riz, pâtes et viande comptent crus. En cas d’allergie, fie-toi toujours à l’emballage.
+6361	À vérifier
+6362	Pas encore d’ingrédients.
+6363	Pas reconnu :
+6364	Presque sans calories :
+6365	Recette supprimée
+6366	Recette enregistrée
+6367	Saisis au moins un ingrédient avec une quantité.
+6368	Tu peux enregistrer jusqu’à 60 recettes à toi.
+6369	Choisir un aliment
+6370	Rien trouvé. Essaie un autre mot.
+6371	Mes recettes
+6372	Colle une recette sous forme de texte. MFit calcule calories et protéines.
+6373	Coller une recette en texte
+6374	Prépare tout comme l’indique ta recette.
+6375	Pâtes au poulet et aux tomates
+6376	Pour 2 portions, 25 min
+6377	Ingrédients :
+6378	200 g de penne
+6379	300 g de blanc de poulet
+6380	1 boîte de tomates concassées
+6381	1 oignon
+6382	2 gousses d’ail
+6383	1 c. à s. d’huile d’olive
+6384	30 g de parmesan râpé
+6385	Sel, poivre, basilic
+6386	Préparation :
+6387	1. Fais cuire les penne selon le paquet.
+6388	2. Coupe le poulet en dés et cuis-le jusqu’à ce qu’il ne soit plus rose à l’intérieur.
+6389	3. Fais revenir aussi l’oignon et l’ail, ajoute les tomates et laisse mijoter 10 minutes.
+6390	4. Mélange avec les penne et parsème de parmesan.
+6391	Mode entraîneur
+6392	Écris un programme d’entraînement pour un ami. S’il est d’accord, tu vois s’il le suit.
+6393	Envoyer un programme
+6394	Nouveau programme pour toi
+6395	De
+6396	Un programme pour toi
+6397	t’envoie un programme
+6398	voit alors quand tu fais ces séances, combien de séries et combien de temps. Rien d’autre. Tu peux désactiver ça à tout moment.
+6399	Accepter le programme
+6400	Ce programme vient d’un ami, pas d’un médecin. Arrête si quelque chose fait mal.
+6401	Le programme est maintenant sur ta page Entraînement.
+6402	Ton programme
+6403	Déjà fait
+6404	Date, séries et durée de ces séances. Rien d’autre.
+6405	Enregistrer comme modèles
+6406	Arrêter le programme
+6407	Programme arrêté
+6408	Partagé
+6409	N’est plus partagé
+6410	1 modèle enregistré
+6411	{} modèles enregistrés
+6412	Pas encore de séance de ce programme.
+6413	Fait cette semaine
+6414	Accepté, progrès privés
+6415	A arrêté ou refusé le programme
+6416	En attente de réponse
+6417	Partage ses progrès avec toi
+6418	A accepté, les progrès restent privés
+6419	N’a pas encore répondu
+6420	Envoyer un nouveau programme
+6421	Retirer le programme
+6422	Retirer de la liste
+6423	Mon plan de la semaine
+6424	Quelles séances ton ami doit-il faire ? Choisis-en jusqu’à 7.
+6425	Créer une nouvelle séance
+6426	Suivant ({})
+6427	Nom du programme
+6428	p. ex. 4 semaines de bases
+6429	Jours de la semaine
+6430	Facultatif : touche un jour pour chaque séance.
+6431	p. ex. Soigne ta technique !
+6432	À qui ?
+6433	Il n’y a encore personne dans ton groupe. Un lien marche aussi sans groupe.
+6434	Envoyer par lien
+6435	Le programme est chiffré sur ton téléphone. Seul ton ami peut le lire.
+6436	7 séances au maximum.
+6437	Enregistre la séance comme modèle. Tu pourras ensuite la choisir ici.
+6438	Choisis d’abord un ami.
+6439	Le programme est en route
+6440	Le programme est trop gros pour un lien. Prends moins de séances.
+6441	Je t’ai fait un programme d’entraînement :
+6442	Ce lien ne marche pas. Copie le lien en entier.
+6443	« Ne rien envoyer » est activé. Envoie le programme par lien.
+6444	Pas de connexion pour le moment. Réessaie plus tard.
+6445	Ton ami doit ouvrir MFit une fois pour avoir la nouvelle version.
+6446	Il faut être dans le même groupe pour ça.
+6447	Ça n’a pas marché. Réessaie plus tard.
+6448	Envoyer un programme à un ami
+6449	Changer facilement
+6450	Reprends tes séances de Hevy, Strong et d’autres applis.
+6451	MFit remarque quand un exercice stagne et te dit ce qui aide.
+6452	Colle une recette, lis les valeurs nutritionnelles.
+6453	Envoie un programme à tes amis. Avec leur accord, tu vois leurs progrès.
+6454	· 1 jour d’entraînement ces 4 dernières semaines.
+6455	· {} jours d’entraînement ces 4 dernières semaines.
+6456	Deux fois par semaine marche en général mieux.
+6457	Regarde MFit : entraînement, repas et amis dans une seule appli.
+6458	Recommander MFit
+6459	Une page pour tous ceux qui ne connaissent pas encore MFit
+6460	Ton objectif du jour
+6461	Prendre la recommandation
+6462	Avant 18 ans, ça dépend de combien tu manges. Environ {} g par jour te conviennent.
+6463	Pour les adultes, au moins 30 g par jour sont recommandés.
+6464	Dans tes repas aujourd’hui
+6465	Bonnes sources
+6466	Bon à savoir
+6467	Les fibres rassasient plus longtemps et sont bonnes pour l’intestin et le cœur.
+6468	Si tu en mangeais peu jusqu’ici, augmente lentement et bois assez. Sinon, ton ventre peut protester.
+6469	En cas de maladie intestinale ou après une opération, demande d’abord à ton médecin.
+6470	Encore {} g jusqu’à l’objectif
+6471	de fibres par jour
+6472	Maintenant à côté des protéines, glucides et lipides. Touche pour voir ton objectif.
+6473	Marques de magasin
+6474	La liste de produits charge encore. Touche à nouveau dans un instant.
+6475	Billa, Spar, Hofer, Lidl et Penny : tu les trouves sous « Tout » quand tu notes un aliment.
+6476	Maintenant aussi en espagnol
+6477	Toute l’appli parle espagnol. Tu peux changer dans les réglages.
+6478	Nouveaux personnages 3D
+6479	Peau naturelle, cheveux, baskets et muscles plus nets, dans chaque exercice.

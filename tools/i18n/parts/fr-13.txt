@@ -1,0 +1,440 @@
+5611	Cloud chiffré
+5612	Toi seul peux ouvrir ta sauvegarde.
+5613	Un interrupteur et MFit ne parle plus à aucun serveur.
+5614	Classement entre amis
+5615	Qui s’entraîne le plus cette semaine ?
+5616	30 petites missions à partir du 1er janvier.
+5617	Scanner un emballage de complément
+5618	Prends une photo, MFit calcule les comprimés.
+5619	Signaler un problème
+5620	Écris brièvement ce qui ne marche pas. MFit en fait un message. Envoie-le à la personne qui t’a donné l’appli.
+5621	Que s’est-il passé ?
+5622	p. ex. Rien ne se passe quand je touche Démarrer.
+5623	Ceci est envoyé avec
+5624	Pas d’entrées, pas de nom, pas d’e-mail.
+5625	Envoyer le message
+5626	Une capture d’écran aide beaucoup.
+5627	Écris brièvement ce qui s’est passé.
+5628	La copie ne marche pas ici. Fais une capture d’écran.
+5629	Appeler le contact d’urgence
+5630	Allergies
+5631	Médicaments
+5632	Maladies et remarques
+5633	Numéro d’urgence dans toute l’Europe
+5634	Ambulance en Autriche
+5635	Dans le doute, appelle toujours. Cette fiche n’est visible que si ton téléphone est déverrouillé. Note aussi tout dans la
+5636	Fiche médicale
+5637	de ton iPhone (app Santé). Les secours peuvent l’ouvrir même si le téléphone est verrouillé.
+5638	Remplis seulement ce qui compte. Ça reste sur ton téléphone.
+5639	Ton nom
+5640	Qui faut-il appeler ?
+5641	p. ex. Maman
+5642	Numéro de téléphone
+5643	p. ex. noix, piqûre d’abeille
+5644	p. ex. inhalateur pour l’asthme
+5645	p. ex. asthme
+5646	Le numéro de téléphone n’est pas encore bon.
+5647	Fiche d’urgence enregistrée
+5648	Moins de séries, mêmes exercices. Retour à la normale lundi.
+5649	C’est l’heure d’une semaine légère ?
+5650	Tu t’es entraîné à fond 5 semaines de suite. Une semaine plus calme laisse ton corps rattraper.
+5651	Tes check-ins sont bas depuis des jours. Lève un peu le pied cette semaine.
+5652	Oui, volontiers
+5653	Bonne idée. MFit réduit tes séries cette semaine.
+5654	Tu es en semaine légère. Tu pourras augmenter ensuite.
+5655	Crampes
+5656	Fatigue
+5657	Mal de tête
+5658	Irritable
+5659	Beaucoup d’énergie
+5660	Jour {}
+5661	Note quand tes règles commencent et comment tu te sens. Avec le temps, tu verras ton propre rythme.
+5662	Reste sur ton téléphone
+5663	Les amis et le rapport pour le coach n’en voient rien.
+5664	Ne convient pas à la contraception
+5665	Ni pour tomber enceinte. C’est beaucoup trop imprécis pour ça.
+5666	Activer
+5667	Jour {} de ton cycle
+5668	Depuis {}
+5669	Saisis quand tes dernières règles ont commencé.
+5670	Aucune entrée depuis plus de 3 mois
+5671	Si tes règles s’absentent aussi longtemps, va voir un médecin. Beaucoup d’entraînement et trop peu de nourriture peuvent en être une raison.
+5672	Jusqu’ici, c’était environ {} jours. Après quelques mois, ce sera plus précis.
+5673	Ton cycle dure en général {} à {} jours. Tes prochaines règles viendront à peu près entre {} et {}.
+5674	Règles commencées aujourd’hui
+5675	Ou un autre jour
+5676	Comment ça va aujourd’hui ?
+5677	Tu peux t’entraîner dans chaque phase, selon ce qui te fait du bien. En cas de très fortes douleurs ou de saignements très abondants, parles-en à un médecin. Ce journal ne convient pas à la contraception.
+5678	Désactiver et tout supprimer
+5679	Choisis une date jusqu’à aujourd’hui.
+5680	Il y a déjà une entrée à cette période.
+5681	Entrée supprimée
+5682	Supprimer toutes les entrées du journal du cycle ?
+5683	L’accueil montre alors seulement ta journée, tes repas, ton entraînement et ton eau. Tout le reste est toujours là, touche « Afficher plus ».
+5684	Accueil simple activé
+5685	Tu vois à nouveau tout
+5686	Afficher moins
+5687	Aide et infos pratiques
+5688	Petite visite de l’appli
+5689	Revoir le premier démarrage
+5690	Objectif de la semaine atteint !
+5691	séances cette semaine
+5692	Bienvenue
+5693	Éclair
+5694	Cadeau de bienvenue
+5695	Sauvegarder automatiquement chaque semaine
+5696	Dernière sauvegarde : {}
+5697	En pause : un autre téléphone a fait la dernière sauvegarde. Charge d’abord les données du cloud ou sauvegarde une fois à la main.
+5698	En pause : ce téléphone contient beaucoup moins de données que la dernière sauvegarde. Sauvegarde une fois à la main si c’est normal.
+5699	La sauvegarde automatique est en pause.
+5700	Sauvegarder automatiquement ? Une fois par semaine, MFit envoie alors toutes tes entrées, données de santé comprises, chiffrées vers ton compte. Tu peux désactiver ça à tout moment.
+5701	Seulement si tu la lances ou actives l’automatique
+5702	Léger
+5703	Fort
+5704	Notifications
+5705	MFit te rappelle de manger, de boire et de noter. Même quand l’appli est fermée.
+5706	Ajoute-la d’abord à ton écran d’accueil
+5707	Sur iPhone, les notifications ne marchent que si MFit est installé comme appli. Il te faut iOS 16.4 ou plus récent.
+5708	Comment faire
+5709	Les notifications sont activées
+5710	Activer les notifications
+5711	{} par jour
+5712	Ton téléphone va te demander l’autorisation.
+5713	À quelle fréquence ?
+5714	Peu · {}
+5715	Normal · {}
+5716	Souvent · {}
+5717	Tout noté ?
+5718	Heure du petit-déjeuner
+5719	Heure du déjeuner
+5720	Heure du dîner
+5721	Heure de l’en-cas
+5722	Heure pour boire
+5723	Heure de l’entraînement
+5724	Heure pour « Tout noté ? »
+5725	Ajouter un rappel
+5726	Envoyer un message test
+5727	Si tu as déjà noté quelque chose, le message te félicite juste brièvement. Ton téléphone le vérifie lui-même. Le serveur ne connaît que les heures.
+5728	Ça n’a pas marché.
+5729	Désactive les notifications, puis réactive-les.
+5730	C’est envoyé. Le message arrive dans un instant.
+5731	Cet appareil n’est pas enregistré.
+5732	Attends une minute.
+5733	Les heures n’ont pas pu être envoyées. Vérifie ta connexion.
+5734	Rappel retiré
+5735	Déjà pris ton petit-déj ? Note-le vite.
+5736	C’est l’heure du déjeuner. Note-le après.
+5737	Envie d’un en-cas ?
+5738	C’est l’heure du dîner. Note-le après.
+5739	Bois un verre d’eau.
+5740	Il manque quelque chose dans le journal du jour ?
+5741	Prêt pour ta séance ? Dix minutes suffisent aussi.
+5742	Juste 10 minutes
+5743	Pas le temps ? Juste 10 minutes
+5744	5 exercices, 2 tours, sans matériel. Et c’est fini.
+5745	Tout en douceur
+5746	Autres exercices
+5747	Fais-le aussi facile que tu veux. Arrête si quelque chose fait mal.
+5748	Une pause est meilleure pour toi aujourd’hui.
+5749	10 minutes : corps entier
+5750	10 minutes : haut du corps
+5751	10 minutes : jambes
+5752	10 minutes : abdos
+5753	10 minutes : tout en douceur
+5754	Ton joker
+5755	{} jour de suite
+5756	{} jours de suite
+5757	Si tu oublies un jour, le joker sauve tes jours de suite. Il marche une fois par semaine et jamais deux fois d’affilée.
+5758	Déjà utilisé cette semaine. Tu en auras un nouveau lundi.
+5759	Ton joker de la semaine est prêt.
+5760	Chaque jour avec une entrée compte. Un jour sans entraînement n’y change rien.
+5761	Ta séance a été déplacée cette semaine.
+5762	Tu as manqué une séance
+5763	Tu as manqué {} séances
+5764	Pas de souci. Voici comment la caser encore cette semaine :
+5765	Déplacer
+5766	Laisser comme ça
+5767	Séance déplacée
+5768	Reprise en douceur
+5769	Moins de séries et moins de charge pour aujourd’hui.
+5770	Moins de séries et moins de charge encore {} jours.
+5771	Content de te revoir !
+5772	Ta pause a duré {} jours. Commence un peu plus léger et tu retrouveras vite ton niveau. Après une fièvre, attends d’aller bien depuis quelques jours.
+5773	Reprendre doucement
+5774	Continuer normalement
+5775	La reprise en douceur est activée
+5776	Autorise le collage. Ou tape le nombre.
+5777	Il n’y a pas de nombre de pas dans le presse-papiers.
+5778	{} pas collés
+5779	Coller depuis le presse-papiers
+5780	iPhone : tes pas d’une seule touche
+5781	Pas de ton iPhone
+5782	Une appli web n’a pas le droit de lire Apple Santé. Avec l’app Raccourcis, ça reste rapide. Tu ne la configures qu’une fois.
+5783	Ouvre « Raccourcis » et touche +.
+5784	Cherche « Santé » et choisis l’action qui recherche des échantillons.
+5785	Règle le type sur « Pas », la date de début sur « aujourd’hui » et regroupe par jour.
+5786	Ajoute l’action « Copier dans le presse-papiers ».
+5787	Nomme le raccourci « Pas » et ajoute-le à ton écran d’accueil.
+5788	Ensuite :
+5789	Touche le raccourci, ouvre MFit et touche « Coller » dans tes pas.
+5790	Les actions ont des noms un peu différents selon ta version d’iOS. MFit ne reçoit que le nombre que tu colles.
+5791	Aller aux pas
+5792	Monstre du canapé
+5793	Il veut que tu restes assis.
+5794	Dragon du snooze
+5795	Encore cinq minutes, dit-il. Depuis des années.
+5796	Pieuvre aux excuses
+5797	Huit bras et une excuse dans chacun.
+5798	Grognon le nuage de pluie
+5799	On ne peut pas sortir par ce temps.
+5800	Avaleur d’écrans
+5801	Encore une petite vidéo. Ou vingt.
+5802	Chaussette qui pue
+5803	Si tu ne la portes pas, elle grandit.
+5804	Golem du lundi
+5805	Lourd, gris et toujours là trop tôt.
+5806	Gobelin à biscuits
+5807	Il vole ta motivation, pas tes biscuits.
+5808	Vaincu ! Le prochain arrive lundi.
+5809	Points de vie : {} sur {}
+5810	{} points de vie sur {}
+5811	Coups cette semaine
+5812	Chaque jour d’entraînement frappe pour 8, chaque série pour 1. À partir du 6e jour, les jours ne comptent plus. Le repos en fait partie.
+5813	S’entraîner maintenant
+5814	Inviter des amis
+5815	Boss vaincu
+5816	Boss de la semaine
+5817	Combat de boss
+5818	Aurore boréale
+5819	Soleil du soir
+5820	Océan
+5821	Étoiles
+5822	Printemps
+5823	Feu
+5824	Forêt
+5825	Nuit
+5826	Chewing-gum
+5827	Héros d’or
+5828	De la boutique
+5829	Il te faut encore {} pièces. Continue à t’entraîner !
+5830	Feu est à toi maintenant
+5831	Glace est à toi maintenant
+5832	Forêt est à toi maintenant
+5833	Nuit est à toi maintenant
+5834	Chewing-gum est à toi maintenant
+5835	Héros d’or est à toi maintenant
+5836	Aurore boréale est à toi maintenant
+5837	Soleil du soir est à toi maintenant
+5838	Océan est à toi maintenant
+5839	Étoiles est à toi maintenant
+5840	Printemps est à toi maintenant
+5841	Tenues pour ton personnage
+5842	Arrière-plans
+5843	10 pièces par jour d’entraînement, 20 par semaine complète, 15 par badge, 40 par boss. Il n’y a pas d’argent réel ici.
+5844	pièces
+5845	Touche encore
+5846	Pièces · Boutique
+5847	Salle des trophées
+5848	Touche un trophée. Glisse pour tourner.
+5849	Après ta première séance, il y aura quelque chose ici.
+5850	Nouveau record !
+5851	Avant : {} kg
+5852	Avant : {} rép.
+5853	Avant : {} s
+5854	Premier boss
+5855	10 boss
+5856	boss
+5857	boss
+5858	Pense à manger, boire et noter plusieurs fois par jour. Tu choisis les heures.
+5859	Une séance courte sans matériel quand le temps presse.
+5860	Un nouvel adversaire chaque semaine. En solo ou entre amis.
+5861	Pièces et boutique
+5862	Entraîne-toi et obtiens tenues et arrière-plans.
+5863	Tes badges en 3D.
+5864	Ton mois en vidéo
+5865	À la dernière page du bilan du mois.
+5866	Joker des jours de suite
+5867	En vidéo
+5868	Ta vidéo est en préparation. Garde l’appli ouverte un instant.
+5869	Terminé ! La vidéo est seulement sur ton téléphone.
+5870	Partager la vidéo
+5871	Vidéo enregistrée
+5872	La vidéo n’a pas pu être partagée.
+5873	Ton téléphone ne peut pas créer la vidéo. Prends plutôt l’image.
+5874	Pour les notifications, le serveur enregistre le type et l’heure de tes rappels, la langue et l’adresse de l’appareil.
+5875	Choisir
+5876	Rappel du petit-déjeuner
+5877	Retirer le petit-déjeuner
+5878	Rappel du déjeuner
+5879	Retirer le déjeuner
+5880	Rappel de l’en-cas
+5881	Retirer l’en-cas
+5882	Rappel du dîner
+5883	Retirer le dîner
+5884	Rappel pour boire
+5885	Retirer « Boire »
+5886	Rappel « Tout noté ? »
+5887	Retirer « Tout noté ? »
+5888	Rappel d’entraînement
+5889	Retirer l’entraînement
+5890	Look de saison
+5891	Automatique
+5892	Été
+5893	Automne
+5894	Hiver
+5895	Tout pousse. Toi aussi.
+5896	Ouvre la fenêtre, fais entrer l’air frais, c’est parti.
+5897	Le soleil est de la partie. Et toi ?
+5898	Aujourd’hui serait un bon jour pour aller dehors.
+5899	Bois assez et cherche l’ombre.
+5900	Entraîne-toi tôt ou tard, repose-toi à midi.
+5901	Du soleil sur le visage, de la force dans les bras.
+5902	La glace est deux fois meilleure après l’entraînement.
+5903	Les feuilles tombent, pas ta régularité.
+5904	Dehors, tout prend des couleurs. Va te promener.
+5905	Le cocooning, c’est bien. Un peu d’exercice avant, c’est mieux.
+5906	La pluie, c’est juste un entraînement avec douche.
+5907	Joyeuses Pâques
+5908	Joyeux Halloween
+5909	Des looks pour chaque saison
+5910	Printemps, été et automne arrivent tout seuls. Ou choisis dans les réglages.
+5911	Ton compagnon
+5912	Une petite créature qui grandit à chaque jour d’entraînement.
+5913	Choisis un œuf. Ton compagnon grandit à chaque jour d’entraînement. Pendant les pauses, il t’attend avec joie et ne tombe jamais malade.
+5914	Prendre cet œuf
+5915	Il bouge !
+5916	Touche l’œuf
+5917	Touche l’œuf trois fois.
+5918	Encore deux fois !
+5919	Encore une fois !
+5920	Comment va-t-il s’appeler ?
+5921	Dire bonjour
+5922	Caresser
+5923	Bébé
+5924	Petit bout
+5925	Filou
+5926	Sportif
+5927	Champion
+5928	Légende
+5929	Bandeau
+5930	Cape
+5931	Couronne
+5932	Éclos
+5933	{} jours
+5934	Vous êtes arrivés au sommet. Quelle équipe !
+5935	Comment il grandit
+5936	Nom et apparence
+5937	Seuls les jours d’entraînement comptent, pas la nourriture ni le poids. Les pauses ne le dérangent pas.
+5938	Chut … il dort.
+5939	Afficher sur l’accueil
+5940	Un œuf bouge !
+5941	Adopte ton compagnon
+5942	Il dort profondément. Toi aussi bientôt ?
+5943	Super ! Cette séance nous a fait du bien à tous les deux.
+5944	On est de super humeur aujourd’hui !
+5945	Tu le sens ? On grandit.
+5946	Content de te voir !
+5947	Les jours de repos servent à grandir.
+5948	J’attends avec plaisir. Dis-moi quand tu commences.
+5949	C’est plus drôle ensemble.
+5950	Quelques squats ? Ou un câlin ?
+5951	{} a grandi !
+5952	Encore 1 jour d’entraînement avant Petit bout
+5953	Encore {} jours d’entraînement avant Petit bout
+5954	Encore 1 jour d’entraînement avant Filou
+5955	Encore {} jours d’entraînement avant Filou
+5956	Encore 1 jour d’entraînement avant Sportif
+5957	Encore {} jours d’entraînement avant Sportif
+5958	Encore 1 jour d’entraînement avant Champion
+5959	Encore {} jours d’entraînement avant Champion
+5960	Encore 1 jour d’entraînement avant Légende
+5961	Encore {} jours d’entraînement avant Légende
+5962	Pour débuter
+5963	Mixte
+5964	Force maximale
+5965	Devenir plus athlétique
+5966	En meilleure forme
+5967	Énergétique
+5968	p. ex. squat
+5969	Chercher dans les favoris
+5970	Chercher …
+5971	Prise de muscle lente
+5972	Force et silhouette
+5973	Poids (adapté à l’âge)
+5974	La barre du haut et toutes les cases
+5975	Rangé : plus rien ne dépasse, les textes sont plus courts.
+5976	Amis, nouveautés
+5977	Personnaliser l’accueil
+5978	Fais glisser les cartes par la poignée pour changer l’ordre. Sans coche, elles sont masquées.
+5979	Revenir à l’original
+5980	Toujours là
+5981	Entraînement et calories
+5982	Mon programme
+5983	Compagnon
+5984	Économie de batterie
+5985	Pas de neige, pas d’animations et moins d’ombres. Ça aide aussi les vieux téléphones.
+5986	L’économie de batterie est activée
+5987	L’économie de batterie est désactivée
+5988	Comment as-tu dormi ?
+5989	Ton sommeil
+5990	Moyen
+5991	Mal
+5992	Vas-y plus doucement aujourd’hui. Te coucher plus tôt ce soir aide le plus.
+5993	Ça marche vraiment bien !
+5994	Une heure de coucher fixe facilite les choses.
+5995	MFit te rappelle d’aller au lit et te demande le matin comment tu as dormi.
+5996	Rappel du soir
+5997	Désactiver le rappel de sommeil
+5998	Les ados ont en général besoin de 8 à 10 heures de sommeil, les adultes de 7 à 9.
+5999	Choisis une heure.
+6000	Rappel de sommeil à {}
+6001	Enregistré. Active maintenant les notifications.
+6002	Le rappel de sommeil est désactivé
+6003	C’est l’heure d’aller au lit. Pose ton téléphone et dors bien.
+6004	Heure du coucher
+6005	Rappel de sommeil
+6006	Retirer le sommeil
+6007	Duel
+6008	24 heures
+6009	Défie un ami. Celui qui en fait plus en 24 heures gagne 25 pièces.
+6010	Défier un ami
+6011	te défie
+6012	Tu as gagné !
+6013	Ton ami était plus fort
+6014	Égalité
+6015	Terminé sans résultat
+6016	À toi de jouer
+6017	En attente du résultat
+6018	Accepter
+6019	Non, merci
+6020	Duel gagné !
+6021	Invite d’abord un ami dans ton groupe.
+6022	Qui ?
+6023	Défier
+6024	Vous avez tous les deux 24 heures et un seul essai. La qualité compte plus que la quantité. Arrête si ça fait mal.
+6025	Tu as déjà un duel avec cet ami.
+6026	Défi envoyé. Maintenant, à toi.
+6027	Ton résultat compte : {} rép.
+6028	Ton résultat compte : {} s
+6029	Équipe contre équipe
+6030	À partir de 3 personnes, MFit partage ton groupe en deux équipes chaque semaine.
+6031	⚡ Éclair
+6032	🌩️ Tonnerre
+6033	C’est la moyenne des points de l’équipe qui compte. Il y a de nouvelles équipes le lundi.
+6034	Vos compagnons
+6035	Entraîne-toi entre amis
+6036	Crée un groupe ou colle une invitation
+6037	Invite tes amis
+6038	Il n’y a encore que toi dans le groupe
+6039	J’ai une invitation
+6040	Surnom, jours d’entraînement, minutes, séries, jours de suite, niveau, compagnon, duels et tes dernières séances
+6041	Pose le téléphone sous ton visage. En bas de chaque répétition, touche l’écran avec le nez.
+6042	Tiens le téléphone devant toi et touche en bas de chaque squat.
+6043	Touche pour démarrer, et encore quand tu arrêtes.
+6044	Tiens le téléphone devant toi et touche en haut de chaque répétition.
+6045	Compteur
+6046	Compter à voix haute
+6047	Ton record : {} rép.
+6048	Ton record : {} s
+6049	Fais-en seulement autant que tu peux faire proprement.
+6050	Touche ici
