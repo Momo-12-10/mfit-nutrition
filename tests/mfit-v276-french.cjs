@@ -1,4 +1,4 @@
-// v275: the coach understands and answers French, emergencies come first, recipes, search, plurals and the voice work in French
+// v276: the coach understands and answers French, emergencies come first, recipes, search, plurals and the voice work in French
 const {chromium}=require('playwright');const http=require('http'),fs=require('fs'),path=require('path'),assert=require('assert');const root=path.join(__dirname,'..'),mime={'.html':'text/html','.js':'text/javascript','.css':'text/css'};
 const srv=http.createServer((q,r)=>{let p=decodeURIComponent(new URL(q.url,'http://x').pathname);if(p==='/')p='/index.html';fs.readFile(root+p,(e,b)=>{if(e){r.writeHead(404);return r.end()}r.writeHead(200,{'Content-Type':mime[path.extname(p)]||'application/octet-stream'});r.end(b)})});
 const V=/const VERSION='(\d+)'/.exec(fs.readFileSync(root+'/sw.js','utf8'))[1];
@@ -24,5 +24,5 @@ for(const [d,f] of [['1 Übung','1 exercice'],['3 Übungen','3 exercices'],['4 T
 assert.match(await p.evaluate(()=>mfitFoods.search('oeuf',5).map(x=>x.name).join()),/Ei/);
 /* a French phone voice is used */
 const said=await p.evaluate(()=>new Promise(r=>{mfitVoice.setCfg({v:'handy'});const S=window.speechSynthesis;S.getVoices=()=>[{lang:'fr-CA',name:'a',voiceURI:'a',localService:true},{lang:'fr-FR',name:'b',voiceURI:'b',localService:true}];S.speak=u=>r([u.text,u.lang]);window.SpeechSynthesisUtterance=function(t){return {text:t}};mfitSession.tools.testVoice(()=>{});setTimeout(()=>r(['nothing','']),3000)}));assert.match(said[0],/coach/);assert.equal(said[1],'fr-FR');
-assert.deepEqual(bad,[]);assert.deepEqual(errors,[]);console.log('v275 french ok');}finally{await b.close();srv.close();}
+assert.deepEqual(bad,[]);assert.deepEqual(errors,[]);console.log('v276 french ok');}finally{await b.close();srv.close();}
 })().catch(e=>{console.error(e);process.exit(1)});

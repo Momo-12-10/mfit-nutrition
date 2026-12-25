@@ -9,7 +9,7 @@ const cfg=()=>{let c={};try{c=JSON.parse(localStorage.getItem(KEY))||{}}catch(e)
 const setCfg=o=>{try{localStorage.setItem(KEY,JSON.stringify({...cfg(),...o}))}catch(e){}};
 const norm=t=>String(t).toLowerCase().replace(/[’']/g,'').replace(/[^0-9a-zäöüß]+/g,' ').trim();
 /* pack = 8 digits, index, sound frames of 24 ms */
-function load(){const l=LG();return packs[l]?.p||(packs[l]={p:fetch('./data/voice/'+l+'.bin?v=275').then(r=>{if(!r.ok)throw Error('voice');return r.arrayBuffer();}).then(b=>{const u=new Uint8Array(b),n=Number(new TextDecoder().decode(u.subarray(0,8)));packs[l].ix=JSON.parse(new TextDecoder().decode(u.subarray(8,8+n)));packs[l].u=u.subarray(8+n);return true;}).catch(e=>{delete packs[l];return false;})}).p;}
+function load(){const l=LG();return packs[l]?.p||(packs[l]={p:fetch('./data/voice/'+l+'.bin?v=276').then(r=>{if(!r.ok)throw Error('voice');return r.arrayBuffer();}).then(b=>{const u=new Uint8Array(b),n=Number(new TextDecoder().decode(u.subarray(0,8)));packs[l].ix=JSON.parse(new TextDecoder().decode(u.subarray(8,8+n)));packs[l].u=u.subarray(8+n);return true;}).catch(e=>{delete packs[l];return false;})}).p;}
 const pack=()=>{const p=packs[LG()];return p?.u?p:null;};
 /* longest known wording first; own exercise names become "your next exercise" */
 function keys(text){

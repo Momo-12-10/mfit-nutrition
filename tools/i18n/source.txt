@@ -6477,3 +6477,5 @@
 6477	The whole app speaks Spanish. You can switch in the settings.
 6478	New 3D figures	Neue 3D-Figuren
 6479	Natural skin, hair, trainers and clearer muscles, in every exercise.
+6480	Even better figures	Figuren noch schöner
+6481	New haircut, softer muscle colours and more accurate form, for example in the side plank.

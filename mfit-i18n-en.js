@@ -6054,5 +6054,7 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.en={
 "Jetzt auch auf Französisch":"Now in French too",
 "Die ganze App spricht Französisch. Umstellen kannst du sie in den Einstellungen.":"The whole app speaks French. You can switch in the settings.",
 "Neue 3D-Figuren":"New 3D figures",
-"Natürliche Haut, Frisur, Sportschuhe und klarere Muskeln, bei jeder Übung.":"Natural skin, hair, trainers and clearer muscles, in every exercise."
+"Natürliche Haut, Frisur, Sportschuhe und klarere Muskeln, bei jeder Übung.":"Natural skin, hair, trainers and clearer muscles, in every exercise.",
+"Figuren noch schöner":"Even better figures",
+"Neue Frisur, weichere Muskelfarben und genauere Haltung, zum Beispiel bei der Seitstütze.":"New haircut, softer muscle colours and more accurate form, for example in the side plank."
 };
