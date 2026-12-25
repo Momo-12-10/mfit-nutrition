@@ -1,0 +1,440 @@
+3501	Tus datos aparecen aquí cuando los registres.
+3502	Ver detalles ↗
+3503	CLAVES INTELIGENTES MFIT
+3504	Tu coach
+3505	Consejos según tus propios registros.
+3506	Tus registros se quedan en este dispositivo.
+3507	Abrir entreno ↗
+3508	DÍAS
+3509	Cada registro te ayuda a conocerte mejor.
+3510	DÍA ELEGIDO
+3511	CALORÍAS
+3512	Objetivo diario: 2.800 kcal
+3513	Objetivo: 150 g
+3514	PASOS
+3515	Objetivo diario: 8.000 pasos
+3516	MFit solo cuenta pasos cuando lo permites.
+3517	Azúcar de hoy
+3518	Azúcar añadido (estimación)
+3519	Azúcares libres, incl. miel/zumo (estimación)
+3520	Azúcar natural (calculado)
+3521	Guía: menos de 50 g de azúcares libres/añadidos
+3522	g es una guía aproximada para 2.000 kcal, no tu límite personal. Lo ideal es menos de 25 g de azúcares libres. El azúcar de la fruta entera y de la leche natural no cuenta como añadido, pero la miel y el zumo sí cuentan como azúcares libres. Los datos de los productos pueden variar.
+3523	Antes de entrenar: 1–3 horas antes, come algo que te siente bien, con carbohidratos y un poco de proteína.
+3524	Vitamina C
+3525	Vitamina D
+3526	Calcio
+3527	Hierro
+3528	Magnesio
+3529	Potasio
+3530	Zinc
+3531	Solo se suma lo que has registrado.
+3532	Aún no hay registros de agua.
+3533	Alimento o bebida
+3534	Valores nutricionales de tu cantidad
+3535	Calorías (kcal)
+3536	Proteína (g)
+3537	Carbohidratos (g)
+3538	Grasa (g)
+3539	Fibra, azúcar y cantidad de bebida
+3540	Fibra (g)
+3541	Azúcar total (g)
+3542	Azúcar añadido (g)
+3543	Vitamina C (mg)
+3544	Vitamina D (µg)
+3545	Calcio (mg)
+3546	Hierro (mg)
+3547	Magnesio (mg)
+3548	Potasio (mg)
+3549	Zinc (mg)
+3550	Vitamina B12 (µg)
+3551	Código de barras y tamaño
+3552	Código de barras (EAN)
+3553	Recordar
+3554	Los datos de productos vienen de Open Food Facts cuando están disponibles y pueden estar incompletos. En caso de duda, fíate del envase.
+3555	ESTUDIO DE COMIDA MFIT
+3556	Añadir producto propio
+3557	Productos
+3558	Precios aproximados para tamaños habituales. Elige tu supermercado y MFit calcula lo que cuesta tu compra. No son precios en tiempo real. Las ofertas, marcas y tamaños varían.
+3559	El total se basa en precios aproximados.
+3560	días de plan de comidas
+3561	Equilibrado y práctico
+3562	Más bajo en grasa
+3563	Más energía y grasa
+3564	Económico
+3565	comidas más grandes
+3566	toca para elegir
+3567	Lácteos / proteína de la leche
+3568	Lactosa (azúcar de la leche)
+3569	Gluten / celiaquía
+3570	Soja
+3571	Pescado
+3572	Marisco
+3573	Carne en general
+3574	Pollo / pavo
+3575	Ingredientes ricos en fructosa
+3576	Ingredientes ricos en histamina
+3577	Ingredientes ricos en FODMAP
+3578	Importante: es un filtro general para planes de comidas, no una dieta médica. La app no puede garantizar la seguridad si tienes diabetes, celiaquía, alergias o problemas con la histamina o los FODMAP. Habla con un médico o dietista sobre tu comida y tus carbohidratos.
+3579	LABORATORIO DE ENTRENO MFIT
+3580	Tu entreno. Un plan claro.
+3581	Crea tu plan semanal, encuentra los ejercicios adecuados y sigue tu progreso.
+3582	Crear plan semanal
+3583	Ver plan semanal
+3584	Guardar ejercicio propio
+3585	Ver historial
+3586	¿Qué tipo de entreno quieres?
+3587	Resistencia a la carga
+3588	Desarrollo de fuerza
+3589	Explosividad
+3590	Empezar y adaptarse
+3591	Combinación
+3592	un poco de todo
+3593	¿Qué quieres conseguir?
+3594	Ganar más músculo
+3595	Mejorar la fuerza-resistencia
+3596	Ser más atlético y explosivo
+3597	Mejorar la forma en general
+3598	¿Cuánto tiempo quieres darte?
+3599	En cuanto tenga sentido
+3600	Sesiones de fuerza por semana
+3601	División del entreno
+3602	Tren superior / tren inferior
+3603	Empuje / tirón / piernas
+3604	Material
+3605	Gimnasio
+3606	Máquinas y polea
+3607	Crear mi plan de 7 días
+3608	Nota de entreno
+3609	Un plan de 7 días no significa siete días duros. Tiene días de descanso a propósito. Sube paso a paso y mantén buena técnica. No pruebes tu repetición máxima a solas y haz ejercicios de salto solo si puedes caer con seguridad y tienes algo de supervisión.
+3610	BIBLIOTECA DE EJERCICIOS
+3611	Descubrir ejercicios
+3612	Elige un ejercicio, busca por músculo o guarda el tuyo.
+3613	ELIGE GRUPO MUSCULAR
+3614	Empieza por la zona del cuerpo y luego elige músculos concretos.
+3615	Crea tu propio ejercicio
+3616	Nombre del ejercicio
+3617	Grupo muscular principal
+3618	Abdominales / core
+3619	Banda elástica
+3620	Guardar ejercicio
+3621	Todas las imágenes y modelos 3D se han creado para MFit.
+3622	Toca un plan para elegir su primer ejercicio.
+3623	Superior
+3624	Las plantillas son un punto de partida. Cámbialas como quieras.
+3625	Series, últimos 7 días
+3626	Tus últimos pesos y mejores marcas.
+3627	Tus series de los últimos 7 días.
+3628	Registra tu sueño y lo descansado que te sientes. Es una guía, no una valoración médica.
+3629	Antes de entrenar (unas 1–3 horas): carbohidratos fáciles de digerir y algo de proteína. Después: una comida normal con proteína y carbohidratos. Adapta el momento y la cantidad a tu hambre, a lo que dura el entreno y a lo que te sienta bien.
+3630	CENTRO DE CONTROL MFIT
+3631	Los ajustes más importantes en un solo lugar.
+3632	Manejo y respuesta
+3633	Vibrar al acabar el temporizador
+3634	Si tu móvil y tu navegador lo permiten, MFit vibra un momento cuando acaba el descanso.
+3635	Reducir movimiento
+3636	Menos animaciones en la app.
+3637	Aumentar contraste
+3638	Más contraste, se lee mejor.
+3639	Texto más grande
+3640	Agranda los textos principales de la app.
+3641	Tus ajustes se guardan en este dispositivo.
+3642	SISTEMA MFIT
+3643	Estado e instalación de la app
+3644	Usa, revisa y actualiza MFit como app web.
+3645	Conexión
+3646	Comprobando…
+3647	Modo sin conexión
+3648	Instalación
+3649	App del navegador
+3650	Actualizar comprobación
+3651	MFit funciona en tu navegador. Para usarla como una app, añade la página a tu pantalla de inicio desde el menú del navegador.
+3652	Cargando comprobación del sistema…
+3653	La instalación depende de tu navegador y dispositivo. MFit es una app web en GitHub Pages, no una app de la App Store ni de Google Play.
+3654	Datos y control
+3655	Mira qué se guarda en este dispositivo y cómo hacer una copia.
+3656	Almacenamiento local
+3657	Modelo de datos
+3658	Este dispositivo
+3659	Comprobar almacenamiento
+3660	Borrar todos los datos locales de MFit
+3661	Descarga una copia antes de borrar. Esto solo borra los datos de MFit en este navegador de este dispositivo. Hay una cuenta MFit con copia manual en la nube, pero sin sincronización automática.
+3662	Acerca de MFit Performance
+3663	App web
+3664	MFit es una web que puedes instalar (PWA), todavía no una app de la App Store ni de Google Play.
+3665	Datos de productos
+3666	Contiene datos de
+3667	disponibles bajo la
+3668	Tus datos
+3669	Tu perfil, comida, entreno y progreso se guardan en este navegador. Hay una cuenta MFit con copia manual en la nube, pero sin sincronización automática.
+3670	Interfaces externas
+3671	La búsqueda de productos puede enviar códigos de barras y términos de búsqueda a Open Food Facts. El escáner de códigos está integrado. Las imágenes de recetas pueden cargarse desde otros servidores.
+3672	MFIT PERSONAL
+3673	Tu perfil
+3674	Tus datos personales, objetivos y tu propio progreso.
+3675	NUBE MFIT
+3676	Tu cuenta MFit
+3677	Inicia sesión para tener también una copia en tu cuenta privada en la nube.
+3678	Correo electrónico
+3679	Contraseña
+3680	¿Has olvidado la contraseña?
+3681	Consentimiento expreso para datos de salud
+3682	Acepto de forma voluntaria y expresa que los datos de salud que introduzco en MFit (p. ej., peso, nutrición, entreno, recuperación y molestias) se traten para las funciones de la app y que solo se guarden en mi cuenta de Supabase después de que yo mismo lo inicie. Puedo retirar este consentimiento para el futuro.
+3683	Tu nube MFit
+3684	Guardar en la nube
+3685	Cargar desde la nube
+3686	Cerrar sesión
+3687	Borrar la cuenta MFit para siempre
+3688	Elimina tu cuenta de Supabase y su copia en la nube. Los datos de este dispositivo se conservan de momento. No se puede deshacer.
+3689	Borrar cuenta y datos en la nube
+3690	La sincronización es manual por ahora, a propósito. Al restaurar se reemplazan los datos de MFit de este dispositivo, así que haz antes una copia si la necesitas.
+3691	Volumen limpio, ganar músculo despacio
+3692	Músculo y fuerza
+3693	Mantener peso
+3694	Recomposición, fuerza y composición corporal
+3695	Rendimiento deportivo y recuperación
+3696	Resistencia y energía
+3697	Enfoque en fuerza
+3698	Subir de peso / ganar músculo
+3699	Control de peso (solo con orientación adecuada para tu edad)
+3700	Introduce tus datos y calcula aproximadamente lo que necesitas.
+3701	Performance oscuro
+3702	Performance claro
+3703	Igual que mi móvil
+3704	CHECK-IN INTELIGENTE
+3705	Te avisa si para entonces has bebido menos de lo que querías.
+3706	Te avisa si aún no has registrado esa comida.
+3707	Peso actual (kg)
+3708	Sigue los cambios que la báscula no muestra.
+3709	Cintura (cm)
+3710	Pecho (cm)
+3711	Brazo (cm)
+3712	Muslo (cm)
+3713	Guardar medición
+3714	Últimas mediciones
+3715	Exportar CSV
+3716	Consejo: mídete en condiciones parecidas. Los valores sueltos suben y bajan y por sí solos no dicen nada de tu salud ni de tu forma física.
+3717	CENTRO DE PRIVACIDAD
+3718	Consulta y controla tus datos de MFit.
+3719	Tus datos pueden guardarse en este navegador o, si inicias sesión y haces la copia tú mismo, en tu cuenta privada de Supabase.
+3720	Cuenta MFit y nube
+3721	Inicias sesión mediante Supabase Authentication. Las copias en la nube solo se envían cuando tú las inicias. La sincronización es manual por ahora.
+3722	Servicios externos
+3723	Al buscar un código de barras, el número se envía a Open Food Facts. Las imágenes de recetas pueden cargarse desde otros servidores.
+3724	Tu control
+3725	Puedes guardar tus datos en un archivo, restaurarlos en este dispositivo o borrar todo lo que MFit ha guardado aquí.
+3726	Borrar datos locales de MFit
+3727	Elimina tus registros y ajustes de MFit de este navegador. Las copias que ya has exportado no se ven afectadas.
+3728	Nota: es un resumen técnico de cómo trata la app los datos ahora mismo, no asesoramiento legal ni una política de privacidad completa.
+3729	Restaurar última copia previa
+3730	La copia contiene tus registros de comida, agua, entreno, perfil y compra. No se envía a ningún servidor.
+3731	Manzana
+3732	Pera
+3733	Plátano
+3734	Naranja
+3735	Mandarina
+3736	Clementina
+3737	Pomelo
+3738	Limón
+3739	Pampelmusa
+3740	Kiwi
+3741	Kiwi amarillo
+3742	Fresas
+3743	Frambuesas
+3744	Moras
+3745	Arándanos
+3746	Grosellas rojas
+3747	Grosellas negras
+3748	Grosellas espinosas
+3749	Arándanos rojos frescos
+3750	Uvas
+3751	Cerezas
+3752	Guindas
+3753	Ciruelas damascenas
+3754	Albaricoques
+3755	Melocotón
+3756	Nectarina
+3757	Mango
+3758	Papaya
+3759	Piña
+3760	Sandía
+3761	Melón de miel
+3762	Melón cantalupo
+3763	Granos de granada
+3764	Higos frescos
+3765	Maracuyá
+3766	Lichi
+3767	Caqui
+3768	Pitahaya
+3769	Physalis
+3770	Guayaba
+3771	Aguacate
+3772	Ruibarbo
+3773	Membrillo
+3774	Puré de manzana sin azúcar
+3775	Puré de manzana azucarado
+3776	Compota de albaricoque
+3777	Mezcla de frutos rojos congelada
+3778	Piña en lata
+3779	Melocotón en lata
+3780	Pasas
+3781	Dátiles secos
+3782	Dátiles medjool
+3783	Higos secos
+3784	Orejones de albaricoque
+3785	Ciruelas pasas
+3786	Arándanos rojos secos azucarados
+3787	Mango deshidratado
+3788	Aros de manzana deshidratada
+3789	Chips de plátano
+3790	Bayas de goji
+3791	Tomate
+3792	Tomates cherry
+3793	Pepino
+3794	Pimiento rojo
+3795	Pimiento amarillo
+3796	Pimiento verde
+3797	Zanahoria
+3798	Brócoli
+3799	Romanesco
+3800	Calabacín
+3801	Berenjena
+3802	Espinacas frescas
+3803	Espinacas en hoja congeladas
+3804	Espinacas a la crema
+3805	Acelgas
+3806	Kale
+3807	Repollo blanco
+3808	Lombarda
+3809	Lombarda cocida
+3810	Chucrut
+3811	Col china
+3812	Pak choi
+3813	Coles de Bruselas
+3814	Colirrábano
+3815	Hinojo
+3816	Apio
+3817	Apionabo
+3818	Puerro
+3819	Cebolla
+3820	Cebolla roja
+3821	Cebolleta
+3822	Ajo
+3823	Jengibre
+3824	Lechuga
+3825	Lechuga iceberg
+3826	Canónigos
+3827	Rúcula
+3828	Escarola
+3829	Achicoria roja
+3830	Espinacas baby
+3831	Rabanitos
+3832	Rábano blanco
+3833	Remolacha
+3834	Remolacha cocida
+3835	Calabaza hokkaido
+3836	Calabaza butternut
+3837	Espárragos blancos
+3838	Espárragos verdes
+3839	Judías verdes
+3840	Guisantes verdes
+3841	Tirabeques
+3842	Mazorca de maíz
+3843	Maíz en lata
+3844	Champiñones
+3845	Boletus
+3846	Rebozuelos
+3847	Setas de ostra
+3848	Shiitake
+3849	Alcachofa
+3850	Corazones de alcachofa marinados
+3851	Chirivía
+3852	Raíz de perejil
+3853	Boniato
+3854	Okra
+3855	Brotes de soja
+3856	Brotes de bambú
+3857	Pepinillo
+3858	Aceitunas verdes
+3859	Aceitunas negras
+3860	Tomates secos en aceite
+3861	Alcaparras
+3862	Kimchi
+3863	Verduras para sopa
+3864	Mezcla de verduras congelada
+3865	Verduras para wok congeladas
+3866	Perejil
+3867	Cebollino
+3868	Rábano picante fresco
+3869	Chile
+3870	Patatas crudas
+3871	Patatas al perejil
+3872	Patatas salteadas
+3873	Patatas a la sartén
+3874	Patatas fritas de guarnición
+3875	Patatas fritas al horno
+3876	Boniato frito
+3877	Patatas gajo
+3878	Croquetas de patata
+3879	Tortitas de patata
+3880	Ensalada de patata con aliño
+3881	Ensalada de patata con mayonesa
+3882	Gratén de patata
+3883	Patata asada
+3884	Ñoquis
+3885	Ñoquis salteados
+3886	Arroz basmati cocido
+3887	Arroz jazmín cocido
+3888	Arroz integral cocido
+3889	Arroz crudo
+3890	Arroz basmati crudo
+3891	Arroz integral crudo
+3892	Arroz salvaje cocido
+3893	Risotto
+3894	Arroz con leche cocido
+3895	Arroz frito con huevo
+3896	Arroz de sushi cocido
+3897	Pasta cruda
+3898	Pasta integral cocida
+3899	Pasta integral cruda
+3900	Pasta al huevo cocida
+3901	Pasta de espelta cocida
+3902	Fideos de arroz cocidos
+3903	Fideos de cristal cocidos
+3904	Fideos mie cocidos
+3905	Pasta de lentejas cocida
+3906	Pasta de garbanzos cocida
+3907	Tortellini de queso cocidos
+3908	Tortellini de carne cocidos
+3909	Raviolis de espinacas
+3910	Spätzle cocidos
+3911	Ñoquis austriacos (Nockerl)
+3912	Fideos de patata
+3913	Knödel de pan
+3914	Knödel de patata
+3915	Knödel de servilleta
+3916	Knödel de panceta
+3917	Knödel de espinacas
+3918	Knödel de queso a la plancha
+3919	Cuscús cocido
+3920	Cuscús crudo
+3921	Bulgur cocido
+3922	Bulgur crudo
+3923	Quinoa cocida
+3924	Quinoa cruda
+3925	Mijo cocido
+3926	Mijo crudo
+3927	Trigo sarraceno cocido
+3928	Amaranto cocido
+3929	Polenta cocida
+3930	Polenta cruda
+3931	Cebada perlada cocida
+3932	Espelta verde cocida
+3933	Trigo Ebly cocido
+3934	Harina de trigo
+3935	Harina integral de trigo
+3936	Harina de espelta
+3937	Harina de centeno
+3938	Harina de almendra desgrasada
+3939	Harina de coco
+3940	Maicena

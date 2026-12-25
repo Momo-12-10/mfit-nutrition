@@ -1,0 +1,440 @@
+4901	{} · hoy
+4902	hoy
+4903	entrenado
+4904	previsto
+4905	Nivel {} de {}
+4906	Nivel {}
+4907	Toca para cambiar
+4908	Último cambio
+4909	Cambio en las mediciones mostradas
+4910	Tendencia de {} a {} kg
+4911	{} de {} grupos musculares en una semana
+4912	– a –
+4913	p. ej.
+4914	HISTORIAL
+4915	OBJETIVO DE RECUPERACIÓN
+4916	EN FORMA
+4917	INDIVIDUAL
+4918	PRIVADO
+4919	Privado
+4920	opcional
+4921	Rendimiento
+4922	Tu {}
+4923	Resumen de {}
+4924	Alubias negras
+4925	Harina
+4926	Espaguetis
+4927	Pollo
+4928	Tríceps sural
+4929	Glúteo mayor
+4930	Inglés
+4931	Ruso
+4932	Cintura_cm
+4933	Pecho_cm
+4934	Brazo_cm
+4935	Muslo_cm
+4936	Calorías_kcal
+4937	Proteína_g
+4938	Carbohidratos_g
+4939	Grasa_g
+4940	Volumen_entreno_kg
+4941	Valor 1
+4942	Valor 2
+4943	rica en proteína
+4944	rica en fibra
+4945	vegetariana
+4946	vegana
+4947	rápida
+4948	Producto encontrado: {}. {}{} Revisa la etiqueta.
+4949	{} de {} días registrados
+4950	{} / 250 XP para el nivel {}{} · entreno 30 XP · nutrición 5 XP · check-in 10 XP
+4951	Tendencia de {} a {} {}
+4952	comido
+4953	{} de {} series hechas
+4954	Cuidar: {}
+4955	de 10
+4956	Ábrelo en MFit o pégalo allí en «Pegar código»:
+4957	terminado
+4958	Puesto {} de {}
+4959	Nivel {} superado
+4960	Nivel {} de {} superado
+4961	, luego {}
+4962	luego
+4963	{} kg levantados
+4964	levantado
+4965	¡Por un gran {}!
+4966	{} quitado
+4967	{} añadido
+4968	con {}
+4969	y
+4970	{} planificado para {}
+4971	Crear «{}»
+4972	Periodo: {} a {}
+4973	Descanso {}
+4974	{} registros de comida en {} días y {} días de entreno. Los días sin registros no cuentan como cero.
+4975	{} pasos añadidos a mano.
+4976	Todo el tren inferior
+4977	Todo el pecho
+4978	Toda la espalda
+4979	Todos los hombros
+4980	Todos los brazos
+4981	Todo abdomen y core
+4982	sem
+4983	l
+4984	Asistencias
+4985	Antes
+4986	Parte delantera de los muslos
+4987	Hombro posterior
+4988	Muñecas
+4989	s
+4990	Elegir archivo de copia
+4991	Registrar {} directamente
+4992	Voz y música
+4993	Música y voz
+4994	Voz del coach durante el entreno
+4995	¿Cómo entrenas?
+4996	¿Qué voz?
+4997	Voz natural
+4998	Voz del móvil
+4999	Con música
+5000	Móvil bloqueado
+5001	La música sigue sonando y baja cuando habla la voz. Deja la pantalla encendida.
+5002	La voz sigue con la pantalla apagada. La música de otras apps se detiene.
+5003	Apple solo permite ambas cosas a la vez a las apps de la App Store: música de otra app y una voz con el móvil bloqueado.
+5004	Bloquea ahora el móvil. La voz volverá a hablar tras nueve segundos.
+5005	Feliz Navidad
+5006	Feliz Nochevieja
+5007	Feliz Año Nuevo
+5008	Frío fuera, fuerte por dentro.
+5009	Disfruta de las galletas y del entreno. Puedes tener ambas cosas.
+5010	Atrapar copos de nieve cuenta como calentamiento.
+5011	Cuerpo de invierno: fuerte y bien abrigado.
+5012	Hasta el muñeco de nieve empezó pequeño.
+5013	Abrígate, calienta y a por ello.
+5014	Diseño de invierno
+5015	Automático en invierno
+5016	Siempre activado
+5017	Desactivado
+5018	Mi figura
+5019	Héroe de invierno
+5020	Camiseta
+5021	Gorro
+5022	Gorra
+5023	Luchador
+5024	Neón
+5025	Rey
+5026	desde el nivel {}
+5027	Solo en Navidad
+5028	Conjuntos
+5029	1 día de entreno más para el nivel {}
+5030	{} días de entreno más para el nivel {}
+5031	Subes de nivel entrenando. La comida y el peso no cuentan aquí.
+5032	Entrena y desbloquea conjuntos
+5033	Nivel {} alcanzado
+5034	Nivel {} alcanzado. Conjunto nuevo: {}
+5035	Tu figura. Desliza para girar.
+5036	Recuperación muscular
+5037	Aún recuperándose: {}
+5038	Aún recuperándose
+5039	Todos los músculos están listos.
+5040	Listos otra vez: {}
+5041	Listos otra vez
+5042	Hoy es un buen día para descansar.
+5043	Ver en la figura
+5044	Figura 3D con tus músculos cansados. Desliza para girar.
+5045	listo
+5046	cansado
+5047	Mañana listo otra vez
+5048	Listo en {} días
+5049	Hoy van bien: {}.
+5050	Hoy van bien
+5051	Una estimación según tus series de los últimos días. Cómo te sientes cuenta más.
+5052	Minijuegos
+5053	Quiz de ejercicios
+5054	Test de reacción
+5055	¿Qué músculo trabaja?
+5056	¿Qué rapidez tienes?
+5057	{} de 8
+5058	¿Qué músculo trabaja más aquí?
+5059	¿Cómo se llama este ejercicio?
+5060	¡Correcto!
+5061	No exactamente.
+5062	Resultado
+5063	¡Perfecto! Sabes mucho.
+5064	¡Genial! Casi lo tienes todo.
+5065	Buen comienzo. ¿Otra ronda?
+5066	Tu mejor marca: {}
+5067	Otra ronda
+5068	Reacción
+5069	Izquierda o derecha
+5070	Toca para empezar
+5071	Toca en cuanto aparezca la pelota.
+5072	Toca el lado donde aparezca la pelota.
+5073	Espera…
+5074	¡Demasiado pronto!
+5075	Toca para intentarlo otra vez.
+5076	Lado equivocado
+5077	Toca para el siguiente intento.
+5078	¡Rápido como un rayo!
+5079	¡Genial!
+5080	¡Bien!
+5081	Tu media en 5 rondas. Toca para volver a jugar.
+5082	Ronda {} de 5
+5083	Mejor: {} ms
+5084	Nueva mejor marca: {} ms
+5085	{} ms
+5086	Compárate solo contigo. Cada móvil mide un poco distinto.
+5087	Sorpresa del día
+5088	Toca para abrirla
+5089	¡Hecho! Tu primera.
+5090	¡Hecho! Ya van {} en total.
+5091	Vamos
+5092	Haz 10 sentadillas ahora mismo.
+5093	Bebe un vaso grande de agua.
+5094	Aguanta una plancha 30 segundos.
+5095	Sal a tomar el aire 10 minutos.
+5096	Envía un mensaje bonito a alguien que te caiga bien.
+5097	Estira la espalda tres minutos.
+5098	Mantente un minuto sobre una pierna y luego sobre la otra.
+5099	Come hoy una fruta que te guste.
+5100	Deja el móvil 30 minutos antes de dormir esta noche.
+5101	Haz 5 flexiones lentas con tu mejor técnica.
+5102	Respira hondo cinco veces y suelta el aire despacio.
+5103	Pon a prueba tu reacción.
+5104	¿Aciertas 6 de 8 en el quiz de ejercicios?
+5105	Baila una canción que te ponga de buen humor.
+5106	Usa hoy una vez las escaleras en vez del ascensor.
+5107	Ordena cinco minutos. Eso también es moverse.
+5108	Haz 20 círculos con los hombros.
+5109	Prueba hoy una receta de la app.
+5110	Anota en el calendario cómo te sientes hoy.
+5111	Haz 20 jumping jacks.
+5112	Haz un muñeco de nieve o da un paseo con frío.
+5113	Tómate un té caliente y no hagas nada diez minutos.
+5114	Llama a alguien con quien no hablas desde hace tiempo.
+5115	Da hoy un paseo entre las luces.
+5116	Mira tu figura con su conjunto de Navidad.
+5117	Come una galleta y disfrútala de verdad.
+5118	Déjalo todo hoy y celébralo con la gente que quieres.
+5119	Diario de fotos
+5120	Nevera
+5121	Foto
+5122	Ver foto
+5123	Foto guardada
+5124	Foto borrada
+5125	Borrar foto
+5126	Añadir foto
+5127	Todas las fotos
+5128	No se ha podido guardar la foto.
+5129	Haz una foto de tu comida. Encontrarás el botón en el diario junto a cada comida.
+5130	Las fotos se quedan solo en este móvil. No forman parte de la copia.
+5131	Toca lo que tienes en casa.
+5132	Puedes cocinar esto
+5133	Aceite, especias y salsas cuentan como disponibles.
+5134	Ver más
+5135	Falta: {}
+5136	¡Lo tienes todo!
+5137	Toca arriba algunos ingredientes.
+5138	¿Qué tal el día?
+5139	Nota guardada
+5140	Nota, p. ej., el entreno fue genial
+5141	Muy cansado
+5142	No tan bien
+5143	Genial
+5144	Normal
+5145	Bien
+5146	Suplementos
+5147	Consejos de suplementos
+5148	Mis suplementos
+5149	Marca lo que tomas o comprueba si necesitas algo.
+5150	¿Qué necesito?
+5151	Aún no hay nada en tu lista.
+5152	Cantidad (opcional)
+5153	p. ej., creatina
+5154	p. ej., 3 g
+5155	Añadido
+5156	Hasta 12 suplementos.
+5157	Respeta la cantidad del envase. Registra la proteína en polvo también como comida, para que cuente.
+5158	{} está en tu lista
+5159	Primero van entreno, comida y sueño.
+5160	Ningún suplemento es obligatorio. La mayoría logra su objetivo sin ninguno.
+5161	¿Cómo comes?
+5162	¿Tienes 18 años o más?
+5163	Sí
+5164	No
+5165	Tengo una enfermedad, embarazo, doy el pecho o tomo medicación
+5166	Pregunta primero
+5167	Los suplementos pueden no ser compatibles con enfermedades y medicación. Habla antes con tu médico o farmacéutico. Por eso aquí no te sugiero nada.
+5168	Dime primero si tienes 18 años
+5169	Con menos de 18 no los necesitas
+5170	Antes de los 18, tu cuerpo aún está creciendo. Los pediatras aconsejan precaución con la creatina, la cafeína y los boosters. La comida normal basta para ganar músculo. Si aun así quieres tomar algo, habla con tus padres y con un médico.
+5171	Tu proteína: {} de {} g al día de media. Hay margen para más, mejor con comida.
+5172	Tu proteína: {} de {} g al día de media. Eso está bien.
+5173	Podría ayudarte
+5174	Ahora mismo no se me ocurre nada que necesites para tu objetivo. ¡Eso es bueno!
+5175	Solo si de verdad lo necesitas
+5176	Ahórrate el dinero
+5177	Información general, no consejo médico. Fuentes: Instituto Federal Alemán de Evaluación de Riesgos (BfR), EFSA y Australian Institute of Sport. Si compites, usa solo productos analizados contra el dopaje.
+5178	Proteína en polvo
+5179	Práctica si no llegas a la proteína con comida normal. No es mejor que quark, huevos o alubias.
+5180	Una ración según el envase, unos 25 g
+5181	Creatina
+5182	La mejor estudiada. Ayuda un poco en series cortas e intensas y en sprints.
+5183	3 g al día, monohidrato de creatina puro
+5184	En invierno, la piel apenas produce vitamina D aquí. Tiene sentido si sales poco al aire libre. Un análisis de sangre muestra si la necesitas.
+5185	Como máximo 20 µg (800 UI) al día
+5186	Vitamina B12
+5187	Está casi solo en alimentos de origen animal. Si eres vegano, tienes que suplementarla.
+5188	Pregunta la cantidad a un médico o dietista
+5189	Cafeína
+5190	Te espabila y ayuda en resistencia. Pero altera el sueño, así que no por la noche.
+5191	Como máximo 200 mg de una vez y 400 mg al día, café incluido
+5192	Electrolitos
+5193	Solo en entrenos largos y con mucho sudor de más de 90 minutos. Si no, basta con agua.
+5194	Según el envase, durante el ejercicio
+5195	Zumo de remolacha
+5196	Contiene nitrato y puede ayudar un poco en resistencia.
+5197	Un vaso, de 2 a 3 horas antes
+5198	Omega-3
+5199	Solo si apenas comes pescado. Basta con pescado una o dos veces por semana. Para veganos sirve el aceite de algas.
+5200	Según el envase, como máximo 1,5 g al día
+5201	Solo ayuda si te falta magnesio. Los frutos secos, los integrales y las legumbres tienen mucho.
+5202	Como máximo 250 mg al día, repartidos en dos tomas
+5203	Solo tras un análisis de sangre y con un médico. Demasiado es dañino.
+5204	Solo según lo acordado con tu médico
+5205	Solo si un análisis muestra que te falta.
+5206	Como máximo 6,5 mg al día
+5207	No hace falta si tomas suficiente proteína.
+5208	Booster preentreno
+5209	A menudo con muchísima cafeína y mezclas poco claras.
+5210	Quemagrasas
+5211	No funcionan y pueden ser peligrosos.
+5212	Boosters de testosterona
+5213	No funcionan o están contaminados. No los toques.
+5214	Como de todo
+5215	La mejor estudiada. Ayuda un poco en series cortas e intensas y en sprints. Tómala cada día, a cualquier hora. Pesarás algo más porque los músculos retienen agua.
+5216	3 g de creatina al día, es decir, 3,4 g de monohidrato de creatina (3400 mg)
+5217	Como máximo 25 µg al día, lo ideal es consultar la cantidad con un médico
+5218	Según el envase, como máximo 1,5 g al día contando la comida
+5219	Solo si apenas tomas lácteos o agua rica en calcio.
+5220	Como máximo 500 mg al día
+5221	Con un poco de fruta y verdura tienes suficiente. No evita las agujetas.
+5222	Como máximo 250 mg al día
+5223	Ácido fólico
+5224	Está en las verduras verdes y las legumbres. Importante antes y durante el embarazo, y entonces con un médico.
+5225	Como máximo 200 µg al día
+5226	Yodo
+5227	Suelen bastar la sal yodada y el pescado. Con problemas de tiroides, solo con un médico.
+5228	Como máximo 100 µg al día
+5229	Selenio
+5230	Solo si te falta. Demasiado es tóxico.
+5231	Como máximo 40 µg al día
+5232	Vitamina K2
+5233	Se vende a menudo con vitamina D, pero el beneficio extra no está claramente demostrado. Con anticoagulantes, solo con un médico.
+5234	Como máximo 25 µg al día
+5235	Multivitamínico
+5236	No sustituye a la verdura. Si comes variado, no lo necesitas.
+5237	Según el envase, no lo combines con otras vitaminas
+5238	Colágeno
+5239	Aún no está bien demostrado para tendones y articulaciones.
+5240	Según el envase
+5241	Citrulina
+5242	Se supone que mejora el riego sanguíneo. El beneficio para la fuerza es pequeño e incierto.
+5243	BCAA y EAA
+5244	Glutamina y HMB
+5245	Apenas hacen nada en deportistas sanos.
+5246	Beta-alanina
+5247	Solo funciona desde 4 g al día. Pero el instituto alemán de riesgos aconseja quedarse por debajo de 1,2 g, porque puede dar hormigueo en la piel.
+5248	Ashwagandha
+5249	El instituto alemán de riesgos advierte contra ella, sobre todo para niños, embarazadas y personas con problemas de hígado.
+5250	¿Cuál es tu objetivo?
+5251	Más fuerza
+5252	Mantenerme sano
+5253	Lo que más importa son tres cosas: comer lo suficiente, suficiente proteína y hacer un poco más cada semana.
+5254	Aquí se trata de fuerza en relación con tu peso. La técnica, el descanso y el sueño te llevan más lejos que cualquier cápsula.
+5255	Series pesadas, descansos largos y dormir mucho son la base.
+5256	Lo que más aporta es correr con regularidad y comer suficientes carbohidratos.
+5257	Come bien antes del partido y bebe lo suficiente. Lo notarás más que cualquier suplemento.
+5258	Come variado, muévete, duerme. Normalmente no necesitas más.
+5259	Solo desde los 18 años
+5260	¿Cuántas pastillas?
+5261	Lo más importante para tu objetivo
+5262	Todos los demás
+5263	Ver todos los suplementos
+5264	Ningún suplemento es obligatorio. Información general para adultos sanos, no consejo médico. Nunca tomes más de lo que indica el envase. Fuentes: Instituto Federal Alemán de Evaluación de Riesgos (BfR), Verbraucherzentrale, EFSA y Australian Institute of Sport. Si compites, usa solo productos analizados contra el dopaje.
+5265	¿Cuánto indica el envase por pastilla o cápsula?
+5266	p. ej., 750
+5267	p. ej., 10
+5268	p. ej., 100
+5269	UI
+5270	Registrar así
+5271	Una sola pastilla ya supera el límite. Mejor elige un producto más suave o pregunta en la farmacia.
+5272	Eso sería mucho. Revisa el número otra vez o usa un polvo.
+5273	1 pastilla al día, es decir, {} {}.
+5274	{} pastillas al día, es decir, {} {}.
+5275	Como máximo 1 pastilla al día, es decir, {} {}.
+5276	Como máximo {} pastillas al día, es decir, {} {}.
+5277	Como máximo 1 pastilla de una vez, es decir, {} {}.
+5278	Como máximo {} pastillas de una vez, es decir, {} {}.
+5279	Como máximo {} pastillas al día, es decir, {} {}. Repártelas en dos tomas.
+5280	Escanear envase
+5281	Cambiar datos
+5282	Me has dicho que tienes una enfermedad, un embarazo, das el pecho o tomas medicación. En ese caso no calculo cantidades. Pregunta a un médico o farmacéutico.
+5283	Haz una foto de la tabla con las cantidades, normalmente en la parte de atrás. MFit la lee y calcula cuántas pastillas son adecuadas.
+5284	Hacer foto de la tabla
+5285	Elegir una foto
+5286	Justo desde arriba y muy cerca
+5287	Mucha luz, sin reflejos
+5288	Solo la tabla, sin fondo
+5289	La foto solo se lee en tu móvil y luego se descarta. La primera vez, MFit descarga unos 6 MB para esto. El código de barras se envía a Open Food Facts. Solo para complementos alimenticios, no para medicamentos.
+5290	MFit está leyendo el envase…
+5291	Tarda unos segundos.
+5292	La primera vez necesitas internet para esto.
+5293	No se ha podido leer la foto.
+5294	Buscando el producto…
+5295	Faltan las cantidades de este producto. Haz una foto de la tabla.
+5296	Producto no encontrado. Haz una foto de la tabla.
+5297	La cámara no está disponible.
+5298	Esto parece un medicamento
+5299	Esto no lo calculo
+5300	Con los medicamentos, sigue solo a tu médico y el prospecto. Si tienes dudas, pregunta en la farmacia.
+5301	Escanear otro envase
+5302	No se ha reconocido nada
+5303	No he podido leer cantidades. Acércate más, busca más luz y fotografía solo la tabla.
+5304	Intentar otra vez
+5305	Introducirlo yo
+5306	Esto es lo que he leído
+5307	Compara los números con el envase.
+5308	No toques esto
+5309	El envase indica «{}». Puede ser peligroso y en parte cuenta como dopaje.
+5310	{}: no calculo cantidades de esto para menores de 18. Habla con tus padres y con un médico.
+5311	Incluso una ya es demasiado
+5312	{}: {} {}, el límite recomendado es {} {}. Pide en la farmacia un producto más suave.
+5313	Sigue lo que dice el envase
+5314	No hay un límite oficial para esto.
+5315	pastilla al día
+5316	pastillas al día
+5317	Es lo que indica el envase, y está bien.
+5318	Menos de lo que indica el envase, si no, es demasiado.
+5319	No debería ser más.
+5320	Menos de 18: habla antes con tus padres.
+5321	Hierro solo tras un análisis de sangre y con un médico.
+5322	Cafeína: como máximo 200 mg de una vez y no por la noche. El café también cuenta.
+5323	{} de un máximo de {} {} al día
+5324	{} de un máximo de {} {} al día · incluida tu lista
+5325	Cuidado
+5326	El envase indica «{}». Pregunta antes en la farmacia.
+5327	Estas cantidades están en este número de pastillas
+5328	El envase indica: pastillas al día
+5329	Contenido
+5330	Añadir a mi lista
+5331	Añadir otra foto
+5332	Una ayuda para calcular, no consejo médico. Siempre manda el envase. Límites del Instituto Federal Alemán de Evaluación de Riesgos (BfR) para adultos sanos.
+5333	1 pastilla
+5334	{} pastillas
+5335	Vitamina B6
+5336	Vitamina E
+5337	Vitamina K1
+5338	Los mejores suplementos para tu objetivo
+5339	Cómo crecen antes los músculos
+5340	Haz un poco más cada semana
