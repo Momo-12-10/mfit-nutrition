@@ -1,4 +1,249 @@
-{"name":"Español","locale":"es-ES","date":"d/m/y","title":"MFit Performance — nutrición y fitness","of":"de","row":" seguidos",
-"join":{" und ":" y "," oder ":" o "," mit ":" con "},
-"extra":{"2-Tage-Plan":"Plan de 2 días","2-Tage-Report":"Informe de 2 días","2-TAGE-REPORT":"INFORME DE 2 DÍAS","2-Tage-Trainingsplan":"Plan de entreno de 2 días","2-Tage-Ernährungsplan":"Plan de comidas de 2 días","2-Tage Calisthenics":"Calistenia de 2 días","3-Tage-Plan":"Plan de 3 días","3-Tage-Report":"Informe de 3 días","3-TAGE-REPORT":"INFORME DE 3 DÍAS","3-Tage-Trainingsplan":"Plan de entreno de 3 días","3-Tage-Ernährungsplan":"Plan de comidas de 3 días","3-Tage Calisthenics":"Calistenia de 3 días","4-Tage-Plan":"Plan de 4 días","4-Tage-Report":"Informe de 4 días","4-TAGE-REPORT":"INFORME DE 4 DÍAS","4-Tage-Trainingsplan":"Plan de entreno de 4 días","4-Tage-Ernährungsplan":"Plan de comidas de 4 días","4-Tage Calisthenics":"Calistenia de 4 días","5-Tage-Plan":"Plan de 5 días","5-Tage-Report":"Informe de 5 días","5-TAGE-REPORT":"INFORME DE 5 DÍAS","5-Tage-Trainingsplan":"Plan de entreno de 5 días","5-Tage-Ernährungsplan":"Plan de comidas de 5 días","5-Tage Calisthenics":"Calistenia de 5 días","6-Tage-Plan":"Plan de 6 días","6-Tage-Report":"Informe de 6 días","6-TAGE-REPORT":"INFORME DE 6 DÍAS","6-Tage-Trainingsplan":"Plan de entreno de 6 días","6-Tage-Ernährungsplan":"Plan de comidas de 6 días","6-Tage Calisthenics":"Calistenia de 6 días","7-Tage-Plan":"Plan de 7 días","7-Tage-Report":"Informe de 7 días","7-TAGE-REPORT":"INFORME DE 7 DÍAS","7-Tage-Trainingsplan":"Plan de entreno de 7 días","7-Tage-Ernährungsplan":"Plan de comidas de 7 días","7-Tage Calisthenics":"Calistenia de 7 días","8-Tage-Plan":"Plan de 8 días","8-Tage-Report":"Informe de 8 días","8-TAGE-REPORT":"INFORME DE 8 DÍAS","8-Tage-Trainingsplan":"Plan de entreno de 8 días","8-Tage-Ernährungsplan":"Plan de comidas de 8 días","8-Tage Calisthenics":"Calistenia de 8 días"},
-"plural":{"Übung":{"one":"ejercicio","other":"ejercicios"},"Training":{"one":"entreno","other":"entrenos"},"Einheit":{"one":"sesión","other":"sesiones"},"Tag":{"one":"día","other":"días"},"Satz":{"one":"serie","other":"series"},"Woche":{"one":"semana","other":"semanas"},"Minute":{"one":"minuto","other":"minutos"},"Sekunde":{"one":"segundo","other":"segundos"},"Stunde":{"one":"hora","other":"horas"},"Runde":{"one":"ronda","other":"rondas"},"Eintrag":{"one":"registro","other":"registros"},"Mahlzeit":{"one":"comida","other":"comidas"},"Portion":{"one":"ración","other":"raciones"},"Wiederholung":{"one":"repetición","other":"repeticiones"},"Trainingstag":{"one":"día de entreno","other":"días de entreno"},"Monat":{"one":"mes","other":"meses"},"Schritt":{"one":"paso","other":"pasos"},"Punkt":{"one":"punto","other":"puntos"},"Produkt":{"one":"producto","other":"productos"},"Lebensmittel":{"one":"alimento","other":"alimentos"},"Rezept":{"one":"receta","other":"recetas"},"Zutat":{"one":"ingrediente","other":"ingredientes"},"Idee":{"one":"idea","other":"ideas"},"Kraftziel":{"one":"objetivo de fuerza","other":"objetivos de fuerza"},"Trainingseintrag":{"one":"registro de entreno","other":"registros de entreno"},"Muskelgruppe":{"one":"grupo muscular","other":"grupos musculares"},"Spiel":{"one":"partido","other":"partidos"},"Messung":{"one":"medición","other":"mediciones"},"Stufe":{"one":"nivel","other":"niveles"},"Kapitel":{"one":"capítulo","other":"capítulos"},"Person":{"one":"persona","other":"personas"},"Abzeichen":{"one":"insignia","other":"insignias"},"Check-in":{"one":"check-in","other":"check-ins"},"Mission":{"one":"misión","other":"misiones"}}}
+{
+ "name": "Español",
+ "locale": "es-ES",
+ "date": "d/m/y",
+ "title": "MFit Performance — nutrición y fitness",
+ "of": "de",
+ "row": " seguidos",
+ "join": {
+  " und ": " y ",
+  " oder ": " o ",
+  " mit ": " con "
+ },
+ "extra": {
+  "Heute auf einen Blick": "Hoy de un vistazo",
+  "Dein heutiges Training": "Tu entreno de hoy",
+  "Starte deine Einheit direkt von hier.": "Empieza tu sesión directamente desde aquí.",
+  "Tipp des Tages": "Consejo del día",
+  "Eigener Wochenplan": "Mi plan semanal",
+  "12 Wochen Aktivität": "12 semanas de actividad",
+  "wenig": "poco",
+  "viel": "mucho",
+  "2-Tage-Plan": "Plan de 2 días",
+  "2-Tage-Report": "Informe de 2 días",
+  "2-TAGE-REPORT": "INFORME DE 2 DÍAS",
+  "2-Tage-Trainingsplan": "Plan de entreno de 2 días",
+  "2-Tage-Ernährungsplan": "Plan de comidas de 2 días",
+  "2-Tage Calisthenics": "Calistenia de 2 días",
+  "3-Tage-Plan": "Plan de 3 días",
+  "3-Tage-Report": "Informe de 3 días",
+  "3-TAGE-REPORT": "INFORME DE 3 DÍAS",
+  "3-Tage-Trainingsplan": "Plan de entreno de 3 días",
+  "3-Tage-Ernährungsplan": "Plan de comidas de 3 días",
+  "3-Tage Calisthenics": "Calistenia de 3 días",
+  "4-Tage-Plan": "Plan de 4 días",
+  "4-Tage-Report": "Informe de 4 días",
+  "4-TAGE-REPORT": "INFORME DE 4 DÍAS",
+  "4-Tage-Trainingsplan": "Plan de entreno de 4 días",
+  "4-Tage-Ernährungsplan": "Plan de comidas de 4 días",
+  "4-Tage Calisthenics": "Calistenia de 4 días",
+  "5-Tage-Plan": "Plan de 5 días",
+  "5-Tage-Report": "Informe de 5 días",
+  "5-TAGE-REPORT": "INFORME DE 5 DÍAS",
+  "5-Tage-Trainingsplan": "Plan de entreno de 5 días",
+  "5-Tage-Ernährungsplan": "Plan de comidas de 5 días",
+  "5-Tage Calisthenics": "Calistenia de 5 días",
+  "6-Tage-Plan": "Plan de 6 días",
+  "6-Tage-Report": "Informe de 6 días",
+  "6-TAGE-REPORT": "INFORME DE 6 DÍAS",
+  "6-Tage-Trainingsplan": "Plan de entreno de 6 días",
+  "6-Tage-Ernährungsplan": "Plan de comidas de 6 días",
+  "6-Tage Calisthenics": "Calistenia de 6 días",
+  "7-Tage-Plan": "Plan de 7 días",
+  "7-Tage-Report": "Informe de 7 días",
+  "7-TAGE-REPORT": "INFORME DE 7 DÍAS",
+  "7-Tage-Trainingsplan": "Plan de entreno de 7 días",
+  "7-Tage-Ernährungsplan": "Plan de comidas de 7 días",
+  "7-Tage Calisthenics": "Calistenia de 7 días",
+  "8-Tage-Plan": "Plan de 8 días",
+  "8-Tage-Report": "Informe de 8 días",
+  "8-TAGE-REPORT": "INFORME DE 8 DÍAS",
+  "8-Tage-Trainingsplan": "Plan de entreno de 8 días",
+  "8-Tage-Ernährungsplan": "Plan de comidas de 8 días",
+  "8-Tage Calisthenics": "Calistenia de 8 días",
+  "Danke, dass du das schreibst. Das ist wichtiger als jedes Training, und du musst da nicht allein durch.": "Gracias por contármelo. Esto importa más que cualquier entreno, y no tienes que pasar por ello a solas.",
+  "Ruf bitte jetzt jemanden an: **Telefonseelsorge 142** oder, wenn du jung bist, **Rat auf Draht 147** (Österreich, kostenlos, Tag und Nacht). In Gefahr: **112**. Sag es auch einem Menschen, dem du vertraust.": "Habla con alguien ahora, por favor. Si estás en peligro, llama al **112** o al número de emergencias de tu país. En findahelpline.com encuentras líneas de ayuda gratuitas de tu país. Cuéntaselo también a alguien de confianza.",
+  "Das klingt schwer, und es tut mir leid, dass du dich so fühlst. Dein Wert hängt nicht an deinem Körper oder an Zahlen.": "Suena duro, y siento que te sientas así. Tu valor no depende de tu cuerpo ni de los números.",
+  "Bitte rede mit jemandem, dem du vertraust, oder mit einem Arzt. In Österreich helfen auch **Rat auf Draht 147** und die **Telefonseelsorge 142**, kostenlos und anonym. Die Zahlen in MFit dürfen ruhig Pause haben.": "Habla con alguien de confianza o con un médico, por favor. En findahelpline.com encuentras líneas de ayuda de tu país. Está bien dejar descansar los números de MFit.",
+  "Protein baut Muskeln auf und repariert sie. Für Leute, die trainieren, nennen Fachgesellschaften meist 1,4 bis 2 g pro kg Körpergewicht am Tag, gut verteilt auf die Mahlzeiten.": "La proteína construye y repara los músculos. Para quien entrena, las sociedades de nutrición deportiva suelen indicar de 1,4 a 2 g por kg de peso corporal al día, bien repartidos entre las comidas.",
+  "Dein Ziel in MFit: **{} g**.": "Tu objetivo en MFit: **{} g**.",
+  "Heute sind es {} von {} g Ballaststoffen. Viel davon steckt in Vollkornbrot, Haferflocken, Linsen, Beeren und Gemüse. Steigere dich langsam und trink genug dazu.": "Hoy llevas {} de {} g de fibra. El pan integral, la avena, las lentejas, los frutos rojos y las verduras tienen mucha. Sube despacio y bebe lo suficiente.",
+  "Heute steht **{}** an, etwa {} Bereit?": "Hoy toca **{}**, unos {}. ¿Listo?",
+  "Heute: **{}**, etwa {}": "Hoy: **{}**, unos {}.",
+  "Gespeichert: {} kg. Wichtig ist nur der Verlauf über Wochen, nicht der einzelne Tag.": "Guardado: {} kg. Solo importa la tendencia de varias semanas, no un día suelto.",
+  "**{} kg** für heute speichern?": "¿Guardar **{} kg** para hoy?",
+  "**{} ml Wasser** eintragen?": "¿Registrar **{} ml de agua**?",
+  "Eingetragen. Heute sind es {} ml.": "Registrado. Hoy llevas {} ml.",
+  "Heute sind es **{} ml**.": "Hoy llevas **{} ml**.",
+  "noch {} g": "faltan {} g",
+  "Zu {} hast du noch nichts eingetragen.": "Aún no has registrado nada de {}.",
+  "Seit dem Start hast du {} draufgelegt. Weiter so!": "Desde que empezaste has sumado {}. ¡Sigue así!",
+  "Dir fehlen noch etwa {} g Protein. Diese Gerichte passen gut:": "Aún te faltan unos {} g de proteína. Estos platos van bien:",
+  "**{} von {}** Trainingstagen diese Woche": "**{} de {}** días de entreno esta semana",
+  "Letzte Woche waren es {}.": "La semana pasada fueron {}.",
+  "Dazu: {} Tage in Folge etwas eingetragen.": "Además: {} días seguidos con algo registrado.",
+  "{} Minuten reichen für ein gutes Training. Such dir aus:": "{} minutos bastan para un buen entreno. Elige:",
+  "Dann heute bitte kein Training. Ruh dich aus und trink genug. Bei Brustschmerzen, Atemnot oder starkem Schwindel sofort Hilfe holen (**144** oder **112**). {}": "Entonces hoy no entrenes, por favor. Descansa y bebe lo suficiente. Si tienes dolor en el pecho, te falta el aire o tienes un mareo fuerte, pide ayuda de inmediato (**112**). {}",
+  "{} kcal je 100 g": "{} kcal por 100 g",
+  "{} kcal je 100 ml": "{} kcal por 100 ml",
+  "Eingetragen bei Frühstück. Heute: {} kcal und {} g Protein.": "Registrado en el desayuno. Hoy: {} kcal y {} g de proteína.",
+  "Eingetragen bei Mittagessen. Heute: {} kcal und {} g Protein.": "Registrado en el almuerzo. Hoy: {} kcal y {} g de proteína.",
+  "Eingetragen bei Abendessen. Heute: {} kcal und {} g Protein.": "Registrado en la cena. Hoy: {} kcal y {} g de proteína.",
+  "Eingetragen bei Snack. Heute: {} kcal und {} g Protein.": "Registrado en snack. Hoy: {} kcal y {} g de proteína.",
+  "Heute ist Ruhetag. Muskeln wachsen in der Pause. Ein Spaziergang oder Dehnen passt gut.": "Hoy es día de descanso. Los músculos crecen al descansar. Va bien un paseo o estirar.",
+  "Morgen ist Ruhetag. Muskeln wachsen in der Pause. Ein Spaziergang oder Dehnen passt gut.": "Mañana es día de descanso. Los músculos crecen al descansar. Va bien un paseo o estirar.",
+  "Hoy ist Ruhetag. Muskeln wachsen in der Pause. Ein Spaziergang oder Dehnen passt gut.": "Hoy es día de descanso. Los músculos crecen al descansar. Va bien un paseo o estirar.",
+  "Mañana ist Ruhetag. Muskeln wachsen in der Pause. Ein Spaziergang oder Dehnen passt gut.": "Mañana es día de descanso. Los músculos crecen al descansar. Va bien un paseo o estirar.",
+  "Gute Übungen für die Brust:": "Buenos ejercicios para el pecho:",
+  "Gute Übungen für den Rücken:": "Buenos ejercicios para la espalda:",
+  "Gute Übungen für den Bizeps:": "Buenos ejercicios para los bíceps:",
+  "Gute Übungen für den Trizeps:": "Buenos ejercicios para los tríceps:",
+  "Gute Übungen für die Schultern:": "Buenos ejercicios para los hombros:",
+  "Gute Übungen für den Bauch:": "Buenos ejercicios para los abdominales:",
+  "Gute Übungen für die Waden:": "Buenos ejercicios para los gemelos:",
+  "Gute Übungen für das Gesäß:": "Buenos ejercicios para los glúteos:",
+  "Gute Übungen für die Unterarme:": "Buenos ejercicios para los antebrazos:",
+  "Gute Übungen für die Beine:": "Buenos ejercicios para las piernas:",
+  "Training, etwa": "Entreno, unos",
+  "ca.": "unos",
+  "Kurze Tour": "Recorrido rápido"
+ },
+ "plural": {
+  "Übung": {
+   "one": "ejercicio",
+   "other": "ejercicios"
+  },
+  "Training": {
+   "one": "entreno",
+   "other": "entrenos"
+  },
+  "Einheit": {
+   "one": "sesión",
+   "other": "sesiones"
+  },
+  "Tag": {
+   "one": "día",
+   "other": "días"
+  },
+  "Satz": {
+   "one": "serie",
+   "other": "series"
+  },
+  "Woche": {
+   "one": "semana",
+   "other": "semanas"
+  },
+  "Minute": {
+   "one": "minuto",
+   "other": "minutos"
+  },
+  "Sekunde": {
+   "one": "segundo",
+   "other": "segundos"
+  },
+  "Stunde": {
+   "one": "hora",
+   "other": "horas"
+  },
+  "Runde": {
+   "one": "ronda",
+   "other": "rondas"
+  },
+  "Eintrag": {
+   "one": "registro",
+   "other": "registros"
+  },
+  "Mahlzeit": {
+   "one": "comida",
+   "other": "comidas"
+  },
+  "Portion": {
+   "one": "ración",
+   "other": "raciones"
+  },
+  "Wiederholung": {
+   "one": "repetición",
+   "other": "repeticiones"
+  },
+  "Trainingstag": {
+   "one": "día de entreno",
+   "other": "días de entreno"
+  },
+  "Monat": {
+   "one": "mes",
+   "other": "meses"
+  },
+  "Schritt": {
+   "one": "paso",
+   "other": "pasos"
+  },
+  "Punkt": {
+   "one": "punto",
+   "other": "puntos"
+  },
+  "Produkt": {
+   "one": "producto",
+   "other": "productos"
+  },
+  "Lebensmittel": {
+   "one": "alimento",
+   "other": "alimentos"
+  },
+  "Rezept": {
+   "one": "receta",
+   "other": "recetas"
+  },
+  "Zutat": {
+   "one": "ingrediente",
+   "other": "ingredientes"
+  },
+  "Idee": {
+   "one": "idea",
+   "other": "ideas"
+  },
+  "Kraftziel": {
+   "one": "objetivo de fuerza",
+   "other": "objetivos de fuerza"
+  },
+  "Trainingseintrag": {
+   "one": "registro de entreno",
+   "other": "registros de entreno"
+  },
+  "Muskelgruppe": {
+   "one": "grupo muscular",
+   "other": "grupos musculares"
+  },
+  "Spiel": {
+   "one": "partido",
+   "other": "partidos"
+  },
+  "Messung": {
+   "one": "medición",
+   "other": "mediciones"
+  },
+  "Stufe": {
+   "one": "nivel",
+   "other": "niveles"
+  },
+  "Kapitel": {
+   "one": "capítulo",
+   "other": "capítulos"
+  },
+  "Person": {
+   "one": "persona",
+   "other": "personas"
+  },
+  "Abzeichen": {
+   "one": "insignia",
+   "other": "insignias"
+  },
+  "Check-in": {
+   "one": "check-in",
+   "other": "check-ins"
+  },
+  "Mission": {
+   "one": "misión",
+   "other": "misiones"
+  }
+ }
+}
