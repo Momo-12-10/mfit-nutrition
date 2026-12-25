@@ -6718,5 +6718,7 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.es={
 "Gute Übungen für die Beine:":"Buenos ejercicios para las piernas:",
 "Training, etwa":"Entreno, unos",
 "ca.":"unos",
-"Kurze Tour":"Recorrido rápido"
+"Kurze Tour":"Recorrido rápido",
+"Jetzt auch auf Spanisch":"Ahora también en español",
+"Die ganze App spricht Spanisch. Umstellen kannst du sie in den Einstellungen.":"Toda la app habla español. Puedes cambiar el idioma en los ajustes."
 };

@@ -6045,5 +6045,7 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.ru={
 "Dein Tag & Schnellzugriff":"Твой день и быстрый доступ",
 "Eigenmarken nach Laden":"Марки магазинов",
 "Die Produktliste lädt noch. Tippe gleich noch einmal.":"Список продуктов ещё загружается. Нажми ещё раз через момент.",
-"Billa, Spar, Hofer, Lidl und Penny: Du findest sie beim Eintragen unter „Alle“.":"Billa, Spar, Hofer, Lidl и Penny: ищи их в разделе «Все», когда записываешь еду."
+"Billa, Spar, Hofer, Lidl und Penny: Du findest sie beim Eintragen unter „Alle“.":"Billa, Spar, Hofer, Lidl и Penny: ищи их в разделе «Все», когда записываешь еду.",
+"Jetzt auch auf Spanisch":"Теперь и на испанском",
+"Die ganze App spricht Spanisch. Umstellen kannst du sie in den Einstellungen.":"Всё приложение доступно на испанском. Язык можно сменить в настройках."
 };
