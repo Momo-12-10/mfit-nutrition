@@ -1,0 +1,400 @@
+2001	Tümünü aç
+2002	Bölümü aç
+2003	Bölümü kapat
+2004	KAS DENGESİ
+2005	Son 7 gündeki setlerin. Bu bir özettir, kural değil.
+2006	MFIT AKILLI ASİSTAN
+2007	Beslenme asistanı
+2008	Bugünkü kayıtların hakkında sor. Cevaplar kendi verilerinden ve basit kurallardan gelir, dış bir yapay zekâdan değil.
+2009	Ne bilmek istersin?
+2010	Bugün proteinim nasıl?
+2011	Şimdi ne yiyebilirim?
+2012	Antrenmandan sonra ne uyar?
+2013	Bugün yemeğim ne kadar dengeli?
+2014	İçecekler hakkında ne bilmeliyim?
+2015	Cevabı göster
+2016	Bir soru seç ve “Cevabı göster”e dokun.
+2017	Bu tıbbi bir tavsiye değildir ve otomatik kalori veya diyet kuralı yoktur.
+2018	TARAMA GEÇMİŞİ
+2019	Son taranan ürünler
+2020	Bu cihazda taradığın son barkodlar. Adını kullanmak için birine dokun.
+2021	Tarama geçmişini sil
+2022	Antrenman dönüm noktaların
+2023	Rozetler aktif olduğun için verilir, asla az yediğin veya kilo verdiğin için değil.
+2024	set, son 7 günde. Çalıştırmadığın bir kas “ihmal edilmiş” değildir. Dinlenme de sayılır.
+2025	Son 7 günde henüz set yok.
+2026	Bugün {} g protein aldın.{} Hâlâ açsan skyr, quark, yumurta, fasulye veya proteinli normal bir öğün iyi seçimlerdir.
+2027	Hedefin {} g.
+2028	Henüz bir protein hedefi belirlemedin.
+2029	Muzlu ve yulaflı bir skyr kasesi, yumurtalı tost ya da tavuklu veya tofulu, sebzeli bir pirinç kasesi dene. Sevdiğini ve açlığına uyanı seç.
+2030	Antrenmandan sonra karbonhidratlı ve proteinli normal bir öğün iyidir, ör. yumurtalı, tavuklu veya tofulu pirinç ya da meyve ve ekmekle quark veya skyr. Susayınca iç ve biraz dinlen.
+2031	Bugün yaklaşık {} kcal, {} g protein, {} g karbonhidrat ve {} g yağ kaydettin. Bu, ancak girdiklerin kadar eksiksizdir.
+2032	Genelde su yeterlidir. Uzun veya çok terleten antrenmanlarda ek sıvı ve elektrolitler yardımcı olabilir. Susuzluğuna, havaya ve çabana göre karar ver. Enerji içecekleri suyun veya uykunun yerini tutmaz.
+2033	Henüz başarılı tarama kaydı yok.
+2034	Son tarama seçildi. Lütfen değerleri ve porsiyonu kontrol et.
+2035	Yerel tarama geçmişi silinsin mi?
+2036	Lütfen 8 ila 14 haneli bir barkod gir.
+2037	İlk kayıt
+2038	En az bir antrenman kaydedildi
+2039	On antrenman kaydedildi
+2040	Elli set kaydedildi
+2041	Devam et
+2042	Yedi veya daha fazla gün antrenman yapıldı
+2043	Takip başladı
+2044	Beş veya daha fazla gün yemek kaydedildi
+2045	Yan karın kasları
+2046	Üst sırt
+2047	3D olarak gör
+2048	Kontrollü hareket et, sabit kal ve sallanma.
+2049	D model: {}. Döndürmek için kaydır.
+2050	Döndürmek için kaydır
+2051	Nasıl yapılır
+2052	Şu anki antrenmana ekle
+2053	Bu egzersizle antrenman başlat
+2054	Ana kaslar
+2055	Yardımcı kaslar
+2056	Oynat
+2057	D şu anda kullanılamıyor
+2058	silindi
+2059	Yiyecek ara
+2060	Liste
+2061	Kebap, kase, burger ve daha fazlasını hazırla
+2062	Elle gir
+2063	Son
+2064	Favoriler
+2065	Tüm kategoriler
+2066	hemen ekle
+2067	Markalı ürünler
+2068	Veri: Open Food Facts (ODbL), 2021'den. Her zaman pakete göre hareket et.
+2069	İnternette bulundu
+2070	Kaynak: Open Food Facts. Lütfen paketle karşılaştır.
+2071	Markalı ürün bulunamadı.
+2072	Markalı ürünler aranıyor …
+2073	İnternette daha fazla ara
+2074	İnternette ara: “{}”
+2075	Listede bir şey yok. İnternette ara veya elle gir.
+2076	Kaydettiklerin burada görünür. Bir dahaki sefere tek dokunuş yeter.
+2077	Bir yiyeceğin yıldızına dokun, burada görünsün.
+2078	Sık yediğin bir öğünü günlüğüne kaydet. Sonra burada tek dokunuşla ekleyebilirsin.
+2079	Popüler markalar
+2080	Kategoriler
+2081	porsiyon
+2082	Çevrimdışısın. Markalı ürünler için internet gerekir.
+2083	Ürün araması cevap vermiyor. Bir dakika sonra tekrar dene veya barkodu tara.
+2084	Kaydı düzenle
+2085	Daha az
+2086	Daha fazla
+2087	Değişiklikleri kaydet
+2088	★ Favori
+2089	☆ Favorilere ekle
+2090	Lütfen bir miktar gir.
+2091	Kayıt güncellendi
+2092	dünden kopyalandı
+2093	Öğünü kaydet
+2094	ör. kahvaltım
+2095	Lütfen bir ad gir.
+2096	Kaydedildi. “Öğünler” altında bulursun.
+2097	ör. yumurta, pirinç, quark
+2098	Çabuk hazırlanır
+2099	Kendi tabağını hazırla
+2100	Pişirilecek yemekler
+2101	Evde ne var? (isteğe bağlı)
+2102	Açlığın sayıdan daha önemli. Antrenmandan sonra daha fazlasına ihtiyacın varsa daha fazla ye.
+2103	Paket servis
+2104	kcal hedefe kaldı
+2105	protein hedefe kaldı
+2106	Hedefine neredeyse ulaştın. Hâlâ açsan yine de bir şeyler ye.
+2107	Sana en çok protein lazım. Bu fikirler yardımcı olur.
+2108	Bu, bugün kalanına iyi uyuyor.
+2109	Tüm fikirleri göster ({})
+2110	malzemelerini kullanır
+2111	Hızlanma
+2112	İlk 10 metre
+2113	10 m sprint
+2114	Hafif öne eğik, tüm gücünle koş. Koşular arasında tamamen dinlen.
+2115	20 m sprint
+2116	Durduğun yerden tüm gücünle çık. Belirgin şekilde yavaşlayınca bırak.
+2117	Durarak uzun atlama
+2118	Güçlü sıçra ve iki ayağının üzerine yumuşak in.
+2119	Yere hızlı temas, dizler neredeyse düz.
+2120	Yön değiştirme
+2121	Frenle ve yeniden çık
+2122	Patenci zıplaması
+2123	Yana zıpla ve inişte kısa süre dur. Diz ayağının üzerinde.
+2124	Mekik koşusu
+2125	metre yana, 10 geri, 5 ortaya. Dönmeden önce alçal.
+2126	10 m yan adım
+2127	Alçak kal ve ayaklarını çaprazlama.
+2128	Vücut tek çizgide, her taraf için.
+2129	Güçlü bacaklar
+2130	Arka bacağını ve kasığını korur
+2131	Nordic curl
+2132	Yavaşça in ve ellerinle kendini tut. Az tekrarla başla, çünkü bunlar kas ağrısı yapar.
+2133	Her bacak için. Ön ayağını yere tam bas.
+2134	Her taraf için. Üstteki bacağınla aşağı bastır.
+2135	Yukarıda kısa süre tut, sonra yavaşça in.
+2136	sn hızlı, 15 yavaş
+2137	Maç günlüğü
+2138	Sprint testi
+2139	Maçlar
+2140	Maç ekle
+2141	Kaleci
+2142	gol
+2143	asist
+2144	Goller, dakikalar, notlar
+2145	Süreni ölç
+2146	{} m en iyi süre
+2147	veya 30 metre
+2148	1 Temmuz'dan beri
+2149	Her maçtan sonra nasıl geçtiğini yaz. Nerede geliştiğini görürsün.
+2150	Bir dahaki sefere
+2151	Defans
+2152	Orta saha
+2153	Hücum
+2154	Maçı düzenle
+2155	Takım adı
+2156	Rakip
+2157	Biz
+2158	Mevki
+2159	Ne kadar zordu?
+2160	Ne iyi gitti?
+2161	Neyin üzerinde çalışacaksın?
+2162	Maçı sil
+2163	Maç silindi
+2164	Lütfen günü kontrol et.
+2165	Lütfen dakikaları kontrol et.
+2166	Maç güncellendi
+2167	Kaydedildi. Şimdi bol su iç ve iyi ye.
+2168	Maç kaydedildi
+2169	En doğrusu, bitiş çizgisinde başka birinin süreni tutmasıdır. Elle ölçümde 0,2 saniyenin altındaki farklar sadece şanstır. Önce iyice ısın.
+2170	Süre (saniye)
+2171	En iyi süre {} m
+2172	km/sa ortalama
+2173	Süreyi sil
+2174	Tekrar
+2175	Bu süre {} metreye uymuyor.
+2176	Yeni kişisel rekor!
+2177	Süre kaydedildi
+2178	Süre silindi
+2179	Sprint, tempolu
+2180	MFit Koçu
+2181	MFit Ücretsiz Koç
+2182	Sohbeti kapat
+2183	Bana sor veya bir komut ver …
+2184	Mesaj
+2185	Doğrudan telefonunda cevaplar
+2186	Gönder
+2187	Güncel özetin: kalori: {} protein: {} su: {} lif: {} antrenman günleri (7 gün): {} kilo: {} Bu değerler MFit'in şu anda gösterdiği kayıtlardan gelir.
+2188	Merhaba! MFit'in bölümlerini açabilir, değerlerini özetleyebilir ve plan araçlarını başlatabilirim. Ne yapmak istersin?
+2189	Günlük özet
+2190	Bugünkü değerlerim nasıl?
+2191	Antrenman planımı oluştur
+2192	Beslenmeyi aç
+2193	Beslenmeyi açtım. Yiyecekleri ve miktarları orada girip kaydet. Sensiz hiçbir şey kaydetmem.
+2194	Antrenman bölümü açık.
+2195	Tarif bölümü açık.
+2196	Alışveriş listen açık.
+2197	Doğru bölümü açtım. Göremiyorsan lütfen menüyü kullan.
+2198	Antrenman planı ayarları açık. Türü, hedefi, günleri ve ekipmanı kontrol et, sonra “7 günlük planımı oluştur”u başlat. Antrenman verilerini kendi başıma değiştirmem.
+2199	Lütfen antrenmanı aç ve planı orada başlat.
+2200	7 günlük beslenme planın açık. Ayarlarını seç ve “Haftamı oluştur”a dokun.
+2201	Alışveriş listesini, orada da 7 günlük beslenme planını aç.
+2202	Aralık sayacı antrenman bölümünde vurgulandı.
+2203	Antrenmanı aç ve aralık sayacını bul.
+2204	Ben ücretsiz MFit asistanıyım. Bölümleri açabilir, görünen değerlerini özetleyebilir ve plan araçlarını başlatabilirim. Büyük bir dil modeli gibi her soruya cevap veremem ve kendi başıma hiçbir şey kaydetmem veya silmem.
+2205	Şikâyetlere teşhis koyamam. Güçlü, artan veya geçmeyen ağrıda lütfen bir doktora git. Antrenmanlarını veya şikâyet günlüğünü açabilirim.
+2206	Güvenlik için sohbetten hiçbir şeyi silmem, sıfırlamam veya geri yüklemem. Lütfen uygulamadaki işlevi kullan ve önce yedeğini kontrol et.
+2207	Bunun için henüz uygun bir işlemim yok. Değerlerini özetleyebilir veya bölümleri açabilirim. Şunu dene: “Bugünkü değerlerim nasıl?”, “Beslenmeyi aç” veya “Antrenman planı oluştur”.
+2208	Selam! Bana değerlerini sor veya neyi açacağımı söyle.
+2209	Antrenman planı
+2210	Alışveriş listesi
+2211	Alışveriş listesini aç
+2212	Antrenman dakikası
+2213	Koşu ve yürüyüş
+2214	Kuvvet setleri
+2215	başlangıç:
+2216	son gün
+2217	1 gün kaldı
+2218	{} gün kaldı
+2219	Arkadaş
+2220	/ {} {} MFit'te aç veya orada “Kodu yapıştır” altına yapıştır
+2221	Kopyalandı. Sohbetine yapıştır.
+2222	Kodu paylaş
+2223	Metni kopyala ve arkadaşlarına gönder.
+2224	Adın ne?
+2225	Arkadaşların bu adı puanının yanında görür.
+2226	Ad veya takma ad
+2227	Sen
+2228	Arkadaşlarla meydan okuma
+2229	Yeni meydan okuma
+2230	Kodu yapıştır
+2231	Bir meydan okuma başlat ve arkadaşlarına gönder. Herkes kendi uygulamasında sayar.
+2232	Ne sayılır?
+2233	Ne kadar sürsün?
+2234	Hedef
+2235	Meydan okumayı başlat
+2236	{} gün içinde
+2237	Lütfen 1 ile {} arasında bir hedef gir.
+2238	En fazla {} antrenman günü sığar.
+2239	Antrenmanların otomatik sayılır. Arkadaşların bağlantılarını gönderince puanlarını görürsün. Yeni bağlantılar listeyi günceller.
+2240	Meydan okumayı sil
+2241	Durum:
+2242	Sonucumu gönder
+2243	Arkadaş davet et
+2244	Ek kayıt ekle ({})
+2245	Lütfen bir sayı gir.
+2246	Meydan okuma silindi
+2247	Bu kod çalışmıyor. Lütfen bağlantının tamamını kopyala.
+2248	Bu senin kendi bağlantın
+2249	şu anki puanı:
+2250	Meydan okuma açıldı
+2251	Meydan okuma daveti
+2252	bitiş: {}.
+2253	Katıl
+2254	Şimdi değil
+2255	seni davet ediyor
+2256	Arkadaşının mesajını kopyala ve buraya yapıştır.
+2257	Bağlantı veya kod
+2258	Bu egzersizle ilk antrenmanını kaydet, hesabı MFit yapsın.
+2259	Tahmin için bu egzersizden en az 4 hafta gerekir. Şu ana kadar: {}.
+2260	Sayılar hazır olduğunu söylüyor. Dinlenmişken ve yanında yardımcı varken dene.
+2261	Son zamanlarda ilerleme yok. Daha hafif bir hafta, daha çok uyku veya daha küçük adımlar çoğu zaman yardımcı olur.
+2262	Bu hedef hâlâ çok uzakta, o yüzden şimdiden bir tahmin dürüst olmaz. Kendine bir ara hedef koy.
+2263	Böyle devam edersen: yaklaşık {} ila {} hafta. İlerleme zamanla yavaşlar, bu normaldir.
+2264	Hedefe ulaşıldı
+2265	Gör
+2266	Güç hedefleri
+2267	Yeni güç hedefi
+2268	tahmini maksimum {} kg
+2269	henüz kayıt yok
+2270	En iyi
+2271	Bir hedef koy, mesela 10 barfiks veya 80 kg bench press. MFit oraya nasıl varacağını gösterir.
+2272	Güç hedefini düzenle
+2273	Ağırlıkla
+2274	Ağırlıksız
+2275	Hedefi kaydet
+2276	2 ila 3 ayda ulaşabileceğin bir şey seç. Ağır tekli tekrarları sadece dinlenmişken ve yanında yardımcı varken dene.
+2277	Tahmini maksimumun: {} kg
+2278	En iyin
+2279	Hedefi sil
+2280	Hedef silindi
+2281	Lütfen en fazla 600 kg bir ağırlık gir.
+2282	Lütfen mantıklı bir sayı gir.
+2283	Bunu zaten başardın. Biraz daha yükseği hedefle.
+2284	Hedef kaydedildi
+2285	Hangi egzersiz?
+2286	MFIT ANTRENMAN ARACI
+2287	Başlat / devam et
+2288	Duraklatıldı
+2289	Bitti
+2290	ör. bant
+2291	MFIT MAÇ GÜNÜ
+2292	İpucu: alışık olduğun şeyleri ye, düzenli iç ve yeterince uyu. Maç gününde yeni takviyeler veya başka yeni bir şey deneme.
+2293	Spor ayakkabısı
+2294	Spor kıyafeti
+2295	Su şişesi
+2296	Havlu
+2297	Tekmelik / ekipman
+2298	Sonrası için atıştırmalık
+2299	Geçersiz tarih
+2300	Maç saati geldi
+2301	dk kaldı
+2302	Üç kez esne
+2303	Üç dakika bile seni daha esnek yapar.
+2304	4 gün 2 litre su iç
+2305	Yeterince içmek antrenmanına yardımcı olur.
+2306	Dört kez check-in yap
+2307	Ne zaman ara vermen gerektiğini erken fark edersin.
+2308	Merkez bölgeni iki kez çalıştır
+2309	Güçlü bir merkez bölge her egzersizde yardımcı olur.
+2310	Bacakları iki kez çalıştır
+2311	Bunlar en büyük kasların.
+2312	Bir kardiyo antrenmanı
+2313	Koşu, bisiklet veya maç, hepsi sayılır.
+2314	Bir devre bitir
+2315	Kısa, hızlı ve kondisyonun için harika.
+2316	Yeni bir egzersiz dene
+2317	Yenilikler antrenmanı eğlenceli tutar.
+2318	4 gün meyve veya sebze
+2319	Günlüğe kaydet, sayılsın.
+2320	Haftalık hedefine ulaş
+2321	Planladığın kadar gün antrenman yap.
+2322	Haftalık görev tamamlandı
+2323	Bir kez
+2324	İki kez
+2325	Üç kez
+2326	Bir günde
+2327	{} günde
+2328	Haftalık görev
+2329	Tamam! Sonraki pazartesi başlıyor.
+2330	Şimdi yap
+2331	Başka görev
+2332	dk mobilite
+2333	Gece yarısından önce uyumak
+2334	Her öğünde meyve veya sebze
+2335	Alışkanlıklar
+2336	Uyku veya mobilite gibi senin için önemli olanları her gün işaretle.
+2337	Alışkanlık seç
+2338	Değiştir
+2339	Kendi alışkanlığın
+2340	İki ila dört tane yeter. Neredeyse her gün yapabileceğin küçük şeyler.
+2341	En fazla 8 alışkanlık.
+2342	Kilo gidişatı
+2343	Kilonu iki kez kaydet, burada yumuşatılmış bir gidişat görürsün. Su ve yemekten kaynaklanan günlük iniş çıkışlar daha az önemlidir.
+2344	Kilo gidişatı: {} → {} kg
+2345	Noktalar ölçümlerin. Çizgi, son 90 günün yumuşatılmış gidişatı.
+2346	kg, 4 haftada
+2347	Haftalık hedefine {} kaldı.
+2348	Hafta hâlâ açık. İlk antrenmanın için bir gün seç.
+2349	Gelecek hafta için iki sabit gün seç. Kısa antrenmanlar da sayılır.
+2350	Ortalama {} saat uyudun. Şu an sana en çok biraz daha uyku yarar.
+2351	Önceki haftadan çok daha fazlasını yaptın. Biraz daha hafif bir hafta sana iyi gelir.
+2352	Hedefine {} eksik kaldı. 15 dakikalık antrenman da sayılır.
+2353	Gelecek hafta biraz {} çalış.
+2354	bacak
+2355	sırt
+2356	göğüs
+2357	Hedefe ulaşıldı. Böyle devam!
+2358	geçen hafta
+2359	Önceki hafta
+2360	Sonraki hafta
+2361	günlük protein
+2362	Kayıt yok
+2363	Yeni rekorlar
+2364	Yılın özeti
+2365	Yılın:
+2366	Ayın özeti
+2367	küçük bir araba
+2368	bir fil
+2369	bir otobüs
+2370	yüklü bir kamyon
+2371	bir lokomotif
+2372	Bu dönem için henüz kayıt yok: {}.
+2373	sayılarla
+2374	Devam etmek için dokun
+2375	hareketli dakika
+2376	toplam kaldırılan
+2377	Yaklaşık şunun ağırlığında:
+2378	daha güçlü
+2379	en çok çalıştırılan
+2380	Koşu, bisiklet ve fazlası
+2381	yeni rozet
+2382	yeni rozet
+2383	İşte senin
+2384	Yılım:
+2385	Resmi paylaş
+2386	Tekrar izle
+2387	Bu sayfayı paylaş
+2388	MFit ile yılın böyle geçti
+2389	en sevdiğin egzersiz
+2390	{} antrenman yaptın
+2391	en güçlü ayın
+2392	en sevdiğin antrenman günü
+2393	kez
+2394	hafta
+2395	aralıksız antrenman
+2396	En uzun serin
+2397	sahada
+2398	esneme ve ısınma
+2399	en çok yediğin
+2400	kazanılan rozet

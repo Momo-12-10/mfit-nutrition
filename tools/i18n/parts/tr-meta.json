@@ -1,0 +1,261 @@
+{
+ "name": "Türkçe",
+ "locale": "tr-TR",
+ "date": "d.m.y",
+ "title": "MFit Performance — beslenme ve fitness",
+ "of": "/",
+ "row": " üst üste",
+ "join": {
+  " und ": " ve ",
+  " oder ": " veya ",
+  " mit ": " ile "
+ },
+ "extra": {
+  "Heute auf einen Blick": "Bir bakışta bugün",
+  "Dein heutiges Training": "Bugünkü antrenmanın",
+  "Starte deine Einheit direkt von hier.": "Antrenmanını doğrudan buradan başlat.",
+  "Tipp des Tages": "Günün ipucu",
+  "Eigener Wochenplan": "Kendi haftalık planım",
+  "12 Wochen Aktivität": "12 haftalık aktivite",
+  "wenig": "az",
+  "viel": "çok",
+  "Danke, dass du das schreibst. Das ist wichtiger als jedes Training, und du musst da nicht allein durch.": "Bunu yazdığın için teşekkür ederim. Bu, her antrenmandan daha önemli ve bununla tek başına baş etmek zorunda değilsin.",
+  "Ruf bitte jetzt jemanden an: **Telefonseelsorge 142** oder, wenn du jung bist, **Rat auf Draht 147** (Österreich, kostenlos, Tag und Nacht). In Gefahr: **112**. Sag es auch einem Menschen, dem du vertraust.": "Lütfen şimdi biriyle konuş. Tehlikedeysen **112**'yi veya ülkendeki acil numarayı ara. Avusturya'da **142** ve gençler için **147** gece gündüz ücretsizdir. findahelpline.com'da ülkendeki ücretsiz destek hatlarını bulursun. Güvendiğin birine de söyle.",
+  "Das klingt schwer, und es tut mir leid, dass du dich so fühlst. Dein Wert hängt nicht an deinem Körper oder an Zahlen.": "Bu kulağa zor geliyor ve böyle hissettiğin için üzgünüm. Değerin vücuduna veya sayılara bağlı değil.",
+  "Bitte rede mit jemandem, dem du vertraust, oder mit einem Arzt. In Österreich helfen auch **Rat auf Draht 147** und die **Telefonseelsorge 142**, kostenlos und anonym. Die Zahlen in MFit dürfen ruhig Pause haben.": "Lütfen güvendiğin biriyle veya bir doktorla konuş. Avusturya'da **147** ve **142** ücretsiz ve anonim olarak yardımcı olur. findahelpline.com'da ülkendeki destek hatlarını bulursun. MFit'teki sayılara rahatça ara verebilirsin.",
+  "Protein baut Muskeln auf und repariert sie. Für Leute, die trainieren, nennen Fachgesellschaften meist 1,4 bis 2 g pro kg Körpergewicht am Tag, gut verteilt auf die Mahlzeiten.": "Protein kasları yapar ve onarır. Antrenman yapanlar için uzman kuruluşlar genelde günde vücut ağırlığının kilosu başına 1,4 ila 2 g önerir, öğünlere iyi dağıtılmış olarak.",
+  "Dein Ziel in MFit: **{} g**.": "MFit'teki hedefin: **{} g**.",
+  "Heute sind es {} von {} g Ballaststoffen. Viel davon steckt in Vollkornbrot, Haferflocken, Linsen, Beeren und Gemüse. Steigere dich langsam und trink genug dazu.": "Bugünkü lifin: {} / {} g. Tam buğday ekmeği, yulaf, mercimek, orman meyveleri ve sebzede bol bulunur. Yavaşça artır ve yeterince iç.",
+  "Heute steht **{}** an, etwa {} Bereit?": "Bugün sırada **{}** var, yaklaşık {}. Hazır mısın?",
+  "Heute: **{}**, etwa {}": "Bugün: **{}**, yaklaşık {}.",
+  "Gespeichert: {} kg. Wichtig ist nur der Verlauf über Wochen, nicht der einzelne Tag.": "Kaydedildi: {} kg. Önemli olan tek bir gün değil, haftalar içindeki gidişat.",
+  "**{} kg** für heute speichern?": "Bugün için **{} kg** kaydedeyim mi?",
+  "**{} ml Wasser** eintragen?": "**{} ml su** ekleyeyim mi?",
+  "Eingetragen. Heute sind es {} ml.": "Eklendi. Bugün toplam {} ml.",
+  "Heute sind es **{} ml**.": "Bugün şu ana kadar **{} ml**.",
+  "noch {} g": "{} g kaldı",
+  "Zu {} hast du noch nichts eingetragen.": "Bunun için henüz kayıt yok: {}.",
+  "Seit dem Start hast du {} draufgelegt. Weiter so!": "Başladığından beri {} artırdın. Böyle devam!",
+  "Dir fehlen noch etwa {} g Protein. Diese Gerichte passen gut:": "Hâlâ yaklaşık {} g protein eksik. Şu yemekler iyi uyar:",
+  "**{} von {}** Trainingstagen diese Woche": "Bu hafta **{} / {}** antrenman günü",
+  "Letzte Woche waren es {}.": "Geçen hafta: {}.",
+  "Dazu: {} Tage in Folge etwas eingetragen.": "Ayrıca: {} gün üst üste kayıt yaptın.",
+  "{} Minuten reichen für ein gutes Training. Such dir aus:": "İyi bir antrenman için {} dakika yeter. Seç:",
+  "Dann heute bitte kein Training. Ruh dich aus und trink genug. Bei Brustschmerzen, Atemnot oder starkem Schwindel sofort Hilfe holen (**144** oder **112**). {}": "O zaman bugün lütfen antrenman yapma. Dinlen ve yeterince iç. Göğüs ağrısı, nefes darlığı veya şiddetli baş dönmesi varsa hemen yardım çağır (**112**, Avusturya'da **144**). {}",
+  "{} kcal je 100 g": "100 g için {} kcal",
+  "{} kcal je 100 ml": "100 ml için {} kcal",
+  "Eingetragen bei Frühstück. Heute: {} kcal und {} g Protein.": "Kahvaltıya eklendi. Bugün: {} kcal ve {} g protein.",
+  "Eingetragen bei Mittagessen. Heute: {} kcal und {} g Protein.": "Öğle yemeğine eklendi. Bugün: {} kcal ve {} g protein.",
+  "Eingetragen bei Abendessen. Heute: {} kcal und {} g Protein.": "Akşam yemeğine eklendi. Bugün: {} kcal ve {} g protein.",
+  "Eingetragen bei Snack. Heute: {} kcal und {} g Protein.": "Ara öğüne eklendi. Bugün: {} kcal ve {} g protein.",
+  "Training, etwa": "Antrenman, yaklaşık",
+  "ca.": "yakl.",
+  "Kurze Tour": "Kısa tur",
+  "Jetzt auch auf Französisch": "Artık Fransızca da var",
+  "Die ganze App spricht Französisch. Umstellen kannst du sie in den Einstellungen.": "Tüm uygulama Fransızca konuşuyor. Ayarlardan değiştirebilirsin.",
+  "1 Tag eingetragen": "1 gün kayıtlı",
+  "{} Tage eingetragen": "{} gün kayıtlı",
+  "noch offen": "henüz kazanılmadı",
+  "Heute ist Ruhetag. Muskeln wachsen in der Pause. Ein Spaziergang oder Dehnen passt gut.": "Bugün dinlenme günü. Kaslar dinlenirken büyür. Yürüyüş veya esneme iyi gider.",
+  "Bugün ist Ruhetag. Muskeln wachsen in der Pause. Ein Spaziergang oder Dehnen passt gut.": "Bugün dinlenme günü. Kaslar dinlenirken büyür. Yürüyüş veya esneme iyi gider.",
+  "Morgen ist Ruhetag. Muskeln wachsen in der Pause. Ein Spaziergang oder Dehnen passt gut.": "Yarın dinlenme günü. Kaslar dinlenirken büyür. Yürüyüş veya esneme iyi gider.",
+  "Yarın ist Ruhetag. Muskeln wachsen in der Pause. Ein Spaziergang oder Dehnen passt gut.": "Yarın dinlenme günü. Kaslar dinlenirken büyür. Yürüyüş veya esneme iyi gider.",
+  "Gute Übungen für die Brust:": "İyi göğüs egzersizleri:",
+  "Gute Übungen für den Rücken:": "İyi sırt egzersizleri:",
+  "Gute Übungen für den Bizeps:": "İyi biceps egzersizleri:",
+  "Gute Übungen für den Trizeps:": "İyi triceps egzersizleri:",
+  "Gute Übungen für die Schultern:": "İyi omuz egzersizleri:",
+  "Gute Übungen für den Bauch:": "İyi karın egzersizleri:",
+  "Gute Übungen für die Waden:": "İyi baldır egzersizleri:",
+  "Gute Übungen für das Gesäß:": "İyi kalça egzersizleri:",
+  "Gute Übungen für die Unterarme:": "İyi ön kol egzersizleri:",
+  "Gute Übungen für die Beine:": "İyi bacak egzersizleri:",
+  "2-Tage-Plan": "2 günlük plan",
+  "2-Tage-Report": "2 günlük rapor",
+  "2-TAGE-REPORT": "2 GÜNLÜK RAPOR",
+  "2-Tage-Trainingsplan": "2 günlük antrenman planı",
+  "2-Tage-Ernährungsplan": "2 günlük beslenme planı",
+  "2-Tage Calisthenics": "2 günlük kalistenik",
+  "3-Tage-Plan": "3 günlük plan",
+  "3-Tage-Report": "3 günlük rapor",
+  "3-TAGE-REPORT": "3 GÜNLÜK RAPOR",
+  "3-Tage-Trainingsplan": "3 günlük antrenman planı",
+  "3-Tage-Ernährungsplan": "3 günlük beslenme planı",
+  "3-Tage Calisthenics": "3 günlük kalistenik",
+  "4-Tage-Plan": "4 günlük plan",
+  "4-Tage-Report": "4 günlük rapor",
+  "4-TAGE-REPORT": "4 GÜNLÜK RAPOR",
+  "4-Tage-Trainingsplan": "4 günlük antrenman planı",
+  "4-Tage-Ernährungsplan": "4 günlük beslenme planı",
+  "4-Tage Calisthenics": "4 günlük kalistenik",
+  "5-Tage-Plan": "5 günlük plan",
+  "5-Tage-Report": "5 günlük rapor",
+  "5-TAGE-REPORT": "5 GÜNLÜK RAPOR",
+  "5-Tage-Trainingsplan": "5 günlük antrenman planı",
+  "5-Tage-Ernährungsplan": "5 günlük beslenme planı",
+  "5-Tage Calisthenics": "5 günlük kalistenik",
+  "6-Tage-Plan": "6 günlük plan",
+  "6-Tage-Report": "6 günlük rapor",
+  "6-TAGE-REPORT": "6 GÜNLÜK RAPOR",
+  "6-Tage-Trainingsplan": "6 günlük antrenman planı",
+  "6-Tage-Ernährungsplan": "6 günlük beslenme planı",
+  "6-Tage Calisthenics": "6 günlük kalistenik",
+  "7-Tage-Plan": "7 günlük plan",
+  "7-Tage-Report": "7 günlük rapor",
+  "7-TAGE-REPORT": "7 GÜNLÜK RAPOR",
+  "7-Tage-Trainingsplan": "7 günlük antrenman planı",
+  "7-Tage-Ernährungsplan": "7 günlük beslenme planı",
+  "7-Tage Calisthenics": "7 günlük kalistenik",
+  "8-Tage-Plan": "8 günlük plan",
+  "8-Tage-Report": "8 günlük rapor",
+  "8-TAGE-REPORT": "8 GÜNLÜK RAPOR",
+  "8-Tage-Trainingsplan": "8 günlük antrenman planı",
+  "8-Tage-Ernährungsplan": "8 günlük beslenme planı",
+  "8-Tage Calisthenics": "8 günlük kalistenik",
+  "Mein {}": "{} özetim",
+  "Pause erst nach allen {} Übungen": "{} egzersizin hepsinden sonra dinlen",
+  "Pause erst nach beiden Übungen": "iki egzersizden sonra dinlen",
+  "Das war dein {}": "{} böyle geçti",
+  "Geschafft am {}": "Kazanıldı: {}",
+  "{} Einträge für {}": "{} kayıt: {}",
+  "{} Eintrag für {}": "{} kayıt: {}"
+ },
+ "plural": {
+  "Übung": {
+   "one": "egzersiz",
+   "other": "egzersiz"
+  },
+  "Training": {
+   "one": "antrenman",
+   "other": "antrenman"
+  },
+  "Einheit": {
+   "one": "antrenman",
+   "other": "antrenman"
+  },
+  "Tag": {
+   "one": "gün",
+   "other": "gün"
+  },
+  "Satz": {
+   "one": "set",
+   "other": "set"
+  },
+  "Woche": {
+   "one": "hafta",
+   "other": "hafta"
+  },
+  "Minute": {
+   "one": "dakika",
+   "other": "dakika"
+  },
+  "Sekunde": {
+   "one": "saniye",
+   "other": "saniye"
+  },
+  "Stunde": {
+   "one": "saat",
+   "other": "saat"
+  },
+  "Runde": {
+   "one": "tur",
+   "other": "tur"
+  },
+  "Eintrag": {
+   "one": "kayıt",
+   "other": "kayıt"
+  },
+  "Mahlzeit": {
+   "one": "öğün",
+   "other": "öğün"
+  },
+  "Portion": {
+   "one": "porsiyon",
+   "other": "porsiyon"
+  },
+  "Wiederholung": {
+   "one": "tekrar",
+   "other": "tekrar"
+  },
+  "Trainingstag": {
+   "one": "antrenman günü",
+   "other": "antrenman günü"
+  },
+  "Monat": {
+   "one": "ay",
+   "other": "ay"
+  },
+  "Schritt": {
+   "one": "adım",
+   "other": "adım"
+  },
+  "Punkt": {
+   "one": "puan",
+   "other": "puan"
+  },
+  "Produkt": {
+   "one": "ürün",
+   "other": "ürün"
+  },
+  "Lebensmittel": {
+   "one": "yiyecek",
+   "other": "yiyecek"
+  },
+  "Rezept": {
+   "one": "tarif",
+   "other": "tarif"
+  },
+  "Zutat": {
+   "one": "malzeme",
+   "other": "malzeme"
+  },
+  "Idee": {
+   "one": "fikir",
+   "other": "fikir"
+  },
+  "Kraftziel": {
+   "one": "güç hedefi",
+   "other": "güç hedefi"
+  },
+  "Trainingseintrag": {
+   "one": "antrenman kaydı",
+   "other": "antrenman kaydı"
+  },
+  "Muskelgruppe": {
+   "one": "kas grubu",
+   "other": "kas grubu"
+  },
+  "Spiel": {
+   "one": "maç",
+   "other": "maç"
+  },
+  "Messung": {
+   "one": "ölçüm",
+   "other": "ölçüm"
+  },
+  "Stufe": {
+   "one": "seviye",
+   "other": "seviye"
+  },
+  "Kapitel": {
+   "one": "bölüm",
+   "other": "bölüm"
+  },
+  "Person": {
+   "one": "kişi",
+   "other": "kişi"
+  },
+  "Abzeichen": {
+   "one": "rozet",
+   "other": "rozet"
+  },
+  "Check-in": {
+   "one": "check-in",
+   "other": "check-in"
+  },
+  "Mission": {
+   "one": "görev",
+   "other": "görev"
+  }
+ }
+}

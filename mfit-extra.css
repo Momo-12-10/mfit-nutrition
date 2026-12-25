@@ -69,3 +69,6 @@ main .rt-c .mp-pick{display:grid;grid-template-columns:76px minmax(0,1fr);align-
 .fi-l>*{display:flex;align-items:center;gap:12px;width:100%;min-height:52px;padding:9px 0;border-bottom:1px solid var(--line);font-size:16px}.fi-l>div{justify-content:space-between}.m2-sheet .fi-l button{height:auto;border-width:0 0 1px;border-radius:0;background:transparent;box-shadow:none;color:var(--text);text-align:left}.fi-l button>span{flex:1;min-width:0}.fi-l button b,.fi-l small{display:block}.fi-l small{font-size:14px;color:var(--muted);font-weight:500}.fi-l em{font:750 19px var(--display)}.fi-l svg{width:22px;height:22px;fill:none;stroke:var(--muted);stroke-width:2}.r-fi{grid-column:1/-1}
 main .m2-macros .m-fiber[role=button]{display:block;min-height:0;padding:0;border:0;border-radius:6px;background:transparent!important;color:inherit;text-align:left;box-shadow:none}.m-fiber small::after{content:"›";margin-left:5px;font-weight:700}.m2-sheet .fi-l button{padding:9px 0!important}
 @media(max-width:350px){main .td-tri>button.m2-block-card{padding:12px 4px;font-size:13px}main .td-tri>button.m2-block-card b{font-size:12.500px;letter-spacing:-.015em}#m2Diary .m2-addrow button{padding-inline:8px;font-size:14px;gap:6px}}
+
+/* Turkish meal names are two words: they may use two lines */
+html[lang=tr] .f-meals button{white-space:normal;line-height:1.12}

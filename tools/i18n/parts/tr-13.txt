@@ -1,0 +1,450 @@
+5001	Müzik çalmaya devam eder ve ses konuşurken kısılır. Ekranını açık tut.
+5002	Ekran kapalıyken ses devam eder. Diğer uygulamaların müziği durur.
+5003	Apple ikisine aynı anda sadece App Store uygulamalarında izin verir: başka uygulamadan müzik ve kilitli telefonda ses.
+5004	Şimdi telefonunu kilitle. Ses dokuz saniye sonra tekrar konuşur.
+5005	Mutlu Noeller
+5006	İyi yılbaşı geceleri
+5007	Mutlu yıllar
+5008	Dışarısı soğuk, içerisi güçlü.
+5009	Kurabiyenin de antrenmanın da tadını çıkar. İkisi bir arada olur.
+5010	Kar tanesi yakalamak ısınma sayılır.
+5011	Kış vücudu demek, güçlü ve sıkı giyinmiş demek.
+5012	Kardan adam bile küçük başladı.
+5013	Sıkı giyin, ısın, başla.
+5014	Kış görünümü
+5015	Kışın otomatik
+5016	Hep açık
+5017	Kapalı
+5018	Figürüm
+5019	Kış kahramanı
+5020	Forma
+5021	Bere
+5022	Şapka
+5023	Dövüşçü
+5024	Neon
+5025	Kral
+5026	seviye {} ve üstü
+5027	Sadece Noel'de
+5028	Kıyafetler
+5029	Seviye {} için 1 antrenman günü daha
+5030	{} antrenman günü daha, sonra seviye {}
+5031	Antrenman yaparak seviye atlarsın. Yemek ve kilo burada sayılmaz.
+5032	Çalış ve kıyafetlerin kilidini aç
+5033	Seviye {} tamam
+5034	Seviye {} tamam. Yeni kıyafet: {}
+5035	Figürün. Döndürmek için kaydır.
+5036	Kas toparlanması
+5037	Hâlâ toparlanıyor: {}
+5038	Hâlâ toparlanıyor
+5039	Tüm kaslar hazır.
+5040	Tekrar hazır: {}
+5041	Tekrar hazır
+5042	Bugün dinlenmek için iyi bir gün.
+5043	Figürde gör
+5044	Yorgun kaslarını gösteren 3D figür. Döndürmek için kaydır.
+5045	hazır
+5046	yorgun
+5047	Yarın tekrar hazır
+5048	{} gün içinde hazır
+5049	Bugün iyi gider: {}.
+5050	Bugün iyi gider
+5051	Son günlerdeki setlerine göre bir tahmin. Nasıl hissettiğin daha önemli.
+5052	Mini oyunlar
+5053	Egzersiz yarışması
+5054	Tepki testi
+5055	Hangi kas çalışıyor?
+5056	Ne kadar hızlısın?
+5057	{} / 8
+5058	Burada en çok hangi kas çalışıyor?
+5059	Bu egzersizin adı ne?
+5060	Doğru!
+5061	Pek değil.
+5062	Sonuç
+5063	Kusursuz! Bu işi biliyorsun.
+5064	Harika! Neredeyse tamdı.
+5065	İyi başlangıç. Bir tur daha?
+5066	En iyin: {}
+5067	Bir tur daha
+5068	Tepki
+5069	Sol mu sağ mı
+5070	Başlamak için dokun
+5071	Top görünür görünmez dokun.
+5072	Topun göründüğü tarafa dokun.
+5073	Bekle …
+5074	Çok erken!
+5075	Tekrar denemek için dokun.
+5076	Yanlış taraf
+5077	Sonraki deneme için dokun.
+5078	Yıldırım gibi!
+5079	Harika!
+5080	İyi!
+5081	5 turdaki ortalaman. Tekrar oynamak için dokun.
+5082	Tur {} / 5
+5083	En iyi: {} ms
+5084	Yeni rekor: {} ms
+5085	{} ms
+5086	Kendini sadece kendinle karşılaştır. Her telefon biraz farklı ölçer.
+5087	Günün sürprizi
+5088	Açmak için dokun
+5089	Tamam! Bu ilkin.
+5090	Tamam! Toplamda {} oldu.
+5091	Başla
+5092	Hemen şimdi 10 squat yap.
+5093	Büyük bir bardak su iç.
+5094	30 saniye plank yap.
+5095	10 dakika temiz hava al.
+5096	Sevdiğin birine güzel bir mesaj gönder.
+5097	Üç dakika sırtını esnet.
+5098	Bir dakika tek ayak üstünde dur, sonra diğerinde.
+5099	Bugün sevdiğin bir meyveyi ye.
+5100	Bu akşam yatmadan 30 dakika önce telefonunu kenara koy.
+5101	En iyi formunla 5 yavaş şınav çek.
+5102	Beş derin nefes al ve her birini yavaşça ver.
+5103	Tepkini test et.
+5104	Egzersiz yarışmasında 8'de 6 yapabilir misin?
+5105	Keyfini yerine getiren bir şarkıyla dans et.
+5106	Bugün bir kez asansör yerine merdiveni kullan.
+5107	Beş dakika ortalığı topla. Bu da hareket sayılır.
+5108	Omuzlarını 20 kez çevir.
+5109	Bugün uygulamadan bir tarif dene.
+5110	Bugün nasıl hissettiğini takvime yaz.
+5111	20 jumping jack yap.
+5112	Kardan adam yap veya soğukta yürüyüşe çık.
+5113	Sıcak bir çay iç ve on dakika hiçbir şey yapma.
+5114	Uzun süredir konuşmadığın birini ara.
+5115	Bugün ışıkların arasında yürüyüşe çık.
+5116	Figürüne Noel kıyafetiyle bir bak.
+5117	Bir kurabiye ye ve gerçekten tadını çıkar.
+5118	Bugün her şeyi bir kenara bırak ve sevdiğin insanlarla kutla.
+5119	Fotoğraf günlüğü
+5120	Buzdolabı
+5121	Fotoğraf
+5122	Fotoğrafı gör
+5123	Fotoğraf kaydedildi
+5124	Fotoğraf silindi
+5125	Fotoğrafı sil
+5126	Fotoğraf ekle
+5127	Tüm fotoğraflar
+5128	Fotoğraf kaydedilemedi.
+5129	Yemeğinin fotoğrafını çek. Düğmeyi günlükte her öğünün yanında bulursun.
+5130	Fotoğraflar sadece bu telefonda kalır. Yedeğe dahil değildir.
+5131	Evde olanlara dokun.
+5132	Bunları pişirebilirsin
+5133	Yağ, baharat ve soslar var sayılır.
+5134	Daha fazla göster
+5135	Eksik: {}
+5136	Hepsi var!
+5137	Yukarıdan birkaç malzemeye dokun.
+5138	Günün nasıldı?
+5139	Not kaydedildi
+5140	Not, ör. antrenman harika geçti
+5141	Çok yorgun
+5142	Pek iyi değil
+5143	Harika
+5144	İdare eder
+5145	İyi
+5146	Takviyeler
+5147	Takviye ipuçları
+5148	Takviyelerim
+5149	Aldıklarını işaretle veya bir şeye ihtiyacın olup olmadığına bak.
+5150	Neye ihtiyacım var?
+5151	Listende henüz bir şey yok.
+5152	Miktar (isteğe bağlı)
+5153	ör. kreatin
+5154	ör. 3 g
+5155	Eklendi
+5156	En fazla 12 takviye.
+5157	Paketteki miktara uy. Protein tozunu yiyecek olarak da kaydet ki proteini sayılsın.
+5158	{} listende
+5159	Önce antrenman, yemek ve uyku gelir.
+5160	Hiçbir takviye şart değildir. Çoğu insan hedefine onlarsız ulaşır.
+5161	Nasıl besleniyorsun?
+5162	18 yaşında veya daha büyük müsün?
+5163	Evet
+5164	Hayır
+5165	Hastayım, hamileyim, emziriyorum veya ilaç kullanıyorum
+5166	Lütfen önce sor
+5167	Takviyeler hastalıklarla ve ilaçlarla uyuşmayabilir. Önce doktorunla veya eczacınla konuş. Bu yüzden burada hiçbir şey önermiyorum.
+5168	Önce 18 yaşında olup olmadığını söyle
+5169	18 yaşından küçüksen bunlara ihtiyacın yok
+5170	18 yaşından önce vücudun hâlâ büyür. Çocuk doktorları kreatin, kafein ve booster'larda dikkatli olmayı önerir. Kas yapmak için normal yemek yeter. Yine de bir şey almak istersen ailenle ve bir doktorla konuş.
+5171	Proteinin: günde ortalama {} / {} g. Biraz daha artırabilirsin, en iyisi yemekten.
+5172	Proteinin: günde ortalama {} / {} g. Bu iyi.
+5173	Sana yardımcı olabilir
+5174	Şu an hedefin için ihtiyacın olan bir şey aklıma gelmiyor. Bu iyi bir şey!
+5175	Sadece gerçekten gerekiyorsa
+5176	Paranı harcama
+5177	Genel bilgidir, tıbbi tavsiye değildir. Kaynaklar: Alman Federal Risk Değerlendirme Enstitüsü (BfR), EFSA ve Australian Institute of Sport. Yarışıyorsan sadece doping testinden geçmiş ürünler kullan.
+5178	Protein tozu
+5179	Normal yemekten yeterince protein alamıyorsan pratiktir. Quark, yumurta veya fasulyeden daha iyi değildir.
+5180	Pakette yazan bir porsiyon, yaklaşık 25 g
+5181	Kreatin
+5182	En iyi araştırılmış olanı. Kısa, zorlu setlerde ve sprintlerde biraz yardımcı olur.
+5183	Günde 3 g, saf kreatin monohidrat
+5184	Kışın buralarda cildin neredeyse hiç D vitamini üretmez. Dışarıya az çıkıyorsan mantıklıdır. İhtiyacın olup olmadığını kan testi gösterir.
+5185	Günde en fazla 20 µg (800 IU)
+5186	B12 vitamini
+5187	Neredeyse sadece hayvansal gıdalarda bulunur. Vegansan takviye olarak alman gerekir.
+5188	Miktarı bir doktora veya diyetisyene sor
+5189	Kafein
+5190	Seni daha uyanık yapar ve dayanıklılıkta yardımcı olur. Ama uykuyu bozar, o yüzden akşam alma.
+5191	Bir seferde en fazla 200 mg, günde en fazla 400 mg, kahve dahil
+5192	Elektrolitler
+5193	Sadece 90 dakikadan uzun, çok terleten antrenmanlar için. Yoksa su yeter.
+5194	Pakette yazdığı gibi, egzersiz sırasında
+5195	Pancar suyu
+5196	Nitrat içerir ve dayanıklılıkta biraz yardımcı olabilir.
+5197	Bir bardak, 2 ila 3 saat önce
+5198	Omega-3
+5199	Sadece neredeyse hiç balık yemiyorsan. Haftada bir iki kez balık yeter. Veganlar için alg yağı uygundur.
+5200	Pakette yazdığı gibi, günde en fazla 1,5 g
+5201	Sadece magnezyumun düşükse yardımcı olur. Kuruyemiş, tam tahıl ve fasulye magnezyum doludur.
+5202	Günde en fazla 250 mg, ikiye bölünmüş
+5203	Sadece kan testinden sonra ve doktorla birlikte. Fazlası zararlıdır.
+5204	Sadece doktorunla kararlaştırdığın gibi
+5205	Sadece bir test düşük olduğunu gösteriyorsa.
+5206	Günde en fazla 6,5 mg
+5207	Yeterince protein yiyorsan gerekmez.
+5208	Antrenman öncesi booster
+5209	Çoğu zaman kafeini çok yüksektir ve karışımı belirsizdir.
+5210	Yağ yakıcılar
+5211	İşe yaramazlar ve tehlikeli olabilirler.
+5212	Testosteron artırıcılar
+5213	İşe yaramazlar veya kirlidirler. Uzak dur.
+5214	Her şeyi yerim
+5215	En iyi araştırılmış olanı. Kısa, zorlu setlerde ve sprintlerde biraz yardımcı olur. Her gün al, saati önemli değil. Kasların su tuttuğu için kilon biraz artar.
+5216	Günde 3 g kreatin, bu 3,4 g kreatin monohidrat eder (3400 mg)
+5217	Günde en fazla 25 µg, miktarı en iyisi bir doktorla kontrol et
+5218	Pakette yazdığı gibi, yemek dahil günde en fazla 1,5 g
+5219	Sadece neredeyse hiç süt ürünü veya kalsiyumlu su almıyorsan.
+5220	Günde en fazla 500 mg
+5221	Biraz meyve ve sebze sana yeterince verir. Kas ağrısını önlemez.
+5222	Günde en fazla 250 mg
+5223	Folik asit
+5224	Yeşil sebzelerde ve fasulyede bulunur. Hamilelikten önce ve hamilelikte önemlidir, o zaman doktorla birlikte.
+5225	Günde en fazla 200 µg
+5226	İyot
+5227	İyotlu tuz ve balık genelde yeter. Tiroit sorunun varsa sadece doktorla birlikte.
+5228	Günde en fazla 100 µg
+5229	Selenyum
+5230	Sadece düşükse. Fazlası zehirlidir.
+5231	Günde en fazla 40 µg
+5232	K2 vitamini
+5233	Çoğu zaman D vitaminiyle birlikte satılır ama ek yararı net kanıtlanmamıştır. Kan sulandırıcı kullanıyorsan sadece doktorla birlikte.
+5234	Günde en fazla 25 µg
+5235	Multivitamin
+5236	Sebzenin yerini tutmaz. Çeşitli besleniyorsan gerekmez.
+5237	Pakette yazdığı gibi, diğer vitaminlerle karıştırma
+5238	Kolajen
+5239	Tendonlar ve eklemler için henüz iyi kanıtlanmadı.
+5240	Pakette yazdığı gibi
+5241	Sitrülin
+5242	Kan akışını artırması beklenir. Kuvvet antrenmanına yararı küçük ve belirsizdir.
+5243	BCAA ve EAA
+5244	Glutamin ve HMB
+5245	Sağlıklı sporcularda neredeyse hiçbir etkisi yoktur.
+5246	Beta-alanin
+5247	Ancak günde 4 g'dan itibaren etki eder. Ama Alman risk enstitüsü 1,2 g'ın altında kalmayı önerir, çünkü cildin karıncalanabilir.
+5248	Ashwagandha
+5249	Alman risk enstitüsü buna karşı uyarıyor, özellikle çocuklar, hamileler ve karaciğer sorunu olanlar için.
+5250	Hedefin ne?
+5251	Daha fazla güç
+5252	Sağlıklı kalmak
+5253	En önemli üç şey: yeterince yemek, yeterli protein ve her hafta biraz daha fazlasını yapmak.
+5254	Burada kilona göre gücün önemlidir. Teknik, dinlenme ve uyku seni her kapsülden daha ileri götürür.
+5255	Temel olan ağır setler, uzun dinlenmeler ve bol uykudur.
+5256	En çok düzenli koşmak ve yeterince karbonhidrat yemek işe yarar.
+5257	Maçtan önce iyi ye ve yeterince iç. Bunu her takviyeden daha çok hissedersin.
+5258	Çeşitli beslen, hareket et, uyu. Genelde bu kadarı yeter.
+5259	Sadece 18 yaş ve üstü
+5260	Kaç tablet?
+5261	Hedefin için en önemlileri
+5262	Diğerleri
+5263	Tüm takviyeleri gör
+5264	Hiçbir takviye şart değildir. Sağlıklı yetişkinler için genel bilgidir, tıbbi tavsiye değildir. Asla pakette yazandan fazlasını alma. Kaynaklar: Alman Federal Risk Değerlendirme Enstitüsü (BfR), Verbraucherzentrale, EFSA ve Australian Institute of Sport. Yarışıyorsan sadece doping testinden geçmiş ürünler kullan.
+5265	Pakette tablet veya kapsül başına ne kadar yazıyor?
+5266	ör. 750
+5267	ör. 10
+5268	ör. 100
+5269	IU
+5270	Böyle kaydet
+5271	Bir tablet bile sınırın üzerinde. Daha düşük dozlu bir ürün seç veya bir eczacıya sor.
+5272	Bu çok fazla olur. Sayıyı tekrar kontrol et veya toz kullan.
+5273	Günde 1 tablet, bu {} {} eder.
+5274	Günde {} tablet, bu {} {} eder.
+5275	Günde en fazla 1 tablet, bu {} {} eder.
+5276	Günde en fazla {} tablet, bu {} {} eder.
+5277	Bir seferde en fazla 1 tablet, bu {} {} eder.
+5278	Bir seferde en fazla {} tablet, bu {} {} eder.
+5279	Günde en fazla {} tablet, bu {} {} eder. İkiye böl.
+5280	Paketi tara
+5281	Bilgileri değiştir
+5282	Hasta veya hamile olduğunu, emzirdiğini ya da ilaç kullandığını söyledin. Bu durumda miktar hesaplamam. Lütfen bir doktora veya eczacıya sor.
+5283	Miktarların yazdığı tablonun fotoğrafını çek, genelde arkadadır. MFit onu okur ve kaç tabletin doğru olduğunu hesaplar.
+5284	Tablonun fotoğrafını çek
+5285	Fotoğraf seç
+5286	Tam yukarıdan ve çok yakından
+5287	Bol ışık, yansıma yok
+5288	Sadece tablo, arka plan yok
+5289	Fotoğraf sadece telefonunda okunur ve sonra silinir. İlk seferde MFit bunun için yaklaşık 6 MB indirir. Barkod Open Food Facts'e gönderilir. Sadece gıda takviyeleri için, ilaçlar için değil.
+5290	MFit paketi okuyor …
+5291	Bu birkaç saniye sürer.
+5292	Bunun için ilk seferde internet gerekir.
+5293	Fotoğraf okunamadı.
+5294	Ürün aranıyor …
+5295	Bu ürünün miktarları eksik. Tablonun fotoğrafını çek.
+5296	Ürün bulunamadı. Tablonun fotoğrafını çek.
+5297	Kamera kullanılamıyor.
+5298	Bu bir ilaca benziyor
+5299	Bunu hesaplamam
+5300	İlaçlarda sadece doktorunun söylediğine ve prospektüse uy. Emin değilsen bir eczacıya sor.
+5301	Başka paket tara
+5302	Hiçbir şey tanınmadı
+5303	Miktar okuyamadım. Yaklaş, daha çok ışık al ve sadece tabloyu çek.
+5304	Tekrar dene
+5305	Kendim gireyim
+5306	Okuduğum bu
+5307	Lütfen sayıları paketle karşılaştır.
+5308	Bundan uzak dur
+5309	Pakette “{}” yazıyor. Bu tehlikeli olabilir ve kısmen doping sayılır.
+5310	{}: 18 yaş altında bunun için miktar hesaplamam. Ailenle ve bir doktorla konuş.
+5311	Bir tane bile fazla
+5312	{}: {} {}, önerilen sınır {} {}. Bir eczacıya daha düşük dozlu bir ürün sor.
+5313	Pakete uy
+5314	Bunun için resmî bir sınır yok.
+5315	tablet, günde
+5316	tablet, günde
+5317	Pakette böyle yazıyor ve bu uygun.
+5318	Pakettekinden az, yoksa fazla olur.
+5319	Daha fazlası olmamalı.
+5320	18 yaş altı: lütfen önce ailenle konuş.
+5321	Demir sadece kan testinden sonra ve doktorla birlikte.
+5322	Kafein: bir seferde en fazla 200 mg, akşam da değil. Kahve de sayılır.
+5323	{} / günde en fazla {} {}
+5324	{} / günde en fazla {} {} · listen dahil
+5325	Dikkat
+5326	Pakette “{}” yazıyor. Lütfen önce bir eczacıya sor.
+5327	Bu miktarlar şu kadar tablette var
+5328	Pakette yazan: günlük tablet
+5329	İçerik
+5330	Listeme ekle
+5331	Bir fotoğraf daha ekle
+5332	Hesaplama yardımıdır, tıbbi tavsiye değildir. Her zaman paket geçerlidir. Sınırlar, sağlıklı yetişkinler için Alman Federal Risk Değerlendirme Enstitüsü'nden (BfR).
+5333	1 tablet
+5334	{} tablet
+5335	B6 vitamini
+5336	E vitamini
+5337	K1 vitamini
+5338	Hedefin için en iyi takviyeler
+5339	Kaslar en hızlı böyle büyür
+5340	Her hafta biraz daha fazlasını yap
+5341	Bir tekrar daha veya biraz daha ağırlık. Her kas haftada yaklaşık iki kez.
+5342	Yeterince ye
+5343	Aç karnına bir şey büyümez. Üç öğün ve bir iki ara öğün.
+5344	Proteini güne yay
+5345	Hedefin: günde {} g.
+5346	7 ila 9 saat, gençler 8 ila 10.
+5347	Burada gerçekten işe yarayan tek takviye.
+5348	Çubuklar kaba bir tahmindir. Sonuçları genelde 8 ila 12 hafta sonra görürsün. Hiçbir takviye bir gecede kas yapmaz.
+5349	İyi kanıtlanmış
+5350	Protein eksikse iyi kanıtlanmış
+5351	Performans için iyi kanıtlanmış
+5352	Küçük etki
+5353	Sadece uzun antrenmanlarda
+5354	Sadece eksiklik varsa
+5355	Veganlara gerekli
+5356	Sadece balıksız beslenmede
+5357	Genelde gereksiz
+5358	Belirsiz
+5359	Eksik bir şey mi var?
+5360	İçerik maddesi ekle
+5361	Arkadaşlar
+5362	Arkadaş grubu
+5363	Grup daveti
+5364	sana sonuçlarını gönderdi.
+5365	Her hafta karşılaştırın ve diğerlerinin ne çalıştığını gör.
+5366	Arkadaşların görür
+5367	Takma ad, antrenman günleri, dakika, set, seri, seviye ve son antrenmanların
+5368	Kimse görmez
+5369	Yemek, kilo, fotoğraf, ağrı, takviye, e-posta
+5370	Takma adın
+5371	Hangi antrenmanı yaptığımı da göster
+5372	Grup başlat
+5373	Sadece bağlantısı olanlar girebilir. İstediğin zaman ayrılabilirsin, sonuçların silinir.
+5374	Grup başladı. Şimdi arkadaşlarını davet et.
+5375	Zaten bu gruptasın
+5376	Zaten bir gruptasın. Yenisine geçilsin mi?
+5377	En fazla 30 arkadaş.
+5378	Sonuçlar güncellendi
+5379	Davet yapıştır
+5380	Başka davet yapıştır
+5381	Şu anda bağlantı yok. Son kaydedilen sonuçları görüyorsun.
+5382	Canlı mod henüz açılmadı. O zamana kadar sonuçlarınızı bağlantıyla birbirinize gönderin.
+5383	Bu grup dolu. 20 kişi alır.
+5384	Bu grup sonuçlarını kabul etmiyor. Gruptan çık ve yeniden katıl.
+5385	Sunucu cevap vermiyor. Son kaydedilen sonuçları görüyorsun.
+5386	MFit grubuma katıl, bakalım bu hafta kim önde:
+5387	MFit'te bu haftaki sonuçlarım:
+5388	Bağlantıyı paylaş
+5389	Puan
+5390	seni destekliyor
+5391	Şimdilik burada sadece sen varsın. Arkadaşlarına bağlantıyı gönder.
+5392	Sıralama
+5393	Arkadaşının bağlantısını yapıştır
+5394	Neler yapıyorlar
+5395	Son günlerde kimse bir şey kaydetmedi.
+5396	Destekle
+5397	Destek gönderildi
+5398	Destek kaydedildi. Arkadaşın bunu bir sonraki bağlantınla görür.
+5399	Biri uygulamayı açınca sonuçlar kendiliğinden güncellenir.
+5400	Antrenman günü başına 20 puan, en fazla 5 gün. Ayrıca 10 dakika başına 1 puan, en fazla 40, ve haftalık hedefin için 20. Dinlenme de buna dahil.
+5401	Ad ve ayarlar
+5402	Arkadaşları gizle
+5403	Gruptan ayrıl ve sonuçlarımı sil
+5404	Gruptan gerçekten ayrılmak istiyor musun? Antrenmanların uygulamanda kalır.
+5405	Gruptan ayrıldın
+5406	Bunun için internet gerekir. Lütfen sonra tekrar dene.
+5407	Sen ve arkadaşların için bir sıralama: bu hafta en çok kim çalışıyor, diğerleri ne yapıyor?
+5408	Sıralamayı aç
+5409	Bu haftanın sıralaması
+5410	bugün antrenman yaptı
+5411	Yeni yıl meydan okuması
+5412	Yeni yıl meydan okuması {}
+5413	Yeni yıl meydan okuması: {} / 30
+5414	Yeni yıl meydan okuması {}: katıldın
+5415	Gün {} / 30
+5416	{} / 30 tamam
+5417	/ 30 tamam
+5418	30 gün, 30 küçük görev
+5419	Yarın başlıyor
+5420	{} gün kaldı
+5421	Her gün birkaç dakika. Bir gün kaçırmak sorun değil.
+5422	. Her gün birkaç dakika. Bir gün kaçırmak sorun değil.
+5423	Ben varım
+5424	Bugünlük tamam
+5425	Tüm günleri gör
+5426	30'u da tamam. Yıla ne güzel bir başlangıç!
+5427	Sonraki meydan okuma 1 Ocak'ta başlıyor.
+5428	Şu an bir yerini koruyorsun. Ağrıtan her şeyi atla ve onun yerine yürüyüşe çık.
+5429	İşaretlemek için bir güne dokun. Kaçırdığın günleri telafi edebilirsin. 24 günden itibaren rozeti alırsın.
+5430	Meydan okumayı bitir
+5431	Meydan okuma bitti
+5432	Harika! 1 Ocak'ta başlıyor.
+5433	Harika! İlk görevini hemen işaretle.
+5434	20 dakika yürüyüşe çık
+5435	3 × 10 squat yap
+5436	Bugün yeterince su iç
+5437	5 dakika esne
+5438	3 × 8 şınav çek, istersen dizlerinin üzerinde
+5439	Yatmadan bir saat önce telefonunu kenara koy
+5440	İki öğünde sebze ye
+5441	Bugün tam bir antrenman yap
+5442	3 dakika sakin nefes al
+5443	3 × 30 saniye plank yap
+5444	Bugün her yerde merdiven kullan
+5445	Proteinli bir kahvaltı yap
+5446	Bacak başına 3 × 10 lunge yap
+5447	Dinlenme günü: bugün sadece hafif hareket et
+5448	Yarısı bitti! En sevdiğin egzersizi yap
+5449	En sevdiğin şarkıyla çalış
+5450	5 dakika kalçanı ve bacaklarını esnet

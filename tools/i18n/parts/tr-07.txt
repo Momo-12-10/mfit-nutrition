@@ -1,0 +1,400 @@
+2401	Sırada ne var, gör
+2402	Resim kaydedildi
+2403	Resmin hazır. Paylaş'a tekrar dokun.
+2404	Resim paylaşılamadı.
+2405	süre
+2406	yeni rekor
+2407	yeni rekor
+2408	Paylaşılacak resmin önizlemesi
+2409	Resim telefonunda hazırlanır. Hiçbir şey yüklenmez.
+2410	Yeni rozet!
+2411	Yeni rozetler!
+2412	Hedefe ulaşıldı: {}. Gerçekten başardın!
+2413	İlk antrenman
+2414	Haftalık hedef
+2415	hafta üst üste
+2416	ton kaldırıldı
+2417	Çok yönlü antrenman
+2418	kas grubu, bir haftada
+2419	beceri seviyesi
+2420	seviye
+2421	Beceri tamamlandı
+2422	beceri
+2423	km kardiyo
+2424	Vücudunu dinle
+2425	check-in
+2426	İyi su içildi
+2427	gün 2 litre içildi
+2428	gün her şey işaretlendi
+2429	Meydan okuma tamam
+2430	meydan okuma
+2431	İlk görev
+2432	görev
+2433	haftalık görev
+2434	görev
+2435	Güç hedefine ulaşıldı
+2436	güç hedefi
+2437	Yeni rozet
+2438	Rozetler
+2439	Sırada
+2440	Hazır: {}
+2441	Haftanın özeti
+2442	Geçen haftan böyleydi
+2443	Şablonu kaydet
+2444	Şablonu sil
+2445	Şablon olarak kaydet
+2446	Ne kadar vaktin var?
+2447	Bacakları koru
+2448	Bugün daha hafif
+2449	Başla
+2450	geçen sefere göre
+2451	Egzersizi değiştir
+2452	Yukarı taşı
+2453	Aşağı taşı
+2454	Her setten sonra dinlenme
+2455	Egzersiz notu
+2456	İlerleme önerilerini göster
+2457	Amuda kalkma
+2458	Barfiks
+2459	Çalış
+2460	Kaslar, son 7 gün
+2461	Ön
+2462	Bugün hedeflerine göre durumun.
+2463	Kayıt yaptıkça kendiliğinden güncellenir.
+2464	GÜNLÜK HEDEFİN
+2465	Kalori ve makrolar
+2466	Son yedi günde antrenman aktivitesi
+2467	Antrenman haftan bir bakışta.
+2468	Antrenman aktivitesi
+2469	son 7 gün
+2470	Sadece kayıtlı girişler sayılır. Hacim kaba bir karşılaştırmadır ve egzersizden egzersize değişir.
+2471	ANTRENMAN MERKEZİ
+2472	Antrenman özetin
+2473	Antrenman ekle
+2474	Tarif fikirlerini gör
+2475	Devam et
+2476	Bugünkü kalorilerin öğünlere dağılımı.
+2477	Sadece kaydı olan öğünler gösterilir.
+2478	BESLENME ÖZETİ
+2479	Öğüne göre kalori
+2480	Uyku, enerji ve kas ağrısı için son check-in'lerin.
+2481	Bu kendi değerlendirmendir, tıbbi bir değerlendirme değil.
+2482	Son check-in'lerin
+2483	Kaydettiğin kilo. Tek tek değerler suya ve günün saatine göre iner çıkar.
+2484	VÜCUT GELİŞİMİ
+2485	Kilo geçmişi
+2486	Kayıtlarının kısa bir özeti.
+2487	Toparlanma check-in'leri
+2488	Bu sadece verilerini gösterir. Hiçbir şeyi değiştirmez veya silmez.
+2489	VERİ ÖZETİ
+2490	MFit aktiviten
+2491	Kalori
+2492	Kayıtlar:
+2493	Bu değerler tahmindir.
+2494	Henüz beslenme kaydı yok: {}.
+2495	Henüz öğün kaydı yok: {}.
+2496	Henüz toparlanma check-in'i yok.
+2497	Ø uyku
+2498	Ø enerji
+2499	Ø kas ağrısı
+2500	Henüz kilo kaydı yok. Kilonu profilinde girebilirsin.
+2501	{} ölçümlü kilo geçmişi
+2502	Şu ana kadar bir ölçüm kayıtlı.
+2503	Nordic hamstring curl
+2504	Dizlerinin altını iyice yumuşat ve ayaklarını sabitle. Yavaşça in, ellerinle kendini tut ve geri it.
+2505	Dizlerini göğsüne çek ve pelvisini yavaşça yerden kaldır. Sallanmadan in.
+2506	Üst A
+2507	Göğüs, sırt ve kol
+2508	Aktif asılmadan, çenen barın üstüne gelene kadar sallanmadan çek. Yavaşça in.
+2509	Pseudo planche şınav
+2510	Eller alt kaburgalarının hizasında, parmaklar hafif dışa dönük. Omuzlarını ellerinin önünde tut.
+2511	Dip
+2512	Omuzlarını aşağıda tut, hafifçe öne eğil ve sadece omuzlarına iyi geldiği kadar in.
+2513	Beklemeli Australian row
+2514	Vücut düz, göğüs bara. Yukarıda kürek kemiklerini iki saniye sık, sonra yavaşça in.
+2515	Yüzüstü W kaldırış
+2516	Yüzüstü uzan, kollar W şeklinde. Önce kürek kemiklerini sık, sonra kollarını ve dirseklerini kaldır. Bir saniye tut, boyun uzun.
+2517	Kalça yukarıda. Başını kontrollü şekilde ellerinin önüne indir, dirsekler açıyla geriye.
+2518	Bacaklar 90 derece havada. Bir topuğunu yavaşça yere değdir. Belin yerde kalır.
+2519	Alt A
+2520	Bacak ve merkez bölge
+2521	Destekli pistol squat
+2522	Bir direğe veya kapı kasasına tutun. Yavaşça in, diz ayak parmaklarınla aynı hizada.
+2523	Geri lunge
+2524	Arka dizin neredeyse yere değene kadar geriye büyük bir adım at. Ön topuğundan güç alarak kalk.
+2525	Tek bacak baldır kaldırma
+2526	Ayağının ön kısmı basamakta. Topuğunu iyice indir, sonra sonuna kadar yüksel. Kısa süre tut.
+2527	Çapraz kol ve bacağını yavaşça uzat. Pelvisin sabit kalır. Kısa süre tut.
+2528	Ters crunch
+2529	Üst B
+2530	Sırt, omuz ve beceriler
+2531	Tuck front lever bekleyişi
+2532	Kollar düz, dizler göğse yakın, sırt yere paralel. Kürek kemiklerini geriye ve aşağı çek.
+2533	Dar tutuş şınav
+2534	Eller göğsünün altında birbirine yakın, dirsekler yanda.
+2535	Scapular row
+2536	Barın altında düz kollarla eğik asıl. Sadece kürek kemiklerini sık ve iki saniye tut.
+2537	Yüzüstü T kaldırış
+2538	Yüzüstü uzan, kollar yana açık, başparmaklar yukarı. Kürek kemiklerini sık, kollarını kaldır ve bir saniye tut.
+2539	Decline şınav
+2540	Ayaklar sağlam ve yüksek bir şeyin üzerinde. Vücudunu düz bir çizgide tut.
+2541	Düz kollarla asıl. Kürek kemiklerini aşağı ve geriye çek, vücudun hafifçe yükselsin.
+2542	Amuda kalkma, göğüs duvara dönük
+2543	Duvara sadece güvenle inebileceğin kadar yaklaş. Yeri kendinden uzağa it.
+2544	Oturarak diz çekme
+2545	Bir sehpanın kenarına otur ve tutun. Dizlerini göğsüne çek, sonra ayaklarını yavaşça indir.
+2546	Alt B
+2547	Bacak, kalça ve merkez bölge
+2548	Arka ayak sehpada. İki üç saniyede in. Ön ayağın yere tam basar.
+2549	Tek bacak RDL
+2550	Sırtın ve arka bacağın bir çizgi olana kadar kalçanı geriye it. Destek dizin hafif bükülü kalsın.
+2551	Topuklarını yavaşça indir, sonra sonuna kadar yüksel ve bir saniye tut.
+2552	Çapraz kol ve bacağını yavaşça uzat. Belin yerde kalır.
+2553	Bugün dinlenme günü. Vücudun işte şimdi güçleniyor.
+2554	Toparlanma. Yürüyüş veya akşam programı iyi gider.
+2555	Önce
+2556	dk, figür ve sesle
+2557	Kendi egzersizin, ör. biceps
+2558	Daha fazla verim al
+2559	Romboidler
+2560	İşaretli her egzersizde önce kürek kemiklerini sık, sonra hareket et. İki saniye tutmak, çok tekrardan iyidir.
+2561	Güçlenmek
+2562	Her sette üst sayıya ulaşınca daha zor bir varyasyona geç veya daha çok tekrar yap.
+2563	ila 120 saniye. MFit bunu her egzersiz için ayarlar.
+2564	Antrenmandan önce kısa ve yumuşak. Uzun esnemeleri sonraya veya dinlenme günlerine bırak.
+2565	ila 9 saat uyku, yeterli protein ve bol su.
+2566	Ek romboid çalışması
+2567	Senin
+2568	Bu egzersiz artık her hafta bu günde planında.
+2569	Şuna ekle: {}
+2570	Plandan çıkar
+2571	Lütfen set ve tekrarı kontrol et, ör. 3 ve 8–12.
+2572	plana eklendi
+2573	Kaydedildi
+2574	Günde en fazla 8 kendi egzersizin.
+2575	Bu egzersiz zaten o günde var.
+2576	Kendi egzersizin
+2577	4 günlük planın aktif
+2578	Yeni plan
+2579	günlük kalistenik
+2580	Her antrenmandan önce esneme ve romboidlerin için ek çalışma.
+2581	Bu planı kullan
+2582	MFIT SALON ARACI
+2583	Barın her tarafına hangi plakaların takılacağını gösterir. Standart plakaları esas alır.
+2584	Hedef ağırlık bardan hafif olamaz.
+2585	Standart plakalarla tam olmuyor. Her taraf: {}. Kalan: {} kg.
+2586	Her taraf: {}. Toplam ağırlık: {} kg.
+2587	plaka yok
+2588	Jalapeño
+2589	Döner
+2590	Ekmek, dürüm veya kutu
+2591	Temel
+2592	Et ve fazlası
+2593	Tavuk döner
+2594	Döner eti
+2595	Sos
+2596	Yoğurt sosu
+2597	Kase
+2598	Pirinç, protein, sebze
+2599	Yanında
+2600	Burger
+2601	Ev yapımı veya restoran
+2602	Köfte
+2603	Dana burger köftesi
+2604	Üzeri
+2605	Kızarmış soğan
+2606	Garnitür
+2607	Çabuk dürüm
+2608	Lavaş
+2609	İç malzeme
+2610	Elinde ne varsa
+2611	Ekstra
+2612	Kruton
+2613	Salata sosu
+2614	Bütün bir tane, yaklaşık 30 cm
+2615	Hamur
+2616	Pizza hamuru
+2617	Müsli kasesi
+2618	Kahvaltı veya ara öğün
+2619	Çıtırlar
+2620	Sandviç
+2621	Ekmek, küçük ekmek veya tost
+2622	Sürülecek
+2623	İlk ne girsin? Malzemelere dokun, hesabı MFit yapar.
+2624	Malzeme ara
+2625	Başka malzeme ara
+2626	Başka bir şey?
+2627	Tabağın
+2628	Öneriye dön
+2629	Bunlar ortalama porsiyonlardır. Restoranda daha az veya çok olabilir.
+2630	birini seç
+2631	Karb.
+2632	Yukarıdan bir malzemeye dokun.
+2633	kcal /
+2634	Tam buğday dürüm ekmeği
+2635	Cam erişte
+2636	Yeşil salata
+2637	Whey tozu
+2638	Acı sos
+2639	Hurma
+2640	Muzlu ve kuruyemişli skyr
+2641	Orman meyveli ve ballı quark
+2642	Sütlü ve elmalı yulaf
+2643	Granolalı Yunan yoğurdu
+2644	Fıstık ezmeli muzlu ekmek
+2645	Fıstık ezmeli pirinç patlağı
+2646	Muz ve badem
+2647	Sütlü whey shake
+2648	Muzlu yulaflı shake
+2649	Yüksek proteinli puding
+2650	Elma ve peynir
+2651	Hurma ve kuruyemiş
+2652	Cottage peynirli tam buğday ekmek
+2653	Hindi jambonlu peynirli ekmek
+2654	İki yumurta ve küçük ekmek
+2655	Ton balıklı mısırlı dürüm
+2656	Havuç ve ekmekle humus
+2657	Domates, mozzarella ve ekmek
+2658	Fetalı nohut salatası
+2659	Ton balıklı fasulye salatası
+2660	Tavuklu sebzeli pirinç
+2661	Domates soslu parmesanlı makarna
+2662	Füme somonlu ekmek
+2663	Bel
+2664	Üst kol
+2665	Uyluk
+2666	Lütfen girdiğin değerleri kontrol et.
+2667	En az bir vücut ölçüsü gir.
+2668	Ölçüm kaydedildi. Öncekiler hâlâ duruyor.
+2669	Henüz vücut ölçüsü yok.
+2670	Ölçüm
+2671	Birkaç kayıttan sonra MFit gerçek ortalamalarını gösterebilir.
+2672	Protein özeti
+2673	Kayıt yaptığın günlerde ortalaman {} g.
+2674	Proteinini güne yaymaya çalış.
+2675	Bunu hedefinle ve ne kadar aç olduğunla karşılaştır.
+2676	Antrenman ritmi
+2677	7 günün {} gününde antrenman yaptın. Toparlanmaya da yeterince yer bırak.
+2678	Antrenmanı kaydet
+2679	Gelişimini görmek için egzersiz, set, tekrar ve ağırlık kaydet.
+2680	Son check-in: {} sa uyku, enerji {}/10 ve kas ağrısı {}/10. Bunu tıbbi bir değerlendirme değil, yol gösterici olarak kullan.
+2681	Toparlanma ekle
+2682	Uyku, enerji ve kas ağrısı için hızlı bir check-in verilerini daha faydalı yapar.
+2683	beslenme kaydı
+2684	Sırada ne yapmalı
+2685	MFIT AKILLI KOÇ
+2686	Kayıtlarına dayalı ipuçları. Tıbbi teşhis değildir.
+2687	Her şey cihazında hesaplanır.
+2688	Haftalık raporun
+2689	GÜNLÜK RAPOR
+2690	Haftalık sayıların ilk kayıtlarından sonra görünür.
+2691	Toparlanma özeti
+2692	TOPARLANMA KONTROLÜ
+2693	Uyku, enerji ve kas ağrısını düzenli kaydet.
+2694	Son yedi günde check-in yok. Hızlı bir tane, değişiklikleri fark etmene yardım eder.
+2695	Son kayıtların daha fazla toparlanmaya ihtiyacın olabileceğini gösteriyor. Nasıl hissettiğine bak ve gerekirse yavaşla.
+2696	Sayıların sana genel bir bakış verir. Uyku, enerji ve kas ağrısını birkaç hafta boyunca izle.
+2697	{} günde yemek kaydı ve {} antrenman günü var. Kaydı olmayan günler sıfır sayılmaz.
+2698	Haftalık rapor için henüz veri yok.
+2699	Bir öğün kaydet, MFit sana haftanı göstersin.
+2700	Proteine dikkat et
+2701	Kayıt yaptığın günlerde ortalaman {} g. Hedefinin gerçekçi olup olmadığına bak.
+2702	Beslenme kaydedildi
+2703	Ortalama proteinin {} g, kayıtlı gün: {}.
+2704	antrenman günü, son yedi günde. Dinlenmeni de antrenmanın kadar özenle planla.
+2705	Antrenman ekle
+2706	Antrenman yaptıysan kaydet, raporun eksiksiz kalsın.
+2707	Toparlanmayı düşün
+2708	Son check-in'in biraz toparlanmaya ihtiyacın olduğunu gösteriyor. Nasıl hissettiğine göre çalış.
+2709	Uyku, enerji ve kas ağrısı için düzenli check-in'ler raporunu daha faydalı yapar.
+2710	toparlanma check-in'i incelendi.
+2711	Patates, haşlanmış
+2712	Pirinç, pişmiş
+2713	Makarna, pişmiş
+2714	Mercimek, pişmiş
+2715	Hindi göğsü, pişmiş
+2716	Ateş fasulyesi, pişmiş
+2717	HIZLI YİYECEK VERİTABANI
+2718	Avusturya yiyecekleri
+2719	100 g için kaba ortalamalarla hızlı seçimler. Her zaman etikete göre hareket et.
+2720	g protein / 100 g
+2721	Haftalık raporu CSV olarak indir ↓
+2722	Şablon yüklendi. Miktarı ve öğünü ayarla, sonra “Kaydet”e dokun.
+2723	Yemek kayıtları
+2724	Orman meyvelerini çöz veya kısaca ısıt.
+2725	Skyr'ı kaseye al ve pürüzsüz olana kadar karıştır.
+2726	Üzerine orman meyvelerini, yulafı ve chia tohumunu dağıt.
+2727	Üzerine biraz bal gezdir.
+2728	Pirinci paketteki tarife göre pişir.
+2729	Tavuğu baharatla ve içi pembe kalmayana kadar iki tarafını da pişir.
+2730	Brokoliyi 5 dakika buharda pişir, biberi şeritler hâlinde kes.
+2731	Tavuğu dilimle ve hepsini pirincin üzerinde servis et.
+2732	Mercimeği paketteki tarife göre yumuşayana kadar pişir.
+2733	Tofuyu küp doğra, yağda çıtır olana kadar kızart, sonra çıkar.
+2734	Havuç ve biberi tavada 5 dakika kavur.
+2735	Mercimeği ve ıspanağı ekle, baharatla ve tofuyu karıştır.
+2736	Tavuğu şeritler hâlinde kes, baharatla ve iyice pişir.
+2737	Avokadoyu ez ve yoğurtla karıştır.
+2738	Dürüm ekmeğini kısaca ısıt ve kremayı sür.
+2739	Salata, domates ve tavuğu ekle, sıkıca sar ve ikiye kes.
+2740	Quark, yumurta ve yulafı blenderdan geçir ve 5 dakika dinlendir.
+2741	Orta ateşte küçük pankekler pişir, yaklaşık 2 dakika sonra çevir.
+2742	Orman meyveleri ve akçaağaç şurubuyla servis et.
+2743	Kabak ve domatesi yağda 6 dakika kavur.
+2744	Somonu baharatla ve her tarafını 3 ila 4 dakika pişir.
+2745	Limon gezdir ve servis et.
+2746	Tavuğu toz biber ve kimyonla baharatla ve iyice pişir.
+2747	Fasulyeyi ve mısırı durula, domatesleri ikiye kes.
+2748	Hepsini pirincin üzerine koy ve avokado ekle.
+2749	Pirinci pişir ve biraz soğumaya bırak.
+2750	Edamameyi sıcak suda 3 dakika pişir.
+2751	Salatalık ve avokadoyu dilimle.
+2752	Hepsini somonla birlikte pirincin üzerinde servis et, soya sosu ve susamla bitir.
+2753	Yumurtaları çırp ve baharatla.
+2754	Yumurtaları orta ateşte yağda pişir, sonra katla.
+2755	Salatayı, domatesi ve salatalığı doğra.
+2756	Ekmeği kızart ve hepsini birlikte servis et.
+2757	Un, yumurta ve sütü pürüzsüz olana kadar karıştır ve 5 dakika dinlendir.
+2758	Biraz tereyağında küçük pankekler pişir, bir kez çevir.
+2759	Üst üste diz, yoğurt ve orman meyveleriyle servis et.
+2760	Spagettiyi paketteki tarife göre pişir.
+2761	Soğanı yağda yumuşayana kadar kavur, domatesi ekle ve kısık ateşte 10 dakika pişir.
+2762	Tuz, karabiber ve fesleğenle tatlandır.
+2763	Spagettiyle karıştır ve üzerine parmesan serp.
+2764	Sarımsağı yağda kısaca kavur, karidesleri 3 dakika ekle, sonra çıkar.
+2765	Domatesleri tavaya al ve kısık ateşte 6 dakika pişir.
+2766	Makarnayı ve karidesleri karıştır.
+2767	Küçük doğranmış patatesleri 15 dakika haşla.
+2768	Son 5 dakikada brokoli ve kuşkonmazı ekle.
+2769	Somonun her tarafını yağda 3 ila 4 dakika pişir.
+2770	Krem peyniri biraz haşlama suyuyla karıştır, baharatla ve ekle.
+2771	Tavuğu baharatla, iyice pişir ve dilimle.
+2772	Salatayı, domatesi ve salatalığı doğra, yağ ve sirkeyle tatlandır.
+2773	Hepsini bir kasede servis et.
+2774	Makarnayı paketteki tarife göre pişir.
+2775	Domatesleri ikiye kes ve yağda 5 dakika pişir.
+2776	Zeytinleri ve makarnayı ekle.
+2777	Parmesan ve otlarla servis et.
+2778	Tavuğu baharatla ve iyice pişir.
+2779	Brokoli, havuç ve edamameyi 5 dakika buharda pişir.
+2780	Hepsini pirincin üzerinde servis et ve soya sosuyla tatlandır.
+2781	MFit tarifi
+2782	Meyve ve sebze
+2783	Et ve balık
+2784	Soğuk ürünler
+2785	Dondurulmuş
+2786	Ekmek ve tahıl
+2787	Konserve
+2788	yaklaşık {} €
+2789	Sepette
+2790	Listen boş. Ürün ekle veya onları tariflerden ve beslenme planından al.
+2791	Liste kopyalandı
+2792	malzeme alışveriş listesinde
+2793	Beslenme planım
+2794	Haftayı doldur
+2795	Alışveriş yap
+2796	porsiyon
+2797	Başka bir şey
+2798	Öğün planla
+2799	öğün planlandı
+2800	Haftan zaten dolu

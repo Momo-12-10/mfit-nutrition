@@ -396,5 +396,7 @@
 6483	Toda la app habla francés. Puedes cambiar el idioma en los ajustes.
 6487	Se mueve como una persona
 6488	Las figuras respiran, parpadean y levantan de verdad: bajar despacio, subir con fuerza.
-6489	Un auténtico atleta
-6490	Cuerpo atlético, y ninguna repetición es exactamente igual, como en una persona.
+6489	Ahora también en turco
+6490	Toda la app habla turco. Puedes cambiar el idioma en los ajustes.
+6491	Un auténtico atleta
+6492	Cuerpo atlético, y ninguna repetición es exactamente igual, como en una persona.

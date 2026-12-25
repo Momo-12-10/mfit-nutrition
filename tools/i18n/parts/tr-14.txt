@@ -1,0 +1,450 @@
+5451	Bugün her zamankinden bir set fazla yap
+5452	Bugün yeni bir şey pişir
+5453	Temiz havada 15 dakika hareket et
+5454	Dinlenme günü: gerçekten iyi uyu
+5455	3 × 15 glute bridge yap
+5456	Biriyle antrenman yap veya yürüyüşe çık
+5457	Her taraf için 3 × 20 saniye yan plank yap
+5458	Şimdiden neyin kolaylaştığını yaz
+5459	Her saat başı kalk ve biraz hareket et
+5460	3 × 10 şınav çek veya kolay hâlini yap
+5461	10 dakika esne
+5462	Başardın: şubat için hedefini seç
+5463	1 egzersiz artırıldı
+5464	{} egzersiz artırıldı
+5465	Çünkü geçen sefer hepsini yaptın.
+5466	Bugün aynı bırakmak daha iyi
+5467	Check-in'in diyor ki: hafiften al. Bir dahaki sefere artırabilirsin.
+5468	{} egzersiz daha fazlasına hazır
+5469	Hepsini artır
+5470	Sonraki adıma hazır: {}
+5471	Burada daha çok tekrar pek güç kazandırmaz. Daha zor egzersiz kazandırır.
+5472	Değiştir
+5473	Artırıldı. Sadece formun temiz kaldığı sürece.
+5474	Geçen seferkine dön
+5475	Başlangıçta otomatik artır
+5476	Yemek fotoğraflarını da ekle
+5477	Fotoğraflar sadece bu telefonda kalır. Ayarlardan yedeğe ekleyebilirsin.
+5478	Yedek oluşturuldu: {} kayıt/ayar ve {} fotoğraf kaydedildi. Dosyayı güvenli bir yerde sakla.
+5479	Yedek oluşturuldu: {} kayıt/ayar ve {} fotoğraf kaydedildi. Dosyayı güvenli bir yerde sakla.
+5480	Verilerin geri geldi. Depolama dolu olduğu için {} fotoğraf kaydedilemedi.
+5481	Dosya 300 MB'tan büyük ve açılmadı.
+5482	(sen)
+5483	Seri
+5484	dün
+5485	Antrenman günü
+5486	Koşu {} km
+5487	Yürüyüş {} km
+5488	Bisiklet {} km
+5489	Yüzme {} km
+5490	Hiçbir şey gönderme
+5491	O zaman MFit hiçbir sunucuyla konuşmaz. Her şey bu telefonda kalır.
+5492	Ne nereye gider?
+5493	Yemek, kilo, antrenman, fotoğraf, check-in
+5494	Girdiğin her şey sadece telefonundaki bu uygulamada saklanır.
+5495	Telefonda kalır
+5496	Ürün araması ve barkod
+5497	Arama kelimesi veya barkod numarası Open Food Facts'e gider. Seninle ilgili başka hiçbir şey gitmez.
+5498	Sadece internette arayınca
+5499	Takma ad ve antrenman verileri. Grup bağlantısı olan herkes görebilir.
+5500	Sadece katılırsan
+5501	Bulut yedeği
+5502	Sadece sen başlatınca
+5503	Saatler ve mesaj için bir cihaz adresi. Kayıtların değil.
+5504	Sadece sen açarsan
+5505	Koçta sesli giriş
+5506	Kaydın yazıya çevrilmek üzere Apple'a veya Google'a gidebilir.
+5507	Sadece mikrofona dokununca
+5508	Reklam yok, takipçi yok, çerez yok. Uygulama yüklenirken GitHub, her web sitesi gibi internet adresini görür.
+5509	Gizlilik politikasının tamamı
+5510	“Hiçbir şey gönderme” açık, bu yüzden internet araması kapalı.
+5511	“Hiçbir şey gönderme” açık, bu yüzden sesli giriş kapalı.
+5512	“Hiçbir şey gönderme” açık, bu yüzden uygulama kapalıyken hatırlatıcılar kapalı.
+5513	“Hiçbir şey gönderme” açık, bu yüzden giriş ve bulut kapalı.
+5514	“Hiçbir şey gönderme” açık. Sonuçlarını bağlantıyla kendin gönderirsin.
+5515	Bunun için internet gerekir, çünkü verilerin önce sunucudan silinir. Lütfen tekrar dene.
+5516	“Hiçbir şey gönderme” açılsın mı? İnternet araması, bulut, canlı grup ve sesli giriş o zaman çalışmaz.
+5517	Kayıtlarının bir kopyası o zaman MFit hesabında olur. Önce telefonunda şifrelenir. Şifren veya kurtarma kodun olmadan onu kimse okuyamaz, uygulamanın sahibi bile.
+5518	Şifreli
+5519	Yedeğin telefonunda kilitlenir. Sadece sen açabilirsin.
+5520	Yedek şifresini unuttum veya değiştir
+5521	Yeni bir şifre ve yeni bir kurtarma kodu belirlensin mi? MFit hemen bu telefondan yeni bir yedek alır. Eski şifre ve kod artık çalışmaz.
+5522	Yedeği şifrele
+5523	Verilerin daha telefonundayken kilitlenir. Sonrasında kimse okuyamaz, uygulamanın sahibi bile.
+5524	Yedek için ayrı şifre
+5525	En az 10 karakter. Giriş şifrenden farklı bir şifre kullan ve telefonuna kaydettir.
+5526	Şifre en az 10 karakter olmalı.
+5527	Bu şifre çok kolay tahmin edilir.
+5528	İki şifre aynı değil.
+5529	Kurtarma kodun
+5530	Şifreyi unutursan yedeğini bu kod açar.
+5531	Şimdi bir kâğıda yaz.
+5532	Kodu kopyala
+5533	Kod kopyalandı
+5534	Burada kopyalama çalışmıyor. Lütfen kodu yaz.
+5535	Kontrol için: son 4 karakter
+5536	Yazdım, şimdi yedekle
+5537	Kod sadece bir kez gösterilir. Şifre ve kod olmadan yedeği kimse açamaz, biz bile. Telefonundaki veriler her zaman kalır.
+5538	Henüz doğru değil. Koda tekrar bak.
+5539	Yedeği aç
+5540	Bu yedek şifreli. Yedek şifreni veya kurtarma kodunu gir.
+5541	Şifre veya kurtarma kodu
+5542	İkisi de mi kayıp? Yeni yedek oluştur
+5543	İkisi de mi kayıp? O zaman bu yedek artık açılamaz. Verilerin olduğu bir telefonun hâlâ varsa orada yeni bir yedek al.
+5544	Bu uymuyor. Şifreyi veya kurtarma kodunu kontrol et.
+5545	Buluttaki eski yedeğin yerine bu telefondaki veriler geçer. Eskisi kalıcı olarak silinir. Devam edilsin mi?
+5546	Şifreleme bu tarayıcıda çalışmıyor. Hiçbir şey gönderilmedi.
+5547	Bulut yedeği bozuk.
+5548	Bulutta şifreli olarak kaydedildi ({} yerel kayıt/ayar). Yerel veriler bu hesaba bağlı.
+5549	Selam! Burada olman ne güzel.
+5550	Üç kısa soru ve her şey senin için ayarlanır.
+5551	Hadi başlayalım!
+5552	İstediğin zaman değiştirebilirsin.
+5553	Kas yap
+5554	Daha fazla dayanıklılık
+5555	Formda kal
+5556	Ne sıklıkta antrenman yapmak istersin?
+5557	Az olsun ama her hafta olsun.
+5558	kez / hafta
+5559	İyi bir başlangıç. Sonra her zaman artırabilirsin.
+5560	Güçlenmek için iki kez yeter.
+5561	Tam ortası. Toparlanmaya yeterli zaman bırakır.
+5562	Güçlü! Üst/alt vücut planı için ideal.
+5563	Büyük planlar! Uykuna ve dinlenmene iyi bak.
+5564	Bu çok fazla. En az bir gerçek dinlenme günü planla.
+5565	Biraz da senden bahsedelim
+5566	MFit bununla yaklaşık ne kadar enerjiye ihtiyacın olduğunu hesaplar. Hepsi isteğe bağlı ve sadece telefonunda.
+5567	Boy (cm)
+5568	Bilgi vermeden devam et
+5569	Lütfen 14 ile 100 arasında bir yaş gir.
+5570	Lütfen boyunu cm olarak gir, ör. 178.
+5571	Lütfen kilonu kg olarak gir, ör. 72.
+5572	MFit senin için hazırlanıyor
+5573	Hedefin ayarlandı
+5574	Alanın hazır
+5575	Enerji ihtiyacın hesaplandı
+5576	Haftan planlandı
+5577	Egzersizler hazır
+5578	Her şey telefonunda kalır
+5579	Her şey hazır!
+5580	kcal / gün, kaba tahmin
+5581	g protein / gün
+5582	Senin yaşında MFit daha az yemeyi planlamaz. Çok hareket et ve doyana kadar ye. Kilo vermek istiyorsan ailenle ve bir doktorla konuş.
+5583	Takıma hoş geldin!
+5584	İlk rozetini ve figürün için “Yıldırım” kıyafetini aldın.
+5585	Uygulamayı göster
+5586	Kendim gezerim
+5587	Günün
+5588	Bugün ne var, bir bakışta gör: antrenman, yemek ve su.
+5589	Bir yiyecek ara veya barkodu tara. Hesabı MFit yapar.
+5590	Planlar, 3D egzersizler ve sayaçlar. Başlat'a dokun, MFit seni yönlendirsin.
+5591	Grafiklerin, rozetlerin ve arkadaşlarla sıralama.
+5592	Artı ile her şeyi iki dokunuşta eklersin.
+5593	Soruların mı var?
+5594	Koç sana her konuda yardımcı olur, aradığını bulmada bile.
+5595	Yenilikler
+5596	MFit'in yeni sürümü:
+5597	Harika, devam
+5598	Yeni başlangıç
+5599	Turlu, daha güzel bir ilk başlangıç. Ayarlardan tekrar izleyebilirsin.
+5600	Sade ana sayfa
+5601	Sadece en gerekli olanları gösterir. Gerisi bir dokunuş uzakta.
+5602	Acil durum kartı
+5603	🚑 Acil durum kartı
+5604	Alerjiler ve acil durum kişisi tek dokunuşta.
+5605	Hafif hafta
+5606	MFit, vücudunun daha sakin bir haftaya ihtiyacı olduğunu fark eder.
+5607	Döngü günlüğü
+5608	İsteğe bağlı ve sadece telefonunda.
+5609	Otomatik yedek
+5610	Haftada bir, şifreli. Hesabında aç.
+5611	Şifreli bulut
+5612	Yedeğini sadece sen açabilirsin.
+5613	Tek düğmeyle MFit artık hiçbir sunucuyla konuşmaz.
+5614	Arkadaşlarla sıralama
+5615	Bu hafta en çok kim çalışıyor?
+5616	1 Ocak'tan itibaren 30 küçük görev.
+5617	Takviye paketi tara
+5618	Fotoğrafını çek, tabletleri MFit hesaplasın.
+5619	Sorun bildir
+5620	Neyin çalışmadığını kısaca yaz. MFit bundan bir mesaj hazırlar. Onu sana uygulamayı veren kişiye gönder.
+5621	Ne oldu?
+5622	ör. Başlat'a dokununca hiçbir şey olmuyor.
+5623	Bunlar da gönderilir
+5624	Kayıt yok, ad yok, e-posta yok.
+5625	Mesajı gönder
+5626	Bir ekran görüntüsü çok yardımcı olur.
+5627	Lütfen ne olduğunu kısaca yaz.
+5628	Burada kopyalama çalışmıyor. Lütfen ekran görüntüsü al.
+5629	Acil durum kişisini ara
+5630	Alerjiler
+5631	İlaçlar
+5632	Hastalıklar ve notlar
+5633	Tüm Avrupa'da acil numara
+5634	Avusturya'da ambulans
+5635	Şüphen varsa her zaman ara. Bu kart sadece telefonun kilidi açıkken görülebilir. Hepsini şuraya da gir:
+5636	Tıbbi Kimlik
+5637	, iPhone'unda (Sağlık uygulaması). Yardım edenler onu kilitli telefonda bile açabilir.
+5638	Sadece önemli olanı doldur. Telefonunda kalır.
+5639	Adın
+5640	Kim aransın?
+5641	ör. Anne
+5642	Telefon numarası
+5643	ör. fındık, arı sokması
+5644	ör. astım spreyi
+5645	ör. astım
+5646	Telefon numarası henüz doğru değil.
+5647	Acil durum kartı kaydedildi
+5648	Daha az set, aynı egzersizler. Pazartesi normale dönüyoruz.
+5649	Hafif bir hafta zamanı mı?
+5650	Üst üste 5 hafta tam çalıştın. Daha sakin bir hafta vücudunun toparlanmasını sağlar.
+5651	Check-in'lerin günlerdir düşük. Bu hafta biraz hafiften al.
+5652	Evet, lütfen
+5653	İyi fikir. MFit bu hafta setlerini azaltır.
+5654	Hafif haftadasın. Sonrasında artırabilirsin.
+5655	Kramp
+5656	Yorgun
+5657	Baş ağrısı
+5658	Sinirli
+5659	Çok enerjik
+5660	Gün {}
+5661	Regl'inin ne zaman başladığını ve nasıl hissettiğini yaz. Zamanla kendi düzenini görürsün.
+5662	Telefonunda kalır
+5663	Arkadaşlar ve antrenör raporu bundan hiçbir şey görmez.
+5664	Doğum kontrolü için uygun değil
+5665	Hamile kalmak için de değil. Bunun için fazlasıyla belirsizdir.
+5666	Aç
+5667	Döngünün {}. günü
+5668	Başlangıç: {}
+5669	Son regl'inin ne zaman başladığını gir.
+5670	3 aydan uzun süredir kayıt yok
+5671	Regl'in bu kadar uzun süre gelmiyorsa lütfen bir doktora git. Çok antrenman ve çok az yemek bir neden olabilir.
+5672	Şu ana kadar yaklaşık {} gündü. Birkaç ay sonra bu daha doğru olur.
+5673	Döngün genelde {} ila {} gün sürer. Sonraki regl'in yaklaşık {} ile {} arasında gelir.
+5674	Regl bugün başladı
+5675	Ya da başka bir gün
+5676	Bugün nasıl?
+5677	Her dönemde antrenman yapabilirsin, sana ne iyi geliyorsa. Çok şiddetli ağrın veya çok yoğun kanaman varsa lütfen bir doktorla konuş. Bu günlük doğum kontrolü için uygun değildir.
+5678	Kapat ve her şeyi sil
+5679	Lütfen bugüne kadar bir tarih seç.
+5680	O tarihe yakın zaten bir kayıt var.
+5681	Kayıt silindi
+5682	Döngü günlüğündeki tüm kayıtlar silinsin mi?
+5683	Ana sayfa o zaman sadece gününü, yemeği, antrenmanı ve suyu gösterir. Diğer her şey kalır, “Daha fazla göster”e dokunman yeter.
+5684	Sade ana sayfa açık
+5685	Yine her şeyi görüyorsun
+5686	Daha az göster
+5687	Yardım ve pratik şeyler
+5688	Uygulamada kısa tur
+5689	İlk başlangıcı tekrar izle
+5690	Haftalık hedefe ulaşıldı!
+5691	antrenman, bu hafta
+5692	Hoş geldin
+5693	Yıldırım
+5694	Hoş geldin hediyesi
+5695	Her hafta otomatik yedekle
+5696	Son yedek: {}
+5697	Duraklatıldı: son yedeği başka bir telefon aldı. Önce bulut verilerini yükle veya bir kez elle yedekle.
+5698	Duraklatıldı: bu telefonda son yedekten çok daha az veri var. Doğruysa bir kez elle yedekle.
+5699	Otomatik yedek duraklatıldı.
+5700	Otomatik yedeklensin mi? MFit o zaman haftada bir, sağlık verileri dahil tüm kayıtlarını şifreli olarak hesabına gönderir. İstediğin zaman kapatabilirsin.
+5701	Sadece sen başlatınca veya otomatiği açınca
+5702	Hafif
+5703	Yoğun
+5704	Bildirimler
+5705	MFit yemeyi, içmeyi ve kaydetmeyi hatırlatır. Uygulama kapalıyken bile.
+5706	Önce ana ekranına ekle
+5707	iPhone'da bildirimler sadece MFit uygulama olarak yüklüyse çalışır. iOS 16.4 veya daha yenisi gerekir.
+5708	Nasıl yapılır
+5709	Bildirimler açık
+5710	Bildirimleri aç
+5711	Günde {}
+5712	Telefonun izin isteyecek.
+5713	Ne sıklıkta?
+5714	Az · {}
+5715	Normal · {}
+5716	Sık · {}
+5717	Hepsi kayıtlı mı?
+5718	Kahvaltı saati
+5719	Öğle yemeği saati
+5720	Akşam yemeği saati
+5721	Ara öğün saati
+5722	Su içme saati
+5723	Antrenman saati
+5724	Kayıt kontrolü saati
+5725	Hatırlatıcı ekle
+5726	Deneme mesajı gönder
+5727	Zaten bir şey kaydettiysen mesaj sana sadece kısa bir aferin gösterir. Bunu telefonun kendisi kontrol eder. Sunucu sadece saatleri bilir.
+5728	Bu olmadı.
+5729	Bildirimleri kapatıp yeniden aç.
+5730	Yolda. Birazdan gelir.
+5731	Bu cihaz kayıtlı değil.
+5732	Lütfen bir dakika bekle.
+5733	Saatler gönderilemedi. İnternetini kontrol et.
+5734	Hatırlatıcı kaldırıldı
+5735	Kahvaltı yaptın mı? Hemen kaydet.
+5736	Öğle yemeği zamanı. Sonra kaydet.
+5737	Bir ara öğüne ne dersin?
+5738	Akşam yemeği zamanı. Sonra kaydet.
+5739	Bir bardak su iç.
+5740	Bugünkü günlükte eksik bir şey var mı?
+5741	Antrenmana hazır mısın? On dakika da yeter.
+5742	Sadece 10 dakika
+5743	Vakit yok mu? Sadece 10 dakika
+5744	5 egzersiz, 2 tur, ekipmansız. Sonra bitti.
+5745	Çok kolay
+5746	Başka egzersizler
+5747	İstediğin kadar kolay yap. Bir yerin ağrırsa dur.
+5748	Bugün ara vermek senin için daha iyi.
+5749	10 dakika: Tüm vücut
+5750	10 dakika: Üst vücut
+5751	10 dakika: Bacak
+5752	10 dakika: Karın
+5753	10 dakika: Çok kolay
+5754	Jokerin
+5755	{} gün üst üste
+5756	{} gün üst üste
+5757	Bir günü unutursan joker serini kurtarır. Haftada bir kez çalışır ve asla iki kez arka arkaya çalışmaz.
+5758	Bu hafta kullanıldı. Pazartesi yenisini alırsın.
+5759	Bu haftaki jokerin hazır.
+5760	Kaydı olan her gün seriye sayılır. Antrenmandan dinlenme günü zarar vermez.
+5761	Antrenmanın bu hafta taşındı.
+5762	Bir antrenman kaçırdın
+5763	{} antrenman kaçırdın
+5764	Sorun değil. Bu haftaya yine de şöyle sığar:
+5765	Taşı
+5766	Böyle kalsın
+5767	Antrenman taşındı
+5768	Yumuşak dönüş
+5769	Bugün için daha az set ve ağırlık.
+5770	{} gün daha: daha az set ve ağırlık.
+5771	Tekrar burada olman ne güzel!
+5772	Aran {} gün sürdü. Biraz daha hafif başla, kısa sürede eski hâline dönersin. Ateşten sonra birkaç gündür iyi olana kadar bekle.
+5773	Yumuşak başla
+5774	Normal devam et
+5775	Yumuşak dönüş açık
+5776	Lütfen yapıştırmaya izin ver. Ya da sayıyı elle gir.
+5777	Panoda adım sayısı yok.
+5778	{} adım yapıştırıldı
+5779	Panodan yapıştır
+5780	iPhone: adımlarını tek dokunuşla al
+5781	iPhone'undan adımlar
+5782	Bir web uygulaması Apple Sağlık'ı okuyamaz. Kestirmeler uygulamasıyla yine de hızlıdır. Sadece bir kez kurarsın.
+5783	“Kestirmeler”i aç ve +'ya dokun.
+5784	“Sağlık” diye ara ve örnekleri bulan işlemi seç.
+5785	Türü “Adımlar”, başlangıç tarihini “bugün” yap ve güne göre grupla.
+5786	“Panoya Kopyala” işlemini ekle.
+5787	Kestirmeye “Adımlar” adını ver ve ana ekranına ekle.
+5788	Bundan sonra:
+5789	Kestirmeye dokun, MFit'i aç ve adımlarında “Yapıştır”a dokun.
+5790	İşlemlerin adları iOS sürümüne göre biraz değişir. MFit sadece yapıştırdığın sayıyı alır.
+5791	Adımlara git
+5792	Kanepe Canavarı
+5793	Oturup kalmanı istiyor.
+5794	Erteleme Ejderi
+5795	Beş dakika daha, diyor. Yıllardır.
+5796	Bahane Ahtapotu
+5797	Sekiz kol, her birinde bir bahane.
+5798	Homurdanan Yağmur Bulutu
+5799	Bu havada dışarı çıkılmaz.
+5800	Ekran Yutucu
+5801	Bir video daha. Ya da yirmi.
+5802	Kokulu Çorap
+5803	Giymezsen büyür.
+5804	Pazartesi Golemi
+5805	Ağır, gri ve hep erken gelir.
+5806	Kurabiye Cini
+5807	Kurabiyelerini değil, motivasyonunu çalar.
+5808	Yenildi! Sonraki pazartesi geliyor.
+5809	Can puanı: {} / {}
+5810	{} / {} can puanı
+5811	Bu haftaki vuruşlar
+5812	Her antrenman günü 8, her set 1 vuruş yapar. 6. günden sonra günler sayılmaz. Dinlenme de buna dahil.
+5813	Şimdi çalış
+5814	Arkadaşlarını çağır
+5815	Boss yenildi
+5816	Haftanın boss'u
+5817	Boss savaşı
+5818	Kuzey ışıkları
+5819	Akşam güneşi
+5820	Okyanus
+5821	Yıldızlar
+5822	İlkbahar
+5823	Ateş
+5824	Orman
+5825	Gece
+5826	Sakız
+5827	Altın kahraman
+5828	Mağazadan
+5829	{} jeton daha gerekiyor. Antrenmana devam!
+5830	Ateş artık senin
+5831	Buz artık senin
+5832	Orman artık senin
+5833	Gece artık senin
+5834	Sakız artık senin
+5835	Altın kahraman artık senin
+5836	Kuzey ışıkları artık senin
+5837	Akşam güneşi artık senin
+5838	Okyanus artık senin
+5839	Yıldızlar artık senin
+5840	İlkbahar artık senin
+5841	Figürün için kıyafetler
+5842	Arka planlar
+5843	Her antrenman günü 10, her tam hafta 20, her rozet 15, her boss 40 jeton. Burada gerçek para yok.
+5844	jeton
+5845	Tekrar dokun
+5846	Jeton · Mağaza
+5847	Kupa odası
+5848	Bir kupaya dokun. Döndürmek için kaydır.
+5849	İlk antrenmanından sonra burada bir şey olacak.
+5850	Yeni rekor!
+5851	Önce: {} kg
+5852	Önce: {} tekrar
+5853	Önce: {} sn
+5854	İlk boss
+5855	10 boss
+5856	boss
+5857	boss
+5858	Günde birkaç kez yemeyi, içmeyi ve kaydetmeyi hatırla. Saatleri sen seçersin.
+5859	Vakit azken ekipmansız kısa bir antrenman.
+5860	Her hafta yeni bir rakip. Tek başına veya arkadaşlarla.
+5861	Jeton ve mağaza
+5862	Çalış, kıyafet ve arka plan kazan.
+5863	Rozetlerin 3D olarak.
+5864	Ayın video olarak
+5865	Ayın özetinin son sayfasında.
+5866	Seri jokeri
+5867	Video olarak
+5868	Videon hazırlanıyor. Uygulamayı kısa bir süre açık tut.
+5869	Tamam! Video sadece telefonunda.
+5870	Videoyu paylaş
+5871	Video kaydedildi
+5872	Video paylaşılamadı.
+5873	Telefonun videoyu hazırlayamıyor. Onun yerine resmi kullan.
+5874	Bildirimler için sunucu, hatırlatıcılarının türünü ve saatini, dili ve cihaz adresini saklar.
+5875	Seç
+5876	Kahvaltı hatırlatıcısı
+5877	Kahvaltıyı kaldır
+5878	Öğle yemeği hatırlatıcısı
+5879	Öğle yemeğini kaldır
+5880	Ara öğün hatırlatıcısı
+5881	Ara öğünü kaldır
+5882	Akşam yemeği hatırlatıcısı
+5883	Akşam yemeğini kaldır
+5884	Su içme hatırlatıcısı
+5885	Su içmeyi kaldır
+5886	Kayıt kontrolü hatırlatıcısı
+5887	Kayıt kontrolünü kaldır
+5888	Antrenman hatırlatıcısı
+5889	Antrenmanı kaldır
+5890	Mevsim görünümü
+5891	Otomatik
+5892	Yaz
+5893	Sonbahar
+5894	Kış
+5895	Her şey büyüyor. Sen de.
+5896	Pencereyi aç, temiz hava girsin, hadi.
+5897	Güneş de katılıyor. Sen?
+5898	Bugün dışarı çıkmak için güzel bir gün.
+5899	Yeterince iç ve gölge bul.
+5900	Erken veya geç çalış, öğlen dinlen.

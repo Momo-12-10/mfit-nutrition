@@ -1,0 +1,500 @@
+4001	Beyaz ekmek
+4002	Tost ekmeği
+4003	Tam buğday tost ekmeği
+4004	Tereyağlı tost ekmeği
+4005	Sandviç tost ekmeği
+4006	Kavuzlu buğday tost ekmeği
+4007	Çavdarlı gevrek ekmek
+4008	Susamlı gevrek ekmek
+4009	Peksimet
+4010	Pirinç patlağı
+4011	Çikolatalı pirinç patlağı
+4012	Mısır patlağı
+4013	Kavuzlu buğday patlağı
+4014	Buğday tortilla
+4015	Tam buğday tortilla
+4016	Mısır tortilla
+4017	Proteinli dürüm ekmeği
+4018	Bagel
+4019	Tam buğday bagel
+4020	Hamburger ekmeği
+4021	Brioche hamburger ekmeği
+4022	Sosisli ekmeği
+4023	Kruvasan
+4024	Tereyağlı kruvasan
+4025	Çikolatalı kruvasan
+4026	Brioche kruvasan
+4027	Sütlü ekmek
+4028	Fındıklı kruvasan
+4029	Quark'lı milföy
+4030	Reçelli milföy
+4031	Kremalı rulo
+4032	Tarçınlı rulo
+4033	Grissini
+4034	Otlu baget
+4035	Bruschetta
+4036	Tam yağlı süt %3,5
+4037	Süt %1,5
+4038	Yağsız süt
+4039	Laktozsuz süt %1,5
+4040	Proteinli süt
+4041	Yayık altı sütü (buttermilk)
+4042	Kefir
+4043	Ekşi süt
+4044	Ayran
+4045	Peynir altı suyu
+4046	Sütlü kakao
+4047	Light kakao
+4048	Sade yoğurt %3,6
+4049	Sade yoğurt %1
+4050	Yağsız yoğurt %0,1
+4051	Yunan yoğurdu %10
+4052	Yunan yoğurdu %2
+4053	Yunan yoğurdu %0
+4054	Skyr, sade
+4055	Vanilyalı skyr
+4056	Çilekli skyr
+4057	Yaban mersinli skyr
+4058	Meyveli yoğurt
+4059	Az yağlı meyveli yoğurt
+4060	Vanilyalı yoğurt
+4061	Çikolatalı puding
+4062	Vanilyalı puding
+4063	Kap sütlaç
+4064	Quark %20
+4065	Quark %40
+4066	Vanilyalı quark kreması
+4067	Light cottage peyniri
+4068	Ekşi krema %15
+4069	Crème fraîche
+4070	Sıvı krema %36
+4071	Yemeklik krema %15
+4072	Kahve kreması %10
+4073	Şekerli yoğunlaştırılmış süt
+4074	Mascarpone
+4075	Vanilyalı dondurma
+4076	Çikolatalı dondurma
+4077	Çilekli dondurma
+4078	Sorbe
+4079	Proteinli dondurma
+4080	Donmuş yoğurt
+4081	Gouda
+4082	Edam
+4083	Emmental
+4084	Dağ peyniri
+4085	Tilsit
+4086	Cheddar
+4087	Tereyağlı peynir
+4088	Light peynir %30
+4089	Mozzarella
+4090	Light mozzarella
+4091	Manda mozzarellası
+4092	Burrata
+4093	Feta
+4094	Çoban peyniri
+4095	Light feta
+4096	Hellim
+4097	Izgaralık peynir
+4098	Parmesan
+4099	Grana Padano
+4100	Camembert %45
+4101	Brie
+4102	Gorgonzola
+4103	Küflü peynir
+4104	Yumuşak keçi peyniri
+4105	Sert koyun peyniri
+4106	Raclette peyniri
+4107	Tam yağlı krem peynir
+4108	Light krem peynir
+4109	Taneli lor peyniri
+4110	Ricotta
+4111	Eritme peyniri
+4112	Light eritme peyniri
+4113	Liptauer quark ezmesi
+4114	Quargel ekşi süt peyniri
+4115	Yumurta, haşlanmış
+4116	Yumurta, çiğ
+4117	Sahanda yumurta
+4118	Çırpılmış yumurta
+4119	Yumurta akı
+4120	Yumurta sarısı
+4121	Omlet, sade
+4122	Peynirli omlet
+4123	Jambonlu yumurta
+4124	Yumurta ezmesi
+4125	Tavuk göğsü, çiğ
+4126	Tavuk göğsü, kızarmış
+4127	Derisiz tavuk but
+4128	Derili tavuk but
+4129	Tavuk kanat, kızarmış
+4130	Derili piliç çevirme
+4131	Tavuk kıyma
+4132	Tavuk şeritleri, kızarmış
+4133	Tavuk nugget
+4134	Pane kızarmış tavuk
+4135	Marine tavuk kanat
+4136	Hindi göğsü, çiğ
+4137	Hindi göğsü, kızarmış
+4138	Hindi kıyma
+4139	Hindi eskalop, sade
+4140	Derili ördek göğsü
+4141	Fırında kaz
+4142	Yağsız dana biftek
+4143	Dana bonfile
+4144	Antrikot (rib-eye)
+4145	Dana eskalop, çiğ
+4146	Dana kıyma
+4147	Yağsız dana kıyma %5
+4148	Haşlama dana (Tafelspitz)
+4149	Dana eti, haşlanmış
+4150	Dana gulaş
+4151	Rozbif
+4152	Süt danası eskalop, sade
+4153	Beef jerky
+4154	Dana tartar
+4155	Dana ciğeri
+4156	Domuz eskalop, çiğ
+4157	Domuz bonfile
+4158	Domuz pirzola
+4159	Domuz rostosu
+4160	Domuz karnı
+4161	Karışık kıyma
+4162	Didiklenmiş domuz eti
+4163	Domuz kaburga
+4164	Kuzu eti
+4165	Kuzu pirzola
+4166	Geyik eti
+4167	Karaca sırtı
+4168	Tavşan
+4169	Kemikli jambon
+4170	Tostluk jambon
+4171	Hindi jambon
+4172	Tavuk jambon
+4173	Çiftlik jambonu
+4174	Prosciutto
+4175	Tütsülenmiş domuz yağlısı (Speck)
+4176	Bacon, kızarmış
+4177	Füme jambon
+4178	Extrawurst sosisi
+4179	Hindi sosis dilimleri
+4180	Krakow sosisi
+4181	Salami
+4182	Hindi salami
+4183	Kantwurst salami
+4184	Landjäger kuru sosis
+4185	Cabanossi
+4186	Et somunu (Leberkäse)
+4187	Hindi et somunu
+4188	Frankfurter
+4189	Hindi frankfurter
+4190	Debreziner sosisi
+4191	Peynirli sosis (Käsekrainer)
+4192	Bratwurst
+4193	Tavuk bratwurst
+4194	Bern sosisi
+4195	Beyaz sosis
+4196	Kan sosisi
+4197	Ciğer ezmesi
+4198	Sürülebilir sosis
+4199	Somon fileto, çiğ
+4200	Somon, kızarmış
+4201	Füme somon
+4202	Yabani somon
+4203	Alabalık
+4204	Füme alabalık
+4205	Sudak
+4206	Sazan
+4207	Kaynak alabalığı
+4208	Morina
+4209	Kömür balığı (pollock)
+4210	Pisi balığı
+4211	Çipura
+4212	Levrek
+4213	Halibut
+4214	Pangasius
+4215	Ton balığı, taze
+4216	Ton balığı, suda
+4217	Ton balığı, yağda, süzülmüş
+4218	Uskumru, füme
+4219	Yağda sardalya
+4220	Ringa
+4221	Ringa turşusu
+4222	Matjes ringa
+4223	Ançüez
+4224	Balık kroket (fish finger)
+4225	Pane balık
+4226	Karides
+4227	Midye
+4228	Mürekkep balığı
+4229	Kalamar, kızarmış
+4230	Surimi
+4231	Somon nigiri
+4232	Salatalıklı maki
+4233	Somonlu maki
+4234	California roll
+4235	Somon ezmesi
+4236	Kırmızı mercimek, pişmiş
+4237	Kırmızı mercimek, çiğ
+4238	Mercimek, çiğ
+4239	Dağ mercimeği, pişmiş
+4240	Nohut, pişmiş
+4241	Kırmızı barbunya, pişmiş
+4242	Kuru fasulye, pişmiş
+4243	Siyah fasulye, pişmiş
+4244	Kabak çekirdeği yağlı fasulye salatası
+4245	Domates soslu fasulye (baked beans)
+4246	Edamame
+4247	Soya fasulyesi, pişmiş
+4248	Tofu, sade
+4249	Füme tofu
+4250	İpeksi tofu
+4251	Tempeh
+4252	Seitan
+4253	Soya kıyması, kuru
+4254	Vegan kıyma
+4255	Vegan bratwurst
+4256	Vegan şnitzel
+4257	Vegan burger köftesi
+4258	Falafel
+4259	Humus
+4260	Mercimek salatası
+4261	Yulaf içeceği
+4262	Yulaf içeceği barista
+4263	Badem içeceği, şekersiz
+4264	Badem içeceği, şekerli
+4265	Soya içeceği, şekersiz
+4266	Soya içeceği, şekerli
+4267	Hindistan cevizi içeceği
+4268	Pirinç içeceği
+4269	Bezelye içeceği
+4270	Soya yoğurdu, sade
+4271	Soya yoğurdu, meyveli
+4272	Hindistan cevizi yoğurdu
+4273	Vegan peynir dilimleri
+4274	Hindistan cevizi sütü
+4275	Light hindistan cevizi sütü
+4276	Yemeklik yulaf kreması
+4277	Yemeklik soya kreması
+4278	Badem
+4279	Ceviz
+4280	Fındık
+4281	Kaju
+4282	Antep fıstığı
+4283	Yer fıstığı, kavrulmuş
+4284	Yer fıstığı, tuzlu
+4285	Makademya fıstığı
+4286	Brezilya cevizi
+4287	Çam fıstığı
+4288	Kuruyemiş ve kuru meyve karışımı
+4289	Karışık kuruyemiş
+4290	Ay çekirdeği içi
+4291	Kabak çekirdeği içi
+4292	Susam
+4293	Chia tohumu
+4294	Keten tohumu
+4295	Kenevir tohumu, kabuksuz
+4296	Haşhaş tohumu
+4297	Hindistan cevizi rendesi
+4298	Taze hindistan cevizi parçaları
+4299	Kestane kebap
+4300	Psyllium kabuğu
+4301	Badem ezmesi
+4302	Kaju ezmesi
+4303	Tahin
+4304	Fındıklı çikolata kreması
+4305	Proteinli çikolata kreması
+4306	Reçel
+4307	Meyve ezmesi %75
+4308	Erik marmelatı (Powidl)
+4309	Bal
+4310	Akçaağaç şurubu
+4311	Agave şurubu
+4312	Şeker
+4313	Pudra şekeri
+4314	Kırmızı yaban mersini reçeli
+4315	Vegan sebze ezmesi
+4316	Guacamole
+4317	Cacık (tzatziki)
+4318	Otlu sürülebilir peynir
+4319	Kabak çekirdeği ezmesi
+4320	Tereyağı
+4321	Yarım yağlı tereyağı
+4322	Margarin
+4323	Yarım yağlı margarin
+4324	Sade yağ
+4325	Zeytinyağı
+4326	Kanola yağı
+4327	Ayçiçek yağı
+4328	Kabak çekirdeği yağı
+4329	Keten tohumu yağı
+4330	Hindistan cevizi yağı
+4331	Susam yağı
+4332	Domuz yağı
+4333	Kıkırdaklı domuz yağı
+4334	Ketçap
+4335	Ketçap, az şekerli
+4336	Mayonez %80
+4337	Hafif hardal
+4338	Acı hardal
+4339	Barbekü sosu
+4340	Tatlı ekşi sos
+4341	Tatlı acı sos
+4342	Soya sosu
+4343	Teriyaki sosu
+4344	Sriracha
+4345	Worcestershire sosu
+4346	Domates sosu
+4347	Arrabbiata sosu
+4348	Doğranmış konserve domates
+4349	Domates salçası
+4350	Yeşil pesto
+4351	Kırmızı pesto
+4352	Bolonez sos
+4353	Carbonara sosu
+4354	Hollandez sos
+4355	Et suyu sosu
+4356	Mantar sosu
+4357	Köri sosu
+4358	Yoğurtlu salata sosu
+4359	Sezar sosu
+4360	Balzamik salata sosu
+4361	Elma sirkesi
+4362	Sarımsaklı sos
+4363	Kokteyl sosu
+4364	Tartar sos
+4365	Salsa
+4366	Peynir sosu
+4367	Elmalı yaban turpu
+4368	Viyana şnitzeli, dana
+4369	Viyana şnitzeli, domuz
+4370	Cordon bleu
+4371	Pane hindi şnitzel
+4372	Peynirli Spätzle
+4373	Kaiserschmarrn (parça krep)
+4374	Elmalı strudel
+4375	Quark'lı strudel
+4376	Haşhaşlı mayalı hamur topu (Germknödel)
+4377	Kayısılı Knödel
+4378	Erikli Knödel
+4379	Quark'lı Knödel
+4380	Haşhaşlı erişte
+4381	Dolgulu tatlı çörek (Buchteln)
+4382	Salzburg suflesi
+4383	Sachertorte
+4384	Linzer turtası
+4385	Esterházy dilimi
+4386	Vanilya kremalı milföy
+4387	Kayısı reçelli donut (Krapfen)
+4388	Vanilyalı ay kurabiye
+4389	Zencefilli kurabiye
+4390	Soğanlı rozbif
+4391	Szeged gulaşı
+4392	Patates gulaşı
+4393	Lahanalı makarna
+4394	Jambonlu makarna
+4395	Tirol tavası (Gröstl)
+4396	Dana akciğer yahnisi (Beuschel)
+4397	Biber dolması
+4398	Köfte
+4399	Lahana sarması
+4400	Etli pilav
+4401	Çiftçi omleti
+4402	Sahanda yumurtalı patatesli ıspanak
+4403	Yumurtalı hamur topları (Eiernockerl)
+4404	Bacon'lı mercimek
+4405	Krep şeritli çorba
+4406	İrmik toplu çorba
+4407	Ciğer toplu çorba
+4408	Dana suyu çorbası
+4409	Kremalı sarımsak çorbası
+4410	Kremalı balkabağı çorbası
+4411	Leberkäse'li ekmek arası
+4412	Şnitzelli ekmek arası
+4413	Sosisli ekmek arası
+4414	Jambonlu ekmek arası
+4415	Soğuk tabak (Brettljause)
+4416	Peynirli hamur topları (Kasnocken)
+4417	Schlutzkrapfen (dolgulu makarna)
+4418	Pizza Margherita
+4419	Salamili pizza
+4420	Jambonlu pizza
+4421	Mantarlı pizza
+4422	Hawaii pizza
+4423	Ton balıklı pizza
+4424	Dört peynirli pizza
+4425	Pizza dilimi
+4426	Bolonez soslu spagetti
+4427	Spagetti carbonara
+4428	Spagetti aglio e olio
+4429	Penne arrabbiata
+4430	Domates soslu makarna
+4431	Pestolu makarna
+4432	Ton balıklı makarna
+4433	Bolonez soslu lazanya
+4434	Sebzeli lazanya
+4435	Fırın makarna
+4436	Peynirli makarna (mac and cheese)
+4437	Makarna salatası
+4438	Chili con carne
+4439	Chili sin carne
+4440	Pirinçli tavuk
+4441	Pirinçli ve sebzeli tavuk
+4442	Pirinçli tavuk köri
+4443	Butter chicken
+4444	Chicken tikka masala
+4445	Hindistan cevizi sütlü Tay körisi
+4446	Sebze körisi
+4447	Mercimek körisi
+4448	Mercimek dal
+4449	Mercimek çorbası
+4450	Minestrone
+4451	Domates çorbası
+4452	Gulaş çorbası
+4453	Şehriyeli tavuk çorbası
+4454	Ramen
+4455	Pho
+4456	Miso çorbası
+4457	Tavuklu kızarmış erişte
+4458	Sebzeli kızarmış erişte
+4459	Pad Thai
+4460	Pirinçli tatlı ekşi tavuk
+4461	Çin böreği
+4462	Yaz ruloları
+4463	Gyoza
+4464	Bibimbap
+4465	Somonlu poké kasesi
+4466	Etli burrito
+4467	Fasulyeli burrito
+4468	Kıymalı taco
+4469	Quesadilla
+4470	Peynirli nachos
+4471	Tavuklu fajita
+4472	Musakka
+4473	Gyros
+4474	Souvlaki
+4475	Paella
+4476	Ratatouille
+4477	Şakşuka (yumurtalı)
+4478	Quiche Lorraine
+4479	Tarte flambée
+4480	Peynirli börek
+4481	Kıymalı börek
+4482	Fırında sebze
+4483	Balık körisi
+4484	Sebzeli somon
+4485	Patates kızartmalı biftek
+4486	Dana stroganof
+4487	Kuskus salatası
+4488	Kinoa salatası
+4489	Tavuk salatası
+4490	Tavuklu Sezar salata
+4491	Yunan salatası
+4492	Ton balıklı salata
+4493	Caprese
+4494	Sossuz karışık salata
+4495	Soslu karışık salata
+4496	Lahana salatası
+4497	Coleslaw
+4498	Salatalık salatası
+4499	Domates salatası
+4500	Sosis salatası

@@ -1,0 +1,400 @@
+1201	Ters row
+1202	Vücut ağırlığı / bar
+1203	Superman duruşu
+1204	Bird dog
+1205	her taraf
+1206	Şınav
+1207	Dar şınav
+1208	Göğüs / triceps
+1209	Pike şınav
+1210	Y-T-W kaldırış
+1211	Elmas şınav
+1212	Chin-up
+1213	sopa
+1214	Lunge
+1215	Glute bridge
+1216	Doğru formla ve kontrol edebildiğin bir ağırlıkla başla. Ancak her tekrar güvenliyse ağırlığı artır. Ağrırsa dur ve egzersizi değiştir.
+1217	BILLA Protein Mousse Schoko
+1218	BILLA Protein Double Choco
+1219	BILLA Protein Topfencreme Vanille Schoko
+1220	BILLA Protein Topfencreme Erdbeere
+1221	BILLA Protein Naturjoghurt
+1222	BILLA Protein Toast
+1223	BILLA Proteindrink Kakao
+1224	BILLA Proteindrink Vanille
+1225	BILLA High Protein Butter Chicken
+1226	BILLA High Protein Pasta Hähnchen und Gemüse
+1227	BILLA High Protein Kürbis Orzo Hähnchen
+1228	BILLA High Protein Chicken Tikka Masala
+1229	BILLA High Protein Pasta Chicken Alfredo
+1230	BILLA High Protein Linsenbolognese
+1231	Schärdinger Protein Käse-Kugel
+1232	Schärdinger Protein Mozzarella leicht
+1233	Schärdinger Protein Bergbaron Scheiben
+1234	Dr. Oetker High Protein Milchreis
+1235	Dr. Oetker High Protein Pudding Grieß
+1236	Dr. Oetker High Protein Pudding Grieß Schoko
+1237	Ehrmann High Protein Pudding Karamell
+1238	Ehrmann High Protein Pudding Haselnuss
+1239	Ehrmann High Protein Pudding Vanille
+1240	Ehrmann High Protein Mousse Vanille
+1241	Ehrmann High Protein Mousse Lemon
+1242	nöm PRO Proteinmilch
+1243	nöm PRO Vanille Proteindrink
+1244	nöm PRO Kakao Proteindrink
+1245	nöm PRO Banane Proteindrink
+1246	nöm PRO Erdbeere Proteindrink
+1247	nöm PRO Salted Caramel Proteindrink
+1248	nöm PRO Protein Skyr
+1249	nöm PRO Vanille Protein Skyr
+1250	nöm PRO Vanille Protein Topfencreme
+1251	nöm PRO Blueberry Cheesecake Protein Topfencreme
+1252	nöm PRO Stracciatella Protein Topfencreme
+1253	nöm PRO Schoko-Banane Protein Topfencreme
+1254	Emmi Caffè Latte Protein
+1255	Alpro Protein Joghurt Mango-Banane
+1256	Ölz Protein Waffeln
+1257	Mini Babybel Protein
+1258	MILSANI High Protein Mousse Vanille
+1259	MILSANI High Protein Mousse Schoko
+1260	MILSANI XXL High Protein Drink Schokolade
+1261	MILSANI XXL High Protein Drink Erdbeere
+1262	MILSANI Protein Naturjoghurt
+1263	MILSANI High Protein Joghurt Erdbeere
+1264	MILSANI Protein Shot Erdbeere
+1265	MILSANI High Protein Pudding Schoko
+1266	ALDI SPORTS Protein Coffee Pulver
+1267	GOLDEN BRIDGE Protein Granola
+1268	GOLDEN BRIDGE Protein Hafer Cubes
+1269	HAPPY HARVEST Protein Knäcke
+1270	NATURE VALLEY Protein Riegel Salted Caramel
+1271	NATURE VALLEY Protein Riegel Peanut Chocolate
+1272	LAYENBERGER 3K Crunchy Riegel
+1273	MULTIPOWER Protein Layer Riegel Cookies & Cream
+1274	MULTIPOWER Protein Layer Riegel White Choco Salty Almond
+1275	EHRMANN High Protein Pudding Schoko
+1276	EHRMANN High Protein Mousse
+1277	BILLA immer gut Protein Vanillepudding
+1278	BILLA immer gut Protein Caffe Latte
+1279	SPAR High Protein Joghurt Natur
+1280	MILBONA High Protein Pudding Schoko
+1281	CRANE High Protein Pudding Schoko
+1282	MEVGAL High Protein Joghurt
+1283	NOEM Pro 35 High Protein Drink Banane
+1284	SCHAERDINGER Protein Traum Kakao
+1285	ALPRO Protein Drink Schokolade
+1286	LATTELLA Proteinmolke
+1287	Kelloggs Frosties
+1288	Kelloggs Corn Flakes
+1289	Kelloggs Choco Krispies
+1290	Monster Ultra
+1291	Philadelphia
+1292	İtiş
+1293	Çekiş
+1294	Egzersiz planından alındı
+1295	Malzemeler alışveriş listesine
+1296	Bu tarif için henüz kayıtlı malzeme yok.
+1297	Malzemeler eklendi.
+1298	Küçük adımlar. Büyük değişimler.
+1299	Disiplin motivasyonu yener.
+1300	Gelişimini hak et. Her gün.
+1301	Vücudunu besle. Sürece saygı duy.
+1302	Dünden daha güçlü.
+1303	Süper gücün istikrar.
+1304	Bir amaçla çalış. Gururla dinlen.
+1305	Gelişim sabır ister. Devam et.
+1306	Tek rakibin son antrenmanın.
+1307	Alışkanlık kur. Güç kazan. Özgüven kazan.
+1308	Kestirme yol yok. Akıllıca çalışmak var.
+1309	Bugünü değerlendir.
+1310	Açmak için dokun
+1311	Ayarlar kaydedildi.
+1312	Kişisel uygulama ayarları
+1313	Kişisel bilgiler ve antrenman hedefleri
+1314	Renkler ve görünüm
+1315	Hatırlatıcılar ve check-in'ler
+1316	Kilo geçmişin
+1317	Verileri yedekle ve geri yükle
+1318	Gizlilik ve veri kontrolü
+1319	İpuçları ve öneriler
+1320	Kas atlası
+1321	Ön ve arka görünüm
+1322	Bir kas grubuna dokun
+1323	Antrenman türü, hedef ve haftalık plan
+1324	Egzersizler ve kas grupları
+1325	Egzersiz ara, seç veya kendininkini ekle
+1326	Antrenmanı kaydet
+1327	Set, tekrar ve ağırlık gir
+1328	İtiş, çekiş, bacak ve üst vücut
+1329	Setlerin arasındaki dinlenmeler
+1330	Antrenman hacmi ve sayısı
+1331	Gelişim ve kişisel rekorlar
+1332	Kilo geçmişi ve kişisel rekorlar
+1333	Haftalık antrenman hacmi
+1334	Uyku, kas ağrısı ve enerji
+1335	Antrenmandan önce ve sonra ne yemeli
+1336	Diğer antrenman verileri
+1337	Ek bilgiler
+1338	Uygulamayı yükle
+1339	Yüklendi
+1340	MFit web uygulaması olarak yüklendi.
+1341	Yükleme başladı.
+1342	Yükleme başlatılmadı.
+1343	Bu tarayıcıda şu anda yükleme yapılamıyor.
+1344	iPhone veya iPad'de: Safari'de “Paylaş”a dokun ve “Ana Ekrana Ekle”yi seç. Başka bir tarayıcıdaysan önce bu sayfayı Safari'de aç.
+1345	Tarayıcı menüsünü (⋮ veya Paylaş) aç ve “Yükle” ya da “Ana ekrana ekle”yi seç.
+1346	Çevrimiçi
+1347	Çevrimdışı
+1348	Çevrimdışı mod kullanılabilir
+1349	Desteklenmiyor
+1350	Tarayıcıda
+1351	Çevrimdışı mod: kullanılamıyor
+1352	Çevrimdışı mod aktif
+1353	Çevrimdışı mod ayarlanıyor
+1354	Henüz aktif değil
+1355	Çevrimdışı mod kontrol edilemedi
+1356	Güvenli bağlantı
+1357	Güvenli tarayıcı ortamı yok
+1358	İnternet bağlantısı var
+1359	İnternet bağlantısı yok
+1360	ℹ Veriler bu tarayıcıda saklanır
+1361	KB
+1362	MB
+1363	Kullanılamıyor
+1364	gün kaydedildi
+1365	gün kaydedildi
+1366	Beslenme kaydı yok
+1367	Antrenman kaydedildi
+1368	Antrenman yok
+1369	İlk kayıtlı değer
+1370	Antrenmanı, yemeği ve toparlanmayı kaydet, MFit hepsini burada bir araya getirsin.
+1371	{} gün yemek kaydettin ve {} gün antrenman yaptın. Toparlanmaya yer bırakan bir ritim bul.
+1372	Antrenmanın kayıtlı. Bütün resim için biraz yemek de ekle.
+1373	Yemeğin kayıtlı. İkisini karşılaştırmak için antrenmanlarını ekle.
+1374	use strict
+1375	MFIT PERFORMANS ARAÇLARI
+1376	Son yedi günde protein
+1377	Son yedi günün, sadece kaydettiklerine göre.
+1378	Ø kalori
+1379	Ø protein
+1380	Kayıtlı gün
+1381	Günlük protein
+1382	gram
+1383	Bir şey kaydedince analizin burada görünür.
+1384	Beslenme analizi
+1385	ör. skyr kasesi
+1386	Sık yediğin öğünleri kaydet ve tek dokunuşla ekle. Değerler şu anki girişinden alınır.
+1387	Öğün adı
+1388	Şu anki girişi favori yap
+1389	Favori öğünler
+1390	Son yedi günde antrenman hacmi
+1391	Antrenmanlarından antrenman yükü ve kişisel rekorlar.
+1392	Antrenmanlar
+1393	Çalışma seti
+1394	Hacim
+1395	Antrenman hacmi
+1396	Hacim = set × tekrar × ağırlık. Ne kadar yaptığını kabaca gösterir. Makineler ve vücut ağırlığı egzersizleri zor karşılaştırılır.
+1397	Gerçekten ulaşabileceğin haftalık hedefler koy. MFit kaydettiklerini sayar. Kusursuz olması gerekmez.
+1398	antrenman / hafta
+1399	Antrenmanlar
+1400	Beslenmeyi kaydet
+1401	Haftalık hedefleri kaydet
+1402	Haftalık hedefler ve seviye
+1403	Son yedi gün için henüz beslenme verisi yok.
+1404	Ortalama proteinin hedefinin altında. Kayıtlarını kontrol et ve proteini güne yay.
+1405	Kayıt yaptığın günlerde ortalama {} g protein aldın. İhtiyacına uyup uymadığına bak.
+1406	Kaydettiğin en yüksek ağırlıklar
+1407	tekrar
+1408	Henüz ağırlıklı egzersiz yok. Vücut ağırlığı egzersizleri burada görünmez.
+1409	Beslenmeyi kaydet
+1410	SEVİYE
+1411	XP
+1412	XP, sonraki seviye:
+1413	Antrenman 30 XP
+1414	Beslenme 5 XP
+1415	Check-in 10 XP
+1416	Aktar
+1417	Henüz favori yok. Önce bir yiyecek gir ve şablon olarak kaydet.
+1418	Önce bir yiyecek, miktar ve ad gir.
+1419	Favori bu cihaza kaydedildi.
+1420	Depolama alanı dolu. Lütfen önce bir yedek oluştur.
+1421	Kapat
+1422	Yüklenmeye hazır
+1423	Her zamanki gibi çalış
+1424	Bugün hafiften al
+1425	sn
+1426	Yürüyüş veya hafif hareket isteğe bağlı.
+1427	Kalistenik ve merkez bölge
+1428	Gün seç
+1429	yemek kaydedildi
+1430	Antrenman sürüyor
+1431	/ {} set tamam
+1432	Bugün antrenman yapıldı
+1433	Çalıştın
+1434	kg kaldırıldı
+1435	Bir antrenman daha
+1436	Bugünkü antrenman
+1437	Serbest antrenman başlat
+1438	Henüz plan yok
+1439	Serbest antrenman başlat veya haftalık plan kur.
+1440	yaklaşık {} dk
+1441	Antrenmana başla
+1442	Hâlâ uyanık mısın?
+1443	Günaydın
+1444	Merhaba
+1445	Hadi başlayalım
+1446	İyi akşamlar
+1447	Bugün enerjine ve toparlanmana uyan bir antrenman planla.
+1448	Takvimi aç
+1449	Günlük hedef
+1450	Hazır olma
+1451	/ {} l
+1452	/ {} antrenman
+1453	Ağırlık
+1454	Bugünkü adımlar
+1455	Öğünler
+1456	Özet
+1457	Üst üste kayıt yapılan günler
+1458	gün üst üste
+1459	kcal kaldı
+1460	kcal hedefin üzerinde
+1461	Bugün ne uyar?
+1462	Hızlı check-in
+1463	Henüz check-in yok
+1464	ml su ekle
+1465	Bu hafta
+1466	geçen hafta {} kg
+1467	ekle
+1468	Henüz kayıt yok
+1469	Dün
+1470	Önceki gün
+1471	Sonraki gün
+1472	kcal hedefi
+1473	Barkod
+1474	Tabak hazırlayıcı
+1475	hedefin üzerinde
+1476	İçecekler ve diğer
+1477	düzenle
+1478	sil
+1479	Dünkünün aynısı
+1480	Öğün olarak kaydet
+1481	Bugün nasılsın?
+1482	Uyku
+1483	Check-in'i kaydet
+1484	Puan nasıl hesaplanır: uyku %40, enerji %35, düşük kas ağrısı %25 sayılır. Kaba bir yol göstericidir, tıbbi bir değerlendirme değildir.
+1485	sa
+1486	Check-in kaydedildi
+1487	Kilo ekle
+1488	Kilo (kg)
+1489	Kaydet
+1490	Günden güne iniş çıkışlar normaldir. Önemli olan haftalar içindeki gidişat.
+1491	Lütfen 25 ile 300 kg arasında bir kilo gir.
+1492	Kilo kaydedildi
+1493	Toplam adım
+1494	Bir web uygulaması Apple Sağlık'ı veya Google Fit'i okuyamaz. Adımlarına orada bak ve buraya gir.
+1495	Lütfen geçerli bir adım sayısı gir.
+1496	Adımlar kaydedildi
+1497	Koşu
+1498	Bisiklet
+1499	Futbol
+1500	Yüzme
+1501	Yürüyüş
+1502	Kardiyo ekle
+1503	Mesafe (km)
+1504	Lütfen süreyi ve tarihi kontrol et.
+1505	Antrenman kaydedildi
+1506	Yemek
+1507	ml su
+1508	Check-in
+1509	Adımlar
+1510	Koça sor
+1511	Hızlı ekle
+1512	Kabloda triceps pushdown
+1513	Squat
+1514	Bugünkü plan
+1515	Önce {} dk esneme
+1516	Haftanı “Plan” altında kur.
+1517	Şablonlarım
+1518	Yeni şablon
+1519	Hazır şablonlar
+1520	Son antrenmanlar
+1521	Takvim
+1522	Diğer kayıtlar
+1523	Bölüme git
+1524	Şablonlar
+1525	Isınma ve esneme
+1526	Esneme
+1527	Devre ve aralık
+1528	Devre
+1529	Beceriler
+1530	Düzenle
+1531	Kendi antrenmanını oluştur veya antrenmandan sonra egzersizlerini şablon olarak kaydet.
+1532	Tekrarla
+1533	Bitirdiğin antrenmanlar burada görünür. Herhangi birini tek dokunuşla tekrarla.
+1534	Önce aşağıda haftalık planını kur.
+1535	“Bugün” için plan değiştirildi
+1536	Aktif plan
+1537	günlük plan
+1538	Kalistenik
+1539	Kendi planım
+1540	Gidişat: {} →
+1541	haftalık aktivite
+1542	Egzersiz seç
+1543	Tahmini maksimum (1RM)
+1544	En iyi set
+1545	Ağırlık ve tekrarlarından hesaplanır. Bu bir tahmindir, maksimum testi değil.
+1546	Bu egzersiz için henüz değer yok.
+1547	İlk antrenmanından sonra her egzersizde gücünün nasıl arttığını görürsün.
+1548	dk bu hafta
+1549	km bu hafta
+1550	Antrenman ekle
+1551	Antrenmanı sil
+1552	Koşu, bisiklet veya futbol ekle. Onlar da haftalık hedefine sayılır.
+1553	kg ağırlık
+1554	Koçu aç
+1555	Ayarları aç
+1556	Uygulama olarak yükle
+1557	Tarayıcı çubuğu yok, MFit tam ekran açılır
+1558	MFit'i Safari'de aç.
+1559	Alttaki paylaş simgesine dokun (yukarı oklu kare).
+1560	“Ana Ekrana Ekle”yi, sonra “Ekle”yi seç.
+1561	Bundan sonra MFit'i yeni simgesinden aç.
+1562	Tarayıcı çubuğu yok, MFit tam ekran açılır.
+1563	Şimdi yükle
+1564	Tarayıcı menüsünü aç.
+1565	“Uygulamayı yükle” veya “Ana ekrana ekle”yi seç.
+1566	Önemli
+1567	iPhone'da yüklü uygulamanın kendi depolama alanı vardır. Önce bir yedek indir, sonra uygulamada Ayarlar, Gizlilik ve veriler altında geri yükle.
+1568	İpucunu gizle
+1569	MFit'i uygulama olarak kullan
+1570	Tam ekran, tarayıcı çubuğu yok
+1571	Yükle
+1572	ml su eklendi
+1573	Serbest antrenman
+1574	Antrenman silindi
+1575	Giriş yap
+1576	Hesap oluştur
+1577	Gizle
+1578	Göster
+1579	MFit'in yeni sürümü:
+1580	Diz
+1581	El bileği
+1582	Dirsek
+1583	Ayak bileği
+1584	Kalça ve kasık
+1585	Squat (vücut ağırlığı)
+1586	Bulgarian split squat
+1587	Pike şınav
+1588	Scapular şınav
+1589	Dead bug
+1590	Yan plank
+1591	Crunch
+1592	Tuck hollow hold
+1593	Pelvik tilt
+1594	Bükük diz marş
+1595	Ön kol
+1596	Bugün yerine geçtiği: {}.
+1597	Ekipmansız
+1598	Keskin bir ağrı hissedersen dur. Çok şişlik veya uyuşma varsa, bir kazadan sonra ya da üzerine basamıyorsan hemen bir doktora git. MFit teşhis koyamaz.
+1599	Bir yerim ağrıyor
+1600	Nereyi koruyalım? MFit her antrenmandan önce o bölgeyi zorlayan egzersizleri değiştirir.

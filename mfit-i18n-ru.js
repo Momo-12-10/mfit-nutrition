@@ -6059,6 +6059,8 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.ru={
 "Dieser Browser speichert nichts. Öffne MFit in Safari oder Chrome, nicht im privaten Modus.":"Этот браузер ничего не сохраняет. Открой MFit в Safari или Chrome, не в приватном режиме.",
 "Bewegt sich wie ein Mensch":"Движется как человек",
 "Die Figuren atmen, blinzeln und heben echt: langsam ablassen, kräftig hochdrücken.":"Фигуры дышат, моргают и поднимают по-настоящему: медленно вниз, мощно вверх.",
+"Jetzt auch auf Türkisch":"Теперь и на турецком",
+"Die ganze App spricht Türkisch. Umstellen kannst du sie in den Einstellungen.":"Всё приложение доступно на турецком. Язык можно сменить в настройках.",
 "Ein echter Athlet":"Настоящий атлет",
 "Sportlicher Körper, und keine Wiederholung ist mehr genau gleich, wie bei einem Menschen.":"Спортивное тело, и ни один повтор не похож на другой, как у человека."
 };
