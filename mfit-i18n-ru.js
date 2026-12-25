@@ -6056,5 +6056,7 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.ru={
 "Neue Frisur, weichere Muskelfarben und genauere Haltung, zum Beispiel bei der Seitstütze.":"Новая причёска, более мягкие цвета мышц и точная техника, например в боковой планке.",
 "MFit startet zuverlässiger":"MFit запускается надёжнее",
 "Bei schlechtem Internet oder vollem Handy lädt die App jetzt von selbst neu.":"При медленном интернете или заполненной памяти приложение само загрузится снова.",
-"Dieser Browser speichert nichts. Öffne MFit in Safari oder Chrome, nicht im privaten Modus.":"Этот браузер ничего не сохраняет. Открой MFit в Safari или Chrome, не в приватном режиме."
+"Dieser Browser speichert nichts. Öffne MFit in Safari oder Chrome, nicht im privaten Modus.":"Этот браузер ничего не сохраняет. Открой MFit в Safari или Chrome, не в приватном режиме.",
+"Bewegt sich wie ein Mensch":"Движется как человек",
+"Die Figuren atmen, blinzeln und heben echt: langsam ablassen, kräftig hochdrücken.":"Фигуры дышат, моргают и поднимают по-настоящему: медленно вниз, мощно вверх."
 };

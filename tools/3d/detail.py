@@ -9,6 +9,28 @@ def take(d,c):
 X=take('<i2',n*3).reshape(n,3)/8192.; N=take('i1',n*3).reshape(n,3)/127.; si=take('u1',n*4).reshape(n,4); sw=take('u1',n*4).reshape(n,4); info=take('u1',n*4).reshape(n,4); T=take('<u2',t*3).reshape(t,3).astype(int)
 names=h['names']; W=np.zeros((n,len(names))); np.add.at(W,(np.arange(n)[:,None],si),sw/255.)
 g=lambda *k:sum(W[:,i] for i,q in enumerate(names) if q.split('.')[0] in k)
+# fingers: closer together, like a relaxed hand (every finger is moved as a whole, so it keeps its thickness)
+import scipy.sparse.csgraph as cg
+def fingers(X,N,T):
+    _,iv=np.unique(np.round(X*4096).astype(int),axis=0,return_inverse=True);iv=iv.ravel();R=np.array(h['R']);J=lambda k:R[names.index(k)]
+    for sd in 'LR':
+        w,a,b,th=J('hand.'+sd),J('fingA.'+sd),J('fingB.'+sd),J('thumb.'+sd);f=(a-w)/np.linalg.norm(a-w);lat=th-w;lat-=f*(lat@f);lat/=np.linalg.norm(lat)
+        fw=W0[:,[names.index('fingA.'+sd),names.index('fingB.'+sd)]].sum(1);rel=X-a;l=rel@f;q=rel@lat;pick=(fw>.55)&(l>.018)
+        vs=np.unique(iv[pick]);mp=-np.ones(iv.max()+1,int);mp[vs]=np.arange(len(vs));E=np.vstack([T[:,[0,1]],T[:,[1,2]]]);E=mp[iv[E]];E=E[(E>=0).all(1)]
+        c,lb=cg.connected_components(sp.coo_matrix((np.ones(len(E)),(E[:,0],E[:,1])),(len(vs),len(vs))),directed=False);sizes=np.bincount(lb);big=np.argsort(-sizes)[:4];print(sd,'fingers',sizes[big])
+        assert c>=4 and sizes[big].min()>60
+        cen=[]
+        for k in big:
+            m=np.zeros(len(X),bool);m[pick]=lb[mp[iv[pick]]]==k;p=np.polyfit(l[m],q[m],1);cen.append((m,p))
+        cen.sort(key=lambda z:np.polyval(z[1],.03));mid=np.mean([np.polyval(p,.0) for _,p in cen]);slope=np.mean([p[0] for _,p in cen])
+        for i,(m,p) in enumerate(cen):
+            d=(p[0]-slope)*.88;X[m]-=np.outer(d*np.maximum(0,l[m]-.004),lat)
+        # the web between the fingers follows softly
+        rest=(fw>.3)&(l>.004)&~pick
+        for i in np.where(rest)[0]:
+            k=np.argmin([abs(q[i]-np.polyval(p,l[i])) for _,p in cen]);X[i]-=(cen[k][1][0]-slope)*.88*max(0,l[i]-.004)*lat
+    return X
+W0=np.zeros((n,len(names)));np.add.at(W0,(np.arange(n)[:,None],si),sw/255.);X=fingers(X,N,T)
 # rounder skull and shoulders: long edges are split and the new points lie on the curved surface
 def refine(X,N,si,sw,info,T,pick,ln):
     W=np.zeros((len(X),len(names)));np.add.at(W,(np.arange(len(X))[:,None],si),sw/255.);ok=pick(X,W)&(info[:,0]==0);E={};nx=[];nn=[];nw=[];ni=[]

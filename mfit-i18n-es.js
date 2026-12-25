@@ -6636,6 +6636,8 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.es={
 "MFit startet zuverlässiger":"MFit arranca con más seguridad",
 "Bei schlechtem Internet oder vollem Handy lädt die App jetzt von selbst neu.":"Con internet lento o el móvil lleno, la app ahora se recarga sola.",
 "Dieser Browser speichert nichts. Öffne MFit in Safari oder Chrome, nicht im privaten Modus.":"Este navegador no guarda nada. Abre MFit en Safari o Chrome, no en modo privado.",
+"Bewegt sich wie ein Mensch":"Se mueve como una persona",
+"Die Figuren atmen, blinzeln und heben echt: langsam ablassen, kräftig hochdrücken.":"Las figuras respiran, parpadean y levantan de verdad: bajar despacio, subir con fuerza.",
 "Heute auf einen Blick":"Hoy de un vistazo",
 "Dein heutiges Training":"Tu entreno de hoy",
 "Starte deine Einheit direkt von hier.":"Empieza tu sesión directamente desde aquí.",

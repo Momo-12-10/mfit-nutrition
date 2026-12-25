@@ -16,7 +16,7 @@ const RX=[
 ];
 const BYM={'Brust':[1],'Rücken':[8,9],'oberer Rücken':[9],'unterer Rücken':[10],'Schultern':[2],'hintere Schulter':[15],'Bizeps':[3],'Trizeps':[4],'Unterarme':[5],'Bauch':[6],'Rumpf':[6,7],'Beine':[12,13],'Quadrizeps':[12],'Beinrückseite':[13],'Gesäß':[11],'Waden':[14],'Ganzkörper':[1,8,12]};
 const NAMES={1:'Brust',2:'Schultern',3:'Bizeps',4:'Trizeps',5:'Unterarme',6:'Bauch',7:'Seitliche Bauchmuskeln',8:'Breiter Rücken',9:'Oberer Rücken',10:'Unterer Rücken',11:'Gesäß',12:'Vordere Oberschenkel',13:'Hintere Oberschenkel',14:'Waden',15:'Hintere Schulter'};
-const V='?v=277',esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const V='?v=278',esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const find=n=>{const s=String(n||'').toLowerCase();for(const [r,id] of RX)if(r.test(s))return id;return null;};
 const src=(id,f)=>'./img/ex/'+id+'-'+f+'.webp'+V;
 /* Preview button. Two frames fade into each other so the movement is visible without starting 3D. */
@@ -36,7 +36,7 @@ window.mfitOpen3D=function(name,muscle){
   try{v=new m.Viewer(c,buf);}catch(e){fail();return;}
   const own=!find(name),pri=own?m.musclesFor(muscle):m.MOVES[id].pri||[],sec=own?[]:m.MOVES[id].sec||[];v.load(id,pri,sec);legend(pri,sec);
   const st=c.parentElement,fit=()=>v.size(st.clientWidth,st.clientHeight);fit();let play=true,t0=performance.now(),el=0,last=t0,drag=null;
-  const step=n=>{if(!c.isConnected){v.dispose();return;}if(play&&!document.hidden)el+=Math.min(60,n-last);last=n;const per=id==='walk'||id==='farmer'?1100:hold?3600:2600;v.at((1-Math.cos(el/per*2*Math.PI))/2);v.draw();if(!st.classList.contains('on'))st.classList.add('on');requestAnimationFrame(step);};requestAnimationFrame(step);
+  const step=n=>{if(!c.isConnected){v.dispose();return;}if(play&&!document.hidden)el+=Math.min(60,n-last);last=n;v.move(el/1000,/dehnen|kindhaltung|schmetterling|hüftbeuger|kobra/i.test(name)?5.2:0,{hold});v.draw();if(!st.classList.contains('on'))st.classList.add('on');requestAnimationFrame(step);};requestAnimationFrame(step);
   c.addEventListener('pointerdown',e=>{drag=[e.clientX,e.clientY,v.az,v.el];c.setPointerCapture(e.pointerId);b.querySelector('.m3-hint')?.remove();});
   c.addEventListener('pointermove',e=>{if(!drag)return;v.az=drag[2]-(e.clientX-drag[0])*.6;v.el=Math.max(-4,Math.min(70,drag[3]+(e.clientY-drag[1])*.35));});
   ['pointerup','pointercancel'].forEach(k=>c.addEventListener(k,()=>drag=null));

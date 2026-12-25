@@ -6636,6 +6636,8 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.fr={
 "MFit startet zuverlässiger":"MFit démarre de façon plus fiable",
 "Bei schlechtem Internet oder vollem Handy lädt die App jetzt von selbst neu.":"Avec un internet lent ou un téléphone plein, l'app se recharge maintenant toute seule.",
 "Dieser Browser speichert nichts. Öffne MFit in Safari oder Chrome, nicht im privaten Modus.":"Ce navigateur n'enregistre rien. Ouvre MFit dans Safari ou Chrome, pas en navigation privée.",
+"Bewegt sich wie ein Mensch":"Bouge comme une vraie personne",
+"Die Figuren atmen, blinzeln und heben echt: langsam ablassen, kräftig hochdrücken.":"Les personnages respirent, clignent des yeux et soulèvent pour de vrai : descendre lentement, pousser fort.",
 "Heute auf einen Blick":"Aujourd’hui en un coup d’œil",
 "Dein heutiges Training":"Ta séance du jour",
 "Starte deine Einheit direkt von hier.":"Commence ta séance directement d’ici.",
