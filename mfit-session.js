@@ -31,7 +31,7 @@ function banner(){if(!opt().hints)return '';const up=s.ex.filter(e=>e.up),r=read
 function makeEx(e){
  const mm=memo()[String(e.name).toLocaleLowerCase('de')]||{};e={...e,rest:e.rest||mm.rest,note:e.note||mm.note};
  const prev=lastSets(e.name),n=Math.max(1,Math.min(12,Number(e.sets)||3)),target=(String(e.reps||'10').match(/\d+/)||['10'])[0];
- return {name:e.name,link:!!e.link,muscle:mapMuscle(e.muscle),unit:e.unit||'Wdh.',hint:e.hint||'',note:e.note||'',rest:Number(e.rest)||0,tip:suggest(e,prev),next:harder(e,prev),target:String(e.reps||''),sets:Array.from({length:n},(_,i)=>{const p=prev[i]||prev.at(-1);return {kg:p&&p.kg?String(p.kg):'',reps:p?String(p.reps):target,done:false,pk:prev[i]?prev[i].kg:null,pr:prev[i]?prev[i].reps:null,prev:prev[i]?(prev[i].kg?num(prev[i].kg,1)+' × ':'')+prev[i].reps:'–'}})};
+ return {name:e.name,link:!!e.link,muscle:mapMuscle(e.muscle),unit:e.unit||'Wdh.',hint:e.hint||'',note:e.note||'',rest:Number(e.rest)||0,tip:window.mfitPlateau?.tip(e.name,e.unit)||suggest(e,prev),next:harder(e,prev),target:String(e.reps||''),sets:Array.from({length:n},(_,i)=>{const p=prev[i]||prev.at(-1);return {kg:p&&p.kg?String(p.kg):'',reps:p?String(p.reps):target,done:false,pk:prev[i]?prev[i].kg:null,pr:prev[i]?prev[i].reps:null,prev:prev[i]?(prev[i].kg?num(prev[i].kg,1)+' × ':'')+prev[i].reps:'–'}})};
 }
 const work=e=>e.sets.filter(x=>!x.warm);
 const counts=()=>({done:s.ex.reduce((a,e)=>a+work(e).filter(x=>x.done).length,0),total:s.ex.reduce((a,e)=>a+work(e).length,0)});

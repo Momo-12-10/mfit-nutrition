@@ -18,12 +18,12 @@ function mine(){
  const s=get(),all=trainings(),w=weekStart(todayKey()),now=all.filter(x=>x.d>=w),by={},g=weekGoal();all.forEach(x=>(by[weekStart(x.d)]??=new Set()).add(x.d));
  let k=(by[w]?.size||0)>=g?w:shift(w,-7),run=0;while(g&&(by[k]?.size||0)>=g&&run<520){run++;k=shift(k,-7);}
  const d=by[w]?.size||0,old=shift(todayKey(),-10);
- return clean({n:name(),w,d,m:now.reduce((a,x)=>a+x.m,0),s:now.reduce((a,x)=>a+x.s,0),k:run,g:g&&d>=g?1:0,l:window.mfitFun?.level()||1,y:window.mfitStart30?.count()||0,u:window.mfitDuel?.mine()||[],p:window.mfitPet?.share()||null,f:s.show?all.filter(x=>x.d>=old).sort((a,b)=>b.d.localeCompare(a.d)).slice(0,5).map(x=>[x.d,x.t,x.m]):[],c:Object.fromEntries(Object.entries(s.ch).filter(([,v])=>Array.isArray(v)&&v[1]>=shift(todayKey(),-7)).slice(-19))});
+ return clean({n:name(),w,d,m:now.reduce((a,x)=>a+x.m,0),s:now.reduce((a,x)=>a+x.s,0),k:run,g:g&&d>=g?1:0,l:window.mfitFun?.level()||1,y:window.mfitStart30?.count()||0,u:window.mfitDuel?.mine()||[],p:window.mfitPet?.share()||null,e:window.mfitTrainer?.key()||'',f:s.show?all.filter(x=>x.d>=old).sort((a,b)=>b.d.localeCompare(a.d)).slice(0,5).map(x=>[x.d,x.t,x.m]):[],c:Object.fromEntries(Object.entries(s.ch).filter(([,v])=>Array.isArray(v)&&v[1]>=shift(todayKey(),-7)).slice(-19))});
 }
 /* everything from outside goes through here */
 function clean(x){
  if(!x||typeof x!=='object'||Array.isArray(x))return null;const top=shift(todayKey(),1),c=x.c&&typeof x.c==='object'?x.c:{};
- return {n:txt(x.n,24)||'Freund',w:DAY.test(x.w)?x.w:'2000-01-03',d:int(x.d,7),m:int(x.m,3000),s:int(x.s,900),k:int(x.k,520),g:x.g?1:0,l:int(x.l,99)||1,y:int(x.y,30),...(window.mfitDuel?.clean(x.u).length?{u:window.mfitDuel.clean(x.u)}:{}),...(window.mfitPet?.cleanShare(x.p)?{p:window.mfitPet.cleanShare(x.p)}:{}),f:(Array.isArray(x.f)?x.f:[]).filter(q=>Array.isArray(q)&&DAY.test(q[0])&&q[0]<=top).slice(0,5).map(q=>[q[0],txt(q[1],40)||'Training',int(q[2],1000)]),c:Object.fromEntries(Object.entries(c).filter(([k,v])=>ID.test(k)&&Array.isArray(v)&&EMO[v[0]]&&DAY.test(v[1])&&v[1]<=top).slice(0,20).map(([k,v])=>[k,[int(v[0],2),v[1]]]))};
+ return {n:txt(x.n,24)||'Freund',w:DAY.test(x.w)?x.w:'2000-01-03',d:int(x.d,7),m:int(x.m,3000),s:int(x.s,900),k:int(x.k,520),g:x.g?1:0,l:int(x.l,99)||1,y:int(x.y,30),...(window.mfitDuel?.clean(x.u).length?{u:window.mfitDuel.clean(x.u)}:{}),...(/^[\w-]{87}$/.test(x.e||'')?{e:x.e}:{}),...(window.mfitPet?.cleanShare(x.p)?{p:window.mfitPet.cleanShare(x.p)}:{}),f:(Array.isArray(x.f)?x.f:[]).filter(q=>Array.isArray(q)&&DAY.test(q[0])&&q[0]<=top).slice(0,5).map(q=>[q[0],txt(q[1],40)||'Training',int(q[2],1000)]),c:Object.fromEntries(Object.entries(c).filter(([k,v])=>ID.test(k)&&Array.isArray(v)&&EMO[v[0]]&&DAY.test(v[1])&&v[1]<=top).slice(0,20).map(([k,v])=>[k,[int(v[0],2),v[1]]]))};
 }
 /* training days count most, from day 5 on there is nothing extra: rest belongs to it */
 const thisWeek=r=>r.w===weekStart(todayKey())?r:{...r,d:0,m:0,s:0,g:0},points=r=>{const x=thisWeek(r);return Math.min(5,x.d)*20+Math.min(40,Math.floor(x.m/10))+(x.g?20:0);};
@@ -40,7 +40,7 @@ async function call(fn,o){
 }
 async function sync(force){
  const s=get();if(!s.code||!active())return '';if(busy)return busy;const d=mine(),j=JSON.stringify(d);if(!force&&Date.now()-last<3e5&&j===sent)return state;
- busy=(async()=>{try{const l=await call('mfit_circle_sync',{p_code:s.code,p_member:me(),p_secret:s.secret,p_data:d});if(get().code!==s.code)return state;const fr={};(Array.isArray(l)?l:[]).slice(0,30).forEach(x=>{const r=clean(x?.data);if(r&&ID.test(x.id)&&x.id!==me())fr[x.id]=r;});const o=get();(o.lk||[]).forEach(k=>{if(o.fr[k]&&!fr[k])fr[k]=o.fr[k];});put({fr,ok:1});last=Date.now();sent=j;state='live';}catch(e){state=e.message;last=Date.now();sent=j;}finally{busy=null;}return state;})();
+ busy=(async()=>{try{const l=await call('mfit_circle_sync',{p_code:s.code,p_member:me(),p_secret:s.secret,p_data:d});if(get().code!==s.code)return state;const fr={};(Array.isArray(l)?l:[]).slice(0,30).forEach(x=>{const r=clean(x?.data);if(r&&ID.test(x.id)&&x.id!==me())fr[x.id]=r;});const o=get();(o.lk||[]).forEach(k=>{if(o.fr[k]&&!fr[k])fr[k]=o.fr[k];});put({fr,ok:1});last=Date.now();sent=j;state='live';window.mfitTrainer?.pull();}catch(e){state=e.message;last=Date.now();sent=j;}finally{busy=null;}return state;})();
  return busy;
 }
 const soon=()=>{if(!get().code||!active())return;clearTimeout(timer);timer=setTimeout(async()=>{const before=JSON.stringify(get().fr);await sync();if(JSON.stringify(get().fr)!==before){U.refresh();paint();}},1500);};
@@ -116,7 +116,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-cx]');if(b
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)soon();});
 function hash(){if(!/^#[gf]=/.test(location.hash))return;window.mfitInvite=true;const h=location.hash;history.replaceState(null,'',location.pathname+location.search);const go=()=>{if(document.querySelector('#onboarding,.mfit-legal-gate')&&localStorage.getItem('mfit_setup_done')!=='1')return setTimeout(go,1500);if(!receive(h))toast('Dieser Code passt nicht. Kopiere bitte den ganzen Link.');};setTimeout(go,1200);}
 window.addEventListener('hashchange',hash);hash();
-window.mfitCircle={open,card,row,receive,read,clean,points,table,mine,sync,leave,link,paste,state:()=>state,active,has:()=>!!get().code};
+window.mfitCircle={api:call,auth:()=>{const s=get();return s.code&&active()?{p_code:s.code,p_member:me(),p_secret:s.secret}:null},enc,dec,txt,open,card,row,receive,read,clean,points,table,mine,sync,leave,link,paste,state:()=>state,active,has:()=>!!get().code};
 if(window.mfitSearch?.commands)window.mfitSearch.commands.push(['Freunde','bestenliste rangliste gruppe vergleichen leaderboard was machen die anderen',open,'Fortschritt'],['Einladung einfügen','freund gruppe link code beitreten',paste,'Fortschritt']);
 U.refresh();
 })();

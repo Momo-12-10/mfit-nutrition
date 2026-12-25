@@ -20,7 +20,7 @@ function all(){
 let fresh='';
 /* at most three duels a week bring coins */
 const coins=()=>{const w={};Object.values(get()).forEach(q=>{if(q.won)w[weekStart(q.won)]=(w[weekStart(q.won)]||0)+1;});return Object.values(w).reduce((a,n)=>a+Math.min(3,n)*25,0);};
-const news=()=>{try{return all().filter(q=>q.ask||!q.done&&q.s<0&&!q.ask||q.done&&!q.seen&&q.res&&q.res!=='none').length;}catch(e){return 0}};
+const news=()=>{try{return (window.mfitTrainer?.news()||0)+all().filter(q=>q.ask||!q.done&&q.s<0&&!q.ask||q.done&&!q.seen&&q.res&&q.res!=='none').length;}catch(e){return 0}};
 const t=m=>m>=60?'noch '+Math.floor(m/60)+' Std.':'noch '+Math.max(1,m)+' Min.',val=(v,x)=>v==null||v<0?'–':num(v)+' '+X[x][1];
 function row(q){
  const name='<b translate="no">'+esc(q.n)+'</b>',st=q.ask?'fordert dich heraus':q.done?{win:'Du hast gewonnen!',lose:'Dein Freund war stärker',draw:'Unentschieden',none:'Ohne Ergebnis beendet'}[q.res]:q.s<0?'Du bist dran':'Warte auf das Ergebnis';
@@ -41,7 +41,7 @@ function pets(){const l=(C()?.table()||[]).filter(x=>x.r.p);if(l.length<2)return
 /* ---------- the page ---------- */
 function page(){
  const h=document.getElementById('mfit197-progress-friends');if(!h)return;let el=document.getElementById('mfitFriendsPage');if(!el){h.querySelectorAll(':scope > p.muted').forEach(x=>x.remove());el=document.createElement('div');el.id='mfitFriendsPage';h.appendChild(el);}
- const on=C().active();el.innerHTML=C().card()+(on?duels()+teamCard()+pets():'')+(window.mfitFriends.card()||'');
+ const on=C().active();el.innerHTML=C().card()+(window.mfitTrainer?.card()||'')+(on?duels()+teamCard()+pets():'')+(window.mfitFriends.card()||'')+(window.mfitTrainer?.tellRow()||'');
  if(!h.hidden&&on){const l=get();let ch=false;all().forEach(q=>{if(q.done&&l[q.i]&&!l[q.i].seen){l[q.i].seen=1;ch=true;}});if(ch)put(l);}
 }
 document.addEventListener('click',e=>{const b=e.target.closest('[data-du]');if(!b)return;const {du,i}=b.dataset;if(du==='new')return create();if(du==='go')return play(i);const q=all().find(x=>x.i===i&&x.ask);if(!q)return;const l=get();l[i]={f:q.f,n:q.n,x:q.x,d:q.d,s:-1,...(du==='no'?{no:1}:{})};if(put(l)){C().sync(true);U.refresh();if(du==='yes')play(i);}});
