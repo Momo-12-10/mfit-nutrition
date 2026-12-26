@@ -22,22 +22,23 @@ const amountText=(f,a)=>num(a,1)+' '+(f.unit==='Stück'?'Stück':f.unit);
 const defAmount=f=>f.last||f.portion||(f.unit==='Stück'?1:100);
 const kcalFor=(f,a)=>f.kcal*(f.unit==='Stück'?a:a/100);
 
-let meal='Snack',tab='recent',rows=[],online=null;const P=()=>window.mfitProducts;
+/* sub: a list inside "Alle" is open (category, cut); late product data must not close it */
+let meal='Snack',tab='recent',rows=[],online=null,sub=false;const P=()=>window.mfitProducts;
 function open(m){
  meal=MEALS.includes(m)?m:nowMeal();online=null;tab=recents().length?'recent':'all';
  const b=sheet('Essen eintragen','<div class="f-meals" role="group" aria-label="Mahlzeit">'+MEALS.map(x=>'<button type="button" data-fm="'+x+'" aria-pressed="'+(x===meal)+'">'+x+'</button>').join('')+'</div><div class="m2-searchrow"><input id="fSearch" type="search" enterkeyhint="search" placeholder="Lebensmittel suchen" aria-label="Lebensmittel suchen" autocomplete="off" autocorrect="off"><button type="button" class="secondary m2-scan" data-fscan aria-label="Barcode scannen">'+ico('scan')+'</button></div><div class="f-tabs" role="group" aria-label="Liste">'+[['recent','Zuletzt'],['fav','Favoriten'],['meals','Mahlzeiten'],['all','Alle']].map(([k,l])=>'<button type="button" data-ft="'+k+'">'+l+'</button>').join('')+'</div><button type="button" class="p-link" data-fplate>'+ico('food')+'<span><b>Teller-Baukasten</b><small>Döner, Bowl, Burger und mehr zusammentippen</small></span>'+ico('right')+'</button>'+(window.mfitLean?.cutting()?'<button type="button" class="p-link" data-fcut><i class="p-em" aria-hidden="true">🔥</i><span><b>Gut für deinen Cut</b><small>Macht satt und hat wenig Kalorien</small></span>'+ico('right')+'</button>':'')+'<div id="fList"></div><button type="button" class="secondary m2-block" data-fmanual>Selbst eingeben</button>',{tall:true});
  const inp=b.querySelector('#fSearch');inp.addEventListener('input',()=>{online=null;paint(b);});inp.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();inp.blur();}});
- P()?.load().then(()=>{if(b.isConnected)paint(b);}).catch(()=>{});
+ P()?.load().then(()=>{if(b.isConnected&&!sub)paint(b);}).catch(()=>{});
  b.addEventListener('click',e=>{
   const t=e.target.closest('button');if(!t)return;const d=t.dataset;
   if(d.fm){meal=d.fm;b.querySelectorAll('[data-fm]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.fm===meal));}
   else if(d.ft){tab=d.ft;inp.value='';online=null;paint(b);}
   else if('fscan' in d)window.mfitScan.start(meal);
-  else if('fcut' in d){inp.value='';online=null;tab='all';rows=window.mfitLean.cutFoods();b.querySelectorAll('[data-fplate],[data-fcut]').forEach(x=>x.hidden=true);b.querySelector('#fList').innerHTML='<button type="button" class="m2-link" data-ft="all">Alle Kategorien</button><h3>Gut für deinen Cut</h3>'+list(rows);}
+  else if('fcut' in d){inp.value='';online=null;tab='all';sub=true;rows=window.mfitLean.cutFoods();b.querySelectorAll('[data-fplate],[data-fcut]').forEach(x=>x.hidden=true);b.querySelector('#fList').innerHTML='<button type="button" class="m2-link" data-ft="all">Alle Kategorien</button><h3>Gut für deinen Cut</h3>'+list(rows);}
   else if('fplate' in d)window.mfitPlate.choose({keep:true,meal});
   else if('fown' in d)window.mfitScan.create({name:inp.value.trim()},meal);
   else if('fmanual' in d){const n=inp.value.trim();U.openManual(meal);if(n)$('foodName').value=n;}
-  else if(d.fcat){inp.value='';tab='all';rows=F.list.filter(f=>f.cat===d.fcat);b.querySelector('#fList').innerHTML='<button type="button" class="m2-link" data-ft="all">Alle Kategorien</button><h3>'+esc(d.fcat)+'</h3>'+list(rows);}
+  else if(d.fcat){inp.value='';tab='all';sub=true;rows=F.list.filter(f=>f.cat===d.fcat);b.querySelector('#fList').innerHTML='<button type="button" class="m2-link" data-ft="all">Alle Kategorien</button><h3>'+esc(d.fcat)+'</h3>'+list(rows);}
   else if(d.fshop){inp.value='';online=null;tab='all';rows=P().byShop(d.fshop);b.querySelector('#fList').innerHTML='<button type="button" class="m2-link" data-ft="all">Alle Kategorien</button><h3 translate="no">'+esc(d.fshop)+'</h3>'+(list(rows)||'<p class="m2-empty">Die Produktliste lädt noch. Tippe gleich noch einmal.</p>')+'<p class="m2-fine">Daten: Open Food Facts (ODbL), Stand 2021. Die Verpackung gilt.</p>';}
   else if(d.fbrand){inp.value=d.fbrand;online=null;paint(b);b.querySelector('#fList').scrollIntoView({block:'nearest'});}
   else if(d.fadd){const f=rows[d.fadd];quick(f);t.innerHTML=ico('check');t.classList.add('ok');}
@@ -50,6 +51,7 @@ function open(m){
 }
 function list(r){return r.length?r.map((f,i)=>{const a=defAmount(f);return '<div class="f-row"><button type="button" class="f-main" data-fopen="'+i+'"><b>'+esc(f.name)+'</b><small>'+(f.brand?esc(f.brand)+' · ':'')+amountText(f,a)+' · '+num(kcalFor(f,a))+' kcal</small></button><button type="button" class="m2-icon" data-fadd="'+i+'" aria-label="'+esc(f.name)+' sofort eintragen">'+ico('plus')+'</button></div>'}).join(''):'';}
 function paint(b){
+ sub=false;
  const q=b.querySelector('#fSearch').value.trim(),pk=b.querySelectorAll('[data-fplate],[data-fcut]');pk.forEach(x=>x.hidden=!!q);const el=b.querySelector('#fList');b.querySelectorAll('[data-ft]').forEach(x=>x.setAttribute('aria-pressed',!q&&x.dataset.ft===tab));
  if(q){
   const own=window.mfitScan?.own()||[],mine=[...own,...favs(),...recents()].map(f=>({...f,key:F.norm(f.name+' '+(f.brand||'')),boost:14})),seen=new Set();rows=F.search(q,60,mine).filter(f=>{const k=idOf(f);if(seen.has(k))return false;seen.add(k);return true;}).slice(0,30);

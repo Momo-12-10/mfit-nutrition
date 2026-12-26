@@ -1,4 +1,4 @@
-/* MFit v293: scan a barcode and get straight to the amount. Own and corrected products are kept with brand and barcode.
+/* MFit v294: scan a barcode and get straight to the amount. Own and corrected products are kept with brand and barcode.
    Order: own products, Open Food Facts, list on the phone. Only the barcode is sent, and nothing with "send nothing" on.
    New key: mfit_own_products_v289 [{id,code,name,brand,unit,pack,kcal,protein,carbs,fat,fiber,sugar}], values per 100 g or ml */
 (function(){

@@ -1,4 +1,4 @@
-/* MFit v293: the cut is an area of its own, next to Lean Bulk, and starts at 300 kcal below the need. While it runs, the day shows it,
+/* MFit v294: the cut is an area of its own, next to Lean Bulk, and starts at 300 kcal below the need. While it runs, the day shows it,
    carbs and fat follow, and ideas, recipes, weekly plan, food list and amounts fit it. It can also be picked as the goal in the profile.
    v290: own calorie goal in the cut (with a floor), example days without quark and skyr, meals with protein powder (from 18).
    v289: Lean Bulk and a gentle cut. The cut is only for adults with enough weight, takes about 300 kcal off, never goes
