@@ -6516,34 +6516,42 @@
 6516	The figure couldn't be loaded. Check your internet.
 6517	Man or woman	Mann oder Frau
 6518	Under “My figure” you can now also choose an athletic woman. All exercises and pictures change with her.
-6519	Free	Frei
-6520	{} times	{}-mal
-6521	{} of {} done	{} von {} geschafft
-6522	{} of {} this week	{} von {} diese Woche
-6523	Flexible	Flexibel
-6524	Fixed days	Feste Tage
-6525	Your training days	Deine Trainingstage
-6526	Same every week? Fixed days work well. If your work hours change, choose “Flexible”.
-6527	Times per week	So oft pro Woche
-6528	Weekly goal reached	Wochenziel geschafft
-6529	Rest day today	Heute Rest Day
-6530	Train today after all	Heute doch trainieren
-6531	Rest day. Next workout: {}
-6532	Rest day saved	Rest Day eingetragen
-6533	Work day. Your workout waits until you have time.
-6534	Rest day. Your body is getting stronger now.
-6535	Weekly goal reached. You can rest today.
-6536	A rest is planned today. If you feel like it, just train.
-6537	Add work days	Arbeitstage eintragen
-6538	Work days	Arbeitstage
-6539	Tap every day you work and don’t want to train.
-6540	Saved. Your training adapts.
-6541	This round	Diese Runde
-6542	Every workout gets its turn once. Tap one if you’d rather do it today.
-6543	MFit decides	MFit entscheidet
-6544	I want to train	Ich will trainieren
-6545	A break for your body	Pause für den Körper
-6546	No time to train	Keine Zeit fürs Training
-6547	Flexible training days	Flexible Trainingstage
-6548	Just say how often you train. Add rest days and work days freely.
-6549	Work day	Arbeitstag
+6519	Two apps, one account	Zwei Apps, ein Konto
+6520	MFit now notices by itself when your account and your phone don't match, and asks you.
+6521	Signed in. The backup in your account is almost empty. Open the app or phone with your old entries; MFit will ask you to back up there.
+6522	Back up your entries?	Deine Einträge sichern?
+6523	This phone has many more entries than your account.
+6524	Back them up now. Then sign in in the other app and everything is back.
+6525	By tapping “Agree and back up” you consent to all your entries, including health data, being stored encrypted in your account.
+6526	Agree and back up	Einwilligen und sichern
+6527	Free	Frei
+6528	{} times	{}-mal
+6529	{} of {} done	{} von {} geschafft
+6530	{} of {} this week	{} von {} diese Woche
+6531	Flexible	Flexibel
+6532	Fixed days	Feste Tage
+6533	Your training days	Deine Trainingstage
+6534	Same every week? Fixed days work well. If your work hours change, choose “Flexible”.
+6535	Times per week	So oft pro Woche
+6536	Weekly goal reached	Wochenziel geschafft
+6537	Rest day today	Heute Rest Day
+6538	Train today after all	Heute doch trainieren
+6539	Rest day. Next workout: {}
+6540	Rest day saved	Rest Day eingetragen
+6541	Work day. Your workout waits until you have time.
+6542	Rest day. Your body is getting stronger now.
+6543	Weekly goal reached. You can rest today.
+6544	A rest is planned today. If you feel like it, just train.
+6545	Add work days	Arbeitstage eintragen
+6546	Work days	Arbeitstage
+6547	Tap every day you work and don’t want to train.
+6548	Saved. Your training adapts.
+6549	This round	Diese Runde
+6550	Every workout gets its turn once. Tap one if you’d rather do it today.
+6551	MFit decides	MFit entscheidet
+6552	I want to train	Ich will trainieren
+6553	A break for your body	Pause für den Körper
+6554	No time to train	Keine Zeit fürs Training
+6555	Flexible training days	Flexible Trainingstage
+6556	Just say how often you train. Add rest days and work days freely.
+6557	Work day	Arbeitstag

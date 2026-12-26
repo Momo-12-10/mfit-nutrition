@@ -1,31 +1,31 @@
-6519	Libre
-6520	{} fois
-6521	{} sur {} faits
-6522	{} sur {} cette semaine
-6523	Flexible
-6524	Jours fixes
-6525	Tes jours d’entraînement
-6526	Toutes les semaines pareilles ? Prends des jours fixes. Si tes horaires changent, choisis « Flexible ».
-6527	Fois par semaine
-6528	Objectif de la semaine atteint
-6529	Repos aujourd’hui
-6530	M’entraîner quand même
-6531	Repos. On reprend : {}
-6532	Repos enregistré
-6533	Jour de travail. Ton entraînement attend que tu aies le temps.
-6534	Repos. Ton corps devient plus fort maintenant.
-6535	Objectif de la semaine atteint. Tu peux te reposer aujourd’hui.
-6536	Une pause est prévue aujourd’hui. Si tu en as envie, entraîne-toi.
-6537	Ajouter mes jours de travail
-6538	Jours de travail
-6539	Touche les jours où tu travailles et ne veux pas t’entraîner.
-6540	Enregistré. Ton entraînement s’adapte.
-6541	Ce cycle
-6542	Chaque entraînement passe une fois. Touche celui que tu préfères faire aujourd’hui.
-6543	MFit décide
-6544	Je veux m’entraîner
-6545	Une pause pour le corps
-6546	Pas le temps de m’entraîner
-6547	Jours d’entraînement flexibles
-6548	Dis juste combien de fois tu t’entraînes. Ajoute repos et jours de travail librement.
-6549	Jour de travail
+6527	Libre
+6528	{} fois
+6529	{} sur {} faits
+6530	{} sur {} cette semaine
+6531	Flexible
+6532	Jours fixes
+6533	Tes jours d’entraînement
+6534	Toutes les semaines pareilles ? Prends des jours fixes. Si tes horaires changent, choisis « Flexible ».
+6535	Fois par semaine
+6536	Objectif de la semaine atteint
+6537	Repos aujourd’hui
+6538	M’entraîner quand même
+6539	Repos. On reprend : {}
+6540	Repos enregistré
+6541	Jour de travail. Ton entraînement attend que tu aies le temps.
+6542	Repos. Ton corps devient plus fort maintenant.
+6543	Objectif de la semaine atteint. Tu peux te reposer aujourd’hui.
+6544	Une pause est prévue aujourd’hui. Si tu en as envie, entraîne-toi.
+6545	Ajouter mes jours de travail
+6546	Jours de travail
+6547	Touche les jours où tu travailles et ne veux pas t’entraîner.
+6548	Enregistré. Ton entraînement s’adapte.
+6549	Ce cycle
+6550	Chaque entraînement passe une fois. Touche celui que tu préfères faire aujourd’hui.
+6551	MFit décide
+6552	Je veux m’entraîner
+6553	Une pause pour le corps
+6554	Pas le temps de m’entraîner
+6555	Jours d’entraînement flexibles
+6556	Dis juste combien de fois tu t’entraînes. Ajoute repos et jours de travail librement.
+6557	Jour de travail

@@ -72,13 +72,35 @@
  async function bringBack(password){
   const row=await fullRow(),other=owner()&&owner()!==user.id;
   if(!row){say(other?'Angemeldet, aber lokale Daten gehören einem anderen Konto. Ein Cloud-Upload ist gesperrt, bis du das passende Backup wiederherstellst.':'Angemeldet. In diesem Konto liegt noch keine Sicherung.');return;}
-  if(!filled(snapshot()))return load(row,password);
+  if(!filled(snapshot())){
+   if(cloudSize(row.data)<size()+400){say('Angemeldet. Die Sicherung in deinem Konto ist fast leer. Öffne die App oder das Handy mit deinen alten Einträgen, dort fragt MFit dich nach dem Sichern.');return;}
+   return load(row,password);
+  }
   const l=last();if(!other&&l&&Date.parse(l.t)===Date.parse(row.updated_at))return;
-  if(!other&&cloudSize(row.data)<JSON.stringify(snapshot()).length*.5){say('Angemeldet. Auf diesem Handy sind mehr Einträge als in der Cloud. Tippe auf „Lokale Daten in Cloud sichern“, damit sie sicher sind.');return;}
+  if(!other&&cloudSize(row.data)<size()*.5){say('Angemeldet. Auf diesem Handy wurde nichts geändert. Den alten Stand kannst du hier jederzeit laden.');setTimeout(offerSave,50);return;}
   const a=await choose('Dein alter Stand ist da','<p>In deinem Konto liegt eine Sicherung vom '+day(row.updated_at)+'.</p><p>Auf diesem Handy sind auch schon Einträge.</p><p class="m2-fine">Wenn du lädst, ersetzt die Sicherung die Einträge auf diesem Handy. MFit hebt sie vorher als Sicherheitskopie auf.</p>','Alten Stand laden','Einträge auf diesem Handy behalten');
   if(a==='yes')return load(row,password);
   say('Angemeldet. Auf diesem Handy wurde nichts geändert. Den alten Stand kannst du hier jederzeit laden.');
  }
+ const size=()=>JSON.stringify(snapshot()).length;
+ async function offerSave(){
+  const a=await choose('Deine Einträge sichern?','<p>Auf diesem Handy sind viel mehr Einträge als in deinem Konto.</p><p>Sichere sie jetzt. Danach meldest du dich in der anderen App an, und alles ist wieder da.</p><p class="m2-fine">Mit „Einwilligen und sichern“ stimmst du zu, dass alle deine Einträge, auch Gesundheitsdaten, verschlüsselt in deinem Konto gespeichert werden.</p>','Einwilligen und sichern','Jetzt nicht');
+  if(a!=='yes')return;window.mfit194Navigate?.('profile','account');const c=byId('mfitHealthConsent');if(c)c.checked=true;window.mfitCloudUpload();
+ }
+ /* at the start, once a day: is the account behind this phone, or this phone behind the account? */
+ const MEET='__mfit_cloud_meet_v284';
+ async function meet(tries=8){
+  if(!user||recoveryMode||window.mfitPrivate?.on())return;const day0=new Date().toLocaleDateString('sv');let seen='';try{seen=localStorage.getItem(MEET)||''}catch(e){return}if(seen===day0)return;
+  if(busy||document.hidden||document.querySelector('#m2Sheet,.m2-session.on,#mfitWelcome,#mfitTour,#mfitLegalGate:not([hidden]),#m2Splash')){if(tries>0)setTimeout(()=>meet(tries-1),15000);return;}
+  let row;try{row=await fullRow()}catch(e){return}try{localStorage.setItem(MEET,day0)}catch(e){return}
+  if(!row||document.querySelector('#m2Sheet,.m2-session.on'))return;const l=last(),mine=l&&Date.parse(l.t)===Date.parse(row.updated_at),full=filled(snapshot()),n=size(),c=cloudSize(row.data);if(owner()&&owner()!==user.id)return;
+  if(full&&c<n*.5)return offerSave();
+  if(!mine&&c>=(full?n*1.2:n+400)){
+   const a=await choose('Dein alter Stand ist da','<p>In deinem Konto liegt eine Sicherung vom '+day(row.updated_at)+'.</p>'+(full?'<p>Auf diesem Handy sind auch schon Einträge.</p><p class="m2-fine">Wenn du lädst, ersetzt die Sicherung die Einträge auf diesem Handy. MFit hebt sie vorher als Sicherheitskopie auf.</p>':''),'Alten Stand laden','Jetzt nicht');
+   if(a==='yes'){window.mfit194Navigate?.('profile','account');run(()=>load(row));}
+  }
+ }
+ window.mfitCloudMeet=meet;
  /* a nearly empty phone must not replace a full copy by accident */
  const cloudSize=d=>d.__mfit_box?.c?Math.floor(d.__mfit_box.c.length*.75):JSON.stringify(d).length;
  window.mfitCloudSaveNewPassword=()=>run(async()=>{
@@ -163,6 +185,6 @@
   const row=await fullRow();if(!row)throw Error('Noch kein Cloud-Backup für dieses Konto vorhanden.');
   await load(row);
  });
- async function init(){try{const {data,error}=await client().auth.getSession();if(error)throw error;show(data.session);setTimeout(()=>autoRun(),9000)}catch(e){say('Cloud momentan nicht verfügbar: '+e.message)}}
+ async function init(){try{const {data,error}=await client().auth.getSession();if(error)throw error;show(data.session);setTimeout(()=>meet(),4000);setTimeout(()=>autoRun(),9000)}catch(e){say('Cloud momentan nicht verfügbar: '+e.message)}}
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
 })();

@@ -1,31 +1,31 @@
-6519	Boş
-6520	{} kez
-6521	{}/{} tamam
-6522	Bu hafta {}/{}
-6523	Esnek
-6524	Sabit günler
-6525	Antrenman günlerin
-6526	Her hafta aynı mı? Sabit günleri seç. Çalışma saatlerin değişiyorsa “Esnek”i seç.
-6527	Haftada kaç kez
-6528	Haftalık hedef tamam
-6529	Bugün dinlen
-6530	Bugün yine de çalış
-6531	Dinlenme günü. Devam: {}
-6532	Dinlenme günü kaydedildi
-6533	İş günü. Antrenmanın vaktin olana kadar bekler.
-6534	Dinlenme günü. Vücudun şimdi güçleniyor.
-6535	Haftalık hedef tamam. Bugün dinlenebilirsin.
-6536	Bugün mola planlandı. Canın isterse yine de çalış.
-6537	İş günlerini gir
-6538	İş günleri
-6539	Çalıştığın ve antrenman yapmak istemediğin günlere dokun.
-6540	Kaydedildi. Antrenmanın uyum sağlar.
-6541	Bu tur
-6542	Her antrenmanın sırası bir kez gelir. Bugün başka birini istiyorsan ona dokun.
-6543	MFit karar verir
-6544	Antrenman yapmak istiyorum
-6545	Vücut için mola
-6546	Antrenmana vakit yok
-6547	Esnek antrenman günleri
-6548	Sadece ne sıklıkta çalıştığını söyle. Dinlenme ve iş günlerini serbestçe gir.
-6549	İş günü
+6527	Boş
+6528	{} kez
+6529	{}/{} tamam
+6530	Bu hafta {}/{}
+6531	Esnek
+6532	Sabit günler
+6533	Antrenman günlerin
+6534	Her hafta aynı mı? Sabit günleri seç. Çalışma saatlerin değişiyorsa “Esnek”i seç.
+6535	Haftada kaç kez
+6536	Haftalık hedef tamam
+6537	Bugün dinlen
+6538	Bugün yine de çalış
+6539	Dinlenme günü. Devam: {}
+6540	Dinlenme günü kaydedildi
+6541	İş günü. Antrenmanın vaktin olana kadar bekler.
+6542	Dinlenme günü. Vücudun şimdi güçleniyor.
+6543	Haftalık hedef tamam. Bugün dinlenebilirsin.
+6544	Bugün mola planlandı. Canın isterse yine de çalış.
+6545	İş günlerini gir
+6546	İş günleri
+6547	Çalıştığın ve antrenman yapmak istemediğin günlere dokun.
+6548	Kaydedildi. Antrenmanın uyum sağlar.
+6549	Bu tur
+6550	Her antrenmanın sırası bir kez gelir. Bugün başka birini istiyorsan ona dokun.
+6551	MFit karar verir
+6552	Antrenman yapmak istiyorum
+6553	Vücut için mola
+6554	Antrenmana vakit yok
+6555	Esnek antrenman günleri
+6556	Sadece ne sıklıkta çalıştığını söyle. Dinlenme ve iş günlerini serbestçe gir.
+6557	İş günü

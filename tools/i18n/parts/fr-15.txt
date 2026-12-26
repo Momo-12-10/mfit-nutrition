@@ -37,3 +37,11 @@
 6516	Le personnage n’a pas pu être chargé. Vérifie ta connexion.
 6517	Homme ou femme
 6518	Dans « Mon personnage », tu peux maintenant aussi choisir une femme sportive. Tous les exercices et images s’adaptent.
+6519	Deux apps, un compte
+6520	MFit remarque maintenant tout seul quand ton compte et ton téléphone ne correspondent pas, et te demande.
+6521	Connecté. La sauvegarde de ton compte est presque vide. Ouvre l’app ou le téléphone avec tes anciennes entrées : MFit te proposera de les sauvegarder.
+6522	Sauvegarder tes entrées ?
+6523	Ce téléphone contient bien plus d’entrées que ton compte.
+6524	Sauvegarde-les maintenant. Connecte-toi ensuite dans l’autre app et tout est de retour.
+6525	En touchant « Accepter et sauvegarder », tu acceptes que toutes tes entrées, y compris les données de santé, soient enregistrées chiffrées dans ton compte.
+6526	Accepter et sauvegarder

@@ -616,3 +616,11 @@
 6516	Figür yüklenemedi. İnternetini kontrol et.
 6517	Erkek ya da kadın
 6518	“Figürüm” bölümünde artık atletik bir kadını da seçebilirsin. Tüm egzersizler ve resimler buna uyar.
+6519	İki uygulama, tek hesap
+6520	MFit artık hesabınla telefonun uyuşmadığında bunu kendi fark eder ve sana sorar.
+6521	Giriş yapıldı. Hesabındaki yedek neredeyse boş. Eski kayıtlarının olduğu uygulamayı veya telefonu aç; MFit orada yedeklemeyi sorar.
+6522	Kayıtların yedeklensin mi?
+6523	Bu telefonda hesabındakinden çok daha fazla kayıt var.
+6524	Şimdi yedekle. Sonra diğer uygulamada giriş yap, her şey geri gelir.
+6525	“Kabul et ve yedekle” düğmesine dokunarak, sağlık verileri dahil tüm kayıtlarının hesabında şifreli olarak saklanmasını kabul edersin.
+6526	Kabul et ve yedekle

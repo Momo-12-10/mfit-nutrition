@@ -6089,6 +6089,15 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.ru={
 "Die Figur konnte nicht geladen werden. Prüfe dein Internet.":"Не удалось загрузить фигуру. Проверь интернет.",
 "Mann oder Frau":"Мужчина или женщина",
 "Unter „Meine Figur“ kannst du jetzt auch eine sportliche Frau wählen. Alle Übungen und Bilder passen sich an.":"В разделе «Моя фигура» теперь можно выбрать и спортивную женщину. Все упражнения и картинки изменятся.",
+"Zwei Apps, ein Konto":"Два приложения, один аккаунт",
+"MFit merkt jetzt selbst, wenn dein Konto und dein Handy nicht zusammenpassen, und fragt dich.":"MFit теперь сам замечает, если аккаунт и телефон не совпадают, и спрашивает тебя.",
+"Angemeldet. Die Sicherung in deinem Konto ist fast leer. Öffne die App oder das Handy mit deinen alten Einträgen, dort fragt MFit dich nach dem Sichern.":"Вход выполнен. Копия в аккаунте почти пустая. Открой приложение или телефон со старыми записями: там MFit предложит их сохранить.",
+"Deine Einträge sichern?":"Сохранить твои записи?",
+"Auf diesem Handy sind viel mehr Einträge als in deinem Konto.":"На этом телефоне намного больше записей, чем в аккаунте.",
+"Sichere sie jetzt. Danach meldest du dich in der anderen App an, und alles ist wieder da.":"Сохрани их сейчас. Потом войди в другом приложении, и всё вернётся.",
+"Mit „Einwilligen und sichern“ stimmst du zu, dass alle deine Einträge, auch Gesundheitsdaten, verschlüsselt in deinem Konto gespeichert werden.":"Нажимая «Согласиться и сохранить», ты соглашаешься, что все твои записи, включая данные о здоровье, будут храниться в аккаунте в зашифрованном виде.",
+"Einwilligen und sichern":"Согласиться и сохранить",
+"Jetzt nicht":"Не сейчас",
 "Offen":"Впереди",
 "Frei":"Свободно",
 "{}-mal":"{} раз",
@@ -6121,6 +6130,5 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.ru={
 "Keine Zeit fürs Training":"Нет времени на тренировку",
 "Flexible Trainingstage":"Гибкие дни тренировок",
 "Sag nur, wie oft du trainierst. Rest Days und Arbeitstage trägst du frei ein.":"Укажи только, как часто ты тренируешься. Дни отдыха и работы отмечай свободно.",
-"Arbeitstag":"Рабочий день",
-"Arbeit":"Работа"
+"Arbeitstag":"Рабочий день"
 };
