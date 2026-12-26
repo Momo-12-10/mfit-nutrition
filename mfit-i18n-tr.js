@@ -3590,7 +3590,7 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.tr={
 "Darstellung, Bedienung, Datenschutz & mehr":"Görünüm, kullanım, gizlilik ve fazlası",
 "Persönliche Angaben und Ziele":"Kişisel bilgiler ve hedefler",
 "Version":"Sürüm",
-"BEVOR DU STARTES":"BAŞLAMADAN ÖNCE",
+"BEVOR DU STARTEST":"BAŞLAMADAN ÖNCE",
 "Kurz bestätigen":"Kısa onay",
 "Bitte öffne die Informationen und bestätige beide Punkte, bevor du MFit verwendest.":"MFit'i kullanmadan önce lütfen bilgileri aç ve iki maddeyi de onayla.",
 "Nutzungsbedingungen":"Kullanım koşulları",
