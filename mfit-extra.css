@@ -127,7 +127,7 @@ main button.ln-badge{display:flex;align-items:center;gap:8px;width:100%;min-heig
 /* no value on the pack */
 .f-nutri b.f-na,.fi-l b.f-na{font:600 15px/1.3 var(--body,inherit);color:var(--muted);white-space:normal}
 /* what I do not eat */
-main button.av-l,.m2-sheet button.av-l{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;min-height:44px;text-align:left}.av-l em{font-style:normal;font-weight:500;color:var(--muted);text-align:right}
+main button.av-l{padding:0 2px;border:0;background:transparent;color:var(--accent-text,var(--accent));font-size:15px;font-weight:600}main button.av-l,.m2-sheet button.av-l{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;min-height:44px;text-align:left}.av-l em{font-style:normal;font-weight:500;color:var(--muted);text-align:right}
 .av-s input{flex:1;min-width:0}.av-w{margin-top:10px}.av-w:empty{display:none}.av-w button{display:inline-flex;align-items:center;gap:8px}.av-w svg{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-width:2.2}
 .m2-sheet .av-n{margin:22px 0 0;padding:12px 14px;border-radius:14px;background:var(--surface2);color:var(--text)}.f-av{margin:4px 0 0;color:var(--accent-text,var(--accent));font-size:15px}
 /* what is missing */
