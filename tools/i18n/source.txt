@@ -6857,3 +6857,83 @@
 6858	Ready meals	Fertiggerichte
 6859	Also fits here	Passt auch dazu
 6860	Your brand is missing? Scan the barcode and MFit will know it.
+6861	Vitamins and minerals	Vitamine und Mineralstoffe
+6862	Average of the last 7 days
+6863	Average per day	Durchschnitt pro Tag
+6864	{} of 7 days counted	{} von 7 Tagen gezählt
+6865	No day counted yet	Noch kein Tag gezählt
+6866	Log your food on at least 3 days. Then you will see where you could add more.
+6867	Room for more	Hier darf mehr rein
+6868	Looks good. You eat a varied diet.
+6869	Vitamins	Vitamine
+6870	Minerals	Mineralstoffe
+6871	Vitamin A
+6872	Vitamin K
+6873	Vitamin B1
+6874	Vitamin B2
+6875	Niacin
+6876	Folate	Folat
+6877	Guide value reached	Richtwert erreicht
+6878	Just below	Knapp darunter
+6879	Rather little	Eher wenig dabei
+6880	Some values are missing	Angaben fehlen zum Teil
+6881	Too few values	Zu wenige Angaben
+6882	Guide value {} mg	Richtwert {} mg
+6883	Guide value {} µg	Richtwert {} µg
+6884	Enter your age and sex in your profile. Then MFit also shows you the guide values.
+6885	MFit shows no guide values under 15. Eat a colourful mix and regular meals, that is usually enough.
+6886	Different values apply during pregnancy and breastfeeding. That is why MFit shows no guide values. Ask your doctor or midwife.
+6887	This is an estimate from your entries, not medical advice. Only a blood test shows whether you really lack something.
+6888	Everyday	Alltag
+6889	Lots of sport	Viel Sport
+6890	The guide values stay the same. Some values come with tips for sport. After long, sweaty training, a normal meal with a little salt and enough water helps.
+6891	Pregnant or breastfeeding	Schwanger oder in der Stillzeit
+6892	Stays on this phone only	Bleibt nur auf diesem Handy
+6893	Days count when you have logged at least half of your calories.
+6894	Branded products almost never state vitamins. They are shown as “not stated”. With ≥, your real amount is probably higher.
+6895	Nutrients: Bundeslebensmittelschlüssel 4.0, Max Rubner-Institut 2025, CC BY 4.0, adapted. Guide values: DGE/ÖGE 2025.
+6896	On average you reach the guide value.
+6897	On average you are just below the guide value.
+6898	Your entries contain rather little of it. These foods help.
+6899	Some foods have no value. So MFit cannot say for sure.
+6900	Too many foods have no value. So MFit shows no number here.
+6901	‹ All values	‹ Alle Werte
+6902	After menopause it is 14 mg, without periods 11 mg.
+6903	Your main sources	Kam bei dir vor allem aus
+6904	The nutrients could not be loaded. Check your connection.
+6905	For eyes, skin and immune defence.
+6906	A little oil or butter helps you absorb it from carrots and spinach.
+6907	For bones and muscles.	Für Knochen und Muskeln.
+6908	Your body mostly makes it itself when sun reaches your skin. Hardly anyone reaches the guide value with food alone. It applies to times without any sun.
+6909	Protects your cells.	Schützt deine Zellen.
+6910	For blood clotting and bones.
+6911	Do you take blood thinners? Then only change your diet after talking to your doctor.
+6912	Helps your body turn food into energy.
+6913	For nerves and using protein.
+6914	For making blood and new cells.
+6915	Some of it is lost in long cooking.
+6916	For blood and nerves.	Für Blut und Nerven.
+6917	It is found almost only in animal foods. If you eat vegan, talk to your doctor about it.
+6918	For immune defence. Also helps you absorb iron from plants.
+6919	Some of it is lost in cooking. Smokers need more.
+6920	For bones and teeth.	Für Knochen und Zähne.
+6921	Some mineral waters contain a lot of calcium. Check the label.
+6922	For muscles and nerves.	Für Muskeln und Nerven.
+6923	Carries oxygen through your body.
+6924	Fruit or vegetables with vitamin C help with iron from plants.
+6925	For immune defence and wound healing.
+6926	How much you need depends on your diet: with lots of whole grains and pulses, your body absorbs less zinc.
+6927	For muscles, heart and blood pressure.
+6928	Other values apply with kidney disease. Then ask your doctor.
+6929	For the thyroid.	Für die Schilddrüse.
+6930	MFit cannot count iodised salt. So your real amount is often higher.
+6931	Watch this especially with lots of endurance training, on a diet and when your food is one-sided.
+6932	Watch this especially on a diet and when your food is one-sided.
+6933	If you train indoors a lot, little sun reaches your skin.
+6934	If you burn a lot of energy, you also need more of this. Bigger portions usually take care of it.
+6935	Your entries contain rather little of it.
+6936	Mostly comes from the sun	Kommt vor allem von der Sonne
+6937	Iodised salt not included	Ohne Jodsalz gerechnet
+6938	≥ {} mg
+6939	≥ {} µg
+6940	≥ {} g

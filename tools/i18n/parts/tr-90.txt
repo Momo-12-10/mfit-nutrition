@@ -332,3 +332,83 @@
 6858	Hazır yemekler
 6859	Buraya da uyar
 6860	Markan yok mu? Barkodu tara, MFit onu tanısın.
+6861	Vitaminler ve mineraller
+6862	Son 7 günün ortalaması
+6863	Günlük ortalama
+6864	7 günden {} gün sayıldı
+6865	Henüz sayılan gün yok
+6866	En az 3 gün yediklerini kaydet. O zaman neyi artırabileceğini görürsün.
+6867	Bunlardan daha fazla olabilir
+6868	İyi görünüyor. Çeşitli besleniyorsun.
+6869	Vitaminler
+6870	Mineraller
+6871	A vitamini
+6872	K vitamini
+6873	B1 vitamini
+6874	B2 vitamini
+6875	Niasin
+6876	Folat
+6877	Referans değere ulaşıldı
+6878	Biraz altında
+6879	Biraz az
+6880	Bazı değerler eksik
+6881	Çok az değer var
+6882	Referans {} mg
+6883	Referans {} µg
+6884	Profiline yaşını ve cinsiyetini gir. MFit o zaman referans değerleri de gösterir.
+6885	MFit 15 yaşın altında referans değer göstermez. Çeşitli ve düzenli beslen, bu çoğu zaman yeterlidir.
+6886	Hamilelikte ve emzirme döneminde başka değerler geçerlidir. Bu yüzden MFit referans değer göstermez. Doktoruna veya ebene danış.
+6887	Bu, kayıtlarına dayanan bir tahmindir, tıbbi bir değerlendirme değildir. Gerçekten eksiğin olup olmadığını yalnızca kan testi gösterir.
+6888	Normal
+6889	Çok spor
+6890	Referans değerler aynı kalır. Bazı değerlerde spor için ipuçları görürsün. Çok terlediğin uzun bir antrenmandan sonra biraz tuzlu normal bir öğün ve yeterli su iyi gelir.
+6891	Hamile veya emziriyor
+6892	Yalnızca bu telefonda kalır
+6893	Kalorilerinin en az yarısını kaydettiğin günler sayılır.
+6894	Markalı ürünlerde vitaminler neredeyse hiç yazmaz. Bunlar “belirtilmemiş” olarak görünür. ≥ varsa gerçek miktarın muhtemelen daha yüksektir.
+6895	Besin değerleri: Bundeslebensmittelschlüssel 4.0, Max Rubner-Institut 2025, CC BY 4.0, uyarlanmıştır. Referans değerler: DGE/ÖGE 2025.
+6896	Ortalamada referans değere ulaşıyorsun.
+6897	Ortalamada referans değerin biraz altındasın.
+6898	Kayıtlarında bundan biraz az var. Bu yiyecekler yardımcı olur.
+6899	Bazı yiyeceklerde değer eksik. Bu yüzden MFit kesin bir şey söyleyemez.
+6900	Çok fazla yiyecekte değer eksik. Bu yüzden MFit burada değer göstermiyor.
+6901	‹ Tüm değerler
+6902	Menopozdan sonra 14 mg, adet görmüyorsan 11 mg.
+6903	Başlıca kaynakların
+6904	Besin değerleri yüklenemedi. Bağlantını kontrol et.
+6905	Gözler, cilt ve bağışıklık için.
+6906	Biraz yağ veya tereyağıyla havuç ve ıspanaktan daha iyi emilir.
+6907	Kemikler ve kaslar için.
+6908	Vücudun onu çoğunlukla cildine güneş geldiğinde kendisi üretir. Yalnızca yemekle referans değere neredeyse kimse ulaşamaz. Bu değer hiç güneş olmayan dönemler içindir.
+6909	Hücrelerini korur.
+6910	Kan pıhtılaşması ve kemikler için.
+6911	Kan sulandırıcı mı kullanıyorsun? O zaman beslenmeni yalnızca doktoruna danışarak değiştir.
+6912	Vücudunun yemekten enerji üretmesine yardımcı olur.
+6913	Sinirler ve proteinin kullanımı için.
+6914	Kan yapımı ve yeni hücreler için.
+6915	Uzun pişirmede bir kısmı kaybolur.
+6916	Kan ve sinirler için.
+6917	Neredeyse yalnızca hayvansal gıdalarda bulunur. Vegan besleniyorsan bunu doktorunla konuş.
+6918	Bağışıklık için. Bitkilerdeki demirin emilmesine de yardımcı olur.
+6919	Pişirirken bir kısmı kaybolur. Sigara içenlerin ihtiyacı daha yüksektir.
+6920	Kemikler ve dişler için.
+6921	Bazı maden suları çok kalsiyum içerir. Etikete bak.
+6922	Kaslar ve sinirler için.
+6923	Vücuduna oksijen taşır.
+6924	C vitaminli meyve veya sebze, bitkilerdeki demir için yardımcı olur.
+6925	Bağışıklık ve yara iyileşmesi için.
+6926	İhtiyaç beslenmene bağlıdır: Çok tam tahıl ve baklagil yersen vücut daha az çinko emer.
+6927	Kaslar, kalp ve tansiyon için.
+6928	Böbrek hastalığında başka değerler geçerlidir. O zaman doktoruna danış.
+6929	Tiroid için.
+6930	MFit iyotlu tuzu sayamaz. Bu yüzden gerçek miktarın çoğu zaman daha yüksektir.
+6931	Özellikle çok dayanıklılık antrenmanı yapıyorsan, diyetteysen veya tek yönlü besleniyorsan dikkat et.
+6932	Özellikle diyetteysen veya tek yönlü besleniyorsan dikkat et.
+6933	Çok kapalı alanda antrenman yapıyorsan cildine az güneş gelir.
+6934	Çok enerji harcayanın buna da daha çok ihtiyacı olur. Daha büyük porsiyonlarla bu genelde kendiliğinden gelir.
+6935	Kayıtlarında bundan biraz az var.
+6936	Çoğunlukla güneşten gelir
+6937	İyotlu tuz hariç
+6938	≥ {} mg
+6939	≥ {} µg
+6940	≥ {} g

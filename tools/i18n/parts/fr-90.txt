@@ -332,3 +332,83 @@
 6858	Plats préparés
 6859	Va aussi ici
 6860	Ta marque n’y est pas ? Scanne le code-barres et MFit la connaîtra.
+6861	Vitamines et minéraux
+6862	Moyenne des 7 derniers jours
+6863	Moyenne par jour
+6864	{} jours sur 7 comptés
+6865	Aucun jour compté pour l'instant
+6866	Note tes repas pendant au moins 3 jours. Tu verras alors ce que tu peux augmenter.
+6867	À augmenter un peu
+6868	C'est bien. Tu manges varié.
+6869	Vitamines
+6870	Minéraux
+6871	Vitamine A
+6872	Vitamine K
+6873	Vitamine B1
+6874	Vitamine B2
+6875	Niacine
+6876	Folates
+6877	Valeur repère atteinte
+6878	Juste en dessous
+6879	Plutôt peu
+6880	Certaines valeurs manquent
+6881	Trop peu de valeurs
+6882	Repère {} mg
+6883	Repère {} µg
+6884	Indique ton âge et ton sexe dans le profil. MFit t'affichera alors aussi les valeurs repères.
+6885	MFit n'affiche pas de valeurs repères avant 15 ans. Mange varié et régulièrement, cela suffit le plus souvent.
+6886	Pendant la grossesse et l'allaitement, d'autres valeurs s'appliquent. MFit n'affiche donc pas de repères. Demande à ta médecin ou à ta sage-femme.
+6887	C'est une estimation d'après tes entrées, pas un avis médical. Seule une prise de sang montre s'il te manque vraiment quelque chose.
+6888	Normal
+6889	Beaucoup de sport
+6890	Les valeurs repères restent les mêmes. Certaines s'accompagnent de conseils pour le sport. Après un long entraînement où tu as beaucoup transpiré, un repas normal avec un peu de sel et assez d'eau aide.
+6891	Enceinte ou allaitante
+6892	Reste uniquement sur ce téléphone
+6893	Seuls comptent les jours où tu as noté au moins la moitié de tes calories.
+6894	Les produits de marque n'indiquent presque jamais les vitamines. Ils sont marqués « non indiqué ». Avec ≥, ta quantité réelle est sans doute plus élevée.
+6895	Nutriments : Bundeslebensmittelschlüssel 4.0, Max Rubner-Institut 2025, CC BY 4.0, adapté. Valeurs repères : DGE/ÖGE 2025.
+6896	En moyenne, tu atteins la valeur repère.
+6897	En moyenne, tu es juste en dessous de la valeur repère.
+6898	Tes entrées en contiennent plutôt peu. Ces aliments t'aident.
+6899	La valeur manque pour certains aliments. MFit ne peut donc pas le dire avec certitude.
+6900	La valeur manque pour trop d'aliments. MFit n'affiche donc rien ici.
+6901	‹ Toutes les valeurs
+6902	Après la ménopause, c'est 14 mg, sans règles 11 mg.
+6903	Tes principales sources
+6904	Impossible de charger les nutriments. Vérifie ta connexion.
+6905	Pour les yeux, la peau et les défenses.
+6906	Avec un peu d'huile ou de beurre, tu l'absorbes mieux à partir des carottes et des épinards.
+6907	Pour les os et les muscles.
+6908	Ton corps la fabrique surtout lui-même quand le soleil touche la peau. Presque personne n'atteint la valeur repère avec la seule alimentation. Elle vaut pour les périodes sans aucun soleil.
+6909	Protège tes cellules.
+6910	Pour la coagulation et les os.
+6911	Tu prends des anticoagulants ? Ne change alors ton alimentation qu'après en avoir parlé avec ta ou ton médecin.
+6912	Aide ton corps à tirer de l'énergie des aliments.
+6913	Pour les nerfs et l'utilisation des protéines.
+6914	Pour la formation du sang et de nouvelles cellules.
+6915	Une partie se perd lors d'une longue cuisson.
+6916	Pour le sang et les nerfs.
+6917	Elle se trouve presque uniquement dans les aliments d'origine animale. Si tu manges végan, parles-en à ta ou ton médecin.
+6918	Pour les défenses. Aide aussi à absorber le fer des végétaux.
+6919	Une partie se perd à la cuisson. Les fumeurs en ont besoin de plus.
+6920	Pour les os et les dents.
+6921	Certaines eaux minérales contiennent beaucoup de calcium. Regarde l'étiquette.
+6922	Pour les muscles et les nerfs.
+6923	Transporte l'oxygène dans ton corps.
+6924	Des fruits ou légumes riches en vitamine C aident pour le fer des végétaux.
+6925	Pour les défenses et la cicatrisation.
+6926	Le besoin dépend de l'alimentation : avec beaucoup de céréales complètes et de légumineuses, le corps absorbe moins de zinc.
+6927	Pour les muscles, le cœur et la tension.
+6928	En cas de maladie rénale, d'autres valeurs s'appliquent. Demande alors à ta ou ton médecin.
+6929	Pour la thyroïde.
+6930	MFit ne peut pas compter le sel iodé. Ta quantité réelle est donc souvent plus élevée.
+6931	Fais-y attention surtout si tu fais beaucoup d'endurance, un régime ou si tu manges peu varié.
+6932	Fais-y attention surtout pendant un régime ou si tu manges peu varié.
+6933	Si tu t'entraînes beaucoup en intérieur, ta peau voit peu le soleil.
+6934	Plus tu dépenses d'énergie, plus tu en as besoin. Avec de plus grandes portions, cela vient souvent tout seul.
+6935	Tes entrées en contiennent plutôt peu.
+6936	Vient surtout du soleil
+6937	Sel iodé non compté
+6938	≥ {} mg
+6939	≥ {} µg
+6940	≥ {} g

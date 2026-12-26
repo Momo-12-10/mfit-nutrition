@@ -332,3 +332,83 @@
 6858	Platos preparados
 6859	También encaja aquí
 6860	¿Falta tu marca? Escanea el código y MFit la conocerá.
+6861	Vitaminas y minerales
+6862	Media de los últimos 7 días
+6863	Media por día
+6864	{} de 7 días contados
+6865	Aún no se ha contado ningún día
+6866	Registra tu comida al menos 3 días. Así verás de qué puedes comer más.
+6867	Aquí cabe más
+6868	Tiene buena pinta. Comes variado.
+6869	Vitaminas
+6870	Minerales
+6871	Vitamina A
+6872	Vitamina K
+6873	Vitamina B1
+6874	Vitamina B2
+6875	Niacina
+6876	Folato
+6877	Valor de referencia alcanzado
+6878	Un poco por debajo
+6879	Más bien poco
+6880	Faltan algunos datos
+6881	Muy pocos datos
+6882	Referencia {} mg
+6883	Referencia {} µg
+6884	Indica tu edad y sexo en el perfil. Así MFit te mostrará también los valores de referencia.
+6885	MFit no muestra valores de referencia a menores de 15 años. Come variado y con regularidad, casi siempre basta.
+6886	Durante el embarazo y la lactancia se aplican otros valores. Por eso MFit no muestra referencias. Pregunta a tu médica o matrona.
+6887	Es una estimación a partir de tus registros, no una valoración médica. Solo un análisis de sangre muestra si te falta algo de verdad.
+6888	Normal
+6889	Mucho deporte
+6890	Los valores de referencia no cambian. En algunos verás consejos para el deporte. Tras un entrenamiento largo y con mucho sudor ayuda una comida normal con algo de sal y suficiente agua.
+6891	Embarazo o lactancia
+6892	Se queda solo en este móvil
+6893	Se cuentan los días en los que has registrado al menos la mitad de tus calorías.
+6894	Los productos de marca casi nunca indican vitaminas. Aparecen como «sin datos». Con ≥, tu cantidad real es probablemente mayor.
+6895	Nutrientes: Bundeslebensmittelschlüssel 4.0, Max Rubner-Institut 2025, CC BY 4.0, adaptado. Valores de referencia: DGE/ÖGE 2025.
+6896	De media alcanzas el valor de referencia.
+6897	De media estás un poco por debajo del valor de referencia.
+6898	En tus registros hay más bien poco. Estos alimentos te ayudan.
+6899	En algunos alimentos falta el dato. Por eso MFit no puede decirlo con seguridad.
+6900	En demasiados alimentos falta el dato. Por eso MFit no muestra aquí ningún valor.
+6901	‹ Todos los valores
+6902	Tras la menopausia son 14 mg, sin menstruación 11 mg.
+6903	Tus principales fuentes
+6904	No se han podido cargar los nutrientes. Comprueba tu conexión.
+6905	Para la vista, la piel y las defensas.
+6906	Con un poco de aceite o mantequilla lo absorbes mejor de zanahorias y espinacas.
+6907	Para huesos y músculos.
+6908	Tu cuerpo lo produce sobre todo él mismo cuando el sol llega a la piel. Solo con la comida casi nadie alcanza el valor de referencia. Vale para épocas sin nada de sol.
+6909	Protege tus células.
+6910	Para la coagulación y los huesos.
+6911	¿Tomas anticoagulantes? Entonces cambia tu alimentación solo tras hablar con tu médica o médico.
+6912	Ayuda a tu cuerpo a sacar energía de la comida.
+6913	Para los nervios y el uso de las proteínas.
+6914	Para formar sangre y células nuevas.
+6915	Al cocinar mucho tiempo se pierde una parte.
+6916	Para la sangre y los nervios.
+6917	Está casi solo en alimentos de origen animal. Si comes vegano, háblalo con tu médica o médico.
+6918	Para las defensas. También ayuda a absorber el hierro de las plantas.
+6919	Al cocinar se pierde una parte. Quien fuma necesita más.
+6920	Para huesos y dientes.
+6921	Algunas aguas minerales tienen mucho calcio. Mira la etiqueta.
+6922	Para músculos y nervios.
+6923	Lleva el oxígeno por tu cuerpo.
+6924	Fruta o verdura con vitamina C ayuda con el hierro de las plantas.
+6925	Para las defensas y la cicatrización.
+6926	La necesidad depende de lo que comes: con muchos cereales integrales y legumbres el cuerpo absorbe menos zinc.
+6927	Para los músculos, el corazón y la tensión.
+6928	Con una enfermedad renal se aplican otros valores. Pregunta entonces a tu médica o médico.
+6929	Para la tiroides.
+6930	MFit no puede contar la sal yodada. Por eso tu cantidad real suele ser mayor.
+6931	Fíjate sobre todo si entrenas mucha resistencia, haces dieta o comes poco variado.
+6932	Fíjate sobre todo si haces dieta o comes poco variado.
+6933	Si entrenas mucho en interiores, a tu piel le llega poco sol.
+6934	Quien gasta mucha energía también necesita más. Con raciones más grandes suele venir solo.
+6935	En tus registros hay más bien poco.
+6936	Viene sobre todo del sol
+6937	Sin contar la sal yodada
+6938	≥ {} mg
+6939	≥ {} µg
+6940	≥ {} g
