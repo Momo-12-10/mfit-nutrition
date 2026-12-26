@@ -1,0 +1,31 @@
+6519	Libre
+6520	{} veces
+6521	{} de {} hechos
+6522	{} de {} esta semana
+6523	Flexible
+6524	Días fijos
+6525	Tus días de entreno
+6526	¿Todas las semanas iguales? Elige días fijos. Si tu horario cambia, elige «Flexible».
+6527	Veces por semana
+6528	Meta semanal lograda
+6529	Hoy descanso
+6530	Entrenar hoy igual
+6531	Descanso. Seguimos: {}
+6532	Descanso guardado
+6533	Día de trabajo. Tu entreno espera a que tengas tiempo.
+6534	Descanso. Ahora tu cuerpo se hace más fuerte.
+6535	Meta semanal lograda. Hoy puedes descansar.
+6536	Hoy toca descanso. Si te apetece, entrena igual.
+6537	Añadir días de trabajo
+6538	Días de trabajo
+6539	Toca los días en que trabajas y no quieres entrenar.
+6540	Guardado. Tu entreno se adapta.
+6541	Esta ronda
+6542	Cada entreno toca una vez. Toca uno si hoy prefieres ese.
+6543	MFit decide
+6544	Quiero entrenar
+6545	Pausa para el cuerpo
+6546	Sin tiempo para entrenar
+6547	Días de entreno flexibles
+6548	Di solo cuántas veces entrenas. Añade descansos y días de trabajo a tu gusto.
+6549	Día de trabajo

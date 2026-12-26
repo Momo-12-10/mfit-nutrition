@@ -9,7 +9,7 @@ const cfg=()=>{let c={};try{c=JSON.parse(localStorage.getItem(KEY))||{}}catch(e)
 const setCfg=o=>{try{localStorage.setItem(KEY,JSON.stringify({...cfg(),...o}))}catch(e){}};
 const norm=t=>String(t).toLowerCase().replace(/[’']/g,'').replace(/[^0-9a-zäöüß]+/g,' ').trim();
 /* pack = 8 digits, index, sound frames of 24 ms */
-function load(){const l=LG();return packs[l]?.p||(packs[l]={p:fetch('./data/voice/'+l+'.bin?v=283').then(r=>{if(!r.ok)throw Error('voice');return r.arrayBuffer();}).then(b=>{const u=new Uint8Array(b),n=Number(new TextDecoder().decode(u.subarray(0,8)));packs[l].ix=JSON.parse(new TextDecoder().decode(u.subarray(8,8+n)));packs[l].u=u.subarray(8+n);return true;}).catch(e=>{delete packs[l];return false;})}).p;}
+function load(){const l=LG();return packs[l]?.p||(packs[l]={p:fetch('./data/voice/'+l+'.bin?v=284').then(r=>{if(!r.ok)throw Error('voice');return r.arrayBuffer();}).then(b=>{const u=new Uint8Array(b),n=Number(new TextDecoder().decode(u.subarray(0,8)));packs[l].ix=JSON.parse(new TextDecoder().decode(u.subarray(8,8+n)));packs[l].u=u.subarray(8+n);return true;}).catch(e=>{delete packs[l];return false;})}).p;}
 const pack=()=>{const p=packs[LG()];return p?.u?p:null;};
 /* longest known wording first; own exercise names become "your next exercise" */
 function keys(text){
@@ -23,6 +23,7 @@ const quiet=n=>{const o=[],s=cut('_silence'),m=s.length/FB;while(n>0){const x=Ma
 const mp3=parts=>new Blob(parts,{type:'audio/mpeg'});
 let A=null,url='',q=[],job=0,trk=null,broken=0,own=-9e3,wait=0;
 function el(){if(!A){A=document.createElement('audio');A.preload='auto';A.setAttribute('playsinline','');A.hidden=true;document.body.appendChild(A);
+ /* it plays: earlier hangs no longer count */A.addEventListener('timeupdate',()=>{if(A.currentTime>.2)broken=0;});
  A.addEventListener('ended',()=>{if(trk){trk=null;}else next();});
  A.addEventListener('pause',()=>{if(trk&&performance.now()-own>700&&!A.ended)trk.on?.pause?.();});}return A;}
 const session=t=>{try{if(navigator.audioSession)navigator.audioSession.type=t}catch(e){}};
@@ -46,7 +47,7 @@ function track(o){
  ev.forEach((e,i)=>{const s=pos(e.t);if(e.tick&&at>s)return;till(s);if(e.beep)add('_beep');if(e.tick)add('_tick');if(e.text){const nx=ev.slice(i+1).find(x=>!x.tick),end=nx?pos(nx.t):Infinity;for(const k of keys(e.text)){if(at+len(k)>end&&k.length>12)break;add(k);}}});
  till(pos(o.len));job++;q=[];clearTimeout(wait);const me=trk={from:o.from,on:o.on||{}};session('playback');
  tail??=new Blob(quiet(Math.round(60/FS)));const more=[];for(let i=0;i<Math.ceil((o.tail??30)/60);i++)more.push(tail);
- put(new Blob([...parts,...more],{type:'audio/mpeg'})).then(()=>{open=true;}).catch(()=>{if(trk===me){trk=null;broken++;}});setTimeout(()=>{if(trk===me&&A.currentTime===0&&!A.paused){trk=null;broken++;}},4000);media(o);return true;
+ put(new Blob([...parts,...more],{type:'audio/mpeg'})).then(()=>{open=true;}).catch(()=>{if(trk===me){trk=null;broken++;}});setTimeout(()=>{if(trk===me&&A.currentTime===0&&!A.paused){trk=null;broken++;}},12000);media(o);return true;
 }
 let tail=null;
 function media(o){const m=navigator.mediaSession;if(!m)return;try{m.metadata=new MediaMetadata({title:window.mfitTr?.(o.title||'Training')??o.title,artist:'MFit',artwork:[{src:new URL('./apple-touch-icon.png',location.href).href,sizes:'180x180',type:'image/png'}]});}catch(e){}

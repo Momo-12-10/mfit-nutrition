@@ -24,6 +24,7 @@ function jokerSheet(){const s=U.streak(true);sheet('Dein Joker','<div class="kj"
 /* ---------- move a missed session ---------- */
 const sh=()=>{const s=obj('mfit_shift_v264');return s.w===weekStart(todayKey())?s:{}},moved=k=>{const s=obj('mfit_shift_v264');return s.w===weekStart(k)&&s.m&&Number.isInteger(s.m[k])?s.m[k]:null;};
 function proposal(){
+ if(window.mfitFlex?.on())return null;
  const t=todayKey(),w=weekStart(t),T=trained(),past=[],rest=[];if(![...T].some(d=>d>=shift(t,-14)&&d<t))return null;
  const has=k=>{const p=U.planFor(k);return !!(p&&!p.rest&&!p.optional&&p.ex?.length)},at=k=>moved(k)??idx(k);let extra=0;
  for(let k=w;k<t;k=shift(k,1))if(has(k)){if(!T.has(k))past.push(at(k));}else if(T.has(k))extra++;

@@ -1,0 +1,31 @@
+6519	Boş
+6520	{} kez
+6521	{}/{} tamam
+6522	Bu hafta {}/{}
+6523	Esnek
+6524	Sabit günler
+6525	Antrenman günlerin
+6526	Her hafta aynı mı? Sabit günleri seç. Çalışma saatlerin değişiyorsa “Esnek”i seç.
+6527	Haftada kaç kez
+6528	Haftalık hedef tamam
+6529	Bugün dinlen
+6530	Bugün yine de çalış
+6531	Dinlenme günü. Devam: {}
+6532	Dinlenme günü kaydedildi
+6533	İş günü. Antrenmanın vaktin olana kadar bekler.
+6534	Dinlenme günü. Vücudun şimdi güçleniyor.
+6535	Haftalık hedef tamam. Bugün dinlenebilirsin.
+6536	Bugün mola planlandı. Canın isterse yine de çalış.
+6537	İş günlerini gir
+6538	İş günleri
+6539	Çalıştığın ve antrenman yapmak istemediğin günlere dokun.
+6540	Kaydedildi. Antrenmanın uyum sağlar.
+6541	Bu tur
+6542	Her antrenmanın sırası bir kez gelir. Bugün başka birini istiyorsan ona dokun.
+6543	MFit karar verir
+6544	Antrenman yapmak istiyorum
+6545	Vücut için mola
+6546	Antrenmana vakit yok
+6547	Esnek antrenman günleri
+6548	Sadece ne sıklıkta çalıştığını söyle. Dinlenme ve iş günlerini serbestçe gir.
+6549	İş günü

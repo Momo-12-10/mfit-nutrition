@@ -6516,3 +6516,34 @@
 6516	The figure couldn't be loaded. Check your internet.
 6517	Man or woman	Mann oder Frau
 6518	Under “My figure” you can now also choose an athletic woman. All exercises and pictures change with her.
+6519	Free	Frei
+6520	{} times	{}-mal
+6521	{} of {} done	{} von {} geschafft
+6522	{} of {} this week	{} von {} diese Woche
+6523	Flexible	Flexibel
+6524	Fixed days	Feste Tage
+6525	Your training days	Deine Trainingstage
+6526	Same every week? Fixed days work well. If your work hours change, choose “Flexible”.
+6527	Times per week	So oft pro Woche
+6528	Weekly goal reached	Wochenziel geschafft
+6529	Rest day today	Heute Rest Day
+6530	Train today after all	Heute doch trainieren
+6531	Rest day. Next workout: {}
+6532	Rest day saved	Rest Day eingetragen
+6533	Work day. Your workout waits until you have time.
+6534	Rest day. Your body is getting stronger now.
+6535	Weekly goal reached. You can rest today.
+6536	A rest is planned today. If you feel like it, just train.
+6537	Add work days	Arbeitstage eintragen
+6538	Work days	Arbeitstage
+6539	Tap every day you work and don’t want to train.
+6540	Saved. Your training adapts.
+6541	This round	Diese Runde
+6542	Every workout gets its turn once. Tap one if you’d rather do it today.
+6543	MFit decides	MFit entscheidet
+6544	I want to train	Ich will trainieren
+6545	A break for your body	Pause für den Körper
+6546	No time to train	Keine Zeit fürs Training
+6547	Flexible training days	Flexible Trainingstage
+6548	Just say how often you train. Add rest days and work days freely.
+6549	Work day	Arbeitstag
