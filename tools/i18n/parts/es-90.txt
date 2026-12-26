@@ -158,3 +158,32 @@
 6684	Faltan {} g de proteína. Toca para ver tu día de ejemplo.
 6685	Proteína de hoy conseguida
 6686	Gana músculo con poca grasa: día de ejemplo para registrar, objetivo de proteína y control de tu peso.
+6687	Definición
+6688	Volumen limpio o definición
+6689	Gana músculo o pierde grasa poco a poco
+6690	Pierde grasa poco a poco y conserva el músculo.
+6691	Come un poco menos
+6692	Unas 300 kcal al día, sin dietas extremas
+6693	Mucha proteína y entrenar fuerte
+6694	Así conservas el músculo
+6695	Paciencia con el abdomen bajo
+6696	Ahí la grasa suele irse al final
+6697	La definición solo está disponible a partir de los 18. Tu cuerpo aún crece y necesita energía. Come hasta saciarte, toma suficiente proteína y sigue entrenando. Así también te defines.
+6698	Ya estás delgado. Definir te costaría más bien músculo. Con un volumen limpio verás más progreso.
+6699	No apto en el embarazo, la lactancia, con una enfermedad o si la comida te angustia. En ese caso, habla antes con tu médico.
+6700	Empezar definición
+6701	Terminar definición
+6702	Cambiar de objetivo
+6703	Definición terminada. Tu objetivo diario vuelve a ser el normal.
+6704	Volver a comer normal
+6705	Ya estás bastante definido. Vuelve a comer normal para que tus músculos tengan energía.
+6706	Has completado 12 semanas. Ahora come normal y dale un descanso a tu cuerpo.
+6707	Va demasiado rápido. Come más o perderás también músculo.
+6708	Aún hay poco cambio. Basta con un poco menos, o camina algo más cada día.
+6709	Ten paciencia y camina algo más cada día. Comer menos ahora no sería bueno.
+6710	Vuelve a comer más si
+6711	siempre tienes cansancio o frío
+6712	duermes mal
+6713	pierdes claramente fuerza al entrenar
+6714	Al definir, van bien de {} a {} g al día. Más apenas aporta. Si tienes una enfermedad renal, consulta antes a tu médico.
+6715	Pierde grasa poco a poco y conserva el músculo, con día de ejemplo y control del ritmo.

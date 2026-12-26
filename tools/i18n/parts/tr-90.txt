@@ -158,3 +158,32 @@
 6684	{} g protein kaldı. Örnek günün için dokun.
 6685	Bugünkü protein tamam
 6686	Az yağla kas: kaydedilebilir örnek gün, protein hedefi ve kilo takibi.
+6687	Definasyon
+6688	Yağsız kütle veya definasyon
+6689	Kas yap ya da yavaşça yağ ver
+6690	Yavaşça yağ ver, kaslarını koru.
+6691	Biraz daha az ye
+6692	Günde yaklaşık 300 kcal, şok diyet yok
+6693	Bol protein ve ağır antrenman
+6694	Kasların böyle korunur
+6695	Alt karın için sabır
+6696	Yağ genelde en son oradan gider
+6697	Definasyon ancak 18 yaşından itibaren mümkün. Vücudun hâlâ büyüyor ve enerjiye ihtiyacı var. Doyana kadar ye, yeterli protein al ve antrenmana devam et. Böyle de belirginleşirsin.
+6698	Zaten incesin. Definasyon sana daha çok kas kaybettirir. Yağsız kütle ile daha çok ilerlersin.
+6699	Hamilelikte, emzirirken, hastalıkta ya da yemek seni strese sokuyorsa uygun değil. Bu durumda önce doktorunla konuş.
+6700	Definasyona başla
+6701	Definasyonu bitir
+6702	Hedefi değiştir
+6703	Definasyon bitti. Günlük hedefin yine normal.
+6704	Normal beslenmeye dön
+6705	Artık yeterince formdasın. Kasların enerji alsın diye yine normal ye.
+6706	12 hafta tamam. Şimdi yine normal ye ve vücuduna mola ver.
+6707	Bu çok hızlı. Daha fazla ye, yoksa kas da kaybedersin.
+6708	Henüz pek değişiklik yok. Biraz daha azı yeter ya da her gün biraz daha yürü.
+6709	Sabırlı ol ve her gün biraz daha yürü. Daha az yemek şimdi iyi olmaz.
+6710	Şu durumlarda yeniden daha fazla ye
+6711	sürekli yorgunsan ya da üşüyorsan
+6712	kötü uyuyorsan
+6713	antrenmanda belirgin şekilde güç kaybediyorsan
+6714	Definasyonda günde {} ila {} g iyidir. Fazlası pek bir şey katmaz. Böbrek hastalığın varsa önce doktoruna sor.
+6715	Yavaşça yağ ver, kaslarını koru: örnek gün ve tempo takibiyle.

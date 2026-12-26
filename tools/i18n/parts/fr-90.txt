@@ -158,3 +158,32 @@
 6684	Encore {} g de protéines. Touche pour voir ta journée type.
 6685	Protéines du jour atteintes
 6686	Du muscle avec peu de gras : journée type à enregistrer, objectif de protéines et suivi de ton poids.
+6687	Sèche
+6688	Prise de masse sèche ou sèche
+6689	Prendre du muscle ou perdre du gras lentement
+6690	Perds du gras lentement en gardant tes muscles.
+6691	Manger un peu moins
+6692	Environ 300 kcal par jour, pas de régime extrême
+6693	Beaucoup de protéines et s’entraîner lourd
+6694	Tu gardes ainsi tes muscles
+6695	Patience pour le bas du ventre
+6696	C’est souvent là que le gras part en dernier
+6697	La sèche n’est possible qu’à partir de 18 ans. Ton corps grandit encore et a besoin d’énergie. Mange à ta faim, prends assez de protéines et continue à t’entraîner. Tu seras aussi plus dessiné.
+6698	Tu es déjà mince. Une sèche te coûterait plutôt du muscle. Avec une prise de masse sèche, tu progresseras plus.
+6699	Pas pendant la grossesse ou l’allaitement, en cas de maladie ou si la nourriture te pèse. Parles-en d’abord à ton médecin.
+6700	Commencer la sèche
+6701	Arrêter la sèche
+6702	Changer d’objectif
+6703	Sèche terminée. Ton objectif quotidien est redevenu normal.
+6704	Revenir à une alimentation normale
+6705	Tu es assez sec maintenant. Mange à nouveau normalement pour donner de l’énergie à tes muscles.
+6706	12 semaines, c’est fait. Mange à nouveau normalement et laisse ton corps souffler.
+6707	C’est trop rapide. Mange plus, sinon tu perdras aussi du muscle.
+6708	Pas grand-chose ne bouge encore. Un peu moins suffit, ou marche un peu plus chaque jour.
+6709	Sois patient et marche un peu plus chaque jour. Manger moins ne serait pas bon maintenant.
+6710	Mange à nouveau plus si
+6711	tu as tout le temps froid ou sommeil
+6712	tu dors mal
+6713	tu perds nettement en force à l’entraînement
+6714	En sèche, {} à {} g par jour conviennent. Au-delà, le gain est minime. En cas de maladie des reins, demande d’abord à ton médecin.
+6715	Perds du gras lentement en gardant tes muscles, avec journée type et suivi du rythme.

@@ -6684,3 +6684,32 @@
 6684	{} g protein to go. Tap for your example day.
 6685	Protein done for today	Protein für heute geschafft
 6686	Build muscle with little fat: an example day to log, a protein goal and a look at your weight.
+6687	Cut
+6688	Lean bulk or cut	Lean Bulk oder Cut
+6689	Build muscle or slowly lose fat
+6690	Lose fat slowly and keep your muscle.
+6691	Eat a little less	Ein bisschen weniger essen
+6692	About 300 kcal a day, no crash diet
+6693	Plenty of protein and heavy training
+6694	This keeps your muscle	So bleiben deine Muskeln
+6695	Patience with your lower belly
+6696	Fat usually leaves there last
+6697	A cut is only available from 18. Your body is still growing and needs the energy. Eat until you’re full, get enough protein and keep training. That builds definition too.
+6698	You’re already lean. A cut would more likely cost you muscle. You’ll see more progress with a lean bulk.
+6699	Not during pregnancy or breastfeeding, with an illness, or if food is a source of stress for you. Talk to your doctor first in that case.
+6700	Start cut	Cut starten
+6701	End cut	Cut beenden
+6702	Switch goal	Ziel wechseln
+6703	Cut ended. Your daily goal is back to normal.
+6704	Back to normal eating	Wieder normal essen
+6705	You’re lean enough now. Eat normally again so your muscles get energy.
+6706	12 weeks done. Eat normally again now and give your body a break.
+6707	That’s too fast. Eat more or you’ll lose muscle too.
+6708	Not much is happening yet. Slightly less is enough, or walk a bit more each day.
+6709	Be patient and walk a bit more each day. Eating less wouldn’t be good now.
+6710	Eat more again if	Iss wieder mehr, wenn
+6711	you’re always tired or cold
+6712	you sleep badly	du schlecht schläfst
+6713	you’re clearly getting weaker in training
+6714	During a cut, {} to {} g a day is good. More adds very little. If you have kidney disease, ask your doctor first.
+6715	Lose fat slowly and keep your muscle, with an example day and an eye on the pace.
