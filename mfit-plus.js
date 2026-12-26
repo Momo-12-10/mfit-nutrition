@@ -9,7 +9,7 @@
   const date=$m('mfitMeasureDate')?.value||(typeof localDate==='function'?localDate():new Date().toISOString().slice(0,10)),entry={date};let count=0;
   for(const [key] of fields){const el=$m('mfitMeasure'+key[0].toUpperCase()+key.slice(1)),raw=el?.value;if(raw==='')continue;const value=Number(raw);if(!Number.isFinite(value)||value<=0||value>250){$m('mfitMeasurementStatus').textContent='Bitte prüfe die eingetragenen Werte.';return;}entry[key]=Math.round(value*10)/10;count++;}
   if(!count){$m('mfitMeasurementStatus').textContent='Trage mindestens ein Körpermaß ein.';return;}
-  measurements=measurements.filter(x=>x.date!==date);measurements.push(entry);measurements.sort((a,b)=>a.date.localeCompare(b.date));measurements=measurements.slice(-120);
+  measurements=measurements.filter(x=>x.date!==date);measurements.push(entry);measurements.sort((a,b)=>a.date.localeCompare(b.date));measurements=measurements.slice(-MFIT_KEEP);
   localStorage.setItem('mfit_body_measurements',JSON.stringify(measurements));
   for(const [key] of fields){const el=$m('mfitMeasure'+key[0].toUpperCase()+key.slice(1));if(el)el.value='';}
   $m('mfitMeasurementStatus').textContent='Messung gespeichert. Deine bisherigen Einträge bleiben erhalten.';window.mfitRenderBodyMeasurements();

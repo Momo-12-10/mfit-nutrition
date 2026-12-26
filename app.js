@@ -89,7 +89,7 @@ let recoveryLogs=(()=>{try{const v=JSON.parse(storage.get('mfit_recovery_logs')|
 function addWorkout(){
  const exercise=$('workoutExercise').value.trim(),muscle=$('workoutMuscle').value,date=$('workoutDate').value||localDate(),sets=Number($('workoutSets').value),reps=Number($('workoutReps').value),weight=Number($('workoutWeight').value);
  if(!exercise||!Number.isFinite(sets)||sets<1||sets>20||!Number.isFinite(reps)||reps<1||reps>100||!Number.isFinite(weight)||weight<0||weight>1000){alert('Bitte Übung, Sätze, Wiederholungen und ein gültiges Gewicht eintragen.');return}
- workoutLogs.push({id:Date.now(),exercise,muscle,date,sets,reps,weight});workoutLogs=workoutLogs.slice(-4000);storage.set('mfit_workout_logs',JSON.stringify(workoutLogs));$('workoutExercise').value='';$('workoutStatus').textContent='Trainingseintrag gespeichert.';renderFitness();
+ const next=[...workoutLogs,{id:Date.now(),exercise,muscle,date,sets,reps,weight}];if(!storage.set('mfit_workout_logs',JSON.stringify(next)))return;workoutLogs=next;$('workoutExercise').value='';$('workoutStatus').textContent='Trainingseintrag gespeichert.';renderFitness();
 }
 
 const workoutTemplates={push:[['Bankdrücken','Brust'],['Schulterdrücken','Schultern'],['Seitheben','Schultern'],['Trizepsdrücken','Trizeps']],pull:[['Latzug','Rücken'],['Rudern','Rücken'],['Face Pulls','Schultern'],['Bizepscurls','Bizeps']],legs:[['Kniebeugen','Beine'],['Beinpresse','Beine'],['Beinbeuger','Beine'],['Wadenheben','Waden']],upper:[['Bankdrücken','Brust'],['Rudern','Rücken'],['Schulterdrücken','Schultern'],['Bizepscurls','Bizeps']]};

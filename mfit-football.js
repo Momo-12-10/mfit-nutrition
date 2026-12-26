@@ -49,7 +49,7 @@ function test(){
  function toggle(q){if(t0){cancelAnimationFrame(raf);sec=(performance.now()-t0)/1000;t0=0;q.textContent='Noch einmal';q.classList.remove('on');b.querySelector('.fb-clock').textContent=sec.toFixed(2).replace('.',',');$('fbSec').value=sec.toFixed(2).replace('.',',');}else{t0=performance.now();q.textContent='Stopp';q.classList.add('on');run();}navigator.vibrate?.(30);}
  b.addEventListener('click',e=>{const q=e.target.closest('button');if(!q)return;const d=q.dataset;
   if(d.dist){dist=+d.dist;show();}
-  else if('save' in d){const s=Number($('fbSec').value.replace(',','.'));if(!(s>=dist*.09+.2&&s<=dist*1.2))return toast('Diese Zeit passt nicht zu '+dist+' Metern.');const old=speed().filter(x=>x.dist===dist).map(x=>x.sec),l=[...speed(),{id:Date.now(),date:todayKey(),dist,sec:Math.round(s*100)/100}];if(write('mfit_speed_v242',l.slice(-1000))){$('fbSec').value='';show();U.refresh();toast(old.length&&s<Math.min(...old)?'Neue Bestzeit!':'Zeit gespeichert');}}
+  else if('save' in d){const s=Number($('fbSec').value.replace(',','.'));if(!(s>=dist*.09+.2&&s<=dist*1.2))return toast('Diese Zeit passt nicht zu '+dist+' Metern.');const old=speed().filter(x=>x.dist===dist).map(x=>x.sec),l=[...speed(),{id:Date.now(),date:todayKey(),dist,sec:Math.round(s*100)/100}];if(write('mfit_speed_v242',l.slice(-MFIT_KEEP))){$('fbSec').value='';show();U.refresh();toast(old.length&&s<Math.min(...old)?'Neue Bestzeit!':'Zeit gespeichert');}}
   else if(d.rm){const l=speed(),o=l.find(x=>String(x.id)===d.rm);write('mfit_speed_v242',l.filter(x=>x!==o));show();U.refresh();toast('Zeit gelöscht',{label:'Rückgängig',run:()=>{write('mfit_speed_v242',[...speed(),o]);U.refresh();if($('fbH'))show();}});}
  });
 }

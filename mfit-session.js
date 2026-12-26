@@ -176,7 +176,7 @@ function finish(){
  b.querySelector('[data-ok]').onclick=()=>{
   const date=mfitDateKey(new Date(s.startedAt)),id='live-'+s.startedAt,rows=[];
   s.ex.forEach(e=>work(e).filter(x=>x.done).forEach(x=>{const weight=Math.min(1000,Math.max(0,parseFloat(x.kg)||0)),reps=Math.max(1,parseInt(x.reps)||1),p=rows.at(-1);if(p&&p.exercise===e.name&&p.weight===weight&&p.reps===reps)p.sets++;else rows.push({id:Date.now()+Math.random(),exercise:e.name,muscle:e.muscle,date,sets:1,reps,weight,unit:e.unit,sessionId:id,sessionTitle:s.title,minutes:min});}));
-  const next=[...workoutLogs,...rows].slice(-4000);
+  const next=[...workoutLogs,...rows];
   try{localStorage.setItem('mfit_workout_logs',JSON.stringify(next));}catch(err){toast('Speichern fehlgeschlagen. Dein Training bleibt als Entwurf erhalten.');return;}
   workoutLogs.splice(0,workoutLogs.length,...next);const sum={title:s.title,min,sets:c.done,vol:v,best,date};closeSheet();end();window.renderFitness?.();toast('Training gespeichert');window.mfitTrain?.after?.(sum);
  };

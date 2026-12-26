@@ -161,9 +161,9 @@ function finish(early){
   el.querySelectorAll('[data-e]').forEach(b=>b.onclick=ev=>{ev.stopPropagation();const a=b.dataset.e;
    if(a==='back'){st.at+=Date.now()-st.paused;st.paused=0;write(KEY,st);lastKey='';iv=setInterval(tick,200);tick();sound();}
    else if(a==='drop'){if(sec<60||confirm('Diesen Lauf nicht speichern?'))close();}
-   else{const km=Number(String($('lfK').value).replace(',','.'))||0;if(km<0||km>100)return toast('Bitte die Kilometer prüfen.');const l=read('mfit_endurance_v210',[]);if(!write('mfit_endurance_v210',[...(Array.isArray(l)?l:[]),{id:cur.at,date:mfitDateKey(new Date(cur.at)),sport:'Laufen',min,km}].slice(-500)))return toast('Speicher voll. Bitte zuerst ein Backup erstellen.');close();toast('Lauf gespeichert: '+min+' Min.');window.mfitMore?.checkBadges?.(true);}});return;}
+   else{const km=Number(String($('lfK').value).replace(',','.'))||0;if(km<0||km>100)return toast('Bitte die Kilometer prüfen.');const l=read('mfit_endurance_v210',[]);if(!write('mfit_endurance_v210',[...(Array.isArray(l)?l:[]),{id:cur.at,date:mfitDateKey(new Date(cur.at)),sport:'Laufen',min,km}]))return toast('Speicher voll. Bitte zuerst ein Backup erstellen.');close();toast('Lauf gespeichert: '+min+' Min.');window.mfitMore?.checkBadges?.(true);}});return;}
  if(st.t==='guide'){const sec=early?((st.paused||Date.now())-st.at)/1000:total(st),min=Math.max(1,Math.round(sec/60)),t=st;clearInterval(iv);if(!early){beep();say(endText());}
-  if(sec>=60){const l=read('mfit_mobility_v238',[]);write('mfit_mobility_v238',[...(Array.isArray(l)?l:[]),{id:t.at,date:mfitDateKey(new Date(t.at)),title:t.title,min}].slice(-1000));if(min>=8)window.mfitMore?.tickHabit?.('h1');}
+  if(sec>=60){const l=read('mfit_mobility_v238',[]);write('mfit_mobility_v238',[...(Array.isArray(l)?l:[]),{id:t.at,date:mfitDateKey(new Date(t.at)),title:t.title,min}].slice(-MFIT_KEEP));if(min>=8)window.mfitMore?.tickHabit?.('h1');}
   st.ok=true;close();toast(t.then?'Bereit fürs Training':t.title+': '+min+' Min. geschafft');return;}
  const res=result(early),done=res.reduce((a,b)=>a+b,0),min=Math.max(1,Math.round((early?((st.paused||Date.now())-st.at)/1000:total(st))/60)),cur=st;clearInterval(iv);
  if(!early){beep();say(endText());st.paused=st.at+total(st)*1000;write(KEY,st);}
@@ -172,7 +172,7 @@ function finish(early){
   if(a==='plus'){st.rounds++;write(KEY,st);finish(early);}
   else if(a==='back'){st.at+=Date.now()-st.paused;st.paused=0;write(KEY,st);lastKey='';iv=setInterval(tick,200);tick();sound();}
   else if(a==='drop'){if(!done||confirm('Dieses Training nicht speichern?'))close();}
-  else{const date=mfitDateKey(new Date(cur.at)),id='zirkel-'+cur.at,title=cur.title,rows=cur.ex.map((x,i)=>({id:Date.now()+Math.random(),exercise:x.name,muscle:mapMuscle(x.muscle),date,sets:res[i],reps:cur.t==='zirkel'?cur.work:x.reps,weight:0,unit:cur.t==='zirkel'?'Sek.':'Wdh.',sessionId:id,sessionTitle:title,minutes:min})).filter(r=>r.sets>0),next=[...workoutLogs,...rows].slice(-4000);
+  else{const date=mfitDateKey(new Date(cur.at)),id='zirkel-'+cur.at,title=cur.title,rows=cur.ex.map((x,i)=>({id:Date.now()+Math.random(),exercise:x.name,muscle:mapMuscle(x.muscle),date,sets:res[i],reps:cur.t==='zirkel'?cur.work:x.reps,weight:0,unit:cur.t==='zirkel'?'Sek.':'Wdh.',sessionId:id,sessionTitle:title,minutes:min})).filter(r=>r.sets>0),next=[...workoutLogs,...rows];
    try{localStorage.setItem('mfit_workout_logs',JSON.stringify(next));}catch(e){return toast('Speicher voll. Bitte zuerst ein Backup erstellen.');}
    workoutLogs.splice(0,workoutLogs.length,...next);close();window.renderFitness?.();toast('Training gespeichert');window.mfitTrain?.after?.({title,min,sets:done,vol:0,best:[],date});}
  });
