@@ -145,6 +145,7 @@ main button.mfit-settings-back{background:transparent;color:var(--accent-text);p
 .mfit-settings-page-heading p{color:var(--muted)}
 .theme-swatches{display:flex;gap:12px;flex-wrap:wrap;margin:8px 0 16px}
 main button.theme-swatch{width:48px;height:48px;padding:0;border-radius:50%;background:var(--swatch)}
+html:is([data-winter],[data-season]) .theme-swatch[data-color="#a8ee3c"]{--swatch:var(--season-accent)!important}
 main button.theme-swatch.selected{outline:3px solid var(--text);outline-offset:3px}
 
 /* leftovers of older modules */
@@ -770,7 +771,7 @@ main .mfit-xp-progress .mfit-level-head>span{background:none!important;color:var
 main .mfit-cal-actions{margin:10px 0 0;padding:0;grid-column:1/-1}main .mfit-cal-actions button{width:100%;margin:0}
 main .recipe-title,main .recipe-card b.recipe-title{color:var(--text)}main .recipe-desc{color:var(--muted)}
 main div:has(>input,>select)+button,main div:has(>div>select)+button,main .muted:has(+button),main #mfit191MobilityDone,main #mfitFavoriteSearch{margin-top:10px}
-#themeColorName{background:none;padding:0;color:var(--muted);font-weight:500}
+#appAppearance label[for=themeColorPicker]{display:inline-block;margin-right:8px}#appAppearance .theme-picker-row{display:inline-block;background:none;padding:0;border-radius:0}#themeColorName{background:none;padding:0;color:var(--muted);font-weight:500}
 main .recipe-card{background:var(--surface2)!important;border:0}
 main .mfit-pro-symbol:empty{display:none}
 main .mfit-quick-meal-form,main .meal-quick-grid>div{background:none;padding:0;border:0}
@@ -788,3 +789,4 @@ svg.sy{display:inline-block;width:1em;height:1em;flex:none;vertical-align:-.14em
 i>svg.sy{display:block;margin:auto}.v7-i svg.sy,.tn-h svg.sy{color:#fff}.ac-r.red svg.sy{color:inherit}:is(.ac-mail,.sc-hero,.sc-scan) svg.sy{stroke-width:1.4}
 button.m2-block>span>svg.sy,.bs-ice svg.sy{font-size:20px;color:inherit;margin-right:4px}.fx-d span svg.sy{color:var(--muted)}
 .bs-list button>i>svg.sy,.nw-l button>i>svg.sy{width:25px;height:25px;color:var(--accent-text);stroke:currentColor;stroke-width:1.8}.m2-meal .fx-e svg.sy{width:24px;height:24px}
+.m2-sheet .p-link .p-em svg.sy,main button.ln-badge i svg.sy{width:22px;height:22px;stroke:currentColor;stroke-width:1.8;color:var(--accent-text)}
