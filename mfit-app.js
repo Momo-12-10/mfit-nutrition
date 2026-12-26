@@ -277,6 +277,8 @@ function series(name){
  return {weighted,unit:weighted?'kg':(rows.at(-1)?.unit||'Wdh.'),pts:Object.keys(m).sort().map(date=>({date,v:Math.round(m[date]*10)/10})).slice(-20)};
 }
 function mount(pageId,id){const page=$(pageId);if(!page)return null;let el=$(id);if(!el){el=document.createElement('div');el.id=id;page.prepend(el);}return el;}
+/* how many sessions the endurance page shows, grows with the button */
+let endShown=20;
 function renderProgress(){
  let el=mount('mfit197-progress-strength','m2Strength');
  if(el){
@@ -293,7 +295,7 @@ function renderProgress(){
  if(el){
   const l=enduranceLogs().slice().sort((a,b)=>b.date.localeCompare(a.date)),ws=weekStart(todayKey()),w=l.filter(x=>x.date>=ws);
   el.innerHTML='<h1 class="m2-pagetitle">Ausdauer</h1><section class="m2-block-card"><div class="m2-sum"><span><b>'+num(total(w,'min'))+'</b><small>Min. diese Woche</small></span><span><b>'+num(total(w,'km'),1)+'</b><small>km diese Woche</small></span><span><b>'+w.length+'</b><small>'+(w.length===1?'Einheit':'Einheiten')+'</small></span></div></section><button type="button" class="m2-block" data-act="endurance">'+ico('plus')+'Einheit eintragen</button>'
-  +(l.length?'<section class="m2-block-card">'+l.slice(0,20).map(x=>'<div class="m2-entry"><span><b>'+esc(x.sport)+'</b><small>'+parse(x.date).toLocaleDateString('de-AT',{weekday:'short',day:'numeric',month:'short'})+(x.km?' · '+num(x.km,1)+' km'+(['Laufen','Gehen'].includes(x.sport)?' · '+Math.floor(x.min/x.km)+':'+String(Math.floor(x.min/x.km*60%60)).padStart(2,'0')+' /km':''):'')+'</small></span><em>'+num(x.min)+' Min.</em><button type="button" class="m2-icon ghost" data-delend="'+esc(x.id)+'" aria-label="Einheit löschen">'+ico('trash')+'</button></div>').join('')+'</section>':'<p class="m2-empty">Trag Läufe, Radtouren oder Fußballtraining ein. Sie zählen auch für dein Wochenziel.</p>');
+  +(l.length?'<section class="m2-block-card">'+l.slice(0,endShown).map(x=>'<div class="m2-entry"><span><b>'+esc(x.sport)+'</b><small>'+parse(x.date).toLocaleDateString('de-AT',{weekday:'short',day:'numeric',month:'short',...(x.date.slice(0,4)===todayKey().slice(0,4)?{}:{year:'numeric'})})+(x.km?' · '+num(x.km,1)+' km'+(['Laufen','Gehen'].includes(x.sport)?' · '+Math.floor(x.min/x.km)+':'+String(Math.floor(x.min/x.km*60%60)).padStart(2,'0')+' /km':''):'')+'</small></span><em>'+num(x.min)+' Min.</em><button type="button" class="m2-icon ghost" data-delend="'+esc(x.id)+'" aria-label="Einheit löschen">'+ico('trash')+'</button></div>').join('')+(l.length>endShown?'<button type="button" class="secondary m2-block" data-emore>Mehr anzeigen</button>':'')+'</section>':'<p class="m2-empty">Trag Läufe, Radtouren oder Fußballtraining ein. Sie zählen auch für dein Wochenziel.</p>');
  }
 }
 
@@ -368,7 +370,8 @@ document.addEventListener('click',e=>{
  else if(d.edit)window.mfitFood.editAt(Number(d.edit));
  else if(d.copy)window.mfitFood.copyYesterday(d.copy,viewDate);
  else if(d.savemeal)window.mfitFood.saveMeal(d.savemeal,viewDate);
- else if(d.delend){write('mfit_endurance_v210',enduranceLogs().filter(x=>String(x.id)!==d.delend));refresh();toast('Einheit gelöscht');}
+ else if(d.delend){const l=enduranceLogs(),gone=l.filter(x=>String(x.id)===d.delend);if(!write('mfit_endurance_v210',l.filter(x=>String(x.id)!==d.delend)))return;refresh();toast('Einheit gelöscht',{label:'Rückgängig',run:()=>{if(write('mfit_endurance_v210',[...enduranceLogs(),...gone]))refresh();}});}
+ else if('emore' in d){const n=endShown;endShown+=40;refresh();requestAnimationFrame(()=>requestAnimationFrame(()=>document.querySelectorAll('#m2Endurance [data-delend]')[n]?.focus({preventScroll:true})));}
  else if(d.tpl)window.mfitTrain.prestart(d.tpl,tpl(d.tpl));
  else if(d.own||d.owned){const t=window.mfitTrain.templates().find(x=>String(x.id)===(d.own||d.owned));if(t)d.own?window.mfitTrain.prestart(t.name,t.ex):window.mfitTrain.saveTemplate(t.name,t.ex,t.id);}
  else if(d.repeat){const s=sessions()[d.repeat],m=new Map();s.rows.forEach(x=>{const o=m.get(x.exercise)||{name:x.exercise,muscle:x.muscle,sets:0,reps:String(x.reps),unit:x.unit||'Wdh.'};o.sets+=Number(x.sets)||1;m.set(x.exercise,o);});window.mfitTrain.prestart(s.title||'Training',[...m.values()]);}
