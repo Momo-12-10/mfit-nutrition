@@ -361,6 +361,9 @@ main .m2-addrow button{display:flex;align-items:center;justify-content:center;ga
 .m2-entry{display:flex;align-items:center;gap:8px;padding:9px 0;border-top:1px solid var(--line)}
 .m2-block-card>.m2-entry:first-child{border-top:0}
 .m2-entry>span{flex:1;min-width:0}
+.m2-sheet .m2-wrow{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:48px;padding:8px 2px;margin:0;border:0;border-top:1px solid var(--line);border-radius:0;background:transparent;color:var(--text);box-shadow:none;text-align:left;font-weight:500}
+.m2-sheet .m2-wrow:first-child{border-top:0}
+.m2-sheet .m2-wrow b{font-weight:650;white-space:nowrap}
 .m2-entry b,.m2-entry small{display:block;overflow-wrap:anywhere}
 .m2-entry b{font-weight:600}
 .m2-entry small{font-size:15px}

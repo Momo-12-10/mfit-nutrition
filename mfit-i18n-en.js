@@ -6393,5 +6393,11 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.en={
 "Gewicht gespeichert. Deine eigenen Tagesziele bleiben.":"Weight saved. Your own daily goals stay the same.",
 "Altes behalten":"Keep old",
 "Deine bisherigen Tagesziele bleiben.":"Your previous daily goals stay.",
-"Eigene Ziele bleiben, auch wenn sich dein Gewicht ändert.":"Your own goals stay, even if your weight changes."
+"Eigene Ziele bleiben, auch wenn sich dein Gewicht ändert.":"Your own goals stay, even if your weight changes.",
+"Gewicht ändern":"Edit weight",
+"Alle Gewichte":"All weights",
+"Tippe auf einen Eintrag, um ihn zu ändern oder zu löschen.":"Tap an entry to change or delete it.",
+"Gewicht gelöscht":"Weight deleted",
+"Gewicht gelöscht. Dein Tagesziel passt sich an.":"Weight deleted. Your daily goal adjusts.",
+"Bitte das Datum prüfen.":"Please check the date."
 };

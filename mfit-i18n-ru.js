@@ -6390,5 +6390,11 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.ru={
 "Gewicht gespeichert. Deine eigenen Tagesziele bleiben.":"Вес сохранён. Твои собственные цели не меняются.",
 "Altes behalten":"Оставить",
 "Deine bisherigen Tagesziele bleiben.":"Прежние цели на день остаются.",
-"Eigene Ziele bleiben, auch wenn sich dein Gewicht ändert.":"Собственные цели не меняются, даже если меняется вес."
+"Eigene Ziele bleiben, auch wenn sich dein Gewicht ändert.":"Собственные цели не меняются, даже если меняется вес.",
+"Gewicht ändern":"Изменить вес",
+"Alle Gewichte":"Все записи веса",
+"Tippe auf einen Eintrag, um ihn zu ändern oder zu löschen.":"Нажми на запись, чтобы изменить или удалить её.",
+"Gewicht gelöscht":"Вес удалён",
+"Gewicht gelöscht. Dein Tagesziel passt sich an.":"Вес удалён. Твоя дневная цель изменится.",
+"Bitte das Datum prüfen.":"Проверь дату."
 };

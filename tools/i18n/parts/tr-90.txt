@@ -282,3 +282,9 @@
 6808	Eskisi kalsın
 6809	Önceki günlük hedeflerin kalıyor.
 6810	Kilon değişse de kendi hedeflerin aynı kalır.
+6811	Kiloyu değiştir
+6812	Tüm kilolar
+6813	Değiştirmek veya silmek için bir kayda dokun.
+6814	Kilo silindi
+6815	Kilo silindi. Günlük hedefin buna göre değişti.
+6816	Lütfen tarihi kontrol et.

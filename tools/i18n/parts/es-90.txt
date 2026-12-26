@@ -282,3 +282,9 @@
 6808	Mantener
 6809	Tus objetivos diarios anteriores se mantienen.
 6810	Tus propios objetivos se mantienen aunque cambie tu peso.
+6811	Cambiar peso
+6812	Todos los pesos
+6813	Toca una entrada para cambiarla o borrarla.
+6814	Peso borrado
+6815	Peso borrado. Tu objetivo diario se adapta.
+6816	Revisa la fecha.

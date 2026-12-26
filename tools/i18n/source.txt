@@ -6807,3 +6807,9 @@
 6808	Keep old	Altes behalten
 6809	Your previous daily goals stay.
 6810	Your own goals stay, even if your weight changes.
+6811	Edit weight	Gewicht ändern
+6812	All weights	Alle Gewichte
+6813	Tap an entry to change or delete it.
+6814	Weight deleted	Gewicht gelöscht
+6815	Weight deleted. Your daily goal adjusts.
+6816	Please check the date.	Bitte das Datum prüfen.

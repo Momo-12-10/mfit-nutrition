@@ -282,3 +282,9 @@
 6808	Garder
 6809	Tes objectifs quotidiens précédents restent.
 6810	Tes propres objectifs restent, même si ton poids change.
+6811	Modifier le poids
+6812	Tous les poids
+6813	Touche une entrée pour la modifier ou la supprimer.
+6814	Poids supprimé
+6815	Poids supprimé. Ton objectif quotidien s’adapte.
+6816	Vérifie la date.
