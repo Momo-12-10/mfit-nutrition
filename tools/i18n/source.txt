@@ -3454,7 +3454,7 @@
 3455	I agree to the terms of use.
 3456	I have read the privacy policy.
 3457	Note	Hinweis
-3458	The legal texts are still drafts, and the legal notice and privacy policy contain example data. Before the app is used publicly, the details must be replaced and the texts checked by a lawyer.
+3458	The legal texts are still drafts and have not been checked by a lawyer. The legal notice says who runs MFit and how to get in touch.
 3459	Confirm and open MFit	Bestätigen und MFit öffnen
 3460	If you don't agree, you can't use MFit. The separate consent for optional cloud storage isn't affected.
 3461	You're offline. Everything on this device still works. Online search is limited for now.

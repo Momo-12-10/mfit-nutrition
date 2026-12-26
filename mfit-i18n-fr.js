@@ -3599,7 +3599,7 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.fr={
 "Ich habe die Datenschutzerklärung gelesen und zur Kenntnis genommen.":"J’ai lu la politique de confidentialité.",
 "Hinweis":"Remarque",
 "Notiz":"Remarque",
-"Die Rechtstexte sind derzeit Entwürfe. Im Impressum und in der Datenschutzerklärung stehen noch Beispieldaten. Vor einer öffentlichen Nutzung müssen die Angaben ersetzt und die Texte rechtlich geprüft werden.":"Les textes juridiques sont encore des brouillons, et les mentions légales ainsi que la politique de confidentialité contiennent des données d’exemple. Avant une utilisation publique de l’appli, les informations doivent être remplacées et les textes vérifiés par un avocat.",
+"Die Rechtstexte sind noch Entwürfe und nicht rechtlich geprüft. Wer MFit betreibt und wie du Kontakt aufnimmst, steht im Impressum.":"Les textes juridiques sont encore des brouillons et n’ont pas été vérifiés par un avocat. Les mentions légales indiquent qui gère MFit et comment prendre contact.",
 "Bestätigen und MFit öffnen":"Confirmer et ouvrir MFit",
 "Wenn du nicht zustimmst, kannst du MFit nicht verwenden. Die gesonderte Einwilligung für optionale Cloud-Speicherung bleibt davon getrennt.":"Sans ton accord, tu ne peux pas utiliser MFit. Le consentement séparé pour le stockage cloud facultatif n’est pas concerné.",
 "Du bist offline. Deine lokal gespeicherten Einträge bleiben verfügbar; Online-Suchen sind vorübergehend eingeschränkt.":"Tu es hors ligne. Tout ce qui est sur cet appareil marche encore. La recherche en ligne est limitée pour le moment.",

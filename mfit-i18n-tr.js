@@ -3599,7 +3599,7 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.tr={
 "Ich habe die Datenschutzerklärung gelesen und zur Kenntnis genommen.":"Gizlilik politikasını okudum.",
 "Hinweis":"Not",
 "Notiz":"Not",
-"Die Rechtstexte sind derzeit Entwürfe. Im Impressum und in der Datenschutzerklärung stehen noch Beispieldaten. Vor einer öffentlichen Nutzung müssen die Angaben ersetzt und die Texte rechtlich geprüft werden.":"Yasal metinler hâlâ taslaktır, yasal bilgiler ve gizlilik politikası örnek veriler içerir. Uygulama herkese açık kullanılmadan önce bilgiler değiştirilmeli ve metinler bir avukat tarafından kontrol edilmelidir.",
+"Die Rechtstexte sind noch Entwürfe und nicht rechtlich geprüft. Wer MFit betreibt und wie du Kontakt aufnimmst, steht im Impressum.":"Yasal metinler hâlâ taslaktır ve bir avukat tarafından kontrol edilmemiştir. MFit’i kimin işlettiği ve nasıl iletişim kurabileceğin yasal bilgilerde yazar.",
 "Bestätigen und MFit öffnen":"Onayla ve MFit'i aç",
 "Wenn du nicht zustimmst, kannst du MFit nicht verwenden. Die gesonderte Einwilligung für optionale Cloud-Speicherung bleibt davon getrennt.":"Kabul etmezsen MFit'i kullanamazsın. İsteğe bağlı bulut depolama için ayrı verilen onay bundan etkilenmez.",
 "Du bist offline. Deine lokal gespeicherten Einträge bleiben verfügbar; Online-Suchen sind vorübergehend eingeschränkt.":"Çevrimdışısın. Bu cihazdaki her şey çalışmaya devam eder. İnternet araması şimdilik sınırlı.",

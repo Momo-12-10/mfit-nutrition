@@ -2866,7 +2866,7 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.ru={
 "Ich stimme den Nutzungsbedingungen zu.":"Я согласен с условиями использования.",
 "Ich habe die Datenschutzerklärung gelesen und zur Kenntnis genommen.":"Я прочитал политику конфиденциальности и принял её к сведению.",
 "Hinweis":"Примечание",
-"Die Rechtstexte sind derzeit Entwürfe. Im Impressum und in der Datenschutzerklärung stehen noch Beispieldaten. Vor einer öffentlichen Nutzung müssen die Angaben ersetzt und die Texte rechtlich geprüft werden.":"Юридические тексты пока черновики. В выходных данных и политике стоят примеры. Перед публичным использованием их нужно заменить и проверить у юриста.",
+"Die Rechtstexte sind noch Entwürfe und nicht rechtlich geprüft. Wer MFit betreibt und wie du Kontakt aufnimmst, steht im Impressum.":"Юридические тексты пока черновики и не проверены юристом. Кто управляет MFit и как с ним связаться, указано в выходных данных.",
 "Bestätigen und MFit öffnen":"Подтвердить и открыть MFit",
 "Wenn du nicht zustimmst, kannst du MFit nicht verwenden. Die gesonderte Einwilligung für optionale Cloud-Speicherung bleibt davon getrennt.":"Без согласия MFit использовать нельзя. Отдельное согласие на облачное хранение от этого не зависит.",
 "Du bist offline. Deine lokal gespeicherten Einträge bleiben verfügbar; Online-Suchen sind vorübergehend eingeschränkt.":"Нет сети. Локальные записи доступны; онлайн-поиск временно ограничен.",

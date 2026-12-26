@@ -2866,7 +2866,7 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.en={
 "Ich stimme den Nutzungsbedingungen zu.":"I agree to the terms of use.",
 "Ich habe die Datenschutzerklärung gelesen und zur Kenntnis genommen.":"I have read the privacy policy.",
 "Hinweis":"Note",
-"Die Rechtstexte sind derzeit Entwürfe. Im Impressum und in der Datenschutzerklärung stehen noch Beispieldaten. Vor einer öffentlichen Nutzung müssen die Angaben ersetzt und die Texte rechtlich geprüft werden.":"The legal texts are still drafts, and the legal notice and privacy policy contain example data. Before the app is used publicly, the details must be replaced and the texts checked by a lawyer.",
+"Die Rechtstexte sind noch Entwürfe und nicht rechtlich geprüft. Wer MFit betreibt und wie du Kontakt aufnimmst, steht im Impressum.":"The legal texts are still drafts and have not been checked by a lawyer. The legal notice says who runs MFit and how to get in touch.",
 "Bestätigen und MFit öffnen":"Confirm and open MFit",
 "Wenn du nicht zustimmst, kannst du MFit nicht verwenden. Die gesonderte Einwilligung für optionale Cloud-Speicherung bleibt davon getrennt.":"If you don't agree, you can't use MFit. The separate consent for optional cloud storage isn't affected.",
 "Du bist offline. Deine lokal gespeicherten Einträge bleiben verfügbar; Online-Suchen sind vorübergehend eingeschränkt.":"You're offline. Everything on this device still works. Online search is limited for now.",

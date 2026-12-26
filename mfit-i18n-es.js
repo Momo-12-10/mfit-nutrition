@@ -3599,7 +3599,7 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.es={
 "Ich habe die Datenschutzerklärung gelesen und zur Kenntnis genommen.":"He leído la política de privacidad.",
 "Hinweis":"Nota",
 "Notiz":"Nota",
-"Die Rechtstexte sind derzeit Entwürfe. Im Impressum und in der Datenschutzerklärung stehen noch Beispieldaten. Vor einer öffentlichen Nutzung müssen die Angaben ersetzt und die Texte rechtlich geprüft werden.":"Los textos legales son todavía borradores, y el aviso legal y la política de privacidad contienen datos de ejemplo. Antes de usar la app públicamente, hay que sustituir los datos y un abogado debe revisar los textos.",
+"Die Rechtstexte sind noch Entwürfe und nicht rechtlich geprüft. Wer MFit betreibt und wie du Kontakt aufnimmst, steht im Impressum.":"Los textos legales son todavía borradores y ningún abogado los ha revisado. En el aviso legal pone quién gestiona MFit y cómo contactar.",
 "Bestätigen und MFit öffnen":"Confirmar y abrir MFit",
 "Wenn du nicht zustimmst, kannst du MFit nicht verwenden. Die gesonderte Einwilligung für optionale Cloud-Speicherung bleibt davon getrennt.":"Si no estás de acuerdo, no puedes usar MFit. El consentimiento aparte para el almacenamiento opcional en la nube no se ve afectado.",
 "Du bist offline. Deine lokal gespeicherten Einträge bleiben verfügbar; Online-Suchen sind vorübergehend eingeschränkt.":"No tienes conexión. Todo lo de este dispositivo sigue funcionando. La búsqueda en internet está limitada por ahora.",
