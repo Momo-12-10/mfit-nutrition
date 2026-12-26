@@ -6802,3 +6802,89 @@
 6803	300 kcal less a day. Food, ideas, recipes and weekly plan follow it.
 6804	Faster barcode scan	Schneller Barcode-Scan
 6805	Scan, choose the amount, done. Add unknown products once and MFit knows them from then on.
+6806	Weight saved. Your new daily goal: {} kcal and {} g protein.
+6807	Weight saved. Your own daily goals stay the same.
+6808	Keep old	Altes behalten
+6809	Your previous daily goals stay.
+6810	Your own goals stay, even if your weight changes.
+6811	Cancel	Abbrechen
+6812	Restore	Wiederherstellen
+6813	Switch	Wechseln
+6814	Leave	Verlassen
+6815	Discard	Verwerfen
+6816	Withdraw	Widerrufen
+6817	Replace	Ersetzen
+6818	Set new ones	Neu festlegen
+6819	Link	Zuordnen
+6820	Load data	Daten laden
+6821	Before training: banana + skyr or bread + quark. After training: rice with egg, chicken or tofu, or a skyr bowl. Adjust portions to your hunger and daily needs.
+6822	Turn on “Send nothing”? You’ll leave your live group. Online search, cloud, live group and voice input won’t work then.
+6823	Turn on “Send nothing”? Reminders while the app is closed will be turned off. Online search, cloud, live group and voice input won’t work then.
+6824	Turn on “Send nothing”? You’ll leave your live group. Reminders while the app is closed will be turned off. Online search, cloud, live group and voice input won’t work then.
+6825	Delete all	Alles löschen
+6826	Remove this exercise? The sets you’ve done will be lost.
+6827	not stated	keine Angabe
+6828	Not stated	Keine Angabe
+6829	These products give no value. Your real amount can be higher.
+6830	and {} more	und {} weitere
+6831	If the pack gives no fibre value, leave the field empty.
+6832	Today you’re at {} of {} g of fibre or more. Some products don’t list it, so it can be higher. Wholegrain bread, oats, lentils, berries and vegetables have plenty.
+6833	What I don’t eat	Was ich nicht esse
+6834	Applies to all suggestions, recipes and plans. You can still log anything.
+6835	How I eat	So esse ich
+6836	I leave out	Das lasse ich weg
+6837	Single foods	Einzelne Lebensmittel
+6838	e.g. quark or mushrooms	z. B. Topfen oder Pilze
+6839	Food you don’t eat	Lebensmittel, das du nicht isst
+6840	If you have an allergy:	Bei einer Allergie:
+6841	Always check the pack. MFit does not know every ingredient or any traces.
+6842	Your choice stays on this phone only. It is not in the backup and not in your account.
+6843	Reset all	Alles zurücksetzen
+6844	Please enter at least 2 letters.
+6845	More than 60 foods are not possible.
+6846	On your list “What I don’t eat”.
+6847	No idea fits right now. Build your own plate below.
+6848	No dish fits your list.	Kein Gericht passt zu deiner Liste.
+6849	For some meals nothing fits your list. Put them together yourself.
+6850	Meat	Fleisch
+6851	Gluten
+6852	Oats with soy yogurt and berries
+6853	Rice cakes with banana	Reiswaffeln mit Banane
+6854	Beans with rice	Bohnen mit Reis
+6855	Bread with hummus	Brot mit Hummus
+6856	Banana and pumpkin seeds	Banane und Kürbiskerne
+6857	Soy yogurt with berries	Sojajoghurt mit Beeren
+6858	Chickpeas with bell pepper
+6859	Lentils with potatoes	Linsen mit Erdäpfeln
+6860	Rice with beans and corn	Reis mit Bohnen und Mais
+6861	Rice cakes with avocado	Reiswaffeln mit Avocado
+6862	Apple and pumpkin seeds	Apfel und Kürbiskerne
+6863	What am I missing?	Was fehlt mir?
+6864	Fibre today	Ballaststoffe heute
+6865	of {} g	von {} g
+6866	You’re good for today. Just eat what you feel like.
+6867	Nothing logged yet today. These are good ideas to start with.
+6868	You still need about	Dir fehlen noch etwa
+6869	One product gives no value. You may already have eaten more.
+6870	{} products give no value. You may already have eaten more.
+6871	This helps now	Das hilft dir jetzt
+6872	No suggestion fits your list right now.
+6873	You don’t have to do it all today. Increase slowly and drink enough.
+6874	Change goal and learn more
+6875	This is a guide based on your entries, not a medical statement.
+6876	Ćevapčići	Cevapcici
+6877	Meat and sausage	Fleisch und Wurst
+6878	Fish and seafood	Fisch und Meeresfrüchte
+6879	Ready meals	Fertiggerichte
+6880	Also fits here	Passt auch dazu
+6881	Your brand is missing? Scan the barcode and MFit will know it.
+6882	There isn't enough free storage on this device
+6883	There isn't enough free storage on this device. Your data wasn't changed
+6884	Invalid backup format	Ungültiges Backup-Format
+6885	The backup contains no valid MFit data
+6886	A backup key is too long	Ein Backup-Schlüssel ist zu lang
+6887	The backup is larger than 4 MB and wasn't restored for safety
+6888	Couldn't check the safety backup. Your data wasn't changed
+6889	Couldn't fully check the restored data
+6890	Restoring failed and MFit couldn't go back automatically. Please don't clear your browser data. The safety backup is still there
+6891	Restore cancelled. Your data is back as it was. Reason: {}

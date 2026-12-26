@@ -277,3 +277,89 @@
 6803	300 kcal menos al día. La comida, las ideas, las recetas y el plan semanal se adaptan.
 6804	Escaneo más rápido
 6805	Escanea, elige la cantidad y listo. Los productos desconocidos los creas una vez y MFit ya los conoce.
+6806	Peso guardado. Tu nuevo objetivo diario: {} kcal y {} g de proteína.
+6807	Peso guardado. Tus propios objetivos diarios no cambian.
+6808	Mantener
+6809	Tus objetivos diarios anteriores se mantienen.
+6810	Tus propios objetivos se mantienen aunque cambie tu peso.
+6811	Cancelar
+6812	Restaurar
+6813	Cambiar
+6814	Salir
+6815	Descartar
+6816	Retirar
+6817	Reemplazar
+6818	Crear nuevos
+6819	Vincular
+6820	Cargar datos
+6821	Antes de entrenar: plátano + skyr o pan + queso quark. Después: arroz con huevo, pollo o tofu, o un bol de skyr. Adapta las porciones a tu hambre y a lo que necesitas al día.
+6822	¿Activar «No enviar nada»? Saldrás de tu grupo en vivo. La búsqueda en línea, la nube, el grupo en vivo y la entrada por voz dejarán de funcionar.
+6823	¿Activar «No enviar nada»? Se desactivarán los recordatorios con la app cerrada. La búsqueda en línea, la nube, el grupo en vivo y la entrada por voz dejarán de funcionar.
+6824	¿Activar «No enviar nada»? Saldrás de tu grupo en vivo. Se desactivarán los recordatorios con la app cerrada. La búsqueda en línea, la nube, el grupo en vivo y la entrada por voz dejarán de funcionar.
+6825	Borrar todo
+6826	¿Quitar este ejercicio? Se perderán las series que ya has hecho.
+6827	sin dato
+6828	Sin dato
+6829	Estos productos no indican el valor. Tu cantidad real puede ser mayor.
+6830	y {} más
+6831	Si el paquete no indica la fibra, deja el campo vacío.
+6832	Hoy llevas al menos {} de {} g de fibra. Algunos productos no la indican, así que puede ser más. El pan integral, la avena, las lentejas, los frutos rojos y las verduras tienen mucha.
+6833	Lo que no como
+6834	Vale para todas las sugerencias, recetas y planes. Puedes seguir registrando todo.
+6835	Así como
+6836	Lo que evito
+6837	Alimentos sueltos
+6838	p. ej. quark o setas
+6839	Alimento que no comes
+6840	Si tienes alergia:
+6841	Mira siempre el envase. MFit no conoce todos los ingredientes ni las trazas.
+6842	Tu selección se queda solo en este móvil. No entra en la copia de seguridad ni en tu cuenta.
+6843	Restablecer todo
+6844	Introduce al menos 2 letras.
+6845	No se pueden añadir más de 60 alimentos.
+6846	Está en tu lista «Lo que no como».
+6847	Ahora no encaja ninguna idea. Crea tu propio plato abajo.
+6848	Ningún plato encaja con tu lista.
+6849	Para algunas comidas nada encaja con tu lista. Prepáralas tú mismo.
+6850	Carne
+6851	Gluten
+6852	Avena con yogur de soja y frutos rojos
+6853	Tortitas de arroz con plátano
+6854	Alubias con arroz
+6855	Pan con hummus
+6856	Plátano y semillas de calabaza
+6857	Yogur de soja con frutos rojos
+6858	Garbanzos con pimiento
+6859	Lentejas con patatas
+6860	Arroz con alubias y maíz
+6861	Tortitas de arroz con aguacate
+6862	Manzana y semillas de calabaza
+6863	¿Qué me falta?
+6864	Fibra hoy
+6865	de {} g
+6866	Por hoy está bien. Come lo que te apetezca.
+6867	Hoy aún no hay nada registrado. Estas son buenas ideas para empezar.
+6868	Te faltan unos
+6869	Un producto no indica el valor. Quizá ya hayas comido más.
+6870	{} productos no indican el valor. Quizá ya hayas comido más.
+6871	Esto te ayuda ahora
+6872	Ahora ninguna sugerencia encaja con tu lista.
+6873	No tienes que lograrlo todo hoy. Aumenta poco a poco y bebe lo suficiente.
+6874	Cambiar objetivo y saber más
+6875	Es un valor orientativo según tus registros, no una valoración médica.
+6876	Ćevapčići
+6877	Carne y embutidos
+6878	Pescado y marisco
+6879	Platos preparados
+6880	También encaja aquí
+6881	¿Falta tu marca? Escanea el código y MFit la conocerá.
+6882	No hay suficiente espacio libre en este dispositivo
+6883	No hay suficiente espacio libre en este dispositivo. Tus datos no han cambiado
+6884	Formato de copia no válido
+6885	La copia no contiene datos válidos de MFit
+6886	Una clave de la copia es demasiado larga
+6887	La copia ocupa más de 4 MB y no se ha restaurado por seguridad
+6888	No se ha podido comprobar la copia de seguridad previa. Tus datos no han cambiado
+6889	No se han podido comprobar del todo los datos restaurados
+6890	La restauración ha fallado y MFit no ha podido volver atrás automáticamente. No borres los datos del navegador. La copia de seguridad previa sigue ahí
+6891	Restauración cancelada. Tus datos están como antes. Motivo: {}
