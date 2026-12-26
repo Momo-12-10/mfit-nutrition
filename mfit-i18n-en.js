@@ -2857,7 +2857,7 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.en={
 "Darstellung, Bedienung, Datenschutz & mehr":"Display, handling, privacy & more",
 "Persönliche Angaben und Ziele":"Personal details and goals",
 "Version":"Version",
-"BEVOR DU STARTES":"BEFORE YOU START",
+"BEVOR DU STARTEST":"BEFORE YOU START",
 "Kurz bestätigen":"Quick confirmation",
 "Bitte öffne die Informationen und bestätige beide Punkte, bevor du MFit verwendest.":"Before you use MFit, please open the information and confirm both points.",
 "Nutzungsbedingungen":"Terms of use",

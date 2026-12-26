@@ -145,6 +145,7 @@ main button.mfit-settings-back{background:transparent;color:var(--accent-text);p
 .mfit-settings-page-heading p{color:var(--muted)}
 .theme-swatches{display:flex;gap:12px;flex-wrap:wrap;margin:8px 0 16px}
 main button.theme-swatch{width:48px;height:48px;padding:0;border-radius:50%;background:var(--swatch)}
+html:is([data-winter],[data-season]) .theme-swatch[data-color="#a8ee3c"]{--swatch:var(--season-accent)!important}
 main button.theme-swatch.selected{outline:3px solid var(--text);outline-offset:3px}
 
 /* leftovers of older modules */
@@ -770,7 +771,7 @@ main .mfit-xp-progress .mfit-level-head>span{background:none!important;color:var
 main .mfit-cal-actions{margin:10px 0 0;padding:0;grid-column:1/-1}main .mfit-cal-actions button{width:100%;margin:0}
 main .recipe-title,main .recipe-card b.recipe-title{color:var(--text)}main .recipe-desc{color:var(--muted)}
 main div:has(>input,>select)+button,main div:has(>div>select)+button,main .muted:has(+button),main #mfit191MobilityDone,main #mfitFavoriteSearch{margin-top:10px}
-#themeColorName{background:none;padding:0;color:var(--muted);font-weight:500}
+#appAppearance label[for=themeColorPicker]{display:inline-block;margin-right:8px}#appAppearance .theme-picker-row{display:inline-block;background:none;padding:0;border-radius:0}#themeColorName{background:none;padding:0;color:var(--muted);font-weight:500}
 main .recipe-card{background:var(--surface2)!important;border:0}
 main .mfit-pro-symbol:empty{display:none}
 main .mfit-quick-meal-form,main .meal-quick-grid>div{background:none;padding:0;border:0}
