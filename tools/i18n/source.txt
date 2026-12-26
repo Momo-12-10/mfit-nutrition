@@ -6555,3 +6555,75 @@
 6555	Flexible training days	Flexible Trainingstage
 6556	Just say how often you train. Add rest days and work days freely.
 6557	Work day	Arbeitstag
+6558	Back up your entries and take them to any phone. MFit works without an account too.
+6559	Your account	Dein Konto
+6560	Set a new password	Neues Passwort festlegen
+6561	This phone holds data from another account
+6562	Your entries are backed up
+6563	Not backed up yet	Noch nicht gesichert
+6564	Last on {} at {}	Zuletzt am {} um {}
+6565	Back them up once so they don’t get lost.
+6566	Back up now	Jetzt sichern
+6567	Passwords	Passwörter
+6568	Sign-in password	Passwort zum Anmelden
+6569	Backup password	Passwort der Sicherung
+6570	Opens your entries on a new phone
+6571	You set it at your first backup
+6572	Why can’t I see my passwords?
+6573	From your backup	Aus deiner Sicherung
+6574	Sign out other devices	Andere Geräte abmelden
+6575	Lost your phone? Sign it out
+6576	Consent	Einwilligung
+6577	Saving to your account is allowed
+6578	Your entries stay here	Deine Einträge bleiben hier
+6579	Delete account	Konto löschen
+6580	Change password	Passwort ändern
+6581	Your current password	Dein jetziges Passwort
+6582	This only changes signing in. Your backup password stays the same.
+6583	Enter your current password first.
+6584	The new password needs at least 8 characters.
+6585	The new password is the same as the old one.
+6586	Your current password is wrong.
+6587	Your password is changed	Dein Passwort ist geändert
+6588	Forgot password	Passwort vergessen
+6589	No problem. You’ll get an email with a link where you set a new password.
+6590	Send link	Link schicken
+6591	Check the email address.	Prüfe die E-Mail-Adresse.
+6592	Check your inbox	Schau in dein Postfach
+6593	If there’s an account for	Gibt es ein Konto für
+6594	, the email is on its way.
+6595	Open the email on this phone and tap the link.
+6596	Set a new password.	Leg ein neues Passwort fest.
+6597	Sign in to MFit with it.	Melde dich damit in MFit an.
+6598	Nothing there? Check your spam folder and wait a few minutes.
+6599	Got it	Alles klar
+6600	Your passwords	Deine Passwörter
+6601	MFit doesn’t know your passwords. They’re stored in a form nobody can read back, not even us. That way nobody can steal them.
+6602	How to find them anyway	So findest du sie trotzdem
+6603	Open the Passwords app, or Settings → Passwords, and search for “momo-12-10.github.io”.
+6604	Open Chrome → Settings → Password Manager.
+6605	This works if you tapped “Save password” when signing in.
+6606	Back up entries	Einträge sichern
+6607	MFit saves all your entries in your account. This includes health data such as weight, food and training.
+6608	Everything is encrypted on your phone first. You can withdraw your consent at any time.
+6609	Sign out all other phones and computers? You stay signed in on this phone.
+6610	All other devices are signed out
+6611	Withdraw consent? MFit will no longer save anything to your account. To delete what’s already there, use “Delete account”.
+6612	Consent withdrawn	Einwilligung widerrufen
+6613	Change or forgot password	Passwort ändern oder vergessen
+6614	MFit can’t send emails to this address yet. Please use “Report a problem”.
+6615	Please change it through “Forgot password?”.
+6616	The link has expired. Get a new one.
+6617	Your details	Deine Angaben
+6618	About you	Über dich
+6619	Your everyday life	Dein Alltag
+6620	Save and work out goals	Speichern und Ziele berechnen
+6621	Set goals yourself	Ziele selbst festlegen
+6622	Save these goals	Diese Ziele speichern
+6623	kcal a day	kcal am Tag
+6624	More file tools	Weitere Datei-Werkzeuge
+6625	Technical info	Technische Infos
+6626	Dark	Dunkel
+6627	Same as phone	Wie das Handy
+6628	Easier account page	Einfacher anmelden
+6629	Account, passwords and backup on one clear page. With help if you forget your password.

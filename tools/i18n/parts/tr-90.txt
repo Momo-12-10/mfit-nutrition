@@ -29,3 +29,75 @@
 6555	Esnek antrenman günleri
 6556	Sadece ne sıklıkta çalıştığını söyle. Dinlenme ve iş günlerini serbestçe gir.
 6557	İş günü
+6558	Kayıtlarını yedekle ve her telefona taşı. MFit hesapsız da çalışır.
+6559	Hesabın
+6560	Yeni şifre belirle
+6561	Bu telefonda başka bir hesabın verileri var
+6562	Kayıtların yedeklendi
+6563	Henüz yedeklenmedi
+6564	Son yedek: {}, {}
+6565	Kaybolmamaları için bir kez yedekle.
+6566	Şimdi yedekle
+6567	Şifreler
+6568	Giriş şifresi
+6569	Yedek şifresi
+6570	Kayıtlarını yeni telefonda açar
+6571	İlk yedeklemede belirlersin
+6572	Şifrelerimi neden göremiyorum?
+6573	Yedeğinden
+6574	Diğer cihazlardan çık
+6575	Telefonun mu kayboldu? Oturumunu kapat
+6576	Onay
+6577	Hesaba kaydetmeye izin verildi
+6578	Kayıtların burada kalır
+6579	Hesabı sil
+6580	Şifreyi değiştir
+6581	Şu anki şifren
+6582	Bu yalnızca giriş içindir. Yedek şifresi aynı kalır.
+6583	Önce şu anki şifreni gir.
+6584	Yeni şifre en az 8 karakter olmalı.
+6585	Yeni şifre eskisiyle aynı.
+6586	Şu anki şifren yanlış.
+6587	Şifren değişti
+6588	Şifremi unuttum
+6589	Sorun değil. Yeni şifre belirleyebileceğin bağlantıyı içeren bir e-posta alacaksın.
+6590	Bağlantı gönder
+6591	E-posta adresini kontrol et.
+6592	Gelen kutuna bak
+6593	Şu adres için bir hesap varsa:
+6594	, e-posta yolda.
+6595	E-postayı bu telefonda aç ve bağlantıya dokun.
+6596	Yeni bir şifre belirle.
+6597	Onunla MFit’e giriş yap.
+6598	Gelmedi mi? Spam klasörüne bak ve birkaç dakika bekle.
+6599	Tamam
+6600	Şifrelerin
+6601	MFit şifrelerini bilmez. Kimsenin, bizim bile okuyamayacağımız biçimde saklanırlar. Böylece kimse çalamaz.
+6602	Yine de nasıl bulursun
+6603	Parolalar uygulamasını ya da Ayarlar → Parolalar’ı aç ve “momo-12-10.github.io” ara.
+6604	Chrome → Ayarlar → Şifre Yöneticisi’ni aç.
+6605	Giriş yaparken “Şifreyi kaydet”e dokunduysan işe yarar.
+6606	Kayıtları yedekle
+6607	MFit tüm kayıtlarını hesabına kaydeder. Kilo, yemek ve antrenman gibi sağlık verileri de buna dahildir.
+6608	Her şey önce telefonunda şifrelenir. Onayını istediğin zaman geri alabilirsin.
+6609	Diğer tüm telefon ve bilgisayarlardan çıkılsın mı? Bu telefonda oturumun açık kalır.
+6610	Diğer tüm cihazlardan çıkıldı
+6611	Onay geri alınsın mı? MFit artık hesabına bir şey kaydetmez. Oradakileri “Hesabı sil” ile silersin.
+6612	Onay geri alındı
+6613	Şifre değiştir veya unuttum
+6614	MFit bu adrese henüz e-posta gönderemiyor. Lütfen “Sorun bildir” ile haber ver.
+6615	Lütfen “Şifremi unuttum” ile değiştir.
+6616	Bağlantının süresi doldu. Yenisini iste.
+6617	Bilgilerin
+6618	Hakkında
+6619	Günlük hayatın
+6620	Kaydet ve hedefleri hesapla
+6621	Hedefleri kendin belirle
+6622	Bu hedefleri kaydet
+6623	günlük kcal
+6624	Diğer dosya araçları
+6625	Teknik bilgiler
+6626	Koyu
+6627	Telefondaki gibi
+6628	Daha kolay hesap
+6629	Hesap, şifreler ve yedek tek bir açık sayfada. Şifreni unutursan yardım da var.

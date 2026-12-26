@@ -29,3 +29,75 @@
 6555	Jours d’entraînement flexibles
 6556	Dis juste combien de fois tu t’entraînes. Ajoute repos et jours de travail librement.
 6557	Jour de travail
+6558	Sauvegarde tes données et retrouve-les sur tout téléphone. MFit marche aussi sans compte.
+6559	Ton compte
+6560	Choisir un nouveau mot de passe
+6561	Ce téléphone contient les données d’un autre compte
+6562	Tes données sont sauvegardées
+6563	Pas encore sauvegardé
+6564	Dernière fois : {} à {}
+6565	Sauvegarde-les une fois pour ne pas les perdre.
+6566	Sauvegarder
+6567	Mots de passe
+6568	Mot de passe de connexion
+6569	Mot de passe de sauvegarde
+6570	Ouvre tes données sur un nouveau téléphone
+6571	Tu le choisis à la première sauvegarde
+6572	Pourquoi je ne vois pas mes mots de passe ?
+6573	Depuis ta sauvegarde
+6574	Déconnecter les autres appareils
+6575	Téléphone perdu ? Déconnecte-le
+6576	Consentement
+6577	Enregistrement dans le compte autorisé
+6578	Tes données restent ici
+6579	Supprimer le compte
+6580	Changer le mot de passe
+6581	Ton mot de passe actuel
+6582	Cela ne change que la connexion. Le mot de passe de sauvegarde reste le même.
+6583	Saisis d’abord ton mot de passe actuel.
+6584	Le nouveau mot de passe doit avoir au moins 8 caractères.
+6585	Le nouveau mot de passe est identique à l’ancien.
+6586	Ton mot de passe actuel est incorrect.
+6587	Ton mot de passe est changé
+6588	Mot de passe oublié
+6589	Pas de souci. Tu recevras un e-mail avec un lien pour choisir un nouveau mot de passe.
+6590	Envoyer le lien
+6591	Vérifie l’adresse e-mail.
+6592	Regarde ta boîte mail
+6593	S’il existe un compte pour
+6594	, l’e-mail est en route.
+6595	Ouvre l’e-mail sur ce téléphone et touche le lien.
+6596	Choisis un nouveau mot de passe.
+6597	Connecte-toi à MFit avec.
+6598	Rien reçu ? Regarde dans les spams et attends quelques minutes.
+6599	Compris
+6600	Tes mots de passe
+6601	MFit ne connaît pas tes mots de passe. Ils sont stockés sous une forme que personne ne peut relire, même pas nous. Ainsi personne ne peut les voler.
+6602	Comment les retrouver
+6603	Ouvre l’app Mots de passe, ou Réglages → Mots de passe, et cherche « momo-12-10.github.io ».
+6604	Ouvre Chrome → Paramètres → Gestionnaire de mots de passe.
+6605	Cela marche si tu as touché « Enregistrer le mot de passe » à la connexion.
+6606	Sauvegarder les données
+6607	MFit enregistre toutes tes données dans ton compte. Cela comprend des données de santé comme le poids, l’alimentation et l’entraînement.
+6608	Tout est chiffré sur ton téléphone. Tu peux retirer ton consentement à tout moment.
+6609	Déconnecter tous les autres téléphones et ordinateurs ? Tu restes connecté sur celui-ci.
+6610	Tous les autres appareils sont déconnectés
+6611	Retirer ton consentement ? MFit n’enregistrera plus rien dans ton compte. Pour effacer ce qui s’y trouve, utilise « Supprimer le compte ».
+6612	Consentement retiré
+6613	Changer ou mot de passe oublié
+6614	MFit ne peut pas encore envoyer d’e-mails à cette adresse. Signale-le via « Signaler un problème ».
+6615	Change-le via « Mot de passe oublié ? ».
+6616	Le lien a expiré. Demandes-en un nouveau.
+6617	Tes infos
+6618	À propos de toi
+6619	Ton quotidien
+6620	Enregistrer et calculer
+6621	Fixer tes propres objectifs
+6622	Enregistrer ces objectifs
+6623	kcal par jour
+6624	Autres outils de fichiers
+6625	Infos techniques
+6626	Sombre
+6627	Comme le téléphone
+6628	Un compte plus simple
+6629	Compte, mots de passe et sauvegarde sur une page claire. Avec de l’aide si tu oublies ton mot de passe.

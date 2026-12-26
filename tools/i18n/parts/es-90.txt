@@ -29,3 +29,75 @@
 6555	Días de entreno flexibles
 6556	Di solo cuántas veces entrenas. Añade descansos y días de trabajo a tu gusto.
 6557	Día de trabajo
+6558	Guarda tus datos y llévalos a cualquier móvil. MFit funciona también sin cuenta.
+6559	Tu cuenta
+6560	Crear nueva contraseña
+6561	En este móvil hay datos de otra cuenta
+6562	Tus datos están guardados
+6563	Aún sin copia
+6564	Última vez: {} a las {}
+6565	Guárdalos una vez para no perderlos.
+6566	Guardar ahora
+6567	Contraseñas
+6568	Contraseña de acceso
+6569	Contraseña de la copia
+6570	Abre tus datos en un móvil nuevo
+6571	La eliges al guardar por primera vez
+6572	¿Por qué no veo mis contraseñas?
+6573	Desde tu copia
+6574	Cerrar sesión en otros dispositivos
+6575	¿Perdiste el móvil? Ciérrale la sesión
+6576	Consentimiento
+6577	Permites guardar en tu cuenta
+6578	Tus datos se quedan aquí
+6579	Eliminar cuenta
+6580	Cambiar contraseña
+6581	Tu contraseña actual
+6582	Solo cambia el acceso. La contraseña de la copia sigue igual.
+6583	Escribe primero tu contraseña actual.
+6584	La nueva contraseña necesita al menos 8 caracteres.
+6585	La nueva contraseña es igual a la anterior.
+6586	Tu contraseña actual no es correcta.
+6587	Contraseña cambiada
+6588	Contraseña olvidada
+6589	No pasa nada. Recibirás un correo con un enlace para crear una nueva contraseña.
+6590	Enviar enlace
+6591	Revisa el correo electrónico.
+6592	Mira tu correo
+6593	Si existe una cuenta para
+6594	, el correo está en camino.
+6595	Abre el correo en este móvil y toca el enlace.
+6596	Crea una nueva contraseña.
+6597	Inicia sesión en MFit con ella.
+6598	¿No llega? Mira en spam y espera unos minutos.
+6599	Entendido
+6600	Tus contraseñas
+6601	MFit no conoce tus contraseñas. Se guardan de forma que nadie puede leerlas, ni nosotros. Así nadie puede robarlas.
+6602	Cómo encontrarlas
+6603	Abre la app Contraseñas o Ajustes → Contraseñas y busca «momo-12-10.github.io».
+6604	Abre Chrome → Ajustes → Gestor de contraseñas.
+6605	Funciona si tocaste «Guardar contraseña» al iniciar sesión.
+6606	Guardar datos
+6607	MFit guarda todos tus datos en tu cuenta. Incluye datos de salud como peso, comida y entrenos.
+6608	Todo se cifra ya en tu móvil. Puedes retirar tu consentimiento cuando quieras.
+6609	¿Cerrar sesión en todos los demás móviles y ordenadores? En este móvil sigues conectado.
+6610	Sesión cerrada en los demás dispositivos
+6611	¿Retirar el consentimiento? MFit ya no guardará nada en tu cuenta. Lo que ya está allí se borra con «Eliminar cuenta».
+6612	Consentimiento retirado
+6613	Cambiar u olvidé la contraseña
+6614	MFit aún no puede enviar correos a esta dirección. Avísanos con «Informar de un problema».
+6615	Cámbiala con «¿Olvidaste la contraseña?».
+6616	El enlace ha caducado. Pide uno nuevo.
+6617	Tus datos personales
+6618	Sobre ti
+6619	Tu día a día
+6620	Guardar y calcular metas
+6621	Elegir tus propias metas
+6622	Guardar estas metas
+6623	kcal al día
+6624	Más herramientas de archivos
+6625	Información técnica
+6626	Oscuro
+6627	Como el móvil
+6628	Cuenta más sencilla
+6629	Cuenta, contraseñas y copia en una página clara. Con ayuda si olvidas la contraseña.
