@@ -187,3 +187,16 @@
 6713	pierdes claramente fuerza al entrenar
 6714	Al definir, van bien de {} a {} g al día. Más apenas aporta. Si tienes una enfermedad renal, consulta antes a tu médico.
 6715	Pierde grasa poco a poco y conserva el músculo, con día de ejemplo y control del ritmo.
+6716	Pierde grasa poco a poco y conserva el músculo, con tu propio objetivo de calorías y un día de ejemplo.
+6717	Huevos con pan y fiambre de pavo
+6718	Avena con proteína en polvo
+6719	Manzana y almendras
+6720	Batido de proteína con plátano
+6721	Pan con atún
+6722	Requesón con frutos rojos
+6723	Tu objetivo de calorías
+6724	No se puede bajar más. Por debajo perderías más músculo que grasa.
+6725	Es un déficit grande. Vigila tu sueño, energía y fuerza, y hazlo 12 semanas como máximo.
+6726	Para mantenerte necesitas unas {} kcal.
+6727	Sin quark ni skyr
+6728	Con proteína en polvo

@@ -6293,5 +6293,18 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.ru={
 "du schlecht schläfst":"ты плохо спишь",
 "du im Training klar schwächer wirst":"ты заметно слабеешь на тренировках",
 "Beim Cut sind {} bis {} g am Tag gut. Mehr bringt kaum etwas. Bei einer Nierenkrankheit frag zuerst deinen Arzt.":"На сушке хватает от {} до {} г в день. Больше почти ничего не даёт. При болезни почек сначала спроси врача.",
-"Langsam Fett verlieren und die Muskeln behalten, mit Beispieltag und Blick aufs Tempo.":"Медленно сбрасывай жир и сохраняй мышцы: пример дня и контроль темпа."
+"Langsam Fett verlieren und die Muskeln behalten, mit Beispieltag und Blick aufs Tempo.":"Медленно сбрасывай жир и сохраняй мышцы: пример дня и контроль темпа.",
+"Langsam Fett verlieren und die Muskeln behalten, mit eigenem Kalorien-Ziel und Beispieltag.":"Медленно сбрасывай жир и сохраняй мышцы: своя цель по калориям и пример дня.",
+"Eier mit Brot und Putenschinken":"Яйца с хлебом и ветчиной из индейки",
+"Haferflocken mit Proteinpulver":"Овсянка с протеином",
+"Apfel und Mandeln":"Яблоко и миндаль",
+"Proteinshake mit Banane":"Протеиновый коктейль с бананом",
+"Brot mit Thunfisch":"Хлеб с тунцом",
+"Hüttenkäse mit Beeren":"Зернёный творог с ягодами",
+"Dein Kalorien-Ziel":"Твоя цель по калориям",
+"Weniger geht hier nicht. Darunter verlierst du eher Muskeln als Fett.":"Ниже нельзя. Иначе уйдут скорее мышцы, чем жир.",
+"Das ist ein großes Minus. Achte auf Schlaf, Energie und Kraft, und mach es höchstens 12 Wochen.":"Это большой дефицит. Следи за сном, энергией и силой, и не дольше 12 недель.",
+"Zum Halten brauchst du etwa {} kcal.":"Для поддержания нужно около {} ккал.",
+"Ohne Topfen und Skyr":"Без творога и скира",
+"Mit Proteinpulver":"С протеином"
 };

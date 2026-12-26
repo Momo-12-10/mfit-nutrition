@@ -187,3 +187,16 @@
 6713	antrenmanda belirgin şekilde güç kaybediyorsan
 6714	Definasyonda günde {} ila {} g iyidir. Fazlası pek bir şey katmaz. Böbrek hastalığın varsa önce doktoruna sor.
 6715	Yavaşça yağ ver, kaslarını koru: örnek gün ve tempo takibiyle.
+6716	Yavaşça yağ ver, kaslarını koru: kendi kalori hedefin ve örnek günle.
+6717	Ekmek ve hindi jambonlu yumurta
+6718	Protein tozlu yulaf
+6719	Elma ve badem
+6720	Muzlu protein shake
+6721	Ton balıklı ekmek
+6722	Meyveli taneli peynir
+6723	Kalori hedefin
+6724	Daha aşağısı olmaz. Altında yağdan çok kas kaybedersin.
+6725	Bu büyük bir açık. Uykuna, enerjine ve gücüne dikkat et, en fazla 12 hafta yap.
+6726	Kilonu korumak için yaklaşık {} kcal gerekir.
+6727	Lor ve skyr yok
+6728	Protein tozuyla

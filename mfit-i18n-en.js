@@ -6296,5 +6296,18 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.en={
 "du schlecht schläfst":"you sleep badly",
 "du im Training klar schwächer wirst":"you’re clearly getting weaker in training",
 "Beim Cut sind {} bis {} g am Tag gut. Mehr bringt kaum etwas. Bei einer Nierenkrankheit frag zuerst deinen Arzt.":"During a cut, {} to {} g a day is good. More adds very little. If you have kidney disease, ask your doctor first.",
-"Langsam Fett verlieren und die Muskeln behalten, mit Beispieltag und Blick aufs Tempo.":"Lose fat slowly and keep your muscle, with an example day and an eye on the pace."
+"Langsam Fett verlieren und die Muskeln behalten, mit Beispieltag und Blick aufs Tempo.":"Lose fat slowly and keep your muscle, with an example day and an eye on the pace.",
+"Langsam Fett verlieren und die Muskeln behalten, mit eigenem Kalorien-Ziel und Beispieltag.":"Lose fat slowly and keep your muscle, with your own calorie goal and an example day.",
+"Eier mit Brot und Putenschinken":"Eggs with bread and turkey ham",
+"Haferflocken mit Proteinpulver":"Oats with protein powder",
+"Apfel und Mandeln":"Apple and almonds",
+"Proteinshake mit Banane":"Protein shake with banana",
+"Brot mit Thunfisch":"Bread with tuna",
+"Hüttenkäse mit Beeren":"Cottage cheese with berries",
+"Dein Kalorien-Ziel":"Your calorie goal",
+"Weniger geht hier nicht. Darunter verlierst du eher Muskeln als Fett.":"This is the lowest setting. Below it you’d lose muscle rather than fat.",
+"Das ist ein großes Minus. Achte auf Schlaf, Energie und Kraft, und mach es höchstens 12 Wochen.":"That’s a big deficit. Watch your sleep, energy and strength, and do it for 12 weeks at most.",
+"Zum Halten brauchst du etwa {} kcal.":"You need about {} kcal to maintain.",
+"Ohne Topfen und Skyr":"No quark or skyr",
+"Mit Proteinpulver":"With protein powder"
 };

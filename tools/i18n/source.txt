@@ -6713,3 +6713,16 @@
 6713	you’re clearly getting weaker in training
 6714	During a cut, {} to {} g a day is good. More adds very little. If you have kidney disease, ask your doctor first.
 6715	Lose fat slowly and keep your muscle, with an example day and an eye on the pace.
+6716	Lose fat slowly and keep your muscle, with your own calorie goal and an example day.
+6717	Eggs with bread and turkey ham
+6718	Oats with protein powder	Haferflocken mit Proteinpulver
+6719	Apple and almonds	Apfel und Mandeln
+6720	Protein shake with banana	Proteinshake mit Banane
+6721	Bread with tuna	Brot mit Thunfisch
+6722	Cottage cheese with berries
+6723	Your calorie goal	Dein Kalorien-Ziel
+6724	This is the lowest setting. Below it you’d lose muscle rather than fat.
+6725	That’s a big deficit. Watch your sleep, energy and strength, and do it for 12 weeks at most.
+6726	You need about {} kcal to maintain.
+6727	No quark or skyr	Ohne Topfen und Skyr
+6728	With protein powder	Mit Proteinpulver
