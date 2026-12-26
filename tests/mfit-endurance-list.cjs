@@ -1,0 +1,16 @@
+// every endurance session can be reached and deleted
+const {chromium}=require('playwright');const http=require('http'),fs=require('fs'),path=require('path'),assert=require('assert');const root=path.join(__dirname,'..'),mime={'.html':'text/html','.js':'text/javascript','.css':'text/css','.svg':'image/svg+xml','.woff2':'font/woff2','.webp':'image/webp'};
+const V=fs.readFileSync(root+'/index.html','utf8').match(/mfit-version" content="(\d+)"/)[1];
+const srv=http.createServer((q,r)=>{let p=decodeURIComponent(new URL(q.url,'http://x').pathname);if(p==='/')p='/index.html';fs.readFile(root+p,(e,b)=>{if(e){r.writeHead(404);return r.end()}r.writeHead(200,{'Content-Type':mime[path.extname(p)]||'application/octet-stream'});r.end(b)})});
+(async()=>{await new Promise(r=>srv.listen(0,r));const b=await chromium.launch({executablePath:process.env.CHROME_PATH||undefined}),errors=[];
+const open=async(seed={},time)=>{const c=await b.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true,serviceWorkers:'block',reducedMotion:'reduce',timezoneId:'Europe/Vienna'});await c.route('https://**/*',r=>r.abort());const p=await c.newPage();p.on('pageerror',e=>errors.push(e.message));p.on('dialog',d=>d.accept());if(time)await p.clock.install({time:new Date(time)});
+ await p.addInitScript(s=>{if(!localStorage.t){localStorage.t='1';Object.entries(s).forEach(([k,v])=>localStorage.setItem(k,v));}},{mfit_legal_acceptance_v1:JSON.stringify({version:'1.0',terms:true,privacyAcknowledged:true}),mfit_setup_done:'1',mfit_seen_version:V,mfit_language:'de',...seed});await p.goto('http://127.0.0.1:'+srv.address().port+'/');await p.waitForFunction(()=>window.mfitLean&&window.mfitUI&&document.querySelector('.m2-hello'));return p;};
+const ls=(p,k)=>p.evaluate(k=>JSON.parse(localStorage.getItem(k)||'null'),k),toast=p=>p.textContent('#m2Toast'),go=(p,...a)=>p.evaluate(a=>mfit194Navigate(...a),a);
+try{
+const J=JSON.stringify,Y=new Date().getFullYear(),L=Array.from({length:63},(_,i)=>({id:1000+i,date:new Date(Date.UTC(Y-2,0,1+i*9)).toISOString().slice(0,10),sport:'Laufen',min:20+i,km:5})),n=(p,k)=>p.waitForFunction(k=>document.querySelectorAll('#m2Endurance [data-delend]').length===k,k);
+let p=await open({mfit_endurance_v210:J(L)});await go(p,'progress','endurance');await n(p,20);await p.click('[data-emore]');await n(p,60);await p.click('[data-emore]');await n(p,63);await p.waitForFunction(()=>!document.querySelector('[data-emore]'));
+/* the oldest one: shows its year, can be deleted and comes back */
+assert.match(await p.locator('#m2Endurance .m2-entry').last().textContent(),new RegExp(String(Y-2)));await p.click('[data-delend="1000"]');await n(p,62);assert.equal((await ls(p,'mfit_endurance_v210')).length,62);assert.match(await toast(p),/Einheit gelöscht/);await p.click('#m2Toast button');await n(p,63);assert.ok((await ls(p,'mfit_endurance_v210')).some(x=>x.id===1000));await p.context().close();
+p=await open({mfit_endurance_v210:J(L.slice(0,5))});await go(p,'progress','endurance');await n(p,5);assert.equal(await p.locator('[data-emore]').count(),0);
+assert.deepEqual(errors,[]);console.log('endurance list ok');
+}finally{await b.close();srv.close();}})().catch(e=>{console.error(e);process.exit(1)});
