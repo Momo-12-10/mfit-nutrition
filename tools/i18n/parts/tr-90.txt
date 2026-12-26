@@ -283,3 +283,33 @@
 6809	ve {} tane daha
 6810	Pakette lif değeri yoksa alanı boş bırak.
 6811	Bugün en az {} / {} g lif aldın. Bazı ürünlerde bilgi yok, yani daha fazla olabilir. Tam buğday ekmeği, yulaf, mercimek, çilekgiller ve sebzelerde bol bulunur.
+6812	Yemediklerim
+6813	Tüm öneriler, tarifler ve planlar için geçerli. Yine her şeyi kaydedebilirsin.
+6814	Beslenme şeklim
+6815	Çıkardıklarım
+6816	Tek tek yiyecekler
+6817	örn. lor veya mantar
+6818	Yemediğin yiyecek
+6819	Alerjin varsa:
+6820	Her zaman pakete bak. MFit her içeriği bilmez, eser miktarları hiç bilmez.
+6821	Seçimin yalnızca bu telefonda kalır. Yedeğe ve hesabına girmez.
+6822	Hepsini sıfırla
+6823	En az 2 harf gir.
+6824	60’tan fazla yiyecek eklenemez.
+6825	“Yemediklerim” listende.
+6826	Şu anda uygun fikir yok. Aşağıda kendi tabağını hazırla.
+6827	Listene uyan yemek yok.
+6828	Bazı öğünler için listene uyan bir şey yok. Onları kendin hazırla.
+6829	Et
+6830	Gluten
+6831	Soya yoğurtlu ve çilekgilli yulaf
+6832	Muzlu pirinç patlağı
+6833	Pilavlı fasulye
+6834	Humuslu ekmek
+6835	Muz ve kabak çekirdeği
+6836	Çilekgilli soya yoğurdu
+6837	Biberli nohut
+6838	Patatesli mercimek
+6839	Fasulyeli ve mısırlı pilav
+6840	Avokadolu pirinç patlağı
+6841	Elma ve kabak çekirdeği

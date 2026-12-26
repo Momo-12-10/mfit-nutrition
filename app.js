@@ -222,7 +222,7 @@ function generateMealWeek(){
  try{
   const f=$('mealPlanFocus')?.value||'balanced',n=Math.min(4,Math.max(2,Number($('mealPlanMeals')?.value)||3)),excluded=selectedMealExclusions();
   const custom=($('mealPlanAvoidCustom')?.value||'').toLowerCase().split(',').map(x=>x.trim()).filter(Boolean).flatMap(x=>{const d=String(window.mfitDe?.(x)??x).toLowerCase();return d===x?[x]:[x,d];});
-  let pool=weekMeals.filter(x=>Array.isArray(x.focus)&&(f==='cut'?x.focus.includes('protein')&&!x.focus.includes('energy'):x.focus.includes(f))&&mealAllowed(x,excluded,custom));
+  let pool=weekMeals.filter(x=>Array.isArray(x.focus)&&(f==='cut'?x.focus.includes('protein')&&!x.focus.includes('energy'):x.focus.includes(f))&&mealAllowed(x,excluded,custom)&&(window.mfitDiet?.mealOk(x)??true));
   if(!pool.length){if(output)output.innerHTML='<div class="notice">Mit diesen Ausschlüssen gibt es gerade keine passenden Gerichte. Entferne einzelne Ausschlüsse oder wähle einen anderen Schwerpunkt.</div>';if(addButton)addButton.disabled=true;mealWeekData=[];return;}
   const amount=Number($('mealBudgetAmount')?.value)||0,period=$('mealBudgetPeriod')?.value||'day';
   const cost=meal=>{try{return mealRecipeCost(meal)||0;}catch(e){return 0;}};

@@ -283,3 +283,33 @@
 6809	et {} autres
 6810	Si le paquet n’indique pas les fibres, laisse le champ vide.
 6811	Aujourd’hui, tu en es à au moins {} g de fibres sur {}. Certains produits ne l’indiquent pas, ce peut donc être plus. Le pain complet, l’avoine, les lentilles, les baies et les légumes en contiennent beaucoup.
+6812	Ce que je ne mange pas
+6813	Vaut pour toutes les idées, recettes et plans. Tu peux toujours tout noter.
+6814	Ma façon de manger
+6815	Ce que j’évite
+6816	Aliments précis
+6817	p. ex. fromage blanc ou champignons
+6818	Aliment que tu ne manges pas
+6819	En cas d’allergie :
+6820	Vérifie toujours l’emballage. MFit ne connaît pas tous les ingrédients ni les traces.
+6821	Ton choix reste uniquement sur ce téléphone. Il ne va ni dans la sauvegarde ni dans ton compte.
+6822	Tout réinitialiser
+6823	Saisis au moins 2 lettres.
+6824	Pas plus de 60 aliments.
+6825	Dans ta liste « Ce que je ne mange pas ».
+6826	Aucune idée ne convient pour l’instant. Compose ton assiette ci-dessous.
+6827	Aucun plat ne correspond à ta liste.
+6828	Pour certains repas, rien ne correspond à ta liste. Compose-les toi-même.
+6829	Viande
+6830	Gluten
+6831	Avoine, yaourt de soja et baies
+6832	Galettes de riz à la banane
+6833	Haricots et riz
+6834	Pain et houmous
+6835	Banane et graines de courge
+6836	Yaourt de soja et baies
+6837	Pois chiches et poivron
+6838	Lentilles et pommes de terre
+6839	Riz, haricots et maïs
+6840	Galettes de riz à l’avocat
+6841	Pomme et graines de courge

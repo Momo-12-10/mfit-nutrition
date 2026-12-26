@@ -283,3 +283,33 @@
 6809	y {} más
 6810	Si el paquete no indica la fibra, deja el campo vacío.
 6811	Hoy llevas al menos {} de {} g de fibra. Algunos productos no la indican, así que puede ser más. El pan integral, la avena, las lentejas, los frutos rojos y las verduras tienen mucha.
+6812	Lo que no como
+6813	Vale para todas las sugerencias, recetas y planes. Puedes seguir registrando todo.
+6814	Así como
+6815	Lo que evito
+6816	Alimentos sueltos
+6817	p. ej. quark o setas
+6818	Alimento que no comes
+6819	Si tienes alergia:
+6820	Mira siempre el envase. MFit no conoce todos los ingredientes ni las trazas.
+6821	Tu selección se queda solo en este móvil. No entra en la copia de seguridad ni en tu cuenta.
+6822	Restablecer todo
+6823	Introduce al menos 2 letras.
+6824	No se pueden añadir más de 60 alimentos.
+6825	Está en tu lista «Lo que no como».
+6826	Ahora no encaja ninguna idea. Crea tu propio plato abajo.
+6827	Ningún plato encaja con tu lista.
+6828	Para algunas comidas nada encaja con tu lista. Prepáralas tú mismo.
+6829	Carne
+6830	Gluten
+6831	Avena con yogur de soja y frutos rojos
+6832	Tortitas de arroz con plátano
+6833	Alubias con arroz
+6834	Pan con hummus
+6835	Plátano y semillas de calabaza
+6836	Yogur de soja con frutos rojos
+6837	Garbanzos con pimiento
+6838	Lentejas con patatas
+6839	Arroz con alubias y maíz
+6840	Tortitas de arroz con aguacate
+6841	Manzana y semillas de calabaza

@@ -1235,7 +1235,7 @@ function scoreKey(key,terms){
 }
 const synOf=t=>SYN[t]||(t.length>4?SYN[Object.keys(SYN).find(k=>k.length>4&&dist(t,k,t.length>7?2:1)<=(t.length>7?2:1))]:null);
 const terms=q=>norm(q).split(' ').filter(Boolean).map(t=>{const s=synOf(t);return s&&s!==t?[t,...s.split(' ')]:[t];});
-window.mfitFoods={list:foods,cats,norm,
+window.mfitFoods={list:foods,cats,norm,syn:synOf,
  search(q,limit=40,extra=[]){const t=terms(q);if(!t.length)return [];const L=window.mfitLang?.()||'de',alt=f=>{if(L==='de')return 0;if(!f.tk||f.tl!==L){Object.defineProperty(f,'tk',{value:norm(window.mfitTr(f.name)),configurable:true});Object.defineProperty(f,'tl',{value:L,configurable:true});}return scoreKey(f.tk,t);};
   return [...extra,...foods].map(f=>{const s=Math.max(scoreKey(f.key||norm(f.name),t),alt(f));return [s>0?s+(f.boost||0):0,f];}).filter(x=>x[0]>0).sort((a,b)=>b[0]-a[0]).slice(0,limit).map(x=>x[1]);}};
 })();

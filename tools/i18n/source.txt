@@ -6808,3 +6808,33 @@
 6809	and {} more	und {} weitere
 6810	If the pack gives no fibre value, leave the field empty.
 6811	Today you’re at {} of {} g of fibre or more. Some products don’t list it, so it can be higher. Wholegrain bread, oats, lentils, berries and vegetables have plenty.
+6812	What I don’t eat	Was ich nicht esse
+6813	Applies to all suggestions, recipes and plans. You can still log anything.
+6814	How I eat	So esse ich
+6815	I leave out	Das lasse ich weg
+6816	Single foods	Einzelne Lebensmittel
+6817	e.g. quark or mushrooms	z. B. Topfen oder Pilze
+6818	Food you don’t eat	Lebensmittel, das du nicht isst
+6819	If you have an allergy:	Bei einer Allergie:
+6820	Always check the pack. MFit does not know every ingredient or any traces.
+6821	Your choice stays on this phone only. It is not in the backup and not in your account.
+6822	Reset all	Alles zurücksetzen
+6823	Please enter at least 2 letters.
+6824	More than 60 foods are not possible.
+6825	On your list “What I don’t eat”.
+6826	No idea fits right now. Build your own plate below.
+6827	No dish fits your list.	Kein Gericht passt zu deiner Liste.
+6828	For some meals nothing fits your list. Put them together yourself.
+6829	Meat	Fleisch
+6830	Gluten
+6831	Oats with soy yogurt and berries
+6832	Rice cakes with banana	Reiswaffeln mit Banane
+6833	Beans with rice	Bohnen mit Reis
+6834	Bread with hummus	Brot mit Hummus
+6835	Banana and pumpkin seeds	Banane und Kürbiskerne
+6836	Soy yogurt with berries	Sojajoghurt mit Beeren
+6837	Chickpeas with bell pepper
+6838	Lentils with potatoes	Linsen mit Erdäpfeln
+6839	Rice with beans and corn	Reis mit Bohnen und Mais
+6840	Rice cakes with avocado	Reiswaffeln mit Avocado
+6841	Apple and pumpkin seeds	Apfel und Kürbiskerne
