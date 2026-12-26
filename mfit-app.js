@@ -30,7 +30,7 @@ const ico=n=>'<svg viewBox="0 0 24 24" aria-hidden="true">'+I[n]+'</svg>';
 let toastTimer;
 function toast(text,action){
  let t=$('m2Toast');if(!t){t=document.createElement('div');t.id='m2Toast';t.setAttribute('role','status');document.body.appendChild(t);}
- t.textContent=text;t.classList.toggle('act',!!action);if(action){const b=document.createElement('button');b.type='button';b.textContent=action.label;b.onclick=()=>{t.classList.remove('on');action.run();};t.appendChild(b);}t.classList.add('on');clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove('on'),action?5500:2600);
+ t.textContent=text;t.classList.toggle('act',!!action);if(action){const b=document.createElement('button');b.type='button';b.textContent=action.label;b.onclick=()=>{t.classList.remove('on');action.run();};t.appendChild(b);}t.classList.add('on');clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove('on'),action?5500:Math.min(7000,Math.max(2600,text.length*60)));
 }
 let lastFocus=null;
 function sheet(title,html,opts={}){
@@ -333,7 +333,7 @@ function installSheet(){
 }
 const installCard=()=>standalone||localStorage.getItem('mfit_install_hint_v220')?'':'<section class="m2-install"><span><b>MFit als App nutzen</b><small>Vollbild, ohne Browserleiste</small></span><button type="button" data-act="install">Installieren</button><button type="button" class="m2-icon ghost" data-act="noinstall" aria-label="Hinweis ausblenden">'+ico('x')+'</button></section>';
 // Android-Zurücktaste schließt zuerst offene Fenster statt die App
-if(/android/i.test(navigator.userAgent)){history.pushState({m:1},'');window.addEventListener('popstate',()=>{const food=$('m2FoodSheet')?.classList.contains('on'),ses=document.querySelector('.m2-session.on');if($('m2Sheet')||food)closeSheet();else if(ses)ses.querySelector('[data-a=min]')?.click();else if(main!=='today')window.mfit194Navigate('today','');else return;history.pushState({m:1},'');});}
+if(/android/i.test(navigator.userAgent)){history.pushState({m:1},'');window.addEventListener('popstate',()=>{if(mfitAskDone){history.pushState({m:1},'');mfitAskDone(false);return;}const food=$('m2FoodSheet')?.classList.contains('on'),ses=document.querySelector('.m2-session.on');if($('m2Sheet')||food)closeSheet();else if(ses)ses.querySelector('[data-a=min]')?.click();else if(main!=='today')window.mfit194Navigate('today','');else return;history.pushState({m:1},'');});}
 
 const acts={
  install:installSheet,noinstall:()=>{localStorage.setItem('mfit_install_hint_v220','1');renderToday()},
