@@ -277,138 +277,173 @@
 6803	300 kcal de moins par jour. Repas, idées, recettes et plan de la semaine s’y adaptent.
 6804	Scan plus rapide
 6805	Scanne, choisis la quantité, c’est fait. Crée un produit inconnu une fois, ensuite MFit le connaît.
-6806	non indiqué
-6807	Non indiqué
-6808	Ces produits n’indiquent pas de valeur. Ta quantité réelle peut être plus élevée.
-6809	et {} autres
-6810	Si le paquet n’indique pas les fibres, laisse le champ vide.
-6811	Aujourd’hui, tu en es à au moins {} g de fibres sur {}. Certains produits ne l’indiquent pas, ce peut donc être plus. Le pain complet, l’avoine, les lentilles, les baies et les légumes en contiennent beaucoup.
-6812	Ce que je ne mange pas
-6813	Vaut pour toutes les idées, recettes et plans. Tu peux toujours tout noter.
-6814	Ma façon de manger
-6815	Ce que j’évite
-6816	Aliments précis
-6817	p. ex. fromage blanc ou champignons
-6818	Aliment que tu ne manges pas
-6819	En cas d’allergie :
-6820	Vérifie toujours l’emballage. MFit ne connaît pas tous les ingrédients ni les traces.
-6821	Ton choix reste uniquement sur ce téléphone. Il ne va ni dans la sauvegarde ni dans ton compte.
-6822	Tout réinitialiser
-6823	Saisis au moins 2 lettres.
-6824	Pas plus de 60 aliments.
-6825	Dans ta liste « Ce que je ne mange pas ».
-6826	Aucune idée ne convient pour l’instant. Compose ton assiette ci-dessous.
-6827	Aucun plat ne correspond à ta liste.
-6828	Pour certains repas, rien ne correspond à ta liste. Compose-les toi-même.
-6829	Viande
-6830	Gluten
-6831	Avoine, yaourt de soja et baies
-6832	Galettes de riz à la banane
-6833	Haricots et riz
-6834	Pain et houmous
-6835	Banane et graines de courge
-6836	Yaourt de soja et baies
-6837	Pois chiches et poivron
-6838	Lentilles et pommes de terre
-6839	Riz, haricots et maïs
-6840	Galettes de riz à l’avocat
-6841	Pomme et graines de courge
-6842	Que me manque-t-il ?
-6843	Fibres aujourd’hui
-6844	sur {} g
-6845	C’est bon pour aujourd’hui. Mange ce qui te fait envie.
-6846	Rien n’est encore noté aujourd’hui. Voici de bonnes idées pour commencer.
-6847	Il te manque environ
-6848	Un produit n’indique pas la valeur. Tu en as peut-être déjà mangé plus.
-6849	{} produits n’indiquent pas la valeur. Tu en as peut-être déjà mangé plus.
-6850	Ce qui t’aide maintenant
-6851	Aucune suggestion ne correspond à ta liste.
-6852	Tu n’as pas à tout faire aujourd’hui. Augmente doucement et bois assez.
-6853	Modifier l’objectif et en savoir plus
-6854	C’est un repère d’après tes entrées, pas un avis médical.
-6855	Ćevapčići
-6856	Viande et charcuterie
-6857	Poisson et fruits de mer
-6858	Plats préparés
-6859	Va aussi ici
-6860	Ta marque n’y est pas ? Scanne le code-barres et MFit la connaîtra.
-6861	Vitamines et minéraux
-6862	Moyenne des 7 derniers jours
-6863	Moyenne par jour
-6864	{} jours sur 7 comptés
-6865	Aucun jour compté pour l'instant
-6866	Note tes repas pendant au moins 3 jours. Tu verras alors ce que tu peux augmenter.
-6867	À augmenter un peu
-6868	C'est bien. Tu manges varié.
-6869	Vitamines
-6870	Minéraux
-6871	Vitamine A
-6872	Vitamine K
-6873	Vitamine B1
-6874	Vitamine B2
-6875	Niacine
-6876	Folates
-6877	Valeur repère atteinte
-6878	Juste en dessous
-6879	Plutôt peu
-6880	Certaines valeurs manquent
-6881	Trop peu de valeurs
-6882	Repère {} mg
-6883	Repère {} µg
-6884	Indique ton âge et ton sexe dans le profil. MFit t'affichera alors aussi les valeurs repères.
-6885	MFit n'affiche pas de valeurs repères avant 15 ans. Mange varié et régulièrement, cela suffit le plus souvent.
-6886	Pendant la grossesse et l'allaitement, d'autres valeurs s'appliquent. MFit n'affiche donc pas de repères. Demande à ta médecin ou à ta sage-femme.
-6887	C'est une estimation d'après tes entrées, pas un avis médical. Seule une prise de sang montre s'il te manque vraiment quelque chose.
-6888	Normal
-6889	Beaucoup de sport
-6890	Les valeurs repères restent les mêmes. Certaines s'accompagnent de conseils pour le sport. Après un long entraînement où tu as beaucoup transpiré, un repas normal avec un peu de sel et assez d'eau aide.
-6891	Enceinte ou allaitante
-6892	Reste uniquement sur ce téléphone
-6893	Seuls comptent les jours où tu as noté au moins la moitié de tes calories.
-6894	Les produits de marque n'indiquent presque jamais les vitamines. Ils sont marqués « non indiqué ». Avec ≥, ta quantité réelle est sans doute plus élevée.
-6895	Nutriments : Bundeslebensmittelschlüssel 4.0, Max Rubner-Institut 2025, CC BY 4.0, adapté. Valeurs repères : DGE/ÖGE 2025.
-6896	En moyenne, tu atteins la valeur repère.
-6897	En moyenne, tu es juste en dessous de la valeur repère.
-6898	Tes entrées en contiennent plutôt peu. Ces aliments t'aident.
-6899	La valeur manque pour certains aliments. MFit ne peut donc pas le dire avec certitude.
-6900	La valeur manque pour trop d'aliments. MFit n'affiche donc rien ici.
-6901	‹ Toutes les valeurs
-6902	Après la ménopause, c'est 14 mg, sans règles 11 mg.
-6903	Tes principales sources
-6904	Impossible de charger les nutriments. Vérifie ta connexion.
-6905	Pour les yeux, la peau et les défenses.
-6906	Avec un peu d'huile ou de beurre, tu l'absorbes mieux à partir des carottes et des épinards.
-6907	Pour les os et les muscles.
-6908	Ton corps la fabrique surtout lui-même quand le soleil touche la peau. Presque personne n'atteint la valeur repère avec la seule alimentation. Elle vaut pour les périodes sans aucun soleil.
-6909	Protège tes cellules.
-6910	Pour la coagulation et les os.
-6911	Tu prends des anticoagulants ? Ne change alors ton alimentation qu'après en avoir parlé avec ta ou ton médecin.
-6912	Aide ton corps à tirer de l'énergie des aliments.
-6913	Pour les nerfs et l'utilisation des protéines.
-6914	Pour la formation du sang et de nouvelles cellules.
-6915	Une partie se perd lors d'une longue cuisson.
-6916	Pour le sang et les nerfs.
-6917	Elle se trouve presque uniquement dans les aliments d'origine animale. Si tu manges végan, parles-en à ta ou ton médecin.
-6918	Pour les défenses. Aide aussi à absorber le fer des végétaux.
-6919	Une partie se perd à la cuisson. Les fumeurs en ont besoin de plus.
-6920	Pour les os et les dents.
-6921	Certaines eaux minérales contiennent beaucoup de calcium. Regarde l'étiquette.
-6922	Pour les muscles et les nerfs.
-6923	Transporte l'oxygène dans ton corps.
-6924	Des fruits ou légumes riches en vitamine C aident pour le fer des végétaux.
-6925	Pour les défenses et la cicatrisation.
-6926	Le besoin dépend de l'alimentation : avec beaucoup de céréales complètes et de légumineuses, le corps absorbe moins de zinc.
-6927	Pour les muscles, le cœur et la tension.
-6928	En cas de maladie rénale, d'autres valeurs s'appliquent. Demande alors à ta ou ton médecin.
-6929	Pour la thyroïde.
-6930	MFit ne peut pas compter le sel iodé. Ta quantité réelle est donc souvent plus élevée.
-6931	Fais-y attention surtout si tu fais beaucoup d'endurance, un régime ou si tu manges peu varié.
-6932	Fais-y attention surtout pendant un régime ou si tu manges peu varié.
-6933	Si tu t'entraînes beaucoup en intérieur, ta peau voit peu le soleil.
-6934	Plus tu dépenses d'énergie, plus tu en as besoin. Avec de plus grandes portions, cela vient souvent tout seul.
-6935	Tes entrées en contiennent plutôt peu.
-6936	Vient surtout du soleil
-6937	Sel iodé non compté
-6938	≥ {} mg
-6939	≥ {} µg
-6940	≥ {} g
+6806	Poids enregistré. Ton nouvel objectif quotidien : {} kcal et {} g de protéines.
+6807	Poids enregistré. Tes propres objectifs quotidiens ne changent pas.
+6808	Garder
+6809	Tes objectifs quotidiens précédents restent.
+6810	Tes propres objectifs restent, même si ton poids change.
+6811	Annuler
+6812	Restaurer
+6813	Changer
+6814	Quitter
+6815	Abandonner
+6816	Retirer
+6817	Remplacer
+6818	Redéfinir
+6819	Associer
+6820	Charger les données
+6821	Avant l’entraînement : banane + skyr ou pain + fromage blanc. Après : riz avec œuf, poulet ou tofu, ou un bol de skyr. Adapte les portions à ta faim et à tes besoins du jour.
+6822	Activer « Ne rien envoyer » ? Tu quitteras ton groupe en direct. La recherche en ligne, le cloud, le groupe en direct et la saisie vocale ne marcheront plus.
+6823	Activer « Ne rien envoyer » ? Les rappels quand l’app est fermée seront désactivés. La recherche en ligne, le cloud, le groupe en direct et la saisie vocale ne marcheront plus.
+6824	Activer « Ne rien envoyer » ? Tu quitteras ton groupe en direct. Les rappels quand l’app est fermée seront désactivés. La recherche en ligne, le cloud, le groupe en direct et la saisie vocale ne marcheront plus.
+6825	Tout supprimer
+6826	Retirer cet exercice ? Les séries déjà faites seront perdues.
+6827	non indiqué
+6828	Non indiqué
+6829	Ces produits n’indiquent pas de valeur. Ta quantité réelle peut être plus élevée.
+6830	et {} autres
+6831	Si le paquet n’indique pas les fibres, laisse le champ vide.
+6832	Aujourd’hui, tu en es à au moins {} g de fibres sur {}. Certains produits ne l’indiquent pas, ce peut donc être plus. Le pain complet, l’avoine, les lentilles, les baies et les légumes en contiennent beaucoup.
+6833	Ce que je ne mange pas
+6834	Vaut pour toutes les idées, recettes et plans. Tu peux toujours tout noter.
+6835	Ma façon de manger
+6836	Ce que j’évite
+6837	Aliments précis
+6838	p. ex. fromage blanc ou champignons
+6839	Aliment que tu ne manges pas
+6840	En cas d’allergie :
+6841	Vérifie toujours l’emballage. MFit ne connaît pas tous les ingrédients ni les traces.
+6842	Ton choix reste uniquement sur ce téléphone. Il ne va ni dans la sauvegarde ni dans ton compte.
+6843	Tout réinitialiser
+6844	Saisis au moins 2 lettres.
+6845	Pas plus de 60 aliments.
+6846	Dans ta liste « Ce que je ne mange pas ».
+6847	Aucune idée ne convient pour l’instant. Compose ton assiette ci-dessous.
+6848	Aucun plat ne correspond à ta liste.
+6849	Pour certains repas, rien ne correspond à ta liste. Compose-les toi-même.
+6850	Viande
+6851	Gluten
+6852	Avoine, yaourt de soja et baies
+6853	Galettes de riz à la banane
+6854	Haricots et riz
+6855	Pain et houmous
+6856	Banane et graines de courge
+6857	Yaourt de soja et baies
+6858	Pois chiches et poivron
+6859	Lentilles et pommes de terre
+6860	Riz, haricots et maïs
+6861	Galettes de riz à l’avocat
+6862	Pomme et graines de courge
+6863	Que me manque-t-il ?
+6864	Fibres aujourd’hui
+6865	sur {} g
+6866	C’est bon pour aujourd’hui. Mange ce qui te fait envie.
+6867	Rien n’est encore noté aujourd’hui. Voici de bonnes idées pour commencer.
+6868	Il te manque environ
+6869	Un produit n’indique pas la valeur. Tu en as peut-être déjà mangé plus.
+6870	{} produits n’indiquent pas la valeur. Tu en as peut-être déjà mangé plus.
+6871	Ce qui t’aide maintenant
+6872	Aucune suggestion ne correspond à ta liste.
+6873	Tu n’as pas à tout faire aujourd’hui. Augmente doucement et bois assez.
+6874	Modifier l’objectif et en savoir plus
+6875	C’est un repère d’après tes entrées, pas un avis médical.
+6876	Ćevapčići
+6877	Viande et charcuterie
+6878	Poisson et fruits de mer
+6879	Plats préparés
+6880	Va aussi ici
+6881	Ta marque n’y est pas ? Scanne le code-barres et MFit la connaîtra.
+6882	Il n’y a pas assez d’espace libre sur cet appareil
+6883	Il n’y a pas assez d’espace libre sur cet appareil. Tes données n’ont pas été modifiées
+6884	Format de sauvegarde non valide
+6885	La sauvegarde ne contient pas de données MFit valides
+6886	Une clé de sauvegarde est trop longue
+6887	La sauvegarde dépasse 4 Mo et n’a pas été restaurée par sécurité
+6888	Impossible de vérifier la sauvegarde de sécurité. Tes données n’ont pas changé
+6889	Impossible de vérifier entièrement les données restaurées
+6890	La restauration a échoué et MFit n’a pas pu revenir en arrière automatiquement. N’efface pas les données de ton navigateur. La sauvegarde de sécurité est toujours là
+6891	Restauration annulée. Tes données sont comme avant. Raison : {}
+6892	Il te manque des fibres aujourd’hui ? MFit te propose des aliments adaptés.
+6893	Indique-le une fois : les idées, recettes et plans l’éviteront.
+6894	Des objectifs qui s’adaptent
+6895	Avec un nouveau poids, MFit recalcule tes objectifs du jour. Tes propres objectifs restent.
+6896	Vient surtout du soleil
+6897	Sel iodé non compté
+6898	Tes entrées en contiennent plutôt peu.
+6899	≥ {} mg
+6900	≥ {} µg
+6901	≥ {} g
+6902	Vitamines et minéraux
+6903	Moyenne des 7 derniers jours
+6904	Moyenne par jour
+6905	{} jours sur 7 comptés
+6906	Aucun jour compté pour l'instant
+6907	Note tes repas pendant au moins 3 jours. Tu verras alors ce que tu peux augmenter.
+6908	À augmenter un peu
+6909	C'est bien. Tu manges varié.
+6910	Vitamines
+6911	Minéraux
+6912	Vitamine A
+6913	Vitamine K
+6914	Vitamine B1
+6915	Vitamine B2
+6916	Niacine
+6917	Folates
+6918	Valeur repère atteinte
+6919	Juste en dessous
+6920	Plutôt peu
+6921	Certaines valeurs manquent
+6922	Trop peu de valeurs
+6923	Repère {} mg
+6924	Repère {} µg
+6925	Indique ton âge et ton sexe dans le profil. MFit t'affichera alors aussi les valeurs repères.
+6926	MFit n'affiche pas de valeurs repères avant 15 ans. Mange varié et régulièrement, cela suffit le plus souvent.
+6927	Pendant la grossesse et l'allaitement, d'autres valeurs s'appliquent. MFit n'affiche donc pas de repères. Demande à ta médecin ou à ta sage-femme.
+6928	C'est une estimation d'après tes entrées, pas un avis médical. Seule une prise de sang montre s'il te manque vraiment quelque chose.
+6929	Normal
+6930	Beaucoup de sport
+6931	Les valeurs repères restent les mêmes. Certaines s'accompagnent de conseils pour le sport. Après un long entraînement où tu as beaucoup transpiré, un repas normal avec un peu de sel et assez d'eau aide.
+6932	Enceinte ou allaitante
+6933	Reste uniquement sur ce téléphone
+6934	Seuls comptent les jours où tu as noté au moins la moitié de tes calories.
+6935	Les produits de marque n'indiquent presque jamais les vitamines. Ils sont marqués « non indiqué ». Avec ≥, ta quantité réelle est sans doute plus élevée.
+6936	Nutriments : Bundeslebensmittelschlüssel 4.0, Max Rubner-Institut 2025, CC BY 4.0, adapté. Valeurs repères : DGE/ÖGE 2025.
+6937	En moyenne, tu atteins la valeur repère.
+6938	En moyenne, tu es juste en dessous de la valeur repère.
+6939	Tes entrées en contiennent plutôt peu. Ces aliments t'aident.
+6940	La valeur manque pour certains aliments. MFit ne peut donc pas le dire avec certitude.
+6941	La valeur manque pour trop d'aliments. MFit n'affiche donc rien ici.
+6942	‹ Toutes les valeurs
+6943	Après la ménopause, c'est 14 mg, sans règles 11 mg.
+6944	Tes principales sources
+6945	Impossible de charger les nutriments. Vérifie ta connexion.
+6946	Pour les yeux, la peau et les défenses.
+6947	Avec un peu d'huile ou de beurre, tu l'absorbes mieux à partir des carottes et des épinards.
+6948	Pour les os et les muscles.
+6949	Ton corps la fabrique surtout lui-même quand le soleil touche la peau. Presque personne n'atteint la valeur repère avec la seule alimentation. Elle vaut pour les périodes sans aucun soleil.
+6950	Protège tes cellules.
+6951	Pour la coagulation et les os.
+6952	Tu prends des anticoagulants ? Ne change alors ton alimentation qu'après en avoir parlé avec ta ou ton médecin.
+6953	Aide ton corps à tirer de l'énergie des aliments.
+6954	Pour les nerfs et l'utilisation des protéines.
+6955	Pour la formation du sang et de nouvelles cellules.
+6956	Une partie se perd lors d'une longue cuisson.
+6957	Pour le sang et les nerfs.
+6958	Elle se trouve presque uniquement dans les aliments d'origine animale. Si tu manges végan, parles-en à ta ou ton médecin.
+6959	Pour les défenses. Aide aussi à absorber le fer des végétaux.
+6960	Une partie se perd à la cuisson. Les fumeurs en ont besoin de plus.
+6961	Pour les os et les dents.
+6962	Certaines eaux minérales contiennent beaucoup de calcium. Regarde l'étiquette.
+6963	Pour les muscles et les nerfs.
+6964	Transporte l'oxygène dans ton corps.
+6965	Des fruits ou légumes riches en vitamine C aident pour le fer des végétaux.
+6966	Pour les défenses et la cicatrisation.
+6967	Le besoin dépend de l'alimentation : avec beaucoup de céréales complètes et de légumineuses, le corps absorbe moins de zinc.
+6968	Pour les muscles, le cœur et la tension.
+6969	En cas de maladie rénale, d'autres valeurs s'appliquent. Demande alors à ta ou ton médecin.
+6970	Pour la thyroïde.
+6971	MFit ne peut pas compter le sel iodé. Ta quantité réelle est donc souvent plus élevée.
+6972	Fais-y attention surtout si tu fais beaucoup d'endurance, un régime ou si tu manges peu varié.
+6973	Fais-y attention surtout pendant un régime ou si tu manges peu varié.
+6974	Si tu t'entraînes beaucoup en intérieur, ta peau voit peu le soleil.
+6975	Plus tu dépenses d'énergie, plus tu en as besoin. Avec de plus grandes portions, cela vient souvent tout seul.

@@ -277,138 +277,173 @@
 6803	Günde 300 kcal daha az. Yemek, fikirler, tarifler ve haftalık plan buna uyar.
 6804	Daha hızlı barkod tarama
 6805	Tara, miktarı seç, bitti. Bilinmeyen ürünü bir kez ekle, sonra MFit onu tanır.
-6806	belirtilmemiş
-6807	Belirtilmemiş
-6808	Bu ürünler değer belirtmiyor. Gerçek miktarın daha yüksek olabilir.
-6809	ve {} tane daha
-6810	Pakette lif değeri yoksa alanı boş bırak.
-6811	Bugün en az {} / {} g lif aldın. Bazı ürünlerde bilgi yok, yani daha fazla olabilir. Tam buğday ekmeği, yulaf, mercimek, çilekgiller ve sebzelerde bol bulunur.
-6812	Yemediklerim
-6813	Tüm öneriler, tarifler ve planlar için geçerli. Yine her şeyi kaydedebilirsin.
-6814	Beslenme şeklim
-6815	Çıkardıklarım
-6816	Tek tek yiyecekler
-6817	örn. lor veya mantar
-6818	Yemediğin yiyecek
-6819	Alerjin varsa:
-6820	Her zaman pakete bak. MFit her içeriği bilmez, eser miktarları hiç bilmez.
-6821	Seçimin yalnızca bu telefonda kalır. Yedeğe ve hesabına girmez.
-6822	Hepsini sıfırla
-6823	En az 2 harf gir.
-6824	60’tan fazla yiyecek eklenemez.
-6825	“Yemediklerim” listende.
-6826	Şu anda uygun fikir yok. Aşağıda kendi tabağını hazırla.
-6827	Listene uyan yemek yok.
-6828	Bazı öğünler için listene uyan bir şey yok. Onları kendin hazırla.
-6829	Et
-6830	Gluten
-6831	Soya yoğurtlu ve çilekgilli yulaf
-6832	Muzlu pirinç patlağı
-6833	Pilavlı fasulye
-6834	Humuslu ekmek
-6835	Muz ve kabak çekirdeği
-6836	Çilekgilli soya yoğurdu
-6837	Biberli nohut
-6838	Patatesli mercimek
-6839	Fasulyeli ve mısırlı pilav
-6840	Avokadolu pirinç patlağı
-6841	Elma ve kabak çekirdeği
-6842	Neyim eksik?
-6843	Bugünkü lif
-6844	/ {} g
-6845	Bugünlük tamam. Canın ne istiyorsa onu ye.
-6846	Bugün henüz kayıt yok. Bunlar başlangıç için iyi fikirler.
-6847	Kalan yaklaşık miktar:
-6848	Bir üründe değer yok. Belki daha fazlasını yedin bile.
-6849	{} üründe değer yok. Belki daha fazlasını yedin bile.
-6850	Şimdi bunlar işe yarar
-6851	Şu anda listene uyan öneri yok.
-6852	Hepsini bugün tamamlaman gerekmez. Yavaşça artır ve yeterince su iç.
-6853	Hedefi değiştir ve daha fazlasını öğren
-6854	Bu, kayıtlarına dayalı bir kılavuz değerdir, tıbbi bir değerlendirme değildir.
-6855	Ćevapčići
-6856	Et ve şarküteri
-6857	Balık ve deniz ürünleri
-6858	Hazır yemekler
-6859	Buraya da uyar
-6860	Markan yok mu? Barkodu tara, MFit onu tanısın.
-6861	Vitaminler ve mineraller
-6862	Son 7 günün ortalaması
-6863	Günlük ortalama
-6864	7 günden {} gün sayıldı
-6865	Henüz sayılan gün yok
-6866	En az 3 gün yediklerini kaydet. O zaman neyi artırabileceğini görürsün.
-6867	Bunlardan daha fazla olabilir
-6868	İyi görünüyor. Çeşitli besleniyorsun.
-6869	Vitaminler
-6870	Mineraller
-6871	A vitamini
-6872	K vitamini
-6873	B1 vitamini
-6874	B2 vitamini
-6875	Niasin
-6876	Folat
-6877	Referans değere ulaşıldı
-6878	Biraz altında
-6879	Biraz az
-6880	Bazı değerler eksik
-6881	Çok az değer var
-6882	Referans {} mg
-6883	Referans {} µg
-6884	Profiline yaşını ve cinsiyetini gir. MFit o zaman referans değerleri de gösterir.
-6885	MFit 15 yaşın altında referans değer göstermez. Çeşitli ve düzenli beslen, bu çoğu zaman yeterlidir.
-6886	Hamilelikte ve emzirme döneminde başka değerler geçerlidir. Bu yüzden MFit referans değer göstermez. Doktoruna veya ebene danış.
-6887	Bu, kayıtlarına dayanan bir tahmindir, tıbbi bir değerlendirme değildir. Gerçekten eksiğin olup olmadığını yalnızca kan testi gösterir.
-6888	Normal
-6889	Çok spor
-6890	Referans değerler aynı kalır. Bazı değerlerde spor için ipuçları görürsün. Çok terlediğin uzun bir antrenmandan sonra biraz tuzlu normal bir öğün ve yeterli su iyi gelir.
-6891	Hamile veya emziriyor
-6892	Yalnızca bu telefonda kalır
-6893	Kalorilerinin en az yarısını kaydettiğin günler sayılır.
-6894	Markalı ürünlerde vitaminler neredeyse hiç yazmaz. Bunlar “belirtilmemiş” olarak görünür. ≥ varsa gerçek miktarın muhtemelen daha yüksektir.
-6895	Besin değerleri: Bundeslebensmittelschlüssel 4.0, Max Rubner-Institut 2025, CC BY 4.0, uyarlanmıştır. Referans değerler: DGE/ÖGE 2025.
-6896	Ortalamada referans değere ulaşıyorsun.
-6897	Ortalamada referans değerin biraz altındasın.
-6898	Kayıtlarında bundan biraz az var. Bu yiyecekler yardımcı olur.
-6899	Bazı yiyeceklerde değer eksik. Bu yüzden MFit kesin bir şey söyleyemez.
-6900	Çok fazla yiyecekte değer eksik. Bu yüzden MFit burada değer göstermiyor.
-6901	‹ Tüm değerler
-6902	Menopozdan sonra 14 mg, adet görmüyorsan 11 mg.
-6903	Başlıca kaynakların
-6904	Besin değerleri yüklenemedi. Bağlantını kontrol et.
-6905	Gözler, cilt ve bağışıklık için.
-6906	Biraz yağ veya tereyağıyla havuç ve ıspanaktan daha iyi emilir.
-6907	Kemikler ve kaslar için.
-6908	Vücudun onu çoğunlukla cildine güneş geldiğinde kendisi üretir. Yalnızca yemekle referans değere neredeyse kimse ulaşamaz. Bu değer hiç güneş olmayan dönemler içindir.
-6909	Hücrelerini korur.
-6910	Kan pıhtılaşması ve kemikler için.
-6911	Kan sulandırıcı mı kullanıyorsun? O zaman beslenmeni yalnızca doktoruna danışarak değiştir.
-6912	Vücudunun yemekten enerji üretmesine yardımcı olur.
-6913	Sinirler ve proteinin kullanımı için.
-6914	Kan yapımı ve yeni hücreler için.
-6915	Uzun pişirmede bir kısmı kaybolur.
-6916	Kan ve sinirler için.
-6917	Neredeyse yalnızca hayvansal gıdalarda bulunur. Vegan besleniyorsan bunu doktorunla konuş.
-6918	Bağışıklık için. Bitkilerdeki demirin emilmesine de yardımcı olur.
-6919	Pişirirken bir kısmı kaybolur. Sigara içenlerin ihtiyacı daha yüksektir.
-6920	Kemikler ve dişler için.
-6921	Bazı maden suları çok kalsiyum içerir. Etikete bak.
-6922	Kaslar ve sinirler için.
-6923	Vücuduna oksijen taşır.
-6924	C vitaminli meyve veya sebze, bitkilerdeki demir için yardımcı olur.
-6925	Bağışıklık ve yara iyileşmesi için.
-6926	İhtiyaç beslenmene bağlıdır: Çok tam tahıl ve baklagil yersen vücut daha az çinko emer.
-6927	Kaslar, kalp ve tansiyon için.
-6928	Böbrek hastalığında başka değerler geçerlidir. O zaman doktoruna danış.
-6929	Tiroid için.
-6930	MFit iyotlu tuzu sayamaz. Bu yüzden gerçek miktarın çoğu zaman daha yüksektir.
-6931	Özellikle çok dayanıklılık antrenmanı yapıyorsan, diyetteysen veya tek yönlü besleniyorsan dikkat et.
-6932	Özellikle diyetteysen veya tek yönlü besleniyorsan dikkat et.
-6933	Çok kapalı alanda antrenman yapıyorsan cildine az güneş gelir.
-6934	Çok enerji harcayanın buna da daha çok ihtiyacı olur. Daha büyük porsiyonlarla bu genelde kendiliğinden gelir.
-6935	Kayıtlarında bundan biraz az var.
-6936	Çoğunlukla güneşten gelir
-6937	İyotlu tuz hariç
-6938	≥ {} mg
-6939	≥ {} µg
-6940	≥ {} g
+6806	Kilo kaydedildi. Yeni günlük hedefin: {} kcal ve {} g protein.
+6807	Kilo kaydedildi. Kendi günlük hedeflerin aynı kalıyor.
+6808	Eskisi kalsın
+6809	Önceki günlük hedeflerin kalıyor.
+6810	Kilon değişse de kendi hedeflerin aynı kalır.
+6811	Vazgeç
+6812	Geri yükle
+6813	Değiştir
+6814	Ayrıl
+6815	Sil
+6816	Geri çek
+6817	Değiştir
+6818	Yenile
+6819	Bağla
+6820	Verileri yükle
+6821	Antrenmandan önce: muz + skyr veya ekmek + quark. Sonra: yumurtalı, tavuklu ya da tofulu pilav veya skyr kasesi. Porsiyonları açlığına ve günlük ihtiyacına göre ayarla.
+6822	“Hiçbir şey gönderme” açılsın mı? Canlı grubundan ayrılırsın. Çevrimiçi arama, bulut, canlı grup ve sesli giriş çalışmaz.
+6823	“Hiçbir şey gönderme” açılsın mı? Uygulama kapalıyken gelen hatırlatmalar kapatılır. Çevrimiçi arama, bulut, canlı grup ve sesli giriş çalışmaz.
+6824	“Hiçbir şey gönderme” açılsın mı? Canlı grubundan ayrılırsın. Uygulama kapalıyken gelen hatırlatmalar kapatılır. Çevrimiçi arama, bulut, canlı grup ve sesli giriş çalışmaz.
+6825	Hepsini sil
+6826	Bu egzersiz kaldırılsın mı? Yaptığın setler silinir.
+6827	belirtilmemiş
+6828	Belirtilmemiş
+6829	Bu ürünler değer belirtmiyor. Gerçek miktarın daha yüksek olabilir.
+6830	ve {} tane daha
+6831	Pakette lif değeri yoksa alanı boş bırak.
+6832	Bugün en az {} / {} g lif aldın. Bazı ürünlerde bilgi yok, yani daha fazla olabilir. Tam buğday ekmeği, yulaf, mercimek, çilekgiller ve sebzelerde bol bulunur.
+6833	Yemediklerim
+6834	Tüm öneriler, tarifler ve planlar için geçerli. Yine her şeyi kaydedebilirsin.
+6835	Beslenme şeklim
+6836	Çıkardıklarım
+6837	Tek tek yiyecekler
+6838	örn. lor veya mantar
+6839	Yemediğin yiyecek
+6840	Alerjin varsa:
+6841	Her zaman pakete bak. MFit her içeriği bilmez, eser miktarları hiç bilmez.
+6842	Seçimin yalnızca bu telefonda kalır. Yedeğe ve hesabına girmez.
+6843	Hepsini sıfırla
+6844	En az 2 harf gir.
+6845	60’tan fazla yiyecek eklenemez.
+6846	“Yemediklerim” listende.
+6847	Şu anda uygun fikir yok. Aşağıda kendi tabağını hazırla.
+6848	Listene uyan yemek yok.
+6849	Bazı öğünler için listene uyan bir şey yok. Onları kendin hazırla.
+6850	Et
+6851	Gluten
+6852	Soya yoğurtlu ve çilekgilli yulaf
+6853	Muzlu pirinç patlağı
+6854	Pilavlı fasulye
+6855	Humuslu ekmek
+6856	Muz ve kabak çekirdeği
+6857	Çilekgilli soya yoğurdu
+6858	Biberli nohut
+6859	Patatesli mercimek
+6860	Fasulyeli ve mısırlı pilav
+6861	Avokadolu pirinç patlağı
+6862	Elma ve kabak çekirdeği
+6863	Neyim eksik?
+6864	Bugünkü lif
+6865	/ {} g
+6866	Bugünlük tamam. Canın ne istiyorsa onu ye.
+6867	Bugün henüz kayıt yok. Bunlar başlangıç için iyi fikirler.
+6868	Kalan yaklaşık miktar:
+6869	Bir üründe değer yok. Belki daha fazlasını yedin bile.
+6870	{} üründe değer yok. Belki daha fazlasını yedin bile.
+6871	Şimdi bunlar işe yarar
+6872	Şu anda listene uyan öneri yok.
+6873	Hepsini bugün tamamlaman gerekmez. Yavaşça artır ve yeterince su iç.
+6874	Hedefi değiştir ve daha fazlasını öğren
+6875	Bu, kayıtlarına dayalı bir kılavuz değerdir, tıbbi bir değerlendirme değildir.
+6876	Ćevapčići
+6877	Et ve şarküteri
+6878	Balık ve deniz ürünleri
+6879	Hazır yemekler
+6880	Buraya da uyar
+6881	Markan yok mu? Barkodu tara, MFit onu tanısın.
+6882	Bu cihazda yeterli boş alan yok
+6883	Bu cihazda yeterli boş alan yok. Verilerin değiştirilmedi
+6884	Geçersiz yedek biçimi
+6885	Yedekte geçerli MFit verisi yok
+6886	Bir yedek anahtarı çok uzun
+6887	Yedek 4 MB'tan büyük, güvenlik için geri yüklenmedi
+6888	Güvenlik yedeği kontrol edilemedi. Verilerin değiştirilmedi
+6889	Geri yüklenen veriler tam olarak kontrol edilemedi
+6890	Geri yükleme başarısız oldu ve MFit otomatik olarak eski hâle dönemedi. Lütfen tarayıcı verilerini silme. Güvenlik yedeği hâlâ duruyor
+6891	Geri yükleme iptal edildi. Verilerin eski hâlinde. Neden: {}
+6892	Bugün lifin mi eksik? MFit sana uygun yiyecekler önerir.
+6893	Bir kez gir; fikirler, tarifler ve planlar onu içermesin.
+6894	Hedefler uyum sağlıyor
+6895	Yeni kilonla MFit günlük hedeflerini yeniden hesaplar. Kendi hedeflerin kalır.
+6896	Çoğunlukla güneşten gelir
+6897	İyotlu tuz hariç
+6898	Kayıtlarında bundan biraz az var.
+6899	≥ {} mg
+6900	≥ {} µg
+6901	≥ {} g
+6902	Vitaminler ve mineraller
+6903	Son 7 günün ortalaması
+6904	Günlük ortalama
+6905	7 günden {} gün sayıldı
+6906	Henüz sayılan gün yok
+6907	En az 3 gün yediklerini kaydet. O zaman neyi artırabileceğini görürsün.
+6908	Bunlardan daha fazla olabilir
+6909	İyi görünüyor. Çeşitli besleniyorsun.
+6910	Vitaminler
+6911	Mineraller
+6912	A vitamini
+6913	K vitamini
+6914	B1 vitamini
+6915	B2 vitamini
+6916	Niasin
+6917	Folat
+6918	Referans değere ulaşıldı
+6919	Biraz altında
+6920	Biraz az
+6921	Bazı değerler eksik
+6922	Çok az değer var
+6923	Referans {} mg
+6924	Referans {} µg
+6925	Profiline yaşını ve cinsiyetini gir. MFit o zaman referans değerleri de gösterir.
+6926	MFit 15 yaşın altında referans değer göstermez. Çeşitli ve düzenli beslen, bu çoğu zaman yeterlidir.
+6927	Hamilelikte ve emzirme döneminde başka değerler geçerlidir. Bu yüzden MFit referans değer göstermez. Doktoruna veya ebene danış.
+6928	Bu, kayıtlarına dayanan bir tahmindir, tıbbi bir değerlendirme değildir. Gerçekten eksiğin olup olmadığını yalnızca kan testi gösterir.
+6929	Normal
+6930	Çok spor
+6931	Referans değerler aynı kalır. Bazı değerlerde spor için ipuçları görürsün. Çok terlediğin uzun bir antrenmandan sonra biraz tuzlu normal bir öğün ve yeterli su iyi gelir.
+6932	Hamile veya emziriyor
+6933	Yalnızca bu telefonda kalır
+6934	Kalorilerinin en az yarısını kaydettiğin günler sayılır.
+6935	Markalı ürünlerde vitaminler neredeyse hiç yazmaz. Bunlar “belirtilmemiş” olarak görünür. ≥ varsa gerçek miktarın muhtemelen daha yüksektir.
+6936	Besin değerleri: Bundeslebensmittelschlüssel 4.0, Max Rubner-Institut 2025, CC BY 4.0, uyarlanmıştır. Referans değerler: DGE/ÖGE 2025.
+6937	Ortalamada referans değere ulaşıyorsun.
+6938	Ortalamada referans değerin biraz altındasın.
+6939	Kayıtlarında bundan biraz az var. Bu yiyecekler yardımcı olur.
+6940	Bazı yiyeceklerde değer eksik. Bu yüzden MFit kesin bir şey söyleyemez.
+6941	Çok fazla yiyecekte değer eksik. Bu yüzden MFit burada değer göstermiyor.
+6942	‹ Tüm değerler
+6943	Menopozdan sonra 14 mg, adet görmüyorsan 11 mg.
+6944	Başlıca kaynakların
+6945	Besin değerleri yüklenemedi. Bağlantını kontrol et.
+6946	Gözler, cilt ve bağışıklık için.
+6947	Biraz yağ veya tereyağıyla havuç ve ıspanaktan daha iyi emilir.
+6948	Kemikler ve kaslar için.
+6949	Vücudun onu çoğunlukla cildine güneş geldiğinde kendisi üretir. Yalnızca yemekle referans değere neredeyse kimse ulaşamaz. Bu değer hiç güneş olmayan dönemler içindir.
+6950	Hücrelerini korur.
+6951	Kan pıhtılaşması ve kemikler için.
+6952	Kan sulandırıcı mı kullanıyorsun? O zaman beslenmeni yalnızca doktoruna danışarak değiştir.
+6953	Vücudunun yemekten enerji üretmesine yardımcı olur.
+6954	Sinirler ve proteinin kullanımı için.
+6955	Kan yapımı ve yeni hücreler için.
+6956	Uzun pişirmede bir kısmı kaybolur.
+6957	Kan ve sinirler için.
+6958	Neredeyse yalnızca hayvansal gıdalarda bulunur. Vegan besleniyorsan bunu doktorunla konuş.
+6959	Bağışıklık için. Bitkilerdeki demirin emilmesine de yardımcı olur.
+6960	Pişirirken bir kısmı kaybolur. Sigara içenlerin ihtiyacı daha yüksektir.
+6961	Kemikler ve dişler için.
+6962	Bazı maden suları çok kalsiyum içerir. Etikete bak.
+6963	Kaslar ve sinirler için.
+6964	Vücuduna oksijen taşır.
+6965	C vitaminli meyve veya sebze, bitkilerdeki demir için yardımcı olur.
+6966	Bağışıklık ve yara iyileşmesi için.
+6967	İhtiyaç beslenmene bağlıdır: Çok tam tahıl ve baklagil yersen vücut daha az çinko emer.
+6968	Kaslar, kalp ve tansiyon için.
+6969	Böbrek hastalığında başka değerler geçerlidir. O zaman doktoruna danış.
+6970	Tiroid için.
+6971	MFit iyotlu tuzu sayamaz. Bu yüzden gerçek miktarın çoğu zaman daha yüksektir.
+6972	Özellikle çok dayanıklılık antrenmanı yapıyorsan, diyetteysen veya tek yönlü besleniyorsan dikkat et.
+6973	Özellikle diyetteysen veya tek yönlü besleniyorsan dikkat et.
+6974	Çok kapalı alanda antrenman yapıyorsan cildine az güneş gelir.
+6975	Çok enerji harcayanın buna da daha çok ihtiyacı olur. Daha büyük porsiyonlarla bu genelde kendiliğinden gelir.

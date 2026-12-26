@@ -19,7 +19,9 @@ const mayCut=r=>!!r&&!r.teen&&bmi()>=20.5;
 /* the lowest own goal: a quarter below the need and clearly above the resting need */
 const floor=r=>Math.ceil(Math.max(r.bmr*1.15,r.maintenance*.75)/50)*50;
 function kcalOf(r,s){return r.teen?r.maintenance:s.c&&s.e?Math.min(r.maintenance,Math.max(floor(r),s.e)):s.c?Math.round(Math.max(r.bmr,r.maintenance-400,r.maintenance-300+s.k)/10)*10:r.kcal+s.k;}
-function calc(){const p=prof(),w=weight();if(!(p.age>=14&&p.height>=120&&w>=30))return null;return {...calcTargets(+p.age,p.sex||'male',+p.height,w,+p.activity||1.375,'lean',+p.sessions||0,+p.gym||0),w};}
+function calc(w=weight()){const p=prof();if(!(p.age>=14&&p.height>=120&&w>=30))return null;return {...calcTargets(+p.age,p.sex||'male',+p.height,w,+p.activity||1.375,'lean',+p.sessions||0,+p.gym||0),w};}
+/* what the goals would be at this weight, null without Lean Bulk or cut */
+window.mfitLeanGoals=w=>{const s=get(),r=s.on?calc(w):null;return r&&{kcal:kcalOf(r,s),protein:s.p||r.protein};};
 /* the goals of the whole app follow */
 function apply(s){const r=calc();if(!r)return false;const kc=kcalOf(r,s),pr=s.p||r.protein;goals={kcal:kc,protein:pr};try{localStorage.setItem('mfit_goals',JSON.stringify(goals));const p=prof();p.goal=s.c?'fatloss':'lean';localStorage.setItem('mfit_profile',JSON.stringify(p));}catch(e){}if($('fitnessGoal'))$('fitnessGoal').value=s.c?'fatloss':'lean';if($('goalKcal'))$('goalKcal').value=kc;if($('goalProtein'))$('goalProtein').value=pr;return true;}
 function start(c){if(c&&calc()&&!mayCut(calc()))return;if(!calc()){closeSheet();window.mfit194Navigate('profile','details');return toast('Trag zuerst Alter, Größe und Gewicht ein.');}const s=get();s.on=true;s.c=!!c;s.from=c?todayKey():'';s.k=0;s.e=0;s.at=todayKey();if(put(s)){apply(s);U.refresh();defaults();open();}}
@@ -70,7 +72,7 @@ const RULES=[[['Ein bisschen mehr essen','Nur ein kleines Plus, keine Diät'],['
 const math=(need,kc)=>need>kc?'<div class="ln-c"><span><b>'+num(need)+'</b><small>Dein Bedarf</small></span><i aria-hidden="true">−</i><span><b>'+num(need-kc)+'</b><small>Cut</small></span><i aria-hidden="true">=</i><span><b>'+num(kc)+'</b><small>Dein Ziel</small></span></div>':'';
 function intro(c=cutting()||(!on()&&prof().goal==='fatloss')){
  c=c?1:0;const r=calc(),b=sheet(c?'Cut':'Lean Bulk','<div class="ln"></div>',{tall:true}),el=b.querySelector('.ln');
- const show=()=>{const no=c&&r&&!mayCut(r);el.innerHTML='<div class="ln-h"><i aria-hidden="true">'+(c?'🔥':'🌱')+'</i><p>'+(c?'Langsam Fett verlieren und die Muskeln behalten.':'Muskeln aufbauen und dabei möglichst wenig Fett zunehmen.')+'</p></div>'
+ const show=()=>{const no=c&&r&&!mayCut(r);el.innerHTML='<div class="ln-h"><i aria-hidden="true">'+mfitSym(c?'🔥':'🌱')+'</i><p>'+(c?'Langsam Fett verlieren und die Muskeln behalten.':'Muskeln aufbauen und dabei möglichst wenig Fett zunehmen.')+'</p></div>'
   +(no?'<p class="ln-no">'+(r.teen?'Ein Cut ist erst ab 18 möglich. Dein Körper wächst noch und braucht die Energie. Iss dich satt, nimm genug Protein und trainier weiter. So wirst du auch definierter.':'Du bist schon schlank. Ein Cut würde dich eher Muskeln kosten. Mit Lean Bulk siehst du mehr Fortschritt.')+'</p>'
   :'<ul class="ln-r">'+RULES[c].map(x=>'<li><b>'+x[0]+'</b><span>'+x[1]+'</span></li>').join('')+'</ul>'+(c&&r?math(r.maintenance,kcalOf(r,{c,k:0})):'')+(r?'<div class="m2-sum"><span><b>'+num(kcalOf(r,{c,k:0}))+'</b><small>kcal am Tag</small></span><span><b>'+num(get().p||r.protein)+' g</b><small>Protein am Tag</small></span></div><p class="m2-fine">Deine bisherigen Tagesziele werden damit ersetzt.</p>':'')+(c?'<p class="m2-fine">Nicht für Schwangere, in der Stillzeit, bei einer Krankheit oder wenn dich Essen belastet. Sprich dann zuerst mit deinem Arzt.</p><h3>Das ändert sich beim Essen</h3><ul class="ln-x"><li>Tagesziel, Kohlenhydrate und Fett passen sich an</li><li>Ideen, Rezepte und Wochenplan zeigen zuerst, was zum Cut passt</li><li>Beim Eintragen siehst du, was für heute übrig bleibt</li></ul>':'')+'<button type="button" class="m2-block" data-go>'+(c?'Cut starten':'Lean Bulk starten')+'</button>');};
  show();b.addEventListener('click',e=>{const q=e.target.closest('button');if(!q)return;if('go' in q.dataset)start(c);});
@@ -106,7 +108,7 @@ function open(){
 /* after a cut: back to the full need */
 function normal(){const r=calc();if(!r)return;goals={kcal:r.maintenance,protein:goals.protein};try{localStorage.setItem('mfit_goals',JSON.stringify(goals));const p=prof();p.goal='maintain';localStorage.setItem('mfit_profile',JSON.stringify(p));}catch(x){}if($('fitnessGoal'))$('fitnessGoal').value='maintain';if($('goalKcal'))$('goalKcal').value=goals.kcal;}
 /* diary: Lean Bulk and the cut each have their own row; while one runs, only that one is shown */
-const line=(k,i,t,d)=>'<button type="button" class="m2-block-card v7-row ln-row" '+k+'><i class="v7-i" aria-hidden="true">'+i+'</i><span><b>'+t+'</b><small>'+d+'</small></span>'+ico('right')+'</button>';
+const line=(k,i,t,d)=>'<button type="button" class="m2-block-card v7-row ln-row" '+k+'><i class="v7-i" aria-hidden="true">'+mfitSym(i)+'</i><span><b>'+t+'</b><small>'+d+'</small></span>'+ico('right')+'</button>';
 function row(){
  const a=on(),rest=Math.max(0,goals.protein-eaten()),p=rest>=1?'Noch '+num(rest)+' g Protein. Tipp für deinen Beispieltag.':'Protein für heute geschafft';
  if(a)return cutting()?line('data-lean','🔥','Cut',p):line('data-lean','🌱','Lean Bulk',p);
@@ -115,7 +117,7 @@ function row(){
 /* ---------- the cut in the rest of the app ---------- */
 const under=()=>{const r=cutting()&&calc();return r?Math.max(0,r.maintenance-goals.kcal):0;};
 /* day view: says why the goal is lower */
-const badge=()=>{if(!cutting())return '';const u=under();return '<button type="button" class="ln-badge" data-lean><i aria-hidden="true">🔥</i><b>Cut</b>'+(u?'<span>'+num(u)+' kcal unter deinem Bedarf</span>':'')+ico('right')+'</button>';};
+const badge=()=>{if(!cutting())return '';const u=under();return '<button type="button" class="ln-badge" data-lean><i aria-hidden="true">'+mfitSym('🔥')+'</i><b>Cut</b>'+(u?'<span>'+num(u)+' kcal unter deinem Bedarf</span>':'')+ico('right')+'</button>';};
 /* protein stays high, fat never below 0.7 g per kg, carbs take the rest */
 function macros(){if(!cutting())return {carbs:Math.round(goals.kcal*.5/4),fat:Math.round(goals.kcal*.25/9)};const fat=Math.round(Math.max(goals.kcal*.25/9,weight()*.7));return {fat,carbs:Math.max(50,Math.round((goals.kcal-goals.protein*4-fat*9)/4))};}
 /* amount panel: what is left after this food */

@@ -87,9 +87,9 @@ function showYesterdayPreview(){
  if(yesterdayEntries.length>30){const more=document.createElement('p');more.textContent='Weitere '+(yesterdayEntries.length-30)+' Einträge werden ebenfalls übernommen.';host.appendChild(more)}
  if(yesterdayEntries.length){const confirm=document.createElement('button');confirm.type='button';confirm.textContent='Diese '+yesterdayEntries.length+' Einträge zu heute hinzufügen';confirm.addEventListener('click',copyYesterdayConfirmed);host.appendChild(confirm)}
 }
-function copyYesterdayConfirmed(){
+async function copyYesterdayConfirmed(){
  if(!yesterdayEntries.length||typeof data==='undefined'||!Array.isArray(data)){if($('mfit181YesterdayStatus'))$('mfit181YesterdayStatus').textContent='Keine Einträge zum Übernehmen vorhanden.';return}
- if(!window.confirm('Möchtest du wirklich '+yesterdayEntries.length+' Einträge von gestern zusätzlich zu heute hinzufügen? Bestehende Einträge bleiben erhalten.'))return;
+ if(!await mfitAsk('Möchtest du wirklich '+yesterdayEntries.length+' Einträge von gestern zusätzlich zu heute hinzufügen? Bestehende Einträge bleiben erhalten.','Hinzufügen'))return;
  const copies=yesterdayEntries.map(x=>({...x,date:today()}));
  data.push(...copies);
  if(typeof water!=='undefined')water+=copies.reduce((n,x)=>n+(Number(x.drink)||0),0);

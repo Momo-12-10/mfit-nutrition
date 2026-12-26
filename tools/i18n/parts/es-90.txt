@@ -277,138 +277,173 @@
 6803	300 kcal menos al día. La comida, las ideas, las recetas y el plan semanal se adaptan.
 6804	Escaneo más rápido
 6805	Escanea, elige la cantidad y listo. Los productos desconocidos los creas una vez y MFit ya los conoce.
-6806	sin dato
-6807	Sin dato
-6808	Estos productos no indican el valor. Tu cantidad real puede ser mayor.
-6809	y {} más
-6810	Si el paquete no indica la fibra, deja el campo vacío.
-6811	Hoy llevas al menos {} de {} g de fibra. Algunos productos no la indican, así que puede ser más. El pan integral, la avena, las lentejas, los frutos rojos y las verduras tienen mucha.
-6812	Lo que no como
-6813	Vale para todas las sugerencias, recetas y planes. Puedes seguir registrando todo.
-6814	Así como
-6815	Lo que evito
-6816	Alimentos sueltos
-6817	p. ej. quark o setas
-6818	Alimento que no comes
-6819	Si tienes alergia:
-6820	Mira siempre el envase. MFit no conoce todos los ingredientes ni las trazas.
-6821	Tu selección se queda solo en este móvil. No entra en la copia de seguridad ni en tu cuenta.
-6822	Restablecer todo
-6823	Introduce al menos 2 letras.
-6824	No se pueden añadir más de 60 alimentos.
-6825	Está en tu lista «Lo que no como».
-6826	Ahora no encaja ninguna idea. Crea tu propio plato abajo.
-6827	Ningún plato encaja con tu lista.
-6828	Para algunas comidas nada encaja con tu lista. Prepáralas tú mismo.
-6829	Carne
-6830	Gluten
-6831	Avena con yogur de soja y frutos rojos
-6832	Tortitas de arroz con plátano
-6833	Alubias con arroz
-6834	Pan con hummus
-6835	Plátano y semillas de calabaza
-6836	Yogur de soja con frutos rojos
-6837	Garbanzos con pimiento
-6838	Lentejas con patatas
-6839	Arroz con alubias y maíz
-6840	Tortitas de arroz con aguacate
-6841	Manzana y semillas de calabaza
-6842	¿Qué me falta?
-6843	Fibra hoy
-6844	de {} g
-6845	Por hoy está bien. Come lo que te apetezca.
-6846	Hoy aún no hay nada registrado. Estas son buenas ideas para empezar.
-6847	Te faltan unos
-6848	Un producto no indica el valor. Quizá ya hayas comido más.
-6849	{} productos no indican el valor. Quizá ya hayas comido más.
-6850	Esto te ayuda ahora
-6851	Ahora ninguna sugerencia encaja con tu lista.
-6852	No tienes que lograrlo todo hoy. Aumenta poco a poco y bebe lo suficiente.
-6853	Cambiar objetivo y saber más
-6854	Es un valor orientativo según tus registros, no una valoración médica.
-6855	Ćevapčići
-6856	Carne y embutidos
-6857	Pescado y marisco
-6858	Platos preparados
-6859	También encaja aquí
-6860	¿Falta tu marca? Escanea el código y MFit la conocerá.
-6861	Vitaminas y minerales
-6862	Media de los últimos 7 días
-6863	Media por día
-6864	{} de 7 días contados
-6865	Aún no se ha contado ningún día
-6866	Registra tu comida al menos 3 días. Así verás de qué puedes comer más.
-6867	Aquí cabe más
-6868	Tiene buena pinta. Comes variado.
-6869	Vitaminas
-6870	Minerales
-6871	Vitamina A
-6872	Vitamina K
-6873	Vitamina B1
-6874	Vitamina B2
-6875	Niacina
-6876	Folato
-6877	Valor de referencia alcanzado
-6878	Un poco por debajo
-6879	Más bien poco
-6880	Faltan algunos datos
-6881	Muy pocos datos
-6882	Referencia {} mg
-6883	Referencia {} µg
-6884	Indica tu edad y sexo en el perfil. Así MFit te mostrará también los valores de referencia.
-6885	MFit no muestra valores de referencia a menores de 15 años. Come variado y con regularidad, casi siempre basta.
-6886	Durante el embarazo y la lactancia se aplican otros valores. Por eso MFit no muestra referencias. Pregunta a tu médica o matrona.
-6887	Es una estimación a partir de tus registros, no una valoración médica. Solo un análisis de sangre muestra si te falta algo de verdad.
-6888	Normal
-6889	Mucho deporte
-6890	Los valores de referencia no cambian. En algunos verás consejos para el deporte. Tras un entrenamiento largo y con mucho sudor ayuda una comida normal con algo de sal y suficiente agua.
-6891	Embarazo o lactancia
-6892	Se queda solo en este móvil
-6893	Se cuentan los días en los que has registrado al menos la mitad de tus calorías.
-6894	Los productos de marca casi nunca indican vitaminas. Aparecen como «sin datos». Con ≥, tu cantidad real es probablemente mayor.
-6895	Nutrientes: Bundeslebensmittelschlüssel 4.0, Max Rubner-Institut 2025, CC BY 4.0, adaptado. Valores de referencia: DGE/ÖGE 2025.
-6896	De media alcanzas el valor de referencia.
-6897	De media estás un poco por debajo del valor de referencia.
-6898	En tus registros hay más bien poco. Estos alimentos te ayudan.
-6899	En algunos alimentos falta el dato. Por eso MFit no puede decirlo con seguridad.
-6900	En demasiados alimentos falta el dato. Por eso MFit no muestra aquí ningún valor.
-6901	‹ Todos los valores
-6902	Tras la menopausia son 14 mg, sin menstruación 11 mg.
-6903	Tus principales fuentes
-6904	No se han podido cargar los nutrientes. Comprueba tu conexión.
-6905	Para la vista, la piel y las defensas.
-6906	Con un poco de aceite o mantequilla lo absorbes mejor de zanahorias y espinacas.
-6907	Para huesos y músculos.
-6908	Tu cuerpo lo produce sobre todo él mismo cuando el sol llega a la piel. Solo con la comida casi nadie alcanza el valor de referencia. Vale para épocas sin nada de sol.
-6909	Protege tus células.
-6910	Para la coagulación y los huesos.
-6911	¿Tomas anticoagulantes? Entonces cambia tu alimentación solo tras hablar con tu médica o médico.
-6912	Ayuda a tu cuerpo a sacar energía de la comida.
-6913	Para los nervios y el uso de las proteínas.
-6914	Para formar sangre y células nuevas.
-6915	Al cocinar mucho tiempo se pierde una parte.
-6916	Para la sangre y los nervios.
-6917	Está casi solo en alimentos de origen animal. Si comes vegano, háblalo con tu médica o médico.
-6918	Para las defensas. También ayuda a absorber el hierro de las plantas.
-6919	Al cocinar se pierde una parte. Quien fuma necesita más.
-6920	Para huesos y dientes.
-6921	Algunas aguas minerales tienen mucho calcio. Mira la etiqueta.
-6922	Para músculos y nervios.
-6923	Lleva el oxígeno por tu cuerpo.
-6924	Fruta o verdura con vitamina C ayuda con el hierro de las plantas.
-6925	Para las defensas y la cicatrización.
-6926	La necesidad depende de lo que comes: con muchos cereales integrales y legumbres el cuerpo absorbe menos zinc.
-6927	Para los músculos, el corazón y la tensión.
-6928	Con una enfermedad renal se aplican otros valores. Pregunta entonces a tu médica o médico.
-6929	Para la tiroides.
-6930	MFit no puede contar la sal yodada. Por eso tu cantidad real suele ser mayor.
-6931	Fíjate sobre todo si entrenas mucha resistencia, haces dieta o comes poco variado.
-6932	Fíjate sobre todo si haces dieta o comes poco variado.
-6933	Si entrenas mucho en interiores, a tu piel le llega poco sol.
-6934	Quien gasta mucha energía también necesita más. Con raciones más grandes suele venir solo.
-6935	En tus registros hay más bien poco.
-6936	Viene sobre todo del sol
-6937	Sin contar la sal yodada
-6938	≥ {} mg
-6939	≥ {} µg
-6940	≥ {} g
+6806	Peso guardado. Tu nuevo objetivo diario: {} kcal y {} g de proteína.
+6807	Peso guardado. Tus propios objetivos diarios no cambian.
+6808	Mantener
+6809	Tus objetivos diarios anteriores se mantienen.
+6810	Tus propios objetivos se mantienen aunque cambie tu peso.
+6811	Cancelar
+6812	Restaurar
+6813	Cambiar
+6814	Salir
+6815	Descartar
+6816	Retirar
+6817	Reemplazar
+6818	Crear nuevos
+6819	Vincular
+6820	Cargar datos
+6821	Antes de entrenar: plátano + skyr o pan + queso quark. Después: arroz con huevo, pollo o tofu, o un bol de skyr. Adapta las porciones a tu hambre y a lo que necesitas al día.
+6822	¿Activar «No enviar nada»? Saldrás de tu grupo en vivo. La búsqueda en línea, la nube, el grupo en vivo y la entrada por voz dejarán de funcionar.
+6823	¿Activar «No enviar nada»? Se desactivarán los recordatorios con la app cerrada. La búsqueda en línea, la nube, el grupo en vivo y la entrada por voz dejarán de funcionar.
+6824	¿Activar «No enviar nada»? Saldrás de tu grupo en vivo. Se desactivarán los recordatorios con la app cerrada. La búsqueda en línea, la nube, el grupo en vivo y la entrada por voz dejarán de funcionar.
+6825	Borrar todo
+6826	¿Quitar este ejercicio? Se perderán las series que ya has hecho.
+6827	sin dato
+6828	Sin dato
+6829	Estos productos no indican el valor. Tu cantidad real puede ser mayor.
+6830	y {} más
+6831	Si el paquete no indica la fibra, deja el campo vacío.
+6832	Hoy llevas al menos {} de {} g de fibra. Algunos productos no la indican, así que puede ser más. El pan integral, la avena, las lentejas, los frutos rojos y las verduras tienen mucha.
+6833	Lo que no como
+6834	Vale para todas las sugerencias, recetas y planes. Puedes seguir registrando todo.
+6835	Así como
+6836	Lo que evito
+6837	Alimentos sueltos
+6838	p. ej. quark o setas
+6839	Alimento que no comes
+6840	Si tienes alergia:
+6841	Mira siempre el envase. MFit no conoce todos los ingredientes ni las trazas.
+6842	Tu selección se queda solo en este móvil. No entra en la copia de seguridad ni en tu cuenta.
+6843	Restablecer todo
+6844	Introduce al menos 2 letras.
+6845	No se pueden añadir más de 60 alimentos.
+6846	Está en tu lista «Lo que no como».
+6847	Ahora no encaja ninguna idea. Crea tu propio plato abajo.
+6848	Ningún plato encaja con tu lista.
+6849	Para algunas comidas nada encaja con tu lista. Prepáralas tú mismo.
+6850	Carne
+6851	Gluten
+6852	Avena con yogur de soja y frutos rojos
+6853	Tortitas de arroz con plátano
+6854	Alubias con arroz
+6855	Pan con hummus
+6856	Plátano y semillas de calabaza
+6857	Yogur de soja con frutos rojos
+6858	Garbanzos con pimiento
+6859	Lentejas con patatas
+6860	Arroz con alubias y maíz
+6861	Tortitas de arroz con aguacate
+6862	Manzana y semillas de calabaza
+6863	¿Qué me falta?
+6864	Fibra hoy
+6865	de {} g
+6866	Por hoy está bien. Come lo que te apetezca.
+6867	Hoy aún no hay nada registrado. Estas son buenas ideas para empezar.
+6868	Te faltan unos
+6869	Un producto no indica el valor. Quizá ya hayas comido más.
+6870	{} productos no indican el valor. Quizá ya hayas comido más.
+6871	Esto te ayuda ahora
+6872	Ahora ninguna sugerencia encaja con tu lista.
+6873	No tienes que lograrlo todo hoy. Aumenta poco a poco y bebe lo suficiente.
+6874	Cambiar objetivo y saber más
+6875	Es un valor orientativo según tus registros, no una valoración médica.
+6876	Ćevapčići
+6877	Carne y embutidos
+6878	Pescado y marisco
+6879	Platos preparados
+6880	También encaja aquí
+6881	¿Falta tu marca? Escanea el código y MFit la conocerá.
+6882	No hay suficiente espacio libre en este dispositivo
+6883	No hay suficiente espacio libre en este dispositivo. Tus datos no han cambiado
+6884	Formato de copia no válido
+6885	La copia no contiene datos válidos de MFit
+6886	Una clave de la copia es demasiado larga
+6887	La copia ocupa más de 4 MB y no se ha restaurado por seguridad
+6888	No se ha podido comprobar la copia de seguridad previa. Tus datos no han cambiado
+6889	No se han podido comprobar del todo los datos restaurados
+6890	La restauración ha fallado y MFit no ha podido volver atrás automáticamente. No borres los datos del navegador. La copia de seguridad previa sigue ahí
+6891	Restauración cancelada. Tus datos están como antes. Motivo: {}
+6892	¿Te falta fibra hoy? MFit te propone comida adecuada.
+6893	Indícalo una vez y las ideas, recetas y planes lo dejarán fuera.
+6894	Objetivos que se adaptan
+6895	Con un peso nuevo, MFit recalcula tus objetivos diarios. Los tuyos se mantienen.
+6896	Viene sobre todo del sol
+6897	Sin contar la sal yodada
+6898	En tus registros hay más bien poco.
+6899	≥ {} mg
+6900	≥ {} µg
+6901	≥ {} g
+6902	Vitaminas y minerales
+6903	Media de los últimos 7 días
+6904	Media por día
+6905	{} de 7 días contados
+6906	Aún no se ha contado ningún día
+6907	Registra tu comida al menos 3 días. Así verás de qué puedes comer más.
+6908	Aquí cabe más
+6909	Tiene buena pinta. Comes variado.
+6910	Vitaminas
+6911	Minerales
+6912	Vitamina A
+6913	Vitamina K
+6914	Vitamina B1
+6915	Vitamina B2
+6916	Niacina
+6917	Folato
+6918	Valor de referencia alcanzado
+6919	Un poco por debajo
+6920	Más bien poco
+6921	Faltan algunos datos
+6922	Muy pocos datos
+6923	Referencia {} mg
+6924	Referencia {} µg
+6925	Indica tu edad y sexo en el perfil. Así MFit te mostrará también los valores de referencia.
+6926	MFit no muestra valores de referencia a menores de 15 años. Come variado y con regularidad, casi siempre basta.
+6927	Durante el embarazo y la lactancia se aplican otros valores. Por eso MFit no muestra referencias. Pregunta a tu médica o matrona.
+6928	Es una estimación a partir de tus registros, no una valoración médica. Solo un análisis de sangre muestra si te falta algo de verdad.
+6929	Normal
+6930	Mucho deporte
+6931	Los valores de referencia no cambian. En algunos verás consejos para el deporte. Tras un entrenamiento largo y con mucho sudor ayuda una comida normal con algo de sal y suficiente agua.
+6932	Embarazo o lactancia
+6933	Se queda solo en este móvil
+6934	Se cuentan los días en los que has registrado al menos la mitad de tus calorías.
+6935	Los productos de marca casi nunca indican vitaminas. Aparecen como «sin datos». Con ≥, tu cantidad real es probablemente mayor.
+6936	Nutrientes: Bundeslebensmittelschlüssel 4.0, Max Rubner-Institut 2025, CC BY 4.0, adaptado. Valores de referencia: DGE/ÖGE 2025.
+6937	De media alcanzas el valor de referencia.
+6938	De media estás un poco por debajo del valor de referencia.
+6939	En tus registros hay más bien poco. Estos alimentos te ayudan.
+6940	En algunos alimentos falta el dato. Por eso MFit no puede decirlo con seguridad.
+6941	En demasiados alimentos falta el dato. Por eso MFit no muestra aquí ningún valor.
+6942	‹ Todos los valores
+6943	Tras la menopausia son 14 mg, sin menstruación 11 mg.
+6944	Tus principales fuentes
+6945	No se han podido cargar los nutrientes. Comprueba tu conexión.
+6946	Para la vista, la piel y las defensas.
+6947	Con un poco de aceite o mantequilla lo absorbes mejor de zanahorias y espinacas.
+6948	Para huesos y músculos.
+6949	Tu cuerpo lo produce sobre todo él mismo cuando el sol llega a la piel. Solo con la comida casi nadie alcanza el valor de referencia. Vale para épocas sin nada de sol.
+6950	Protege tus células.
+6951	Para la coagulación y los huesos.
+6952	¿Tomas anticoagulantes? Entonces cambia tu alimentación solo tras hablar con tu médica o médico.
+6953	Ayuda a tu cuerpo a sacar energía de la comida.
+6954	Para los nervios y el uso de las proteínas.
+6955	Para formar sangre y células nuevas.
+6956	Al cocinar mucho tiempo se pierde una parte.
+6957	Para la sangre y los nervios.
+6958	Está casi solo en alimentos de origen animal. Si comes vegano, háblalo con tu médica o médico.
+6959	Para las defensas. También ayuda a absorber el hierro de las plantas.
+6960	Al cocinar se pierde una parte. Quien fuma necesita más.
+6961	Para huesos y dientes.
+6962	Algunas aguas minerales tienen mucho calcio. Mira la etiqueta.
+6963	Para músculos y nervios.
+6964	Lleva el oxígeno por tu cuerpo.
+6965	Fruta o verdura con vitamina C ayuda con el hierro de las plantas.
+6966	Para las defensas y la cicatrización.
+6967	La necesidad depende de lo que comes: con muchos cereales integrales y legumbres el cuerpo absorbe menos zinc.
+6968	Para los músculos, el corazón y la tensión.
+6969	Con una enfermedad renal se aplican otros valores. Pregunta entonces a tu médica o médico.
+6970	Para la tiroides.
+6971	MFit no puede contar la sal yodada. Por eso tu cantidad real suele ser mayor.
+6972	Fíjate sobre todo si entrenas mucha resistencia, haces dieta o comes poco variado.
+6973	Fíjate sobre todo si haces dieta o comes poco variado.
+6974	Si entrenas mucho en interiores, a tu piel le llega poco sol.
+6975	Quien gasta mucha energía también necesita más. Con raciones más grandes suele venir solo.

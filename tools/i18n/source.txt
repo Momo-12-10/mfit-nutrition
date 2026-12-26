@@ -6802,138 +6802,173 @@
 6803	300 kcal less a day. Food, ideas, recipes and weekly plan follow it.
 6804	Faster barcode scan	Schneller Barcode-Scan
 6805	Scan, choose the amount, done. Add unknown products once and MFit knows them from then on.
-6806	not stated	keine Angabe
-6807	Not stated	Keine Angabe
-6808	These products give no value. Your real amount can be higher.
-6809	and {} more	und {} weitere
-6810	If the pack gives no fibre value, leave the field empty.
-6811	Today you’re at {} of {} g of fibre or more. Some products don’t list it, so it can be higher. Wholegrain bread, oats, lentils, berries and vegetables have plenty.
-6812	What I don’t eat	Was ich nicht esse
-6813	Applies to all suggestions, recipes and plans. You can still log anything.
-6814	How I eat	So esse ich
-6815	I leave out	Das lasse ich weg
-6816	Single foods	Einzelne Lebensmittel
-6817	e.g. quark or mushrooms	z. B. Topfen oder Pilze
-6818	Food you don’t eat	Lebensmittel, das du nicht isst
-6819	If you have an allergy:	Bei einer Allergie:
-6820	Always check the pack. MFit does not know every ingredient or any traces.
-6821	Your choice stays on this phone only. It is not in the backup and not in your account.
-6822	Reset all	Alles zurücksetzen
-6823	Please enter at least 2 letters.
-6824	More than 60 foods are not possible.
-6825	On your list “What I don’t eat”.
-6826	No idea fits right now. Build your own plate below.
-6827	No dish fits your list.	Kein Gericht passt zu deiner Liste.
-6828	For some meals nothing fits your list. Put them together yourself.
-6829	Meat	Fleisch
-6830	Gluten
-6831	Oats with soy yogurt and berries
-6832	Rice cakes with banana	Reiswaffeln mit Banane
-6833	Beans with rice	Bohnen mit Reis
-6834	Bread with hummus	Brot mit Hummus
-6835	Banana and pumpkin seeds	Banane und Kürbiskerne
-6836	Soy yogurt with berries	Sojajoghurt mit Beeren
-6837	Chickpeas with bell pepper
-6838	Lentils with potatoes	Linsen mit Erdäpfeln
-6839	Rice with beans and corn	Reis mit Bohnen und Mais
-6840	Rice cakes with avocado	Reiswaffeln mit Avocado
-6841	Apple and pumpkin seeds	Apfel und Kürbiskerne
-6842	What am I missing?	Was fehlt mir?
-6843	Fibre today	Ballaststoffe heute
-6844	of {} g	von {} g
-6845	You’re good for today. Just eat what you feel like.
-6846	Nothing logged yet today. These are good ideas to start with.
-6847	You still need about	Dir fehlen noch etwa
-6848	One product gives no value. You may already have eaten more.
-6849	{} products give no value. You may already have eaten more.
-6850	This helps now	Das hilft dir jetzt
-6851	No suggestion fits your list right now.
-6852	You don’t have to do it all today. Increase slowly and drink enough.
-6853	Change goal and learn more
-6854	This is a guide based on your entries, not a medical statement.
-6855	Ćevapčići	Cevapcici
-6856	Meat and sausage	Fleisch und Wurst
-6857	Fish and seafood	Fisch und Meeresfrüchte
-6858	Ready meals	Fertiggerichte
-6859	Also fits here	Passt auch dazu
-6860	Your brand is missing? Scan the barcode and MFit will know it.
-6861	Vitamins and minerals	Vitamine und Mineralstoffe
-6862	Average of the last 7 days
-6863	Average per day	Durchschnitt pro Tag
-6864	{} of 7 days counted	{} von 7 Tagen gezählt
-6865	No day counted yet	Noch kein Tag gezählt
-6866	Log your food on at least 3 days. Then you will see where you could add more.
-6867	Room for more	Hier darf mehr rein
-6868	Looks good. You eat a varied diet.
-6869	Vitamins	Vitamine
-6870	Minerals	Mineralstoffe
-6871	Vitamin A
-6872	Vitamin K
-6873	Vitamin B1
-6874	Vitamin B2
-6875	Niacin
-6876	Folate	Folat
-6877	Guide value reached	Richtwert erreicht
-6878	Just below	Knapp darunter
-6879	Rather little	Eher wenig dabei
-6880	Some values are missing	Angaben fehlen zum Teil
-6881	Too few values	Zu wenige Angaben
-6882	Guide value {} mg	Richtwert {} mg
-6883	Guide value {} µg	Richtwert {} µg
-6884	Enter your age and sex in your profile. Then MFit also shows you the guide values.
-6885	MFit shows no guide values under 15. Eat a colourful mix and regular meals, that is usually enough.
-6886	Different values apply during pregnancy and breastfeeding. That is why MFit shows no guide values. Ask your doctor or midwife.
-6887	This is an estimate from your entries, not medical advice. Only a blood test shows whether you really lack something.
-6888	Everyday	Alltag
-6889	Lots of sport	Viel Sport
-6890	The guide values stay the same. Some values come with tips for sport. After long, sweaty training, a normal meal with a little salt and enough water helps.
-6891	Pregnant or breastfeeding	Schwanger oder in der Stillzeit
-6892	Stays on this phone only	Bleibt nur auf diesem Handy
-6893	Days count when you have logged at least half of your calories.
-6894	Branded products almost never state vitamins. They are shown as “not stated”. With ≥, your real amount is probably higher.
-6895	Nutrients: Bundeslebensmittelschlüssel 4.0, Max Rubner-Institut 2025, CC BY 4.0, adapted. Guide values: DGE/ÖGE 2025.
-6896	On average you reach the guide value.
-6897	On average you are just below the guide value.
-6898	Your entries contain rather little of it. These foods help.
-6899	Some foods have no value. So MFit cannot say for sure.
-6900	Too many foods have no value. So MFit shows no number here.
-6901	‹ All values	‹ Alle Werte
-6902	After menopause it is 14 mg, without periods 11 mg.
-6903	Your main sources	Kam bei dir vor allem aus
-6904	The nutrients could not be loaded. Check your connection.
-6905	For eyes, skin and immune defence.
-6906	A little oil or butter helps you absorb it from carrots and spinach.
-6907	For bones and muscles.	Für Knochen und Muskeln.
-6908	Your body mostly makes it itself when sun reaches your skin. Hardly anyone reaches the guide value with food alone. It applies to times without any sun.
-6909	Protects your cells.	Schützt deine Zellen.
-6910	For blood clotting and bones.
-6911	Do you take blood thinners? Then only change your diet after talking to your doctor.
-6912	Helps your body turn food into energy.
-6913	For nerves and using protein.
-6914	For making blood and new cells.
-6915	Some of it is lost in long cooking.
-6916	For blood and nerves.	Für Blut und Nerven.
-6917	It is found almost only in animal foods. If you eat vegan, talk to your doctor about it.
-6918	For immune defence. Also helps you absorb iron from plants.
-6919	Some of it is lost in cooking. Smokers need more.
-6920	For bones and teeth.	Für Knochen und Zähne.
-6921	Some mineral waters contain a lot of calcium. Check the label.
-6922	For muscles and nerves.	Für Muskeln und Nerven.
-6923	Carries oxygen through your body.
-6924	Fruit or vegetables with vitamin C help with iron from plants.
-6925	For immune defence and wound healing.
-6926	How much you need depends on your diet: with lots of whole grains and pulses, your body absorbs less zinc.
-6927	For muscles, heart and blood pressure.
-6928	Other values apply with kidney disease. Then ask your doctor.
-6929	For the thyroid.	Für die Schilddrüse.
-6930	MFit cannot count iodised salt. So your real amount is often higher.
-6931	Watch this especially with lots of endurance training, on a diet and when your food is one-sided.
-6932	Watch this especially on a diet and when your food is one-sided.
-6933	If you train indoors a lot, little sun reaches your skin.
-6934	If you burn a lot of energy, you also need more of this. Bigger portions usually take care of it.
-6935	Your entries contain rather little of it.
-6936	Mostly comes from the sun	Kommt vor allem von der Sonne
-6937	Iodised salt not included	Ohne Jodsalz gerechnet
-6938	≥ {} mg
-6939	≥ {} µg
-6940	≥ {} g
+6806	Weight saved. Your new daily goal: {} kcal and {} g protein.
+6807	Weight saved. Your own daily goals stay the same.
+6808	Keep old	Altes behalten
+6809	Your previous daily goals stay.
+6810	Your own goals stay, even if your weight changes.
+6811	Cancel	Abbrechen
+6812	Restore	Wiederherstellen
+6813	Switch	Wechseln
+6814	Leave	Verlassen
+6815	Discard	Verwerfen
+6816	Withdraw	Widerrufen
+6817	Replace	Ersetzen
+6818	Set new ones	Neu festlegen
+6819	Link	Zuordnen
+6820	Load data	Daten laden
+6821	Before training: banana + skyr or bread + quark. After training: rice with egg, chicken or tofu, or a skyr bowl. Adjust portions to your hunger and daily needs.
+6822	Turn on “Send nothing”? You’ll leave your live group. Online search, cloud, live group and voice input won’t work then.
+6823	Turn on “Send nothing”? Reminders while the app is closed will be turned off. Online search, cloud, live group and voice input won’t work then.
+6824	Turn on “Send nothing”? You’ll leave your live group. Reminders while the app is closed will be turned off. Online search, cloud, live group and voice input won’t work then.
+6825	Delete all	Alles löschen
+6826	Remove this exercise? The sets you’ve done will be lost.
+6827	not stated	keine Angabe
+6828	Not stated	Keine Angabe
+6829	These products give no value. Your real amount can be higher.
+6830	and {} more	und {} weitere
+6831	If the pack gives no fibre value, leave the field empty.
+6832	Today you’re at {} of {} g of fibre or more. Some products don’t list it, so it can be higher. Wholegrain bread, oats, lentils, berries and vegetables have plenty.
+6833	What I don’t eat	Was ich nicht esse
+6834	Applies to all suggestions, recipes and plans. You can still log anything.
+6835	How I eat	So esse ich
+6836	I leave out	Das lasse ich weg
+6837	Single foods	Einzelne Lebensmittel
+6838	e.g. quark or mushrooms	z. B. Topfen oder Pilze
+6839	Food you don’t eat	Lebensmittel, das du nicht isst
+6840	If you have an allergy:	Bei einer Allergie:
+6841	Always check the pack. MFit does not know every ingredient or any traces.
+6842	Your choice stays on this phone only. It is not in the backup and not in your account.
+6843	Reset all	Alles zurücksetzen
+6844	Please enter at least 2 letters.
+6845	More than 60 foods are not possible.
+6846	On your list “What I don’t eat”.
+6847	No idea fits right now. Build your own plate below.
+6848	No dish fits your list.	Kein Gericht passt zu deiner Liste.
+6849	For some meals nothing fits your list. Put them together yourself.
+6850	Meat	Fleisch
+6851	Gluten
+6852	Oats with soy yogurt and berries
+6853	Rice cakes with banana	Reiswaffeln mit Banane
+6854	Beans with rice	Bohnen mit Reis
+6855	Bread with hummus	Brot mit Hummus
+6856	Banana and pumpkin seeds	Banane und Kürbiskerne
+6857	Soy yogurt with berries	Sojajoghurt mit Beeren
+6858	Chickpeas with bell pepper
+6859	Lentils with potatoes	Linsen mit Erdäpfeln
+6860	Rice with beans and corn	Reis mit Bohnen und Mais
+6861	Rice cakes with avocado	Reiswaffeln mit Avocado
+6862	Apple and pumpkin seeds	Apfel und Kürbiskerne
+6863	What am I missing?	Was fehlt mir?
+6864	Fibre today	Ballaststoffe heute
+6865	of {} g	von {} g
+6866	You’re good for today. Just eat what you feel like.
+6867	Nothing logged yet today. These are good ideas to start with.
+6868	You still need about	Dir fehlen noch etwa
+6869	One product gives no value. You may already have eaten more.
+6870	{} products give no value. You may already have eaten more.
+6871	This helps now	Das hilft dir jetzt
+6872	No suggestion fits your list right now.
+6873	You don’t have to do it all today. Increase slowly and drink enough.
+6874	Change goal and learn more
+6875	This is a guide based on your entries, not a medical statement.
+6876	Ćevapčići	Cevapcici
+6877	Meat and sausage	Fleisch und Wurst
+6878	Fish and seafood	Fisch und Meeresfrüchte
+6879	Ready meals	Fertiggerichte
+6880	Also fits here	Passt auch dazu
+6881	Your brand is missing? Scan the barcode and MFit will know it.
+6882	There isn't enough free storage on this device
+6883	There isn't enough free storage on this device. Your data wasn't changed
+6884	Invalid backup format	Ungültiges Backup-Format
+6885	The backup contains no valid MFit data
+6886	A backup key is too long	Ein Backup-Schlüssel ist zu lang
+6887	The backup is larger than 4 MB and wasn't restored for safety
+6888	Couldn't check the safety backup. Your data wasn't changed
+6889	Couldn't fully check the restored data
+6890	Restoring failed and MFit couldn't go back automatically. Please don't clear your browser data. The safety backup is still there
+6891	Restore cancelled. Your data is back as it was. Reason: {}
+6892	Short on fiber today? MFit suggests food that fits.
+6893	Enter it once, and ideas, recipes and plans leave it out.
+6894	Goals that adapt	Ziele passen sich an
+6895	With a new weight, MFit recalculates your daily goals. Your own goals stay.
+6896	Mostly comes from the sun	Kommt vor allem von der Sonne
+6897	Iodised salt not included	Ohne Jodsalz gerechnet
+6898	Your entries contain rather little of it.
+6899	≥ {} mg
+6900	≥ {} µg
+6901	≥ {} g
+6902	Vitamins and minerals	Vitamine und Mineralstoffe
+6903	Average of the last 7 days
+6904	Average per day	Durchschnitt pro Tag
+6905	{} of 7 days counted	{} von 7 Tagen gezählt
+6906	No day counted yet	Noch kein Tag gezählt
+6907	Log your food on at least 3 days. Then you will see where you could add more.
+6908	Room for more	Hier darf mehr rein
+6909	Looks good. You eat a varied diet.
+6910	Vitamins	Vitamine
+6911	Minerals	Mineralstoffe
+6912	Vitamin A
+6913	Vitamin K
+6914	Vitamin B1
+6915	Vitamin B2
+6916	Niacin
+6917	Folate	Folat
+6918	Guide value reached	Richtwert erreicht
+6919	Just below	Knapp darunter
+6920	Rather little	Eher wenig dabei
+6921	Some values are missing	Angaben fehlen zum Teil
+6922	Too few values	Zu wenige Angaben
+6923	Guide value {} mg	Richtwert {} mg
+6924	Guide value {} µg	Richtwert {} µg
+6925	Enter your age and sex in your profile. Then MFit also shows you the guide values.
+6926	MFit shows no guide values under 15. Eat a colourful mix and regular meals, that is usually enough.
+6927	Different values apply during pregnancy and breastfeeding. That is why MFit shows no guide values. Ask your doctor or midwife.
+6928	This is an estimate from your entries, not medical advice. Only a blood test shows whether you really lack something.
+6929	Everyday	Alltag
+6930	Lots of sport	Viel Sport
+6931	The guide values stay the same. Some values come with tips for sport. After long, sweaty training, a normal meal with a little salt and enough water helps.
+6932	Pregnant or breastfeeding	Schwanger oder in der Stillzeit
+6933	Stays on this phone only	Bleibt nur auf diesem Handy
+6934	Days count when you have logged at least half of your calories.
+6935	Branded products almost never state vitamins. They are shown as “not stated”. With ≥, your real amount is probably higher.
+6936	Nutrients: Bundeslebensmittelschlüssel 4.0, Max Rubner-Institut 2025, CC BY 4.0, adapted. Guide values: DGE/ÖGE 2025.
+6937	On average you reach the guide value.
+6938	On average you are just below the guide value.
+6939	Your entries contain rather little of it. These foods help.
+6940	Some foods have no value. So MFit cannot say for sure.
+6941	Too many foods have no value. So MFit shows no number here.
+6942	‹ All values	‹ Alle Werte
+6943	After menopause it is 14 mg, without periods 11 mg.
+6944	Your main sources	Kam bei dir vor allem aus
+6945	The nutrients could not be loaded. Check your connection.
+6946	For eyes, skin and immune defence.
+6947	A little oil or butter helps you absorb it from carrots and spinach.
+6948	For bones and muscles.	Für Knochen und Muskeln.
+6949	Your body mostly makes it itself when sun reaches your skin. Hardly anyone reaches the guide value with food alone. It applies to times without any sun.
+6950	Protects your cells.	Schützt deine Zellen.
+6951	For blood clotting and bones.
+6952	Do you take blood thinners? Then only change your diet after talking to your doctor.
+6953	Helps your body turn food into energy.
+6954	For nerves and using protein.
+6955	For making blood and new cells.
+6956	Some of it is lost in long cooking.
+6957	For blood and nerves.	Für Blut und Nerven.
+6958	It is found almost only in animal foods. If you eat vegan, talk to your doctor about it.
+6959	For immune defence. Also helps you absorb iron from plants.
+6960	Some of it is lost in cooking. Smokers need more.
+6961	For bones and teeth.	Für Knochen und Zähne.
+6962	Some mineral waters contain a lot of calcium. Check the label.
+6963	For muscles and nerves.	Für Muskeln und Nerven.
+6964	Carries oxygen through your body.
+6965	Fruit or vegetables with vitamin C help with iron from plants.
+6966	For immune defence and wound healing.
+6967	How much you need depends on your diet: with lots of whole grains and pulses, your body absorbs less zinc.
+6968	For muscles, heart and blood pressure.
+6969	Other values apply with kidney disease. Then ask your doctor.
+6970	For the thyroid.	Für die Schilddrüse.
+6971	MFit cannot count iodised salt. So your real amount is often higher.
+6972	Watch this especially with lots of endurance training, on a diet and when your food is one-sided.
+6973	Watch this especially on a diet and when your food is one-sided.
+6974	If you train indoors a lot, little sun reaches your skin.
+6975	If you burn a lot of energy, you also need more of this. Bigger portions usually take care of it.

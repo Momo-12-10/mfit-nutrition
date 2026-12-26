@@ -9,11 +9,11 @@ function writeFavorites(x){try{localStorage.setItem(key,JSON.stringify(x));retur
 const fields=['foodName','kcal','protein','carbs','fat','fiber','sugar','addedSugar','drink','amount','unit','meal','packSize','vitc','vitd','calcium','iron','magnesium','potassium','zinc','b12'];
 function currentFood(){const o={};fields.forEach(id=>{const el=$(id);if(el)o[id]=el.value;});return o;}
 function addFavorite(){
- const o=currentFood();if(!o.foodName?.trim()){alert('Bitte zuerst einen Lebensmittelnamen eingeben.');return;}
+ const o=currentFood();if(!o.foodName?.trim()){mfitSay('Bitte zuerst einen Lebensmittelnamen eingeben.');return;}
  const favs=readFavorites();const clean={...o,id:Date.now()};
  const same=favs.findIndex(x=>String(x.foodName).trim().toLowerCase()===o.foodName.trim().toLowerCase());
  if(same>=0)favs.splice(same,1);favs.unshift(clean);
- if(!writeFavorites(favs.slice(0,30))){alert('Speichern nicht möglich. Bitte prüfe den Gerätespeicher.');return;}
+ if(!writeFavorites(favs.slice(0,30))){mfitSay('Speichern nicht möglich. Bitte prüfe den Gerätespeicher.');return;}
  renderFavorites();
 }
 function useFavorite(id){
