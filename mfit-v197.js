@@ -86,8 +86,10 @@ function makeToday(){
  const panel=document.createElement('div');panel.id='mfit197TodayPanel';panel.className='m2-today';
  home.prepend(panel);window.mfitRenderToday?.();
 }
+/* true as soon as any page was opened */
+let opened=false;
 function showPage(main,sub){
- ensurePages();makeToday();
+ opened=true;ensurePages();makeToday();
  const all=['home','track','recipes','shop','fitness','profile','settings'];
  all.forEach(id=>{const el=$(id);if(el)el.classList.toggle('hidden',!((main==='today'&&id==='home')||(main==='nutrition'&&id===(sub==='recipes'?'recipes':sub==='shopping'?'shop':'track'))||(main==='training'&&id==='fitness')||(main==='progress'&&id==='home')||(main==='profile'&&id===(sub==='settings'?'settings':'profile'))));});
  if(main==='today'){
@@ -130,7 +132,8 @@ function syncWeeklyGoal(){
 }
 window.mfit197ShowPage=showPage;
 window.mfit197Ready=()=>{ensurePages();makeToday();};
-const startViews=()=>setTimeout(()=>{ensurePages();makeToday();showPage('today','');syncWeeklyGoal();},350);
+/* the start opens "today", but never over a page that is already open (a quick tap, back in the settings after a language change) */
+const startViews=()=>setTimeout(()=>{ensurePages();makeToday();if(!opened)showPage('today','');syncWeeklyGoal();},350);
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',startViews,{once:true});else startViews();
 const goalTimer=setInterval(()=>{if($('mfit191WorkoutGoal')&&$('mfitTrainingDays')){syncWeeklyGoal();clearInterval(goalTimer);}},250);
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',syncWeeklyGoal,{once:true});else syncWeeklyGoal();
