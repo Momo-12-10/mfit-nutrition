@@ -62,7 +62,7 @@ function installExtra(){
  const track=$('track');
  if(track&&!$('mfitAustrianFood')){
   const n=document.createElement('div');n.className='card mfit-pro-card';n.id='mfitAustrianFood';
-  n.innerHTML='<div class="mfit-pro-head"><div><span class="settings-kicker">QUICK FOOD DATABASE</span><h2>Österreichische Lebensmittel</h2></div><span class="mfit-pro-symbol"></span></div><p class="muted">Schnellauswahl mit ungefähren Durchschnittswerten pro 100 g. Produktetikett hat immer Vorrang.</p><div class="mfit-austrian-food-grid">'+austrianFoods.map((f,i)=>'<button type="button" class="secondary" onclick="mfitUseAustrianFood('+i+')"><b>'+esc(f.name)+'</b><small>'+f.kcal+' kcal · '+f.protein+' g Protein / 100 g</small></button>').join('')+'</div>';
+  n.innerHTML='<div class="mfit-pro-head"><div><span class="settings-kicker">QUICK FOOD DATABASE</span><h2>Österreichische Lebensmittel</h2></div><span class="mfit-pro-symbol"></span></div><p class="muted">Schnellauswahl mit ungefähren Durchschnittswerten pro 100 g. Produktetikett hat immer Vorrang.</p><div class="mfit-austrian-food-grid">'+austrianFoods.map((f,i)=>'<button type="button" class="secondary" onclick="mfitUseAustrianFood('+i+')"><b>'+esc(f.name)+'</b><small>'+f.kcal+' kcal · '+mfitNum(f.protein)+' g Protein / 100 g</small></button>').join('')+'</div>';
   const anchor=$('mfitQuickMeals'); if(anchor)anchor.insertAdjacentElement('afterend',n);else track.appendChild(n);
  }
  const week=$('mfitProWeek');
