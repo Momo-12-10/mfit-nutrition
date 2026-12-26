@@ -33,4 +33,4 @@ await p.reload();await p.waitForFunction(()=>window.mfitUI);await p.waitForTimeo
 await p.evaluate(()=>{const s=document.getElementById('appLanguage');s.value='de-AT';s.dispatchEvent(new Event('change',{bubbles:true}))});await p.waitForTimeout(600);await p.waitForFunction(()=>window.mfitUI&&document.body.dataset.sub==='settings');t=await walk();bad=t.filter(x=>/[а-яё]{3}/i.test(x)&&!/Русский/.test(x));assert.deepEqual(bad,[],'Russian left in German: '+bad.slice(0,8).join(' | '));
 /* 3D: every exercise of the plans has a figure */
 assert.deepEqual(errors,[]);console.log('v249 languages ok');}finally{await b.close();srv.close();}
-})().catch(e=>{console.error(e.message.slice(0,1500));process.exit(1)});
+})().catch(e=>{console.error(String(e.stack||e).slice(0,1800));process.exit(1)});

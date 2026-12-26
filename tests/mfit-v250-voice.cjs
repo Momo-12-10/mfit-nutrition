@@ -44,4 +44,4 @@ for(const l of ['en','ru']){await p.evaluate(l=>setMfitLanguage(l),l);await p.wa
 await p.evaluate(()=>setMfitLanguage('de-AT'));await p.evaluate(()=>{mfitCircuit.setup('lauf')});await p.click('.m2-sheet [data-lgo]');await p.waitForFunction(()=>mfitVoice.tracking()&&mfitVoice.playing());assert.ok(await p.evaluate(()=>document.querySelector('audio').duration>900));
 if(process.env.TRACK){const x=await p.evaluate(async()=>{const b=await (await fetch(document.querySelector('audio').src)).arrayBuffer();let s='';new Uint8Array(b).forEach(v=>s+=String.fromCharCode(v));return btoa(s)});fs.writeFileSync(process.env.TRACK,Buffer.from(x,'base64'));}
 assert.deepEqual(errors,[]);console.log('v250 voice ok');}finally{await b.close();srv.close();}
-})().catch(e=>{console.error(e.message.slice(0,1500));process.exit(1)});
+})().catch(e=>{console.error(String(e.stack||e).slice(0,1800));process.exit(1)});
