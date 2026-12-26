@@ -58,7 +58,7 @@ function normalizeCardActions(root){
  cards.forEach(card=>{
   const buttons=[...card.querySelectorAll('button')].filter(btn=>
    btn.closest('.card,.mfit193-merged-card')===card&&
-   !btn.matches('.mfit-card-collapse-toggle,.mfit193-merged-toggle,.theme-swatch,.mfit-collapse-menu-toggle,[data-action-role="toggle"],[data-action-role="icon"]')&&
+   !btn.matches('.mfit-card-collapse-toggle,.mfit193-merged-toggle,.theme-swatch,.mfit-collapse-menu-toggle,[data-action-role="toggle"],[data-action-role="icon"],.av-l')&&
    !btn.classList.contains('danger')
   );
   const first=buttons.find(btn=>!btn.classList.contains('secondary'));

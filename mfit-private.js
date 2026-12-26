@@ -8,7 +8,7 @@ async function set(v){
  const b=$('mfitPrivate');
  if(v){
   const group=window.mfitCircle?.active()&&window.mfitCircle.has(),push=localStorage.getItem('mfit_push_enabled')==='1';
-  if(!confirm('„Nichts senden“ einschalten?'+(group?' Du verlässt damit deine Live-Gruppe.':'')+(push?' Erinnerungen bei geschlossener App werden ausgeschaltet.':'')+' Online-Suche, Cloud, Live-Gruppe und Spracheingabe gehen dann nicht.')){if(b)b.checked=false;return;}
+  if(!await mfitAsk('„Nichts senden“ einschalten?'+(group?' Du verlässt damit deine Live-Gruppe.':'')+(push?' Erinnerungen bei geschlossener App werden ausgeschaltet.':'')+' Online-Suche, Cloud, Live-Gruppe und Spracheingabe gehen dann nicht.','Einschalten')){if(b)b.checked=false;return;}
   /* first take back what lies on the server, only then close the door */
   try{if(push)await window.disableMfitPush();if(group&&!await window.mfitCircle.leave())throw Error();}catch(e){if(b)b.checked=false;return toast('Das geht nur mit Internet, weil zuerst deine Daten vom Server gelöscht werden. Versuch es bitte noch einmal.');}
   try{localStorage.setItem(KEY,'1');}catch(e){if(b)b.checked=false;return toast('Speicher voll. Bitte zuerst ein Backup erstellen.');}
