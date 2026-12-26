@@ -50,8 +50,8 @@ const storage={get:key=>{try{return localStorage.getItem(key)}catch(e){return nu
 let mfitFullAt=0;function mfitStorageFull(){if(Date.now()-mfitFullAt<8000)return;mfitFullAt=Date.now();const t='Speicher voll. Bitte zuerst ein Backup erstellen.';if(window.mfitUI?.toast)mfitUI.toast(t);else setTimeout(()=>mfitTell(t),0);}
 /* ask the browser to keep the data (no question on iPhone and Chrome; Firefox would ask, so not there) */
 if(!/firefox/i.test(navigator.userAgent))addEventListener('load',()=>{try{navigator.storage?.persisted?.().then(on=>on||navigator.storage.persist()).catch(()=>{})}catch(e){}});
-/* numbers for people: comma, no needless zeros */
-function mfitNum(v,digits=1){return (Number(v)||0).toLocaleString('de-AT',{maximumFractionDigits:digits})}
+/* numbers for people: comma, no needless zeros; with min always that many places (measured distances: 1,00 km) */
+function mfitNum(v,digits=1,min=0){return (Number(v)||0).toLocaleString('de-AT',{minimumFractionDigits:min,maximumFractionDigits:digits})}
 function mfitDateKey(d=new Date()){const y=d.getFullYear(),m=String(d.getMonth()+1).padStart(2,'0'),day=String(d.getDate()).padStart(2,'0');return y+'-'+m+'-'+day}
 let selectedDate=mfitDateKey(),historyCursor=mfitDateKey(),historyMode='day';
 /* leere Einträge aus beschädigten Listen entfernen, damit die App immer startet */
