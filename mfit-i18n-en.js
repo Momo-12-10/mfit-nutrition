@@ -6326,5 +6326,21 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.en={
 "Der Link geht nicht mehr. Du bist aber schon angemeldet.":"This link no longer works, but you’re already signed in.",
 "Bitte prüfe Menge und Nährwerte. Negative oder extrem hohe Werte gehen nicht.":"Please check the amount and nutrition values. Negative or extremely high values aren’t possible.",
 "Bitte ein Tagesziel von 1200 bis 8000 kcal eintragen.":"Please enter a daily goal from 1200 to 8000 kcal.",
-"Bitte ein Protein-Ziel von 40 bis 300 g eintragen.":"Please enter a protein goal from 40 to 300 g."
+"Bitte ein Protein-Ziel von 40 bis 300 g eintragen.":"Please enter a protein goal from 40 to 300 g.",
+"Abbrechen":"Cancel",
+"Wiederherstellen":"Restore",
+"Wechseln":"Switch",
+"Verlassen":"Leave",
+"Verwerfen":"Discard",
+"Widerrufen":"Withdraw",
+"Ersetzen":"Replace",
+"Neu festlegen":"Set new ones",
+"Zuordnen":"Link",
+"Daten laden":"Load data",
+"Pre-Workout: Banane + Skyr oder Brot + Topfen. Post-Workout: Reis mit Ei/Huhn/Tofu oder Skyr-Bowl. Passe Portionen an deinen Hunger und Tagesbedarf an.":"Before training: banana + skyr or bread + quark. After training: rice with egg, chicken or tofu, or a skyr bowl. Adjust portions to your hunger and daily needs.",
+"„Nichts senden“ einschalten? Du verlässt damit deine Live-Gruppe. Online-Suche, Cloud, Live-Gruppe und Spracheingabe gehen dann nicht.":"Turn on “Send nothing”? You’ll leave your live group. Online search, cloud, live group and voice input won’t work then.",
+"„Nichts senden“ einschalten? Erinnerungen bei geschlossener App werden ausgeschaltet. Online-Suche, Cloud, Live-Gruppe und Spracheingabe gehen dann nicht.":"Turn on “Send nothing”? Reminders while the app is closed will be turned off. Online search, cloud, live group and voice input won’t work then.",
+"„Nichts senden“ einschalten? Du verlässt damit deine Live-Gruppe. Erinnerungen bei geschlossener App werden ausgeschaltet. Online-Suche, Cloud, Live-Gruppe und Spracheingabe gehen dann nicht.":"Turn on “Send nothing”? You’ll leave your live group. Reminders while the app is closed will be turned off. Online search, cloud, live group and voice input won’t work then.",
+"Alles löschen":"Delete all",
+"Diese Übung entfernen? Deine erledigten Sätze gehen dabei verloren.":"Remove this exercise? The sets you’ve done will be lost."
 };

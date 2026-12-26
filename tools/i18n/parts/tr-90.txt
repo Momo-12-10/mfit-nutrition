@@ -217,3 +217,19 @@
 6743	Lütfen miktarı ve besin değerlerini kontrol et. Eksi veya aşırı yüksek değerler olmaz.
 6744	Lütfen 1200 ile 8000 kcal arasında bir günlük hedef gir.
 6745	Lütfen 40 ile 300 g arasında bir protein hedefi gir.
+6746	Vazgeç
+6747	Geri yükle
+6748	Değiştir
+6749	Ayrıl
+6750	Sil
+6751	Geri çek
+6752	Değiştir
+6753	Yenile
+6754	Bağla
+6755	Verileri yükle
+6756	Antrenmandan önce: muz + skyr veya ekmek + quark. Sonra: yumurtalı, tavuklu ya da tofulu pilav veya skyr kasesi. Porsiyonları açlığına ve günlük ihtiyacına göre ayarla.
+6757	“Hiçbir şey gönderme” açılsın mı? Canlı grubundan ayrılırsın. Çevrimiçi arama, bulut, canlı grup ve sesli giriş çalışmaz.
+6758	“Hiçbir şey gönderme” açılsın mı? Uygulama kapalıyken gelen hatırlatmalar kapatılır. Çevrimiçi arama, bulut, canlı grup ve sesli giriş çalışmaz.
+6759	“Hiçbir şey gönderme” açılsın mı? Canlı grubundan ayrılırsın. Uygulama kapalıyken gelen hatırlatmalar kapatılır. Çevrimiçi arama, bulut, canlı grup ve sesli giriş çalışmaz.
+6760	Hepsini sil
+6761	Bu egzersiz kaldırılsın mı? Yaptığın setler silinir.

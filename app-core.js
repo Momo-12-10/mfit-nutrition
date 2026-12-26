@@ -14,9 +14,34 @@ function applyThemeColor(color,save=true){
 }
 function resetThemeColor(){applyThemeColor(defaultThemeColor);}
 
+/* ---------- questions in the look of the app instead of the grey browser window ----------
+   mfitAsk(question, yes, {danger, no, input}) → true or false; with input the typed text or null. mfitTell(text) only has OK. */
+let mfitAskDone=null;
+function mfitAsk(text,yes,o={}){
+ mfitAskDone?.(false);
+ return new Promise(done=>{
+  const tr=t=>window.mfitTr?mfitTr(t):t,full=tr(String(text)),cut=full.search(/\?\s/)+1,head=cut>0&&cut<=90?full.slice(0,cut):!cut&&full.length<=90&&!full.includes('\n')?full:'',body=full.slice(head.length).trim();
+  const d=document.createElement('dialog'),box=document.createElement('div'),old=document.activeElement,el=(tag,t,c)=>{const x=document.createElement(tag);if(t)x.textContent=t;if(c)x.className=c;box.append(x);return x;};
+  d.id='mfitAsk';d.append(box);let label='';
+  if(head){const h=el('h2',head);h.id='mfitAskText';label=h.id;}
+  if(body){const p=el('p',body);p.id='mfitAskMore';label=(label+' '+p.id).trim();}
+  d.setAttribute('aria-labelledby',label);
+  let f;if(o.input){f=el('input');f.type='text';f.autocomplete='off';f.autocapitalize='characters';f.spellcheck=false;f.setAttribute('aria-label',full);f.addEventListener('keydown',e=>{if(e.key==='Enter')y.click();});}
+  const y=el('button',tr(yes),o.danger?'danger':'main'),n=o.tell?null:el('button',tr(o.no||'Abbrechen'));y.type='button';y.dataset.yes='';if(n){n.type='button';n.dataset.no='';}
+  const end=v=>{if(mfitAskDone!==end)return;mfitAskDone=null;try{d.close();}catch(e){}d.remove();if(old?.isConnected)old.focus({preventScroll:true});done(o.input?(v?f.value:null):v);};mfitAskDone=end;
+  y.onclick=()=>end(true);if(n)n.onclick=()=>end(false);
+  d.addEventListener('cancel',e=>{e.preventDefault();end(false);});d.addEventListener('click',e=>{if(e.target===d)end(false);});
+  /* Escape must not close the sheet below as well */
+  d.addEventListener('keydown',e=>{e.stopPropagation();if(e.key==='Escape'){e.preventDefault();end(false);}});
+  document.body.append(d);if(d.showModal)d.showModal();else{d.setAttribute('open','');d.setAttribute('role','alertdialog');}
+  (f||n||y).focus({preventScroll:true});
+ });
+}
+const mfitTell=text=>mfitAsk(text,'OK',{tell:true});
+
 const storage={get:key=>{try{return localStorage.getItem(key)}catch(e){return null}},set:(key,value)=>{try{localStorage.setItem(key,value);return true}catch(e){mfitStorageFull();return false}}};
 /* a full phone must never lose an entry silently */
-let mfitFullAt=0;function mfitStorageFull(){if(Date.now()-mfitFullAt<8000)return;mfitFullAt=Date.now();const t='Speicher voll. Bitte zuerst ein Backup erstellen.';if(window.mfitUI?.toast)mfitUI.toast(t);else setTimeout(()=>alert(window.mfitTr?mfitTr(t):t),0);}
+let mfitFullAt=0;function mfitStorageFull(){if(Date.now()-mfitFullAt<8000)return;mfitFullAt=Date.now();const t='Speicher voll. Bitte zuerst ein Backup erstellen.';if(window.mfitUI?.toast)mfitUI.toast(t);else setTimeout(()=>mfitTell(t),0);}
 /* ask the browser to keep the data (no question on iPhone and Chrome; Firefox would ask, so not there) */
 if(!/firefox/i.test(navigator.userAgent))addEventListener('load',()=>{try{navigator.storage?.persisted?.().then(on=>on||navigator.storage.persist()).catch(()=>{})}catch(e){}});
 function mfitDateKey(d=new Date()){const y=d.getFullYear(),m=String(d.getMonth()+1).padStart(2,'0'),day=String(d.getDate()).padStart(2,'0');return y+'-'+m+'-'+day}
@@ -171,15 +196,15 @@ function addManualSteps(n){stepCount+=n;persistSteps();if($('stepStatus'))$('ste
 async function startStepCounter(){if(stepActive){stopStepCounter();return;}if(!('DeviceMotionEvent'in window)){$('stepStatus').textContent='Dieser Browser unterstützt keinen Bewegungssensor. Nutze die manuelle Schritt-Erfassung.';return;}try{if(typeof DeviceMotionEvent.requestPermission==='function'){const permission=await DeviceMotionEvent.requestPermission();if(permission!=='granted')throw new Error('Bewegungszugriff wurde nicht erlaubt.');}stepActive=true;stepLastPeak=0;stepBaseline=null;stepMotionHandler=e=>{const a=e.acceleration||e.accelerationIncludingGravity;if(!a)return;const mag=Math.sqrt((a.x||0)**2+(a.y||0)**2+(a.z||0)**2);if(stepBaseline===null)stepBaseline=mag;stepBaseline=stepBaseline*0.9+mag*0.1;const movement=Math.abs(mag-stepBaseline);const now=Date.now();if(movement>1.15&&now-stepLastPeak>320){stepLastPeak=now;stepCount++;persistSteps();}};window.addEventListener('devicemotion',stepMotionHandler);$('stepStatus').textContent='Schrittzähler läuft. Lass MFit geöffnet und das iPhone in deiner Tasche.';document.querySelector('[onclick="startStepCounter()"]')?.replaceChildren(document.createTextNode('Schrittzähler stoppen'));}catch(e){$('stepStatus').textContent='Schrittzähler nicht gestartet: '+e.message}}
 function stopStepCounter(){if(stepMotionHandler)window.removeEventListener('devicemotion',stepMotionHandler);stepMotionHandler=null;stepActive=false;if($('stepStatus'))$('stepStatus').textContent='Schrittzählung pausiert.';const b=document.querySelector('[onclick="startStepCounter()"]');if(b)b.textContent='Schrittzähler starten'}
 function renderWeightHistory(){const el=$('weightHistoryList');if(!el)return;el.innerHTML=weightHistory.length?weightHistory.slice(-7).reverse().map(x=>'<div class="item row"><span>'+new Date(x.date+'T12:00:00').toLocaleDateString('de-AT')+'</span><b>'+Number(x.weight).toFixed(1)+' kg</b></div>').join(''):'Noch keine Gewichtseinträge.'}
-function saveWeightLog(){const w=Number($('weightLogInput').value);if(!w||w<25||w>300){alert('Bitte ein gültiges Gewicht eintragen.');return;}weightHistory.push({date:mfitDateKey(),weight:w});weightHistory=weightHistory.slice(-MFIT_KEEP);storage.set('mfit_weight_history',JSON.stringify(weightHistory));$('weightLogInput').value='';renderWeightHistory()}
+function saveWeightLog(){const w=Number($('weightLogInput').value);if(!w||w<25||w>300){mfitSay('Bitte ein gültiges Gewicht eintragen.');return;}weightHistory.push({date:mfitDateKey(),weight:w});weightHistory=weightHistory.slice(-MFIT_KEEP);storage.set('mfit_weight_history',JSON.stringify(weightHistory));$('weightLogInput').value='';renderWeightHistory()}
 function showTab(t){['home','track','recipes','shop','fitness','profile','settings'].forEach(x=>{const el=$(x);if(el)el.classList.toggle('hidden',x!==t)});document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.tab===t));if(t==='recipes')renderRecipes();if(t==='fitness')renderFitness();if(t==='settings')window.mfitInitSettings?.()}
-const mfitSay=t=>window.mfitUI?mfitUI.toast(t):alert(t);
+const mfitSay=t=>window.mfitUI?mfitUI.toast(t):mfitTell(t);
 /* one entry: nothing below zero, at most 10 kg or 10 000 kcal */
 function mfitFoodValuesOk(amount){const v=id=>Number($(id)?.value||0),ok=(x,max)=>x>=0&&x<=max;return ok(amount,10000)&&ok(v('kcal'),10000)&&ok(v('drink'),10000)&&['protein','carbs','fat','fiber','sugar','addedSugar'].every(k=>ok(v(k),2000))&&['vitc','vitd','calcium','iron','magnesium','potassium','zinc','b12'].every(k=>ok(v(k),1e6));}
-function addFood(){let n=window.mfitDe?.($('foodName').value.trim())??$('foodName').value.trim(),a=Number($('amount').value)||0;if(!n||a<=0)return alert('Bitte Lebensmittel und Menge eintragen.');if(!mfitFoodValuesOk(a))return mfitSay('Bitte prüfe Menge und Nährwerte. Negative oder extrem hohe Werte gehen nicht.');let entry={date:selectedDate||mfitDateKey(),name:n,amount:a,unit:$('unit').value,meal:$('meal').value,kcal:Number($('kcal').value),protein:Number($('protein').value),carbs:Number($('carbs').value),fat:Number($('fat').value),fiber:Number($('fiber').value),sugar:Number($('sugar')?.value||0),addedSugar:Number($('addedSugar')?.value||0),freeSugar:Number($('addedSugar')?.value||0),drink:Number($('drink').value),vitc:Number($('vitc')?.value||0),vitd:Number($('vitd')?.value||0),calcium:Number($('calcium')?.value||0),iron:Number($('iron')?.value||0),magnesium:Number($('magnesium')?.value||0),potassium:Number($('potassium')?.value||0),zinc:Number($('zinc')?.value||0),b12:Number($('b12')?.value||0)};data.push(entry);if(entry.date===mfitDateKey())water+=entry.drink;['foodName','barcode'].forEach(x=>$(x).value='');$('portionMode').value='whole';$('packSize').value='';save();showTab('home')}
+function addFood(){let n=window.mfitDe?.($('foodName').value.trim())??$('foodName').value.trim(),a=Number($('amount').value)||0;if(!n||a<=0)return mfitSay('Bitte Lebensmittel und Menge eintragen.');if(!mfitFoodValuesOk(a))return mfitSay('Bitte prüfe Menge und Nährwerte. Negative oder extrem hohe Werte gehen nicht.');let entry={date:selectedDate||mfitDateKey(),name:n,amount:a,unit:$('unit').value,meal:$('meal').value,kcal:Number($('kcal').value),protein:Number($('protein').value),carbs:Number($('carbs').value),fat:Number($('fat').value),fiber:Number($('fiber').value),sugar:Number($('sugar')?.value||0),addedSugar:Number($('addedSugar')?.value||0),freeSugar:Number($('addedSugar')?.value||0),drink:Number($('drink').value),vitc:Number($('vitc')?.value||0),vitd:Number($('vitd')?.value||0),calcium:Number($('calcium')?.value||0),iron:Number($('iron')?.value||0),magnesium:Number($('magnesium')?.value||0),potassium:Number($('potassium')?.value||0),zinc:Number($('zinc')?.value||0),b12:Number($('b12')?.value||0)};data.push(entry);if(entry.date===mfitDateKey())water+=entry.drink;['foodName','barcode'].forEach(x=>$(x).value='');$('portionMode').value='whole';$('packSize').value='';save();showTab('home')}
 function removeWater(n){n=Number(n);if(!Number.isFinite(n)||n<=0)return;mfitRollWaterDay();water=Math.max(0,water-n);save()}
 function addWater(n){n=Number(n);if(!Number.isFinite(n)||n<=0)return;mfitRollWaterDay();water+=n;waterQuickEntries.push({id:String(Date.now())+'-'+Math.random().toString(36).slice(2,8),ml:n,time:new Date().toLocaleTimeString('de-AT',{hour:'2-digit',minute:'2-digit'})});waterQuickEntries=waterQuickEntries.slice(-50);storage.set('mfit_water_quick_entries',JSON.stringify(waterQuickEntries));save()}
-function addCustomWater(){const el=$('customWaterAmount'),n=Number(el?.value);if(!Number.isFinite(n)||n<=0||n>5000){alert('Bitte eine Menge zwischen 1 und 5000 ml eingeben.');return;}addWater(n);el.value=''}
+function addCustomWater(){const el=$('customWaterAmount'),n=Number(el?.value);if(!Number.isFinite(n)||n<=0||n>5000){mfitSay('Bitte eine Menge zwischen 1 und 5000 ml eingeben.');return;}addWater(n);el.value=''}
 function removeQuickWater(id){const i=waterQuickEntries.findIndex(x=>String(x.id)===String(id));if(i<0)return;water=Math.max(0,water-(Number(waterQuickEntries[i].ml)||0));waterQuickEntries.splice(i,1);storage.set('mfit_water_quick_entries',JSON.stringify(waterQuickEntries));save()}
 function renderWaterQuickHistory(){const el=$('waterQuickHistory');if(!el)return;el.innerHTML=waterQuickEntries.length?waterQuickEntries.slice().reverse().map(x=>'<div class="item row" style="gap:12px"><div><b>'+Number(x.ml)+' ml</b><div class="muted">'+esc(x.time||'')+'</div></div><button type="button" class="danger smallbtn" onclick="removeQuickWater(\''+String(x.id)+'\')">Eintrag löschen</button></div>').join(''):'<div class="muted">Noch keine Wassereinträge. Jeder Eintrag erscheint hier einzeln.</div>';}
 function render(){
@@ -291,7 +316,7 @@ function suggestFromIngredients(){
 }
 function calcTargets(age,sex,height,weight,activity,goal,sessions,gym){const bmr=10*weight+6.25*height-5*age+(sex==='male'?5:-161);const sportBonus=Math.min(350,Math.max(0,sessions)*55+Math.max(0,gym)*25);const maintenance=Math.round((bmr*activity+sportBonus)/50)*50;let kcal=maintenance+({lean:150,muscle:200,maintain:0,recomp:0,performance:100,endurance:0,strength:100,fatloss:-300,mass:300}[goal]||0);const teen=age<18;if(teen)kcal=maintenance;const protein=Math.round(weight*2);const steps=activity<=1.2?7000:activity<=1.375?8000:activity<=1.55?9000:10000;return{bmr:Math.round(bmr),maintenance,kcal,protein,steps,teen};}
 function calculateFitness(){const age=Number($('age').value),height=Number($('height').value),weight=Number($('weight').value);const wrong=!age&&!height&&!weight?'Bitte Alter, Größe und Gewicht gültig eintragen.':!(age>=14&&age<=100)?'Bitte ein Alter von 14 bis 100 eintragen.':!(height>=120&&height<=250)?'Bitte die Größe in cm eintragen, z. B. 178.':!(weight>=30&&weight<=350)?'Bitte das Gewicht in kg eintragen, z. B. 72.':'';if(wrong){$('fitnessResult').textContent=wrong;mfitSay(wrong);return null;}const r=calcTargets(age,$('sex').value,height,weight,Number($('activity').value),$('fitnessGoal').value,Number($('sportSessions').value)||0,Number($('gymDays').value)||0);$('fitnessResult').innerHTML='<b>Deine ungefähren Richtwerte</b><br>Erhaltung: '+r.maintenance+' kcal/Tag<br>Zielwert: '+r.kcal+' kcal/Tag<br>Protein: '+r.protein+' g/Tag<br>Schritte: etwa '+r.steps.toLocaleString('de-AT')+' pro Tag<br>Grundumsatz (geschätzt): '+r.bmr+' kcal';$('fitnessAdvice').textContent=r.teen?'Du bist unter 18: Dein Körper wächst noch. Die App setzt bei „Fett verlieren“ deshalb keinen automatischen Kaloriendefizitwert. Bitte besprich Abnehmziele mit Arzt/Ärztin oder Sporternährungsfachkraft.':'Die Werte sind Startschätzungen, keine exakten Vorgaben. Passe sie anhand von Energie, Leistung und längerfristigem Verlauf vorsichtig an.';return r;}
-function saveFitnessProfile(){const r=calculateFitness();if(!r)return;const profile={age:Number($('age').value),sex:$('sex').value,height:Number($('height').value),weight:Number($('weight').value),goal:$('fitnessGoal').value,activity:Number($('activity').value),sessions:Number($('sportSessions').value)||0,sports:$('sports').value,gym:Number($('gymDays').value)||0,steps:Number($('currentSteps').value)||r.steps};storage.set('mfit_profile',JSON.stringify(profile));goals={kcal:r.kcal,protein:r.protein};storage.set('mfit_goals',JSON.stringify(goals));$('goalKcal').value=goals.kcal;$('goalProtein').value=goals.protein;render();alert('Dein Profil und deine geschätzten Ziele wurden gespeichert.');}
+function saveFitnessProfile(){const r=calculateFitness();if(!r)return;const profile={age:Number($('age').value),sex:$('sex').value,height:Number($('height').value),weight:Number($('weight').value),goal:$('fitnessGoal').value,activity:Number($('activity').value),sessions:Number($('sportSessions').value)||0,sports:$('sports').value,gym:Number($('gymDays').value)||0,steps:Number($('currentSteps').value)||r.steps};storage.set('mfit_profile',JSON.stringify(profile));goals={kcal:r.kcal,protein:r.protein};storage.set('mfit_goals',JSON.stringify(goals));$('goalKcal').value=goals.kcal;$('goalProtein').value=goals.protein;render();if(!window.mfitQuiet)mfitSay('Dein Profil und deine geschätzten Ziele wurden gespeichert.');}
 let mfitOnboardingStep=1;
 function mfitOnboardingNext(step){
  const target=Number(step);if(!Number.isInteger(target)||target<1||target>3)return;
@@ -760,10 +785,10 @@ function restoreMfitBackup(event){
    const payload=JSON.parse(String(reader.result||''));
    if(!payload||payload.app!=='MFit Performance'||payload.formatVersion!==1||!payload.data||typeof payload.data!=='object'||Array.isArray(payload.data))throw new Error('Ungültiges MFit-Backup');
    const entries=mfitValidateDataSnapshot(payload.data);
-   if(!confirm('Backup vom '+(payload.exportedAt?new Date(payload.exportedAt).toLocaleString('de-AT'):'unbekannten Datum')+' wiederherstellen? Vorher wird ein Sicherheitsbackup deiner aktuellen Daten erstellt.')){input.value='';return;}
+   if(!await mfitAsk('Backup vom '+(payload.exportedAt?new Date(payload.exportedAt).toLocaleString('de-AT'):'unbekannten Datum')+' wiederherstellen? Vorher wird ein Sicherheitsbackup deiner aktuellen Daten erstellt.','Wiederherstellen')){input.value='';return;}
    mfitApplyDataSnapshot(entries,{ownerId:Object.prototype.hasOwnProperty.call(payload,'ownerId')?payload.ownerId:localStorage.getItem(MFIT_CLOUD_OWNER_KEY),saveSafety:true});
    let lost=0;if(Array.isArray(payload.photos))lost=await (window.mfitPhotos?.unpack(payload.photos)??payload.photos.length);
-   if(lost)alert('Deine Daten sind wieder da. '+lost+' Fotos konnten nicht gespeichert werden, der Speicher ist voll.');
+   if(lost)await mfitTell('Deine Daten sind wieder da. '+lost+' Fotos konnten nicht gespeichert werden, der Speicher ist voll.');
    if($('backupStatus'))$('backupStatus').textContent='Backup sicher wiederhergestellt. Ein Sicherheitsbackup deiner vorherigen Daten liegt lokal bereit. MFit wird neu geladen …';
    setTimeout(()=>location.reload(),500);
   }catch(e){if($('backupStatus'))$('backupStatus').textContent='Backup konnte nicht wiederhergestellt werden: '+e.message+'.';}
@@ -772,14 +797,14 @@ function restoreMfitBackup(event){
  reader.onerror=()=>{if($('backupStatus'))$('backupStatus').textContent='Die Datei konnte nicht gelesen werden.';input.value='';};
  reader.readAsText(file);
 }
-function restoreMfitSafetyBackup(){
+async function restoreMfitSafetyBackup(){
  try{
   const raw=localStorage.getItem(MFIT_SAFETY_BACKUP_KEY);
   if(!raw)throw new Error('Auf diesem Gerät ist noch kein Sicherheitsbackup vorhanden.');
   const payload=JSON.parse(raw);
   if(!payload||payload.app!=='MFit Performance'||payload.formatVersion!==1)throw new Error('Das lokale Sicherheitsbackup ist ungültig.');
   const entries=mfitValidateDataSnapshot(payload.data);
-  if(!confirm('Das lokale Sicherheitsbackup vom '+new Date(payload.savedAt).toLocaleString('de-AT')+' wiederherstellen? Die aktuellen MFit-Daten werden ersetzt.'))return;
+  if(!await mfitAsk('Das lokale Sicherheitsbackup vom '+new Date(payload.savedAt).toLocaleString('de-AT')+' wiederherstellen? Die aktuellen MFit-Daten werden ersetzt.','Wiederherstellen'))return;
   mfitApplyDataSnapshot(entries,{ownerId:payload.ownerId||null,saveSafety:false});
   if($('backupStatus'))$('backupStatus').textContent='Sicherheitsbackup wiederhergestellt. MFit wird neu geladen …';
   setTimeout(()=>location.reload(),500);

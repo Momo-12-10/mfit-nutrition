@@ -6323,5 +6323,21 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.ru={
 "Der Link geht nicht mehr. Du bist aber schon angemeldet.":"Ссылка больше не работает, но вход уже выполнен.",
 "Bitte prüfe Menge und Nährwerte. Negative oder extrem hohe Werte gehen nicht.":"Проверь количество и пищевую ценность. Отрицательные или слишком большие значения не подходят.",
 "Bitte ein Tagesziel von 1200 bis 8000 kcal eintragen.":"Введи дневную цель от 1200 до 8000 ккал.",
-"Bitte ein Protein-Ziel von 40 bis 300 g eintragen.":"Введи цель по белку от 40 до 300 г."
+"Bitte ein Protein-Ziel von 40 bis 300 g eintragen.":"Введи цель по белку от 40 до 300 г.",
+"Abbrechen":"Отмена",
+"Wiederherstellen":"Восстановить",
+"Wechseln":"Сменить",
+"Verlassen":"Выйти",
+"Verwerfen":"Удалить",
+"Widerrufen":"Отозвать",
+"Ersetzen":"Заменить",
+"Neu festlegen":"Задать новые",
+"Zuordnen":"Привязать",
+"Daten laden":"Загрузить данные",
+"Pre-Workout: Banane + Skyr oder Brot + Topfen. Post-Workout: Reis mit Ei/Huhn/Tofu oder Skyr-Bowl. Passe Portionen an deinen Hunger und Tagesbedarf an.":"До тренировки: банан + скир или хлеб + творог. После тренировки: рис с яйцом, курицей или тофу либо боул со скиром. Подбирай порции под свой голод и дневную норму.",
+"„Nichts senden“ einschalten? Du verlässt damit deine Live-Gruppe. Online-Suche, Cloud, Live-Gruppe und Spracheingabe gehen dann nicht.":"Включить «Ничего не отправлять»? Ты выйдешь из своей живой группы. Онлайн-поиск, облако, живая группа и голосовой ввод работать не будут.",
+"„Nichts senden“ einschalten? Erinnerungen bei geschlossener App werden ausgeschaltet. Online-Suche, Cloud, Live-Gruppe und Spracheingabe gehen dann nicht.":"Включить «Ничего не отправлять»? Напоминания при закрытом приложении будут выключены. Онлайн-поиск, облако, живая группа и голосовой ввод работать не будут.",
+"„Nichts senden“ einschalten? Du verlässt damit deine Live-Gruppe. Erinnerungen bei geschlossener App werden ausgeschaltet. Online-Suche, Cloud, Live-Gruppe und Spracheingabe gehen dann nicht.":"Включить «Ничего не отправлять»? Ты выйдешь из своей живой группы. Напоминания при закрытом приложении будут выключены. Онлайн-поиск, облако, живая группа и голосовой ввод работать не будут.",
+"Alles löschen":"Удалить всё",
+"Diese Übung entfernen? Deine erledigten Sätze gehen dabei verloren.":"Убрать это упражнение? Выполненные подходы пропадут."
 };

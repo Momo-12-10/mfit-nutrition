@@ -133,7 +133,7 @@ function onClick(ev){
  else if(a==='add')pick(x=>{s.ex.push(makeEx({...x,sets:3,reps:'10'}));save();draw();const bd=root.querySelector('.m2-s-body');bd.scrollTop=bd.scrollHeight;});
  else if(a==='r-'||a==='r+'){const d=a==='r+'?15:-15;s.restNow=Math.max(15,(s.restNow||s.rest)+d);s.restEnd=Math.max(Date.now()+1000,s.restEnd+d*1000);if(s.restEnd-Date.now()>11000)spoken10=false;save();if(V?.tracking())tell('');paint();}
  else if(a==='rskip'){s.restEnd=0;save();if(V?.tracking()){const nx=nextUp();if(nx)tell('Weiter. '+describe(nx));}paint();}
- else if(a==='discard'){if(confirm('Dieses Training verwerfen? Die Sätze werden nicht gespeichert.')){end();toast('Training verworfen');}}
+ else if(a==='discard'){mfitAsk('Dieses Training verwerfen? Die Sätze werden nicht gespeichert.','Verwerfen',{danger:true,no:'Weiter trainieren'}).then(y=>{if(y&&s){end();toast('Training verworfen');}});}
  else if(a==='finish')finish();
 }
 function end(){V?.release();s=null;wake?.release?.();if(!V?.tracking())V?.stop();try{speechSynthesis.cancel()}catch(e){}save();root.classList.remove('on');document.body.classList.remove('m2-lock');run();U.refresh();}
@@ -159,7 +159,7 @@ function menu(e){
   else if(m==='ok')done();
   else if(m==='link'){e.link=!e.link;done();toast(e.link?'Supersatz: abwechselnd, Pause erst danach':'Supersatz gelöst');}
   else if(m==='up'||m==='down'){const k=i+(m==='up'?-1:1);s.ex.splice(i,1);s.ex.splice(k,0,e);done();}
-  else if(m==='rm'){if(e.sets.some(x=>x.done)&&!confirm(e.name+' mit erledigten Sätzen entfernen?'))return;s.ex.splice(i,1);done();}
+  else if(m==='rm'){const rm=()=>{const at=s?s.ex.indexOf(e):-1;if(at<0)return;s.ex.splice(at,1);done();};if(e.sets.some(x=>x.done))mfitAsk('Diese Übung entfernen? Deine erledigten Sätze gehen dabei verloren.','Entfernen',{danger:true}).then(y=>y&&rm());else rm();}
   else if(m==='swap')pick(x=>{const n=makeEx({...x,sets:work(e).length,reps:x.reps||e.target||'10',rest:e.rest,link:e.link});if(e.sets.some(y=>y.done))s.ex.splice(i+1,0,n);else s.ex[i]=n;save();draw();toast('Getauscht gegen '+x.name);},{title:'Alternativen für '+e.muscle,muscle:e.muscle,not:e.name});
  });
 }

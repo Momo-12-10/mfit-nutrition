@@ -120,3 +120,17 @@ main .k-map .k-turn{flex-direction:column;align-items:stretch;gap:8px}
 .ln-w b{font:700 22px var(--display)}.ln-w p{margin:4px 0 10px}.ln .fi-t{margin-top:14px}
 .m2-sheet .ln-b svg{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:2.2}.ln h3{margin:26px 0 8px}.ln .m2-rowhead{margin-top:26px;flex-wrap:wrap;gap:2px 12px}.ln .m2-rowhead h3{margin:0}.ln .f-chips{margin-top:10px}
 .ln-x{margin:0 0 8px;padding-left:22px}.ln-x li{padding:4px 0;font-size:16px}.ln .ln-h{margin-top:16px}
+/* question window (mfitAsk in app-core.js) */
+#mfitAsk{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:transparent;color:var(--text);overflow:hidden}
+#mfitAsk[open]{display:flex;align-items:flex-end;justify-content:center;z-index:600}
+#mfitAsk::backdrop{background:rgba(0,0,0,.62);animation:m2fade .18s}
+#mfitAsk>div{width:min(100%,560px);max-height:88dvh;overflow-y:auto;overscroll-behavior:contain;padding:24px 20px calc(20px + env(safe-area-inset-bottom));border-radius:24px 24px 0 0;background:var(--surface);animation:m2up .26s cubic-bezier(.2,.85,.25,1)}
+#mfitAsk h2{margin:0;font:800 24px/1.15 var(--display);overflow-wrap:anywhere}
+#mfitAsk p{margin:0;font-size:16px;line-height:1.5;color:var(--muted);white-space:pre-line;overflow-wrap:anywhere;-webkit-user-select:text;user-select:text}#mfitAsk h2+p{margin-top:8px}#mfitAsk p:first-child{color:var(--text)}
+#mfitAsk input{display:block;width:100%;min-height:52px;margin:16px 0 0;padding:0 16px;border:1px solid var(--line);border-radius:var(--r-s);background:var(--surface2);color:var(--text);font:600 17px var(--body)}
+#mfitAsk button{display:block;width:100%;min-height:52px;margin:10px 0 0;padding:10px 16px;border:0;border-radius:var(--r-s);background:var(--surface2);color:var(--text);font:700 16px/1.2 var(--body)}
+#mfitAsk p+button,#mfitAsk h2+button,#mfitAsk input+button{margin-top:20px}
+#mfitAsk button.main{background:var(--accent);color:var(--on-accent)}#mfitAsk button.danger{background:#c9253c;color:#fff}#mfitAsk button:active{transform:scale(.975)}
+#mfitAsk button:focus-visible{outline:2px solid var(--text);outline-offset:2px}
+@media(min-width:700px){#mfitAsk[open]{align-items:center}#mfitAsk>div{border-radius:24px}}
+@media(prefers-reduced-motion:reduce){#mfitAsk>div,#mfitAsk::backdrop{animation:none}}html.mfit-reduced-motion #mfitAsk>div,body.mfit-reduced-motion #mfitAsk>div{animation:none}

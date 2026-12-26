@@ -6743,3 +6743,19 @@
 6743	Please check the amount and nutrition values. Negative or extremely high values aren’t possible.
 6744	Please enter a daily goal from 1200 to 8000 kcal.
 6745	Please enter a protein goal from 40 to 300 g.
+6746	Cancel	Abbrechen
+6747	Restore	Wiederherstellen
+6748	Switch	Wechseln
+6749	Leave	Verlassen
+6750	Discard	Verwerfen
+6751	Withdraw	Widerrufen
+6752	Replace	Ersetzen
+6753	Set new ones	Neu festlegen
+6754	Link	Zuordnen
+6755	Load data	Daten laden
+6756	Before training: banana + skyr or bread + quark. After training: rice with egg, chicken or tofu, or a skyr bowl. Adjust portions to your hunger and daily needs.
+6757	Turn on “Send nothing”? You’ll leave your live group. Online search, cloud, live group and voice input won’t work then.
+6758	Turn on “Send nothing”? Reminders while the app is closed will be turned off. Online search, cloud, live group and voice input won’t work then.
+6759	Turn on “Send nothing”? You’ll leave your live group. Reminders while the app is closed will be turned off. Online search, cloud, live group and voice input won’t work then.
+6760	Delete all	Alles löschen
+6761	Remove this exercise? The sets you’ve done will be lost.

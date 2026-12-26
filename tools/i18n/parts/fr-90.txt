@@ -217,3 +217,19 @@
 6743	Vérifie la quantité et les valeurs nutritionnelles. Les valeurs négatives ou trop élevées ne sont pas possibles.
 6744	Saisis un objectif quotidien de 1200 à 8000 kcal.
 6745	Saisis un objectif de protéines de 40 à 300 g.
+6746	Annuler
+6747	Restaurer
+6748	Changer
+6749	Quitter
+6750	Abandonner
+6751	Retirer
+6752	Remplacer
+6753	Redéfinir
+6754	Associer
+6755	Charger les données
+6756	Avant l’entraînement : banane + skyr ou pain + fromage blanc. Après : riz avec œuf, poulet ou tofu, ou un bol de skyr. Adapte les portions à ta faim et à tes besoins du jour.
+6757	Activer « Ne rien envoyer » ? Tu quitteras ton groupe en direct. La recherche en ligne, le cloud, le groupe en direct et la saisie vocale ne marcheront plus.
+6758	Activer « Ne rien envoyer » ? Les rappels quand l’app est fermée seront désactivés. La recherche en ligne, le cloud, le groupe en direct et la saisie vocale ne marcheront plus.
+6759	Activer « Ne rien envoyer » ? Tu quitteras ton groupe en direct. Les rappels quand l’app est fermée seront désactivés. La recherche en ligne, le cloud, le groupe en direct et la saisie vocale ne marcheront plus.
+6760	Tout supprimer
+6761	Retirer cet exercice ? Les séries déjà faites seront perdues.

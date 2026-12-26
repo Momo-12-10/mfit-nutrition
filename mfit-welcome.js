@@ -39,7 +39,7 @@ function click(e){
 /* saving: only what was really answered */
 function save(){
  if(a.goal&&$('fitnessGoal'))$('fitnessGoal').value=a.goal;if(a.days){try{localStorage.setItem('mfit_weekly_training_goal_v192',String(a.days))}catch(e){}if($('gymDays'))$('gymDays').value=a.days;}
- if(!a.full)return null;$('age').value=a.age;$('height').value=a.height;$('weight').value=a.weight;$('sex').value=a.sex||'male';const old=window.alert;window.alert=()=>{};try{saveFitnessProfile();}finally{window.alert=old;}return {kcal:goals.kcal,protein:goals.protein};
+ if(!a.full)return null;$('age').value=a.age;$('height').value=a.height;$('weight').value=a.weight;$('sex').value=a.sex||'male';window.mfitQuiet=true;try{saveFitnessProfile();}finally{window.mfitQuiet=false;}return {kcal:goals.kcal,protein:goals.protein};
 }
 async function build(){
  const r=save(),b=root.querySelector('.wl-b');root.querySelector('[data-back]').hidden=true;root.querySelector('.wl-bar span').style.width='100%';
