@@ -6838,3 +6838,16 @@
 6839	Rice with beans and corn	Reis mit Bohnen und Mais
 6840	Rice cakes with avocado	Reiswaffeln mit Avocado
 6841	Apple and pumpkin seeds	Apfel und Kürbiskerne
+6842	What am I missing?	Was fehlt mir?
+6843	Fibre today	Ballaststoffe heute
+6844	of {} g	von {} g
+6845	You’re good for today. Just eat what you feel like.
+6846	Nothing logged yet today. These are good ideas to start with.
+6847	You still need about	Dir fehlen noch etwa
+6848	One product gives no value. You may already have eaten more.
+6849	{} products give no value. You may already have eaten more.
+6850	This helps now	Das hilft dir jetzt
+6851	No suggestion fits your list right now.
+6852	You don’t have to do it all today. Increase slowly and drink enough.
+6853	Change goal and learn more
+6854	This is a guide based on your entries, not a medical statement.

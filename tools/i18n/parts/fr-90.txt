@@ -313,3 +313,16 @@
 6839	Riz, haricots et maïs
 6840	Galettes de riz à l’avocat
 6841	Pomme et graines de courge
+6842	Que me manque-t-il ?
+6843	Fibres aujourd’hui
+6844	sur {} g
+6845	C’est bon pour aujourd’hui. Mange ce qui te fait envie.
+6846	Rien n’est encore noté aujourd’hui. Voici de bonnes idées pour commencer.
+6847	Il te manque environ
+6848	Un produit n’indique pas la valeur. Tu en as peut-être déjà mangé plus.
+6849	{} produits n’indiquent pas la valeur. Tu en as peut-être déjà mangé plus.
+6850	Ce qui t’aide maintenant
+6851	Aucune suggestion ne correspond à ta liste.
+6852	Tu n’as pas à tout faire aujourd’hui. Augmente doucement et bois assez.
+6853	Modifier l’objectif et en savoir plus
+6854	C’est un repère d’après tes entrées, pas un avis médical.

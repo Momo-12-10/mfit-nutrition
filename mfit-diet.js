@@ -77,7 +77,7 @@ function open(back){
  show();
 }
 /* back to the page it was opened from */
-const BACK={ideas:()=>window.mfitFood.ideas(),fiber:()=>window.mfitFiber.open(),lean:()=>window.mfitLean.open(),plate:()=>window.mfitPlate.choose()};
+const BACK={ideas:()=>window.mfitFood.ideas(),fiber:()=>window.mfitFiber.open(),nutri:()=>window.mfitNutri.open(),lean:()=>window.mfitLean.open(),plate:()=>window.mfitPlate.choose()};
 document.addEventListener('click',e=>{const q=e.target.closest('[data-avoid]');if(q)open(BACK[q.dataset.avoid]);});
 window.mfitDiet={open,on,ok,why,partsOk,recipeOk,mealOk,link,label,inside,get:()=>cur,reload(){cur=get();refresh();}};
 })();

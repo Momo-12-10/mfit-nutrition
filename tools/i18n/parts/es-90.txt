@@ -313,3 +313,16 @@
 6839	Arroz con alubias y maíz
 6840	Tortitas de arroz con aguacate
 6841	Manzana y semillas de calabaza
+6842	¿Qué me falta?
+6843	Fibra hoy
+6844	de {} g
+6845	Por hoy está bien. Come lo que te apetezca.
+6846	Hoy aún no hay nada registrado. Estas son buenas ideas para empezar.
+6847	Te faltan unos
+6848	Un producto no indica el valor. Quizá ya hayas comido más.
+6849	{} productos no indican el valor. Quizá ya hayas comido más.
+6850	Esto te ayuda ahora
+6851	Ahora ninguna sugerencia encaja con tu lista.
+6852	No tienes que lograrlo todo hoy. Aumenta poco a poco y bebe lo suficiente.
+6853	Cambiar objetivo y saber más
+6854	Es un valor orientativo según tus registros, no una valoración médica.

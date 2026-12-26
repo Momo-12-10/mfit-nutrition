@@ -6422,5 +6422,19 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.ru={
 "Linsen mit Erdäpfeln":"Чечевица с картофелем",
 "Reis mit Bohnen und Mais":"Рис с фасолью и кукурузой",
 "Reiswaffeln mit Avocado":"Рисовые хлебцы с авокадо",
-"Apfel und Kürbiskerne":"Яблоко и тыквенные семечки"
+"Apfel und Kürbiskerne":"Яблоко и тыквенные семечки",
+"Was fehlt mir?":"Чего мне не хватает?",
+"Ballaststoffe heute":"Клетчатка сегодня",
+"von {} g":"из {} г",
+"Für heute passt es. Iss einfach, worauf du Lust hast.":"На сегодня всё хорошо. Ешь то, что хочется.",
+"Heute ist noch nichts eingetragen. Das sind gute Ideen für den Anfang.":"Сегодня ещё ничего не записано. Вот хорошие идеи для начала.",
+"Dir fehlen noch etwa":"Тебе не хватает примерно",
+"Bei einem Produkt fehlt die Angabe. Vielleicht hast du schon mehr gegessen.":"У одного продукта нет данных. Возможно, ты уже съел больше.",
+"Bei {} Produkten fehlt die Angabe. Vielleicht hast du schon mehr gegessen.":"Нет данных у продуктов: {}. Возможно, ты уже съел больше.",
+"Das hilft dir jetzt":"Это поможет сейчас",
+"Andere zeigen":"Показать другие",
+"Zu deiner Liste passt gerade kein Vorschlag.":"Сейчас нет предложений под твой список.",
+"Du musst nicht alles heute schaffen. Steigere dich langsam und trink genug dazu.":"Не нужно успеть всё сегодня. Увеличивай постепенно и пей достаточно.",
+"Ziel ändern und mehr erfahren":"Изменить цель и узнать больше",
+"Das ist ein Richtwert aus deinen Einträgen, keine medizinische Aussage.":"Это ориентир по твоим записям, а не медицинское заключение."
 };

@@ -130,3 +130,5 @@ main button.ln-badge{display:flex;align-items:center;gap:8px;width:100%;min-heig
 main button.av-l,.m2-sheet button.av-l{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;min-height:44px;text-align:left}.av-l em{font-style:normal;font-weight:500;color:var(--muted);text-align:right}
 .av-s input{flex:1;min-width:0}.av-w{margin-top:10px}.av-w:empty{display:none}.av-w button{display:inline-flex;align-items:center;gap:8px}.av-w svg{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-width:2.2}
 .m2-sheet .av-n{margin:22px 0 0;padding:12px 14px;border-radius:14px;background:var(--surface2);color:var(--text)}.f-av{margin:4px 0 0;color:var(--accent-text,var(--accent));font-size:15px}
+/* what is missing */
+.kf-two .nu-b{grid-column:1/-1}.nu .fi-t{margin-top:8px}.m2-sheet .nu h3{margin:26px 0 6px}.m2-sheet .nu h3:first-child{margin-top:4px}.nu .fi-t+p{margin:14px 0 6px}.nu-g{flex:none;font-style:normal;font-weight:700;white-space:nowrap}

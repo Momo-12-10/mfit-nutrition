@@ -313,3 +313,16 @@
 6839	Fasulyeli ve mısırlı pilav
 6840	Avokadolu pirinç patlağı
 6841	Elma ve kabak çekirdeği
+6842	Neyim eksik?
+6843	Bugünkü lif
+6844	/ {} g
+6845	Bugünlük tamam. Canın ne istiyorsa onu ye.
+6846	Bugün henüz kayıt yok. Bunlar başlangıç için iyi fikirler.
+6847	Kalan yaklaşık miktar:
+6848	Bir üründe değer yok. Belki daha fazlasını yedin bile.
+6849	{} üründe değer yok. Belki daha fazlasını yedin bile.
+6850	Şimdi bunlar işe yarar
+6851	Şu anda listene uyan öneri yok.
+6852	Hepsini bugün tamamlaman gerekmez. Yavaşça artır ve yeterince su iç.
+6853	Hedefi değiştir ve daha fazlasını öğren
+6854	Bu, kayıtlarına dayalı bir kılavuz değerdir, tıbbi bir değerlendirme değildir.
