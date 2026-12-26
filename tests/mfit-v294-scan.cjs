@@ -17,7 +17,7 @@ try{
 let p=await phone();
 /* found online: straight to the amount, kJ are converted, whole pack in one tap */
 await scan(p,'4006381333931');await p.waitForSelector('#fAmount');assert.match(await p.innerText('#m2Sheet'),/High Protein Drink[\s\S]*HiPRO/);await p.getByText('1 Packung (330 ml)').click();await shot(p,'found');await p.click('#m2Sheet [data-ok]');let e=await last(p);
-assert.deepEqual([e.name,e.brand,e.code,e.amount,e.unit,Math.round(e.kcal),e.drink],['High Protein Drink','HiPRO','4006381333931',330,'ml',198,0]);assert.match(await p.innerText('#m2Diary'),/HiPRO · 330 ml/);
+assert.deepEqual([e.name,e.brand,e.code,e.amount,e.unit,Math.round(e.kcal),e.drink],['High Protein Drink','HiPRO','4006381333931',330,'ml',198,0]);/* the diary is drawn in the next frame */await p.waitForFunction(()=>/HiPRO · 330 ml/.test(document.getElementById('m2Diary').innerText));
 /* wrong values corrected once: the next scan uses them, without asking the internet, with the last amount */
 await scan(p,'4006381333931');await p.waitForSelector('#fAmount');assert.equal(await p.inputValue('#fAmount'),'330');await p.click('[data-fix]');assert.equal(await p.inputValue('#op_kcal'),'60');await shot(p,'edit');await p.fill('#op_kcal','65,5');await p.click('#m2Sheet [data-ok]');await p.waitForSelector('#fAmount');await p.click('#m2Sheet [data-ok]');
 const n0=asked;await p.reload();await p.waitForFunction(()=>window.mfitScan&&window.mfitStarted);await p.waitForTimeout(700);await p.evaluate(()=>{window.startBarcode=(ok,fail,type)=>{const n=window.next;setTimeout(()=>n==='fail'?fail():n==='type'?type():ok(n),20);};mfit194Navigate('nutrition','diary');});

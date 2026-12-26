@@ -1,9 +1,10 @@
 /* MFit v254: winter look. html[data-winter=xmas|frost] is set by mfit-winter.js */
 html[data-winter]{--bg:#0a1622;--surface:#132434;--surface2:#1c3145;--line:#29435b;--muted:#a9bccb}
-html[data-winter=xmas]{--accent:#ffc94a!important;--green:#ffc94a!important;--accent-text:#ffd469;--on-accent:#2a1a00;--w-red:#c9253c;--w-pine:#17614a}
-html[data-winter=frost]{--accent:#7fd6ff!important;--green:#7fd6ff!important;--accent-text:#9be0ff;--on-accent:#04202f}
+/* the season colour is the standard: a colour the person picked wins (same rule as in mfit-seasons.css) */
+html[data-winter=xmas]{--season-accent:#ffc94a;--w-red:#c9253c;--w-pine:#17614a}html[data-winter=xmas]:is(:not([data-accent]),[data-accent=lime]){--accent:#ffc94a!important;--green:#ffc94a!important;--accent-text:#ffd469;--on-accent:#2a1a00}
+html[data-winter=frost]{--season-accent:#7fd6ff}html[data-winter=frost]:is(:not([data-accent]),[data-accent=lime]){--accent:#7fd6ff!important;--green:#7fd6ff!important;--accent-text:#9be0ff;--on-accent:#04202f}
 html[data-winter][data-mfit-theme=light]{--bg:#e6eff6;--surface:#fff;--surface2:#e9f1f7;--line:#cfdeea;--muted:#51636f}
-html[data-winter=xmas][data-mfit-theme=light]{--accent-text:#a3172c}html[data-winter=frost][data-mfit-theme=light]{--accent-text:#0b6391}
+html[data-winter=xmas][data-mfit-theme=light]:is(:not([data-accent]),[data-accent=lime]){--accent-text:#a3172c}html[data-winter=frost][data-mfit-theme=light]:is(:not([data-accent]),[data-accent=lime]){--accent-text:#0b6391}
 html[data-winter] body::before{background:radial-gradient(70% 55% at 15% 0,rgba(80,170,230,.26),transparent),radial-gradient(60% 50% at 100% 14%,rgba(110,90,220,.17),transparent)}
 html[data-winter=xmas] body::before{background:radial-gradient(70% 50% at 8% 0,rgba(23,120,86,.42),transparent),radial-gradient(60% 45% at 100% 10%,rgba(201,37,60,.24),transparent)}
 
