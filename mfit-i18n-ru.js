@@ -6323,5 +6323,16 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.ru={
 "Der Link geht nicht mehr. Du bist aber schon angemeldet.":"Ссылка больше не работает, но вход уже выполнен.",
 "Bitte prüfe Menge und Nährwerte. Negative oder extrem hohe Werte gehen nicht.":"Проверь количество и пищевую ценность. Отрицательные или слишком большие значения не подходят.",
 "Bitte ein Tagesziel von 1200 bis 8000 kcal eintragen.":"Введи дневную цель от 1200 до 8000 ккал.",
-"Bitte ein Protein-Ziel von 40 bis 300 g eintragen.":"Введи цель по белку от 40 до 300 г."
+"Bitte ein Protein-Ziel von 40 bis 300 g eintragen.":"Введи цель по белку от 40 до 300 г.",
+"Prüfe zuerst, ob das wirklich dein Freund ist.":"Сначала проверь, что это правда твой друг.",
+"Ist das wirklich {}?":"Это правда {}?",
+"MFit erkennt diese Person nicht wieder. Vielleicht hat sie MFit neu eingerichtet. Es kann aber auch jemand anderes sein.":"MFit не узнаёт этого человека. Возможно, MFit настроили заново. Но это может быть и кто-то другой.",
+"Frag am besten kurz persönlich nach. Bis dahin teilt ihr keine Pläne und keinen Fortschritt.":"Лучше спроси лично. До этого вы не делитесь планами и прогрессом.",
+"Nein, nicht mehr teilen":"Нет, больше не делиться",
+"Ja, weiter teilen":"Да, делиться дальше",
+"Bei „Nein“ wird diese Person ausgeblendet. Deine Pläne bleiben. Du kannst das in den Einstellungen der Gruppe ändern.":"Если выбрать «Нет», этот человек будет скрыт. Твои планы останутся. Это можно изменить в настройках группы.",
+"Ihr teilt wieder":"Вы снова делитесь",
+"Es wird nichts mehr geteilt":"Больше ничего не передаётся",
+"Bitte kurz prüfen":"Проверь, пожалуйста",
+"Ist das wirklich dein Freund?":"Это правда твой друг?"
 };

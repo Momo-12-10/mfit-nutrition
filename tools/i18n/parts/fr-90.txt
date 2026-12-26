@@ -217,3 +217,13 @@
 6743	Vérifie la quantité et les valeurs nutritionnelles. Les valeurs négatives ou trop élevées ne sont pas possibles.
 6744	Saisis un objectif quotidien de 1200 à 8000 kcal.
 6745	Saisis un objectif de protéines de 40 à 300 g.
+6746	Vérifie d’abord que c’est bien ton ami.
+6747	C’est vraiment {} ?
+6748	MFit ne reconnaît pas cette personne. Elle a peut-être réinstallé MFit. Mais ce peut aussi être quelqu’un d’autre.
+6749	Le mieux est de lui demander en personne. D’ici là, vous ne partagez ni plans ni progrès.
+6750	Non, ne plus partager
+6751	Oui, continuer à partager
+6752	Si tu choisis « Non », cette personne est masquée. Tes plans restent. Tu peux changer cela dans les réglages du groupe.
+6753	Vous partagez à nouveau
+6754	Plus rien n’est partagé
+6755	C’est vraiment ton ami ?

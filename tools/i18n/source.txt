@@ -6743,3 +6743,13 @@
 6743	Please check the amount and nutrition values. Negative or extremely high values aren’t possible.
 6744	Please enter a daily goal from 1200 to 8000 kcal.
 6745	Please enter a protein goal from 40 to 300 g.
+6746	First check that this is really your friend.
+6747	Is this really {}?	Ist das wirklich {}?
+6748	MFit doesn’t recognize this person. Maybe they set up MFit again. But it could also be someone else.
+6749	It’s best to ask them in person. Until then you won’t share any plans or progress.
+6750	No, stop sharing	Nein, nicht mehr teilen
+6751	Yes, keep sharing	Ja, weiter teilen
+6752	If you choose “No”, this person is hidden. Your plans stay. You can change this in the group settings.
+6753	You’re sharing again	Ihr teilt wieder
+6754	Nothing is shared anymore	Es wird nichts mehr geteilt
+6755	Is this really your friend?

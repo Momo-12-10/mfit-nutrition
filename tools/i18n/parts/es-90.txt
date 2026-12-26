@@ -217,3 +217,13 @@
 6743	Revisa la cantidad y los valores nutricionales. No se admiten valores negativos ni demasiado altos.
 6744	Introduce un objetivo diario de 1200 a 8000 kcal.
 6745	Introduce un objetivo de proteína de 40 a 300 g.
+6746	Primero comprueba que de verdad sea tu amigo.
+6747	¿De verdad es {}?
+6748	MFit no reconoce a esta persona. Quizá volvió a configurar MFit. Pero también puede ser otra persona.
+6749	Lo mejor es preguntarle en persona. Hasta entonces no compartís planes ni progreso.
+6750	No, dejar de compartir
+6751	Sí, seguir compartiendo
+6752	Si eliges «No», esta persona se oculta. Tus planes se quedan. Puedes cambiarlo en los ajustes del grupo.
+6753	Volvéis a compartir
+6754	Ya no se comparte nada
+6755	¿De verdad es tu amigo?

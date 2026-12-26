@@ -9,6 +9,8 @@ const EMO=['💪','🔥','👏'],DAY=/^\d{4}-\d{2}-\d{2}$/,CODE=/^[A-Z2-9]{16}$/
 const get=()=>{let v=null;try{v=JSON.parse(localStorage.getItem(KEY))}catch(e){}v=v&&typeof v==='object'&&!Array.isArray(v)?v:{};const f=v.fr&&typeof v.fr==='object'?v.fr:{};return {...v,code:CODE.test(v.code||'')?v.code:'',show:v.show!==false,ch:v.ch&&typeof v.ch==='object'?v.ch:{},hide:Array.isArray(v.hide)?v.hide:[],fr:Object.fromEntries(Object.entries(f).filter(([k])=>ID.test(k)).map(([k,x])=>[k,clean(x)]).filter(x=>x[1]))};};
 const put=o=>{try{localStorage.setItem(KEY,JSON.stringify({...get(),...o}));return true}catch(e){toast('Speicher voll. Bitte zuerst ein Backup erstellen.');return false}};
 const rand=(n,abc)=>Array.from(crypto.getRandomValues(new Uint8Array(n)),x=>abc[x%32]).join(''),A32='ABCDEFGHJKLMNPQRSTUVWXYZ23456789',a32='abcdefghijklmnopqrstuvwxyz234567';
+/* the secret of a group outlives leaving it: only with it the server gives the old seat back. Key: mfit_circle_keys [[code,secret]] */
+const OLD='mfit_circle_keys',SEC=/^[a-z0-9]{24,64}$/,olds=()=>{let v=[];try{v=JSON.parse(localStorage.getItem(OLD))}catch(e){}return (Array.isArray(v)?v:[]).filter(x=>Array.isArray(x)&&CODE.test(x[0])&&SEC.test(x[1]))},keep=(c,s)=>{if(CODE.test(c||'')&&SEC.test(s||''))try{localStorage.setItem(OLD,JSON.stringify([[c,s],...olds().filter(x=>x[0]!==c)].slice(0,20)))}catch(e){}};
 const F=()=>window.mfitFriends,me=()=>F().pid(),name=()=>F().myName(),active=()=>{const s=get();return !!(s.on&&name())};
 
 /* ---------- own numbers ---------- */
@@ -60,8 +62,8 @@ function join(code,from){
  const s=get(),b=sheet(code?'Einladung in eine Gruppe':'Freundesgruppe',(from?'<p><b translate="no">'+esc(from)+'</b> hat dir den Stand geschickt.</p>':'')+'<p>Vergleicht euch jede Woche und seht, was die anderen trainieren.</p>'+LIST+'<label for="ciN">Dein Spitzname</label><input id="ciN" maxlength="24" autocomplete="nickname" value="'+esc(name())+'"><label class="ci-c"><input type="checkbox" id="ciS"'+(s.show?' checked':'')+'><span>Auch zeigen, welches Training ich gemacht habe</span></label><button type="button" class="m2-block" data-ok>'+(code||from?'Mitmachen':'Gruppe starten')+'</button>'+(code||from?'':'<button type="button" class="secondary m2-block" data-cx="paste">Ich habe eine Einladung</button>')+'<p class="m2-fine">Nur wer den Link hat, kommt hinein. Du kannst jederzeit aussteigen, dann wird dein Stand gelöscht.</p>',{tall:true});
  b.querySelector('[data-ok]').onclick=async e=>{const n=txt(b.querySelector('#ciN').value,24);if(!n)return toast('Bitte einen Namen eingeben.');F().setName(n);const show=b.querySelector('#ciS').checked,btn=e.currentTarget;btn.disabled=true;
   if(!code&&from){put({on:todayKey(),show});U.refresh();return open();}
-  const old=get();if(old.code&&old.code!==code)await call('mfit_circle_leave',{p_code:old.code,p_member:me(),p_secret:old.secret}).catch(()=>{});
-  put({on:todayKey(),show,code:code||rand(16,A32),secret:rand(40,a32),ok:0,...(code?{fr:{},hide:[],lk:[]}:{})});const r=await sync(true);U.refresh();if(!b.isConnected)return;
+  const old=get();keep(old.code,old.secret);if(old.code&&old.code!==code)await call('mfit_circle_leave',{p_code:old.code,p_member:me(),p_secret:old.secret}).catch(()=>{});
+  put({on:todayKey(),show,code:code||rand(16,A32),secret:olds().find(x=>x[0]===code)?.[1]||rand(40,a32),ok:0,...(code?{fr:{},hide:[],lk:[]}:{})});const r=await sync(true);U.refresh();if(!b.isConnected)return;
   if(r==='full'||r==='denied'){put({code:''});btn.disabled=false;return toast(WHY[r]);}open();if(!code)toast('Gruppe gestartet. Lade jetzt deine Freunde ein.');
  };
 }
@@ -108,7 +110,7 @@ function settings(){
  b.querySelector('[data-out]').onclick=async()=>{if(!confirm('Gruppe wirklich verlassen? Deine Trainings bleiben in deiner App.'))return;if(await leave()){closeSheet();U.refresh();toast('Du hast die Gruppe verlassen');}else toast('Das geht nur mit Internet. Versuch es bitte später noch einmal.');};
 }
 /* the own row has to be gone from the server before the key to it is thrown away */
-async function leave(){const s=get();if(s.code)try{await call('mfit_circle_leave',{p_code:s.code,p_member:me(),p_secret:s.secret});}catch(e){if(e.message!=='missing')return false;}clearTimeout(timer);localStorage.removeItem(KEY);state='';sent='';last=0;return true;}
+async function leave(forget){const s=get();if(s.code)try{await call('mfit_circle_leave',{p_code:s.code,p_member:me(),p_secret:s.secret});}catch(e){if(e.message!=='missing')return false;}clearTimeout(timer);if(forget)localStorage.removeItem(OLD);else keep(s.code,s.secret);localStorage.removeItem(KEY);state='';sent='';last=0;return true;}
 function card(){
  soon();if(!active())return '<section class="m2-block-card ci-card"><div class="m2-rowhead"><h2>Freunde</h2></div><div class="ci-j" aria-hidden="true"><i style="--h:210">L</i><i style="--h:42">M</i><i style="--h:330">S</i></div><p>Bestenliste für dich und deine Freunde: Wer trainiert diese Woche am meisten, und was machen die anderen gerade?</p><button type="button" class="m2-block" data-cx="join">Gruppe starten</button><button type="button" class="secondary m2-block" data-cx="paste">Einladung einfügen</button></section>';
  const l=table(),c=chase(l),rest=l.slice(3,6),mi=l.findIndex(x=>x.me);if(mi>5)rest[2]=l[mi];return '<section class="m2-block-card ci-card'+(l.length>1?' ci-hero':'')+'"><div class="m2-rowhead"><h2>Bestenliste</h2><span>'+daysLeft()+'</span></div>'+(l.length>1?podium(l,'p')+(c?'<p class="ci-go">'+c+'</p>':'')+(rest.length?'<ul class="ci-r ci-mini">'+rest.map(line).join('')+'</ul>':''):'<p class="m2-empty">Noch bist du allein hier. Schick deinen Freunden den Link.</p>')+'<button type="button" class="m2-block" data-cx="open">Bestenliste öffnen</button></section>';
@@ -123,7 +125,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-cx]');if(b
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)soon();});
 function hash(){if(!/^#[gf]=/.test(location.hash))return;window.mfitInvite=true;const h=location.hash;history.replaceState(null,'',location.pathname+location.search);const go=()=>{if(document.querySelector('#onboarding,.mfit-legal-gate')&&localStorage.getItem('mfit_setup_done')!=='1')return setTimeout(go,1500);if(!receive(h))toast('Dieser Code passt nicht. Kopiere bitte den ganzen Link.');};setTimeout(go,1200);}
 window.addEventListener('hashchange',hash);hash();
-window.mfitCircle={api:call,auth:()=>{const s=get();return s.code&&active()?{p_code:s.code,p_member:me(),p_secret:s.secret}:null},enc,dec,txt,open,card,row,receive,read,clean,points,table,mine,sync,leave,link,paste,state:()=>state,active,has:()=>!!get().code};
+window.mfitCircle={api:call,auth:()=>{const s=get();return s.code&&active()?{p_code:s.code,p_member:me(),p_secret:s.secret}:null},enc,dec,txt,open,card,row,receive,read,clean,points,table,mine,sync,leave,hide:id=>put({hide:[...new Set([...get().hide,id])]}),link,paste,state:()=>state,active,has:()=>!!get().code};
 if(window.mfitSearch?.commands)window.mfitSearch.commands.push(['Freunde','bestenliste rangliste gruppe vergleichen leaderboard was machen die anderen',open,'Fortschritt'],['Einladung einfügen','freund gruppe link code beitreten',paste,'Fortschritt']);
 U.refresh();
 })();

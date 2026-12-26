@@ -217,3 +217,13 @@
 6743	Lütfen miktarı ve besin değerlerini kontrol et. Eksi veya aşırı yüksek değerler olmaz.
 6744	Lütfen 1200 ile 8000 kcal arasında bir günlük hedef gir.
 6745	Lütfen 40 ile 300 g arasında bir protein hedefi gir.
+6746	Önce bunun gerçekten arkadaşın olduğunu kontrol et.
+6747	Bu gerçekten {} mi?
+6748	MFit bu kişiyi tanımıyor. Belki MFit’i yeniden kurdu. Ama başka biri de olabilir.
+6749	En iyisi kendisine sor. O zamana kadar plan ve ilerleme paylaşılmaz.
+6750	Hayır, artık paylaşma
+6751	Evet, paylaşmaya devam et
+6752	“Hayır” dersen bu kişi gizlenir. Planların kalır. Bunu grup ayarlarından değiştirebilirsin.
+6753	Yeniden paylaşıyorsunuz
+6754	Artık hiçbir şey paylaşılmıyor
+6755	Bu gerçekten arkadaşın mı?
