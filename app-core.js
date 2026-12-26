@@ -686,6 +686,34 @@ function mfitCaptureLocalData(){
  }
  return data;
 }
+/* The safety copy lies next to the data, so it is packed (LZW, 15 bits per character); otherwise a large backup would need the space twice */
+const MFIT_PACK='mfitpack1:';
+function mfitPack(text){
+ const b=new TextEncoder().encode(text),known=new Map(),out=[];let next=256,codes=0,acc=0,free=15;
+ const put=(v,n)=>{while(n){const k=Math.min(n,free);acc=acc<<k|(v>>>(n-k)&((1<<k)-1));n-=k;free-=k;if(!free){out.push(acc+32);acc=0;free=15;}}};
+ const emit=c=>put(c,32-Math.clz32(255+codes++));
+ if(b.length){let cur=b[0];for(let i=1;i<b.length;i++){const k=cur*256+b[i],hit=known.get(k);if(hit!==undefined)cur=hit;else{emit(cur);known.set(k,next++);cur=b[i];}}emit(cur);}
+ if(free<15)out.push((acc<<free)+32);
+ let s='';for(let i=0;i<out.length;i+=8192)s+=String.fromCharCode.apply(null,out.slice(i,i+8192));
+ return MFIT_PACK+b.length+':'+s;
+}
+/* copies from before the packing are plain text and stay readable */
+function mfitUnpack(raw){
+ if(!raw.startsWith(MFIT_PACK))return raw;
+ const head=raw.indexOf(':',MFIT_PACK.length),size=Number(raw.slice(MFIT_PACK.length,head)),bad=()=>new Error('Das lokale Sicherheitsbackup ist ungültig.');
+ if(head<0||!Number.isInteger(size)||size<0||size>64*1024*1024)throw bad();
+ const out=new Uint8Array(size),from=[],len=[];let at=0,pos=head+1,acc=0,left=0;
+ const take=n=>{let v=0;while(n){if(!left){if(pos>=raw.length)throw bad();acc=raw.charCodeAt(pos++)-32;left=15;}const k=Math.min(n,left);v=v<<k|(acc>>>(left-k)&((1<<k)-1));left-=k;n-=k;}return v;};
+ /* every new entry is the text of the last code plus one more letter, so it already stands in the output */
+ for(let i=0;at<size;i++){
+  const c=take(32-Math.clz32(255+i)),start=at;
+  if(c<256)out[at++]=c;else{const e=c-256;if(e>=from.length)throw bad();for(let j=0;j<len[e]&&at<size;j++)out[at++]=out[from[e]+j];}
+  from.push(start);len.push(at-start+1);
+ }
+ return new TextDecoder().decode(out);
+}
+/* a full phone answers in the language of the browser, so MFit says it itself */
+function mfitStoreOrSay(key,value,text){try{localStorage.setItem(key,value);}catch(e){throw new Error(text);}}
 /* Backup files can come from anywhere: no html tags in texts, no quotes in ids, dates and units, no odd key names */
 const MFIT_PLAIN_KEYS=/^(id|i|ids|sessionId|date|d|day|created|done|start|end|on|time|unit|u|type|kind|code|c|key|k|status)$/;
 function mfitScrubText(s,plain){s=s.replace(/<(?=[a-z\/!?])/gi,'');return plain?s.replace(/["'<>`\\]/g,''):s;}
@@ -718,13 +746,13 @@ function mfitApplyDataSnapshot(entries,options={}){
  const ownerId=Object.prototype.hasOwnProperty.call(options,'ownerId')?(typeof options.ownerId==='string'&&options.ownerId?options.ownerId:null):oldOwner;
  if(options.saveSafety!==false){
   const backup={app:'MFit Performance',formatVersion:1,savedAt:new Date().toISOString(),ownerId:oldOwner,data:oldData};
-  const serialized=JSON.stringify(backup);
-  localStorage.setItem(MFIT_SAFETY_BACKUP_KEY,serialized);
-  if(localStorage.getItem(MFIT_SAFETY_BACKUP_KEY)!==serialized)throw new Error('Sicherheitsbackup konnte nicht überprüft werden. Deine bisherigen Daten wurden nicht verändert.');
+  const serialized=JSON.stringify(backup),packed=mfitPack(serialized);
+  mfitStoreOrSay(MFIT_SAFETY_BACKUP_KEY,packed,'Auf diesem Gerät ist zu wenig Speicher frei. Deine Daten wurden nicht verändert.');
+  if(localStorage.getItem(MFIT_SAFETY_BACKUP_KEY)!==packed||mfitUnpack(packed)!==serialized)throw new Error('Sicherheitsbackup konnte nicht überprüft werden. Deine bisherigen Daten wurden nicht verändert.');
  }
  try{
   Object.keys(oldData).forEach(k=>localStorage.removeItem(k));
-  Object.keys(clean).forEach(k=>localStorage.setItem(k,clean[k]));
+  Object.keys(clean).forEach(k=>mfitStoreOrSay(k,clean[k],'Auf diesem Gerät ist zu wenig Speicher frei.'));
   if(ownerId)localStorage.setItem(MFIT_CLOUD_OWNER_KEY,ownerId);
   else localStorage.removeItem(MFIT_CLOUD_OWNER_KEY);
   const check=mfitCaptureLocalData();
@@ -778,7 +806,7 @@ function restoreMfitBackup(event){
    if(lost)alert('Deine Daten sind wieder da. '+lost+' Fotos konnten nicht gespeichert werden, der Speicher ist voll.');
    if($('backupStatus'))$('backupStatus').textContent='Backup sicher wiederhergestellt. Ein Sicherheitsbackup deiner vorherigen Daten liegt lokal bereit. MFit wird neu geladen …';
    setTimeout(()=>location.reload(),500);
-  }catch(e){if($('backupStatus'))$('backupStatus').textContent='Backup konnte nicht wiederhergestellt werden: '+e.message+'.';}
+  }catch(e){if($('backupStatus'))$('backupStatus').textContent='Backup konnte nicht wiederhergestellt werden: '+e.message.replace(/\.$/,'')+'.';}
   input.value='';
  };
  reader.onerror=()=>{if($('backupStatus'))$('backupStatus').textContent='Die Datei konnte nicht gelesen werden.';input.value='';};
@@ -788,7 +816,7 @@ function restoreMfitSafetyBackup(){
  try{
   const raw=localStorage.getItem(MFIT_SAFETY_BACKUP_KEY);
   if(!raw)throw new Error('Auf diesem Gerät ist noch kein Sicherheitsbackup vorhanden.');
-  const payload=JSON.parse(raw);
+  const payload=JSON.parse(mfitUnpack(raw));
   if(!payload||payload.app!=='MFit Performance'||payload.formatVersion!==1)throw new Error('Das lokale Sicherheitsbackup ist ungültig.');
   const entries=mfitValidateDataSnapshot(payload.data);
   if(!confirm('Das lokale Sicherheitsbackup vom '+new Date(payload.savedAt).toLocaleString('de-AT')+' wiederherstellen? Die aktuellen MFit-Daten werden ersetzt.'))return;

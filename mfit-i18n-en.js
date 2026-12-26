@@ -6388,5 +6388,15 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.en={
 "Cut als eigener Bereich":"Cut with its own area",
 "300 kcal weniger am Tag. Essen, Ideen, Rezepte und Wochenplan richten sich danach.":"300 kcal less a day. Food, ideas, recipes and weekly plan follow it.",
 "Schneller Barcode-Scan":"Faster barcode scan",
-"Scannen, Menge wählen, fertig. Unbekannte Produkte legst du einmal an, danach kennt MFit sie.":"Scan, choose the amount, done. Add unknown products once and MFit knows them from then on."
+"Scannen, Menge wählen, fertig. Unbekannte Produkte legst du einmal an, danach kennt MFit sie.":"Scan, choose the amount, done. Add unknown products once and MFit knows them from then on.",
+"Auf diesem Gerät ist zu wenig Speicher frei":"There isn't enough free storage on this device",
+"Auf diesem Gerät ist zu wenig Speicher frei. Deine Daten wurden nicht verändert":"There isn't enough free storage on this device. Your data wasn't changed",
+"Ungültiges Backup-Format":"Invalid backup format",
+"Das Backup enthält keine gültigen MFit-Daten":"The backup contains no valid MFit data",
+"Ein Backup-Schlüssel ist zu lang":"A backup key is too long",
+"Das Backup ist größer als 4 MB und wurde aus Sicherheitsgründen nicht wiederhergestellt":"The backup is larger than 4 MB and wasn't restored for safety",
+"Sicherheitsbackup konnte nicht überprüft werden. Deine bisherigen Daten wurden nicht verändert":"Couldn't check the safety backup. Your data wasn't changed",
+"Die wiederhergestellten Daten konnten nicht vollständig überprüft werden":"Couldn't fully check the restored data",
+"Wiederherstellung fehlgeschlagen und die automatische Rücksicherung konnte nicht vollständig abgeschlossen werden. Bitte Browser-Speicher nicht löschen; Sicherheitsbackup-Schlüssel bleibt erhalten":"Restoring failed and MFit couldn't go back automatically. Please don't clear your browser data. The safety backup is still there",
+"Wiederherstellung abgebrochen. Deine vorherigen Daten wurden zurückgesichert. Ursache: {}":"Restore cancelled. Your data is back as it was. Reason: {}"
 };

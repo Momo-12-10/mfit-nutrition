@@ -6802,3 +6802,13 @@
 6803	300 kcal less a day. Food, ideas, recipes and weekly plan follow it.
 6804	Faster barcode scan	Schneller Barcode-Scan
 6805	Scan, choose the amount, done. Add unknown products once and MFit knows them from then on.
+6806	There isn't enough free storage on this device
+6807	There isn't enough free storage on this device. Your data wasn't changed
+6808	Invalid backup format	Ungültiges Backup-Format
+6809	The backup contains no valid MFit data
+6810	A backup key is too long	Ein Backup-Schlüssel ist zu lang
+6811	The backup is larger than 4 MB and wasn't restored for safety
+6812	Couldn't check the safety backup. Your data wasn't changed
+6813	Couldn't fully check the restored data
+6814	Restoring failed and MFit couldn't go back automatically. Please don't clear your browser data. The safety backup is still there
+6815	Restore cancelled. Your data is back as it was. Reason: {}

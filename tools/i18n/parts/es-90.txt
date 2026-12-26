@@ -277,3 +277,13 @@
 6803	300 kcal menos al día. La comida, las ideas, las recetas y el plan semanal se adaptan.
 6804	Escaneo más rápido
 6805	Escanea, elige la cantidad y listo. Los productos desconocidos los creas una vez y MFit ya los conoce.
+6806	No hay suficiente espacio libre en este dispositivo
+6807	No hay suficiente espacio libre en este dispositivo. Tus datos no han cambiado
+6808	Formato de copia no válido
+6809	La copia no contiene datos válidos de MFit
+6810	Una clave de la copia es demasiado larga
+6811	La copia ocupa más de 4 MB y no se ha restaurado por seguridad
+6812	No se ha podido comprobar la copia de seguridad previa. Tus datos no han cambiado
+6813	No se han podido comprobar del todo los datos restaurados
+6814	La restauración ha fallado y MFit no ha podido volver atrás automáticamente. No borres los datos del navegador. La copia de seguridad previa sigue ahí
+6815	Restauración cancelada. Tus datos están como antes. Motivo: {}

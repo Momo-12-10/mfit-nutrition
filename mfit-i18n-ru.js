@@ -6385,5 +6385,15 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.ru={
 "Cut als eigener Bereich":"Сушка отдельным разделом",
 "300 kcal weniger am Tag. Essen, Ideen, Rezepte und Wochenplan richten sich danach.":"На 300 ккал меньше в день. Питание, идеи, рецепты и план на неделю подстраиваются.",
 "Schneller Barcode-Scan":"Быстрый скан штрихкода",
-"Scannen, Menge wählen, fertig. Unbekannte Produkte legst du einmal an, danach kennt MFit sie.":"Сканируй, выбери количество, готово. Незнакомый продукт добавь один раз, дальше MFit его знает."
+"Scannen, Menge wählen, fertig. Unbekannte Produkte legst du einmal an, danach kennt MFit sie.":"Сканируй, выбери количество, готово. Незнакомый продукт добавь один раз, дальше MFit его знает.",
+"Auf diesem Gerät ist zu wenig Speicher frei":"На этом устройстве недостаточно свободной памяти",
+"Auf diesem Gerät ist zu wenig Speicher frei. Deine Daten wurden nicht verändert":"На этом устройстве недостаточно свободной памяти. Твои данные не изменены",
+"Ungültiges Backup-Format":"Неверный формат копии",
+"Das Backup enthält keine gültigen MFit-Daten":"В копии нет данных MFit",
+"Ein Backup-Schlüssel ist zu lang":"Слишком длинный ключ в копии",
+"Das Backup ist größer als 4 MB und wurde aus Sicherheitsgründen nicht wiederhergestellt":"Копия больше 4 МБ и не восстановлена из соображений безопасности",
+"Sicherheitsbackup konnte nicht überprüft werden. Deine bisherigen Daten wurden nicht verändert":"Не удалось проверить страховочную копию. Твои данные не изменены",
+"Die wiederhergestellten Daten konnten nicht vollständig überprüft werden":"Не удалось полностью проверить восстановленные данные",
+"Wiederherstellung fehlgeschlagen und die automatische Rücksicherung konnte nicht vollständig abgeschlossen werden. Bitte Browser-Speicher nicht löschen; Sicherheitsbackup-Schlüssel bleibt erhalten":"Восстановление не удалось, автоматический откат не завершён. Не удаляй данные браузера; страховочная копия сохранена",
+"Wiederherstellung abgebrochen. Deine vorherigen Daten wurden zurückgesichert. Ursache: {}":"Восстановление отменено. Прежние данные возвращены. Причина: {}"
 };
