@@ -3590,7 +3590,7 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.fr={
 "Darstellung, Bedienung, Datenschutz & mehr":"Affichage, commandes, confidentialité et plus",
 "Persönliche Angaben und Ziele":"Informations personnelles et objectifs",
 "Version":"Version",
-"BEVOR DU STARTES":"AVANT DE COMMENCER",
+"BEVOR DU STARTEST":"AVANT DE COMMENCER",
 "Kurz bestätigen":"Petite confirmation",
 "Bitte öffne die Informationen und bestätige beide Punkte, bevor du MFit verwendest.":"Avant d’utiliser MFit, ouvre les informations et confirme les deux points.",
 "Nutzungsbedingungen":"Conditions d’utilisation",

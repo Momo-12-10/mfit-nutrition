@@ -3446,7 +3446,7 @@
 3446	Display, handling, privacy & more
 3447	Personal details and goals
 3448	Version
-3449	BEFORE YOU START	BEVOR DU STARTES
+3449	BEFORE YOU START	BEVOR DU STARTEST
 3450	Quick confirmation	Kurz bestätigen
 3451	Before you use MFit, please open the information and confirm both points.
 3452	Terms of use	Nutzungsbedingungen
