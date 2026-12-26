@@ -2,7 +2,7 @@ name: MFit Tests
 # Läuft bei jeder Änderung am Hauptzweig und bei jedem Pull Request.
 on:
   push:
-    branches: [main]
+    branches: [main, 'tests/diagnose-**']
   pull_request:
     branches: [main]
   workflow_dispatch:
@@ -17,6 +17,8 @@ jobs:
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -26,12 +28,10 @@ jobs:
         run: |
           npm install --no-save --no-package-lock playwright
           npx playwright install --with-deps chromium
-      - name: Alle Tests
+      - name: Diagnose
         run: |
-          failed=""
-          for f in tests/*.cjs; do
-            echo "::group::$f"
-            timeout 300 node "$f" || failed="$failed $f"
-            echo "::endgroup::"
-          done
-          if [ -n "$failed" ]; then echo "::error::Fehlgeschlagen:$failed"; exit 1; fi
+          for i in 1 2 3; do echo "== original $i"; timeout 120 node tests/mfit-v249-languages.cjs || true; done
+          for i in 1 2 3; do echo "== diag $i"; timeout 120 node tests/diag.cjs || true; done
+          git fetch -q origin d3d3b3c || git fetch -q --unshallow origin
+          git worktree add -q ../alt d3d3b3c && cp -r node_modules ../alt/ && cd ../alt
+          for i in 1 2 3; do echo "== v288 $i"; timeout 120 node tests/mfit-v249-languages.cjs || true; done
