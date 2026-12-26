@@ -119,7 +119,7 @@ function syncWeeklyGoal(){
  let saved=Number(localStorage.getItem('mfit_weekly_training_goal_v192'));
  if(!Number.isInteger(saved)||saved<1||saved>7){
   try{const old=JSON.parse(localStorage.getItem('mfit191_challenge')||'null');saved=Number(old?.workouts)||Number(select.value)||3;}catch(e){saved=Number(select.value)||3;}
-  localStorage.setItem('mfit_weekly_training_goal_v192',String(saved));
+  try{localStorage.setItem('mfit_weekly_training_goal_v192',String(saved));}catch(e){}
  }
  select.value=String(saved);hidden.value=String(saved);if(display)display.textContent=String(saved);
  try{const old=JSON.parse(localStorage.getItem('mfit191_challenge')||'null');if(old&&old.workouts!==saved){old.workouts=saved;localStorage.setItem('mfit191_challenge',JSON.stringify(old));}}catch(e){}
