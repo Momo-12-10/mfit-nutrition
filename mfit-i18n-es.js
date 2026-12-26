@@ -3589,7 +3589,7 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.es={
 "Darstellung, Bedienung, Datenschutz & mehr":"Pantalla, manejo, privacidad y más",
 "Persönliche Angaben und Ziele":"Datos personales y objetivos",
 "Version":"Versión",
-"BEVOR DU STARTES":"ANTES DE EMPEZAR",
+"BEVOR DU STARTEST":"ANTES DE EMPEZAR",
 "Kurz bestätigen":"Confirmación rápida",
 "Bitte öffne die Informationen und bestätige beide Punkte, bevor du MFit verwendest.":"Antes de usar MFit, abre la información y confirma los dos puntos.",
 "Nutzungsbedingungen":"Condiciones de uso",
