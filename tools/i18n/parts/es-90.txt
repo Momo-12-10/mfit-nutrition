@@ -326,3 +326,4 @@
 6852	No tienes que lograrlo todo hoy. Aumenta poco a poco y bebe lo suficiente.
 6853	Cambiar objetivo y saber más
 6854	Es un valor orientativo según tus registros, no una valoración médica.
+6855	Ćevapčići

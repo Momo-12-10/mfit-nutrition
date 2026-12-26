@@ -13,9 +13,9 @@ const out=()=>new Set([...cur.g,...(STYLE[cur.s]||[]),...(cur.g.includes('meat')
 
 /* ---------- what is in a food ---------- */
 const VEGAN=/vegan|pflanz|soja|hafer|mandel|kokos|reis|erbsen/,RX={
- pork:/schwein|speck|bacon|spareribs|pulled pork|prosciutto|kantwurst|landjäger|kabanossi|extrawurst|krakauer|salami|leberkäse|frankfurter|debreziner|krainer|bratwurst|berner|weißwurst|blutwurst|leberaufstrich|streichwurst|(?<!palat)schinken|grammel|faschiertes gemischt|faschierte(r braten| laib)|mcrib|ham and/,
- beef:/rind|kalb|beef|steak|tafelspitz|gulasch|hamburger|cheeseburger|whopper|big mac|kebapfleisch|faschiertes gemischt/,
- meat:/huhn|hühn|hendl|hähnch|chicken|pute|ente(n|$)|gansl|fleisch(?!tomat)|faschiert|wurst|würst|jerky|hirsch|reh|kaninchen|lamm|wild(?!reis|lachs)|gelatine|gummibär|bolognese|kebap(?!.*falafel)|döner|rindsupp|beuschel/,
+ pork:/schwein|cevap|speck|bacon|spareribs|pulled pork|prosciutto|kantwurst|landjäger|kabanossi|extrawurst|krakauer|salami|leberkäse|frankfurter|debreziner|krainer|bratwurst|berner|weißwurst|blutwurst|leberaufstrich|streichwurst|(?<!palat)schinken|grammel|faschiertes gemischt|faschierte(r braten| laib)|mcrib|ham and/,
+ beef:/rind|cevap|kalb|beef|steak|tafelspitz|gulasch|hamburger|cheeseburger|whopper|big mac|kebapfleisch|faschiertes gemischt/,
+ meat:/huhn|cevap|hühn|hendl|hähnch|chicken|pute|ente(n|$)|gansl|fleisch(?!tomat)|faschiert|wurst|würst|jerky|hirsch|reh|kaninchen|lamm|wild(?!reis|lachs)|gelatine|gummibär|bolognese|kebap(?!.*falafel)|döner|rindsupp|beuschel/,
  fish:/lachs|thunfisch|thun\b|forelle|zander|karpfen|saibling|kabeljau|scholle|dorade|barsch|heilbutt|pangasius|makrele|sardin|sardell|hering|matjes|(?<!tinten)fisch|sushi(?!reis)|surimi|california roll|kimchi|tonno|worcester|caesar/,
  shell:/garnele|muschel|tintenfisch|calamari|surimi|krabbe|shrimp|california roll|paella/,
  dairy:/milch(?!reis roh)|kefir|ayran|molke|joghurt|skyr|topfen|quark|käse|butter(?!nuss)|obers|sahne|rahm|fraîche|mascarpone|ricotta|mozzarella|burrata|feta|halloumi|parmesan|grana pad|gouda|edamer|emmentaler|tilsiter|cheddar|camembert|brie|gorgonzola|liptauer|quargel|whey|casein|tzatziki|cappuccino|melange|latte|flat white|schoko|nougat|nutella|pudding|pesto|carbonara|hollandaise|caesar|püree|gratin|kroketten|brioche|croissant|granola|hüttenkäse|knoblauchsauce|panna|tiramisu|palatschinken|pancake|waffel|schmarrn|snickers|french toast|golatsche|schaumrolle|zimtschnecke|nusskipferl|semmelknödel|serviettenkn|speckkn|spinatkn|kaspress|risotto|ravioli|tortellini|kräuteraufstrich|kürbiskernauf/,

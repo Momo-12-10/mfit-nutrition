@@ -6439,5 +6439,6 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.en={
 "Zu deiner Liste passt gerade kein Vorschlag.":"No suggestion fits your list right now.",
 "Du musst nicht alles heute schaffen. Steigere dich langsam und trink genug dazu.":"You don’t have to do it all today. Increase slowly and drink enough.",
 "Ziel ändern und mehr erfahren":"Change goal and learn more",
-"Das ist ein Richtwert aus deinen Einträgen, keine medizinische Aussage.":"This is a guide based on your entries, not a medical statement."
+"Das ist ein Richtwert aus deinen Einträgen, keine medizinische Aussage.":"This is a guide based on your entries, not a medical statement.",
+"Cevapcici":"Ćevapčići"
 };

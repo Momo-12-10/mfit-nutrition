@@ -326,3 +326,4 @@
 6852	Hepsini bugün tamamlaman gerekmez. Yavaşça artır ve yeterince su iç.
 6853	Hedefi değiştir ve daha fazlasını öğren
 6854	Bu, kayıtlarına dayalı bir kılavuz değerdir, tıbbi bir değerlendirme değildir.
+6855	Ćevapčići

@@ -7012,6 +7012,7 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.es={
 "Du musst nicht alles heute schaffen. Steigere dich langsam und trink genug dazu.":"No tienes que lograrlo todo hoy. Aumenta poco a poco y bebe lo suficiente.",
 "Ziel ändern und mehr erfahren":"Cambiar objetivo y saber más",
 "Das ist ein Richtwert aus deinen Einträgen, keine medizinische Aussage.":"Es un valor orientativo según tus registros, no una valoración médica.",
+"Cevapcici":"Ćevapčići",
 "Heute auf einen Blick":"Hoy de un vistazo",
 "Dein heutiges Training":"Tu entreno de hoy",
 "Starte deine Einheit direkt von hier.":"Empieza tu sesión directamente desde aquí.",

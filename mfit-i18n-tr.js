@@ -7012,6 +7012,7 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.tr={
 "Du musst nicht alles heute schaffen. Steigere dich langsam und trink genug dazu.":"Hepsini bugün tamamlaman gerekmez. Yavaşça artır ve yeterince su iç.",
 "Ziel ändern und mehr erfahren":"Hedefi değiştir ve daha fazlasını öğren",
 "Das ist ein Richtwert aus deinen Einträgen, keine medizinische Aussage.":"Bu, kayıtlarına dayalı bir kılavuz değerdir, tıbbi bir değerlendirme değildir.",
+"Cevapcici":"Ćevapčići",
 "Heute auf einen Blick":"Bir bakışta bugün",
 "Dein heutiges Training":"Bugünkü antrenmanın",
 "Starte deine Einheit direkt von hier.":"Antrenmanını doğrudan buradan başlat.",

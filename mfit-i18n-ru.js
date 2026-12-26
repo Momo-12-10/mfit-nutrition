@@ -6436,5 +6436,6 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.ru={
 "Zu deiner Liste passt gerade kein Vorschlag.":"Сейчас нет предложений под твой список.",
 "Du musst nicht alles heute schaffen. Steigere dich langsam und trink genug dazu.":"Не нужно успеть всё сегодня. Увеличивай постепенно и пей достаточно.",
 "Ziel ändern und mehr erfahren":"Изменить цель и узнать больше",
-"Das ist ein Richtwert aus deinen Einträgen, keine medizinische Aussage.":"Это ориентир по твоим записям, а не медицинское заключение."
+"Das ist ein Richtwert aus deinen Einträgen, keine medizinische Aussage.":"Это ориентир по твоим записям, а не медицинское заключение.",
+"Cevapcici":"Чевапчичи"
 };

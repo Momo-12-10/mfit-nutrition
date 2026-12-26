@@ -7012,6 +7012,7 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.fr={
 "Du musst nicht alles heute schaffen. Steigere dich langsam und trink genug dazu.":"Tu n’as pas à tout faire aujourd’hui. Augmente doucement et bois assez.",
 "Ziel ändern und mehr erfahren":"Modifier l’objectif et en savoir plus",
 "Das ist ein Richtwert aus deinen Einträgen, keine medizinische Aussage.":"C’est un repère d’après tes entrées, pas un avis médical.",
+"Cevapcici":"Ćevapčići",
 "Heute auf einen Blick":"Aujourd’hui en un coup d’œil",
 "Dein heutiges Training":"Ta séance du jour",
 "Starte deine Einheit direkt von hier.":"Commence ta séance directement d’ici.",

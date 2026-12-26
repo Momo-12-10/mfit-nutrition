@@ -19,6 +19,7 @@ function hits(w,limit){
 function near(a,b){if(Math.abs(a.length-b.length)>1)return false;let i=0;while(i<a.length&&a[i]===b[i])i++;return a.slice(i+1)===b.slice(i+1)||a.slice(i)===b.slice(i+1)||a.slice(i+1)===b.slice(i)||(a[i]===b[i+1]&&a[i+1]===b[i]&&a.slice(i+2)===b.slice(i+2));}
 function search(q,limit=25){
  if(!list)return [];const w=n(q).split(' ').filter(Boolean);if(!w.length||w.join('').length<2)return [];const a=hits(w,limit);if(a.length||w.every(x=>x.length<4))return a;
+ const z=window.mfitFoods.split(q).split(' ');if(z.length>w.length){const c=hits(z,limit);if(c.length)return c;}
  if(!words){const c=new Map();list.forEach(f=>f.k.split(' ').forEach(x=>x.length>3&&c.set(x,(c.get(x)||0)+1)));words=[...c].sort((x,y)=>y[1]-x[1]).map(x=>x[0]);}
  return hits(w.map(x=>x.length<4?x:words.includes(x)?x:words.find(y=>near(x,y))||x),limit);
 }
