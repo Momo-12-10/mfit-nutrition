@@ -1,4 +1,6 @@
-/* MFit v290: own calorie goal in the cut (with a floor), example days without quark and skyr, meals with protein powder (from 18).
+/* MFit v294: the cut is an area of its own, next to Lean Bulk, and starts at 300 kcal below the need. While it runs, the day shows it,
+   carbs and fat follow, and ideas, recipes, weekly plan, food list and amounts fit it. It can also be picked as the goal in the profile.
+   v290: own calorie goal in the cut (with a floor), example days without quark and skyr, meals with protein powder (from 18).
    v289: Lean Bulk and a gentle cut. The cut is only for adults with enough weight, takes about 300 kcal off, never goes
    below the resting need, slows down when the weight falls too fast and ends in normal eating.
    v288: Lean Bulk. Build muscle with little extra fat: a small plus in calories, enough protein, an example day that can be
@@ -22,7 +24,7 @@ function calc(w=weight()){const p=prof();if(!(p.age>=14&&p.height>=120&&w>=30))r
 window.mfitLeanGoals=w=>{const s=get(),r=s.on?calc(w):null;return r&&{kcal:kcalOf(r,s),protein:s.p||r.protein};};
 /* the goals of the whole app follow */
 function apply(s){const r=calc();if(!r)return false;const kc=kcalOf(r,s),pr=s.p||r.protein;goals={kcal:kc,protein:pr};try{localStorage.setItem('mfit_goals',JSON.stringify(goals));const p=prof();p.goal=s.c?'fatloss':'lean';localStorage.setItem('mfit_profile',JSON.stringify(p));}catch(e){}if($('fitnessGoal'))$('fitnessGoal').value=s.c?'fatloss':'lean';if($('goalKcal'))$('goalKcal').value=kc;if($('goalProtein'))$('goalProtein').value=pr;return true;}
-function start(c){if(c&&calc()&&!mayCut(calc()))return;if(!calc()){closeSheet();window.mfit194Navigate('profile','details');return toast('Trag zuerst Alter, Größe und Gewicht ein.');}const s=get();s.on=true;s.c=!!c;s.from=c?todayKey():'';s.k=0;s.at=todayKey();if(put(s)){apply(s);U.refresh();open();}}
+function start(c){if(c&&calc()&&!mayCut(calc()))return;if(!calc()){closeSheet();window.mfit194Navigate('profile','details');return toast('Trag zuerst Alter, Größe und Gewicht ein.');}const s=get();s.on=true;s.c=!!c;s.from=c?todayKey():'';s.k=0;s.e=0;s.at=todayKey();if(put(s)){apply(s);U.refresh();defaults();open();}}
 
 /* [title, meal of the diary, variants [name, vegetarian, "food|grams"]] */
 const DAY=[
@@ -64,17 +66,19 @@ const GOOD=['Whey-Protein Pulver','Topfen mager','Hühnerbrust gebraten','Skyr n
 const eaten=()=>data.filter(e=>(e.date||todayKey())===todayKey()).reduce((a,e)=>a+(+e.protein||0),0);
 
 const RULES=[[['Ein bisschen mehr essen','Nur ein kleines Plus, keine Diät'],['Genug Protein','Über den ganzen Tag verteilt'],['Im Training steigern','Das sagt dem Körper, wofür er das Essen braucht']],[['Ein bisschen weniger essen','Etwa 300 kcal am Tag, keine Crash-Diät'],['Viel Protein und schwer trainieren','So bleiben deine Muskeln'],['Geduld beim unteren Bauch','Dort geht das Fett meist zuletzt weg']]];
+/* need, minus, goal in one line */
+const math=(need,kc)=>need>kc?'<div class="ln-c"><span><b>'+num(need)+'</b><small>Dein Bedarf</small></span><i aria-hidden="true">−</i><span><b>'+num(need-kc)+'</b><small>Cut</small></span><i aria-hidden="true">=</i><span><b>'+num(kc)+'</b><small>Dein Ziel</small></span></div>':'';
 function intro(c=cutting()||(!on()&&prof().goal==='fatloss')){
- const r=calc(),b=sheet('Dein Ziel','<div class="ln"></div>',{tall:true}),el=b.querySelector('.ln');c=c?1:0;
- const show=()=>{const no=c&&r&&!mayCut(r);el.innerHTML='<div class="f-chips" role="group" aria-label="Dein Ziel"><button type="button" data-c="0" aria-pressed="'+!c+'">Lean Bulk</button><button type="button" data-c="1" aria-pressed="'+!!c+'">Cut</button></div><div class="ln-h"><i aria-hidden="true">'+(c?'🔥':'🌱')+'</i><p>'+(c?'Langsam Fett verlieren und die Muskeln behalten.':'Muskeln aufbauen und dabei möglichst wenig Fett zunehmen.')+'</p></div>'
+ c=c?1:0;const r=calc(),b=sheet(c?'Cut':'Lean Bulk','<div class="ln"></div>',{tall:true}),el=b.querySelector('.ln');
+ const show=()=>{const no=c&&r&&!mayCut(r);el.innerHTML='<div class="ln-h"><i aria-hidden="true">'+(c?'🔥':'🌱')+'</i><p>'+(c?'Langsam Fett verlieren und die Muskeln behalten.':'Muskeln aufbauen und dabei möglichst wenig Fett zunehmen.')+'</p></div>'
   +(no?'<p class="ln-no">'+(r.teen?'Ein Cut ist erst ab 18 möglich. Dein Körper wächst noch und braucht die Energie. Iss dich satt, nimm genug Protein und trainier weiter. So wirst du auch definierter.':'Du bist schon schlank. Ein Cut würde dich eher Muskeln kosten. Mit Lean Bulk siehst du mehr Fortschritt.')+'</p>'
-  :'<ul class="ln-r">'+RULES[c].map(x=>'<li><b>'+x[0]+'</b><span>'+x[1]+'</span></li>').join('')+'</ul>'+(r?'<div class="m2-sum"><span><b>'+num(kcalOf(r,{c,k:0}))+'</b><small>kcal am Tag</small></span><span><b>'+num(get().p||r.protein)+' g</b><small>Protein am Tag</small></span></div><p class="m2-fine">Deine bisherigen Tagesziele werden damit ersetzt.</p>':'')+(c?'<p class="m2-fine">Nicht für Schwangere, in der Stillzeit, bei einer Krankheit oder wenn dich Essen belastet. Sprich dann zuerst mit deinem Arzt.</p>':'')+'<button type="button" class="m2-block" data-go>'+(c?'Cut starten':'Lean Bulk starten')+'</button>');};
- show();b.addEventListener('click',e=>{const q=e.target.closest('button');if(!q)return;if(q.dataset.c){c=+q.dataset.c;show();}else if('go' in q.dataset)start(c);});
+  :'<ul class="ln-r">'+RULES[c].map(x=>'<li><b>'+x[0]+'</b><span>'+x[1]+'</span></li>').join('')+'</ul>'+(c&&r?math(r.maintenance,kcalOf(r,{c,k:0})):'')+(r?'<div class="m2-sum"><span><b>'+num(kcalOf(r,{c,k:0}))+'</b><small>kcal am Tag</small></span><span><b>'+num(get().p||r.protein)+' g</b><small>Protein am Tag</small></span></div><p class="m2-fine">Deine bisherigen Tagesziele werden damit ersetzt.</p>':'')+(c?'<p class="m2-fine">Nicht für Schwangere, in der Stillzeit, bei einer Krankheit oder wenn dich Essen belastet. Sprich dann zuerst mit deinem Arzt.</p><h3>Das ändert sich beim Essen</h3><ul class="ln-x"><li>Tagesziel, Kohlenhydrate und Fett passen sich an</li><li>Ideen, Rezepte und Wochenplan zeigen zuerst, was zum Cut passt</li><li>Beim Eintragen siehst du, was für heute übrig bleibt</li></ul>':'')+'<button type="button" class="m2-block" data-go>'+(c?'Cut starten':'Lean Bulk starten')+'</button>');};
+ show();b.addEventListener('click',e=>{const q=e.target.closest('button');if(!q)return;if('go' in q.dataset)start(c);});
 }
 function open(){
  if(!on())return intro();const C=cutting(),b=sheet(C?'Cut':'Lean Bulk','<div class="ln"></div>',{tall:true}),el=b.querySelector('.ln');let D=[],G=[];
  const show=()=>{const s=get(),r=calc();if(!r){el.innerHTML='<p>Trag zuerst Alter, Größe und Gewicht ein.</p>';return;}D=day(s);const T=sum(D.flatMap(m=>m.l)),v=eaten(),rest=Math.max(0,goals.protein-v),V=verdict(r,s);G=GOOD.filter(n=>(!s.veg||!MEAT.test(n))&&ok(s,n)).map(food).filter(Boolean).slice(0,5);
-  el.innerHTML='<div class="m2-sum"><span><b>'+num(goals.kcal)+'</b><small>kcal am Tag</small></span><span><b>'+num(goals.protein)+' g</b><small>Protein am Tag</small></span></div><div class="fi-t"><div><b>'+num(v)+' g</b><span>'+(rest>=1?'Noch '+num(rest)+' g bis zum Ziel':'Ziel erreicht')+'</span></div><span class="m2-bar"><span style="width:'+Math.min(100,v/goals.protein*100)+'%"></span></span></div>'
+  el.innerHTML=(C&&!r.teen?math(r.maintenance,goals.kcal):'')+'<div class="m2-sum"><span><b>'+num(goals.kcal)+'</b><small>kcal am Tag</small></span><span><b>'+num(goals.protein)+' g</b><small>Protein am Tag</small></span></div><div class="fi-t"><div><b>'+num(v)+' g</b><span>'+(rest>=1?'Noch '+num(rest)+' g bis zum Ziel':'Ziel erreicht')+'</span></div><span class="m2-bar"><span style="width:'+Math.min(100,v/goals.protein*100)+'%"></span></span></div>'
   +(C&&!r.teen?'<h3>Dein Kalorien-Ziel</h3><div class="fi-g"><div class="z-step"><button type="button" data-e="-50" aria-label="Weniger"'+(goals.kcal<=floor(r)?' disabled':'')+'>−</button><b>'+num(goals.kcal)+'</b><button type="button" data-e="50" aria-label="Mehr"'+(goals.kcal>=r.maintenance?' disabled':'')+'>+</button></div></div><p class="m2-fine">'+(goals.kcal<=floor(r)?'Weniger geht hier nicht. Darunter verlierst du eher Muskeln als Fett.':goals.kcal<r.maintenance-400?'Das ist ein großes Minus. Achte auf Schlaf, Energie und Kraft, und mach es höchstens 12 Wochen.':'Zum Halten brauchst du etwa '+num(r.maintenance)+' kcal.')+'</p>':'')
   +'<div class="m2-rowhead"><h3>Dein Beispieltag</h3><span>'+num(T.kcal)+' kcal · '+num(T.protein)+' g Protein</span></div><div class="f-chips" role="group" aria-label="Ernährung"><button type="button" data-v="0" aria-pressed="'+!s.veg+'">Alles</button><button type="button" data-v="1" aria-pressed="'+s.veg+'">Vegetarisch</button><button type="button" data-nq="'+(s.nq?0:1)+'" aria-pressed="'+s.nq+'">Ohne Topfen und Skyr</button>'+(r.teen?'':'<button type="button" data-w="'+(s.w?0:1)+'" aria-pressed="'+s.w+'">Mit Proteinpulver</button>')+'</div>'
   +D.map((m,i)=>'<article class="ln-m"><div><small>'+m.t+'</small><em>'+num(m.kcal)+' kcal · '+num(m.protein)+' g Protein</em></div><h4>'+m.name+'</h4><ul>'+m.l.map(([f,g])=>'<li><span>'+esc(label(f.name))+'</span><b>'+num(g)+' '+f.unit+'</b></li>').join('')+'</ul><div class="ln-b"><button type="button" class="secondary" data-swap="'+i+'">Tauschen</button><button type="button" class="secondary" data-log="'+i+'">'+ico('plus')+'Eintragen</button></div></article>').join('')
@@ -83,7 +87,7 @@ function open(){
   +(C?'<h3>Iss wieder mehr, wenn</h3><ul class="ln-x"><li>du ständig müde bist oder frierst</li><li>du schlecht schläfst</li><li>du im Training klar schwächer wirst</li></ul>':'')
   +'<h3>Hier steckt viel Protein drin</h3><div class="fi-l">'+G.map((f,i)=>'<button type="button" data-f="'+i+'"><span><b>'+esc(label(f.name))+'</b><small>'+num(f.portion)+' '+f.unit+'</small></span><em>'+num(f.protein*f.portion/100)+' g</em>'+ico('plus')+'</button>').join('')+'</div>'
   +'<h3>Dein Protein-Ziel</h3><div class="fi-g"><div class="z-step"><button type="button" data-p="-5" aria-label="Weniger">−</button><b>'+num(goals.protein)+' g</b><button type="button" data-p="5" aria-label="Mehr">+</button></div></div><p class="m2-fine">'+(C?'Beim Cut sind ':'Für den Muskelaufbau reichen ')+num(Math.round(r.w*1.6/5)*5)+' bis '+num(Math.round(r.w*2.2/5)*5)+(C?' g am Tag gut':' g am Tag')+'. Mehr bringt kaum etwas. Bei einer Nierenkrankheit frag zuerst deinen Arzt.</p>'
-  +'<p class="m2-fine">Alle Werte sind Schätzungen. Dein Hunger und deine Energie zählen mehr als die Zahl.</p><button type="button" class="m2-link" data-other>Ziel wechseln</button><button type="button" class="m2-link" data-end>'+(C?'Cut beenden':'Lean Bulk beenden')+'</button>';};
+  +'<p class="m2-fine">Alle Werte sind Schätzungen. Dein Hunger und deine Energie zählen mehr als die Zahl.</p>'+(C||mayCut(r)?'<button type="button" class="m2-link" data-other>'+(C?'Zu Lean Bulk wechseln':'Zum Cut wechseln')+'</button>':'')+'<button type="button" class="m2-link" data-end>'+(C?'Cut beenden':'Lean Bulk beenden')+'</button>';};
  show();
  const setE=(s,v)=>{const x=calc();s.e=Math.min(x.maintenance,Math.max(floor(x),v));s.at=todayKey();if(put(s)){apply(s);U.refresh();show();}};
  b.addEventListener('click',e=>{const q=e.target.closest('button');if(!q)return;const d=q.dataset,s=get();
@@ -97,14 +101,49 @@ function open(){
   else if(d.p){const r=calc();s.p=Math.max(Math.round(r.w*1.2),Math.min(Math.round(r.w*2.5),(Math.round(goals.protein/5)*5)+ +d.p));if(put(s)){apply(s);U.refresh();show();}}
   else if(d.f)window.mfitFood.show(G[d.f]);
   else if('other' in d)intro(!C);
-  else if('end' in d){s.on=false;s.k=0;if(C)normal();put(s);closeSheet();U.refresh();toast(C?'Cut beendet. Dein Tagesziel ist wieder normal.':'Lean Bulk ist beendet. Deine Tagesziele bleiben.');}});
+  else if('end' in d){s.on=false;s.k=0;if(C)normal();put(s);closeSheet();U.refresh();defaults();toast(C?'Cut beendet. Dein Tagesziel ist wieder normal.':'Lean Bulk ist beendet. Deine Tagesziele bleiben.');}});
 }
 /* after a cut: back to the full need */
 function normal(){const r=calc();if(!r)return;goals={kcal:r.maintenance,protein:goals.protein};try{localStorage.setItem('mfit_goals',JSON.stringify(goals));const p=prof();p.goal='maintain';localStorage.setItem('mfit_profile',JSON.stringify(p));}catch(x){}if($('fitnessGoal'))$('fitnessGoal').value='maintain';if($('goalKcal'))$('goalKcal').value=goals.kcal;}
-/* diary: one row, with the protein that is still open */
-function row(){const a=on();if(!a&&!/lean|muscle|mass|fatloss|maintain/.test(prof().goal||''))return '';const rest=Math.max(0,goals.protein-eaten());return '<button type="button" class="m2-block-card v7-row ln-row" data-lean><i class="v7-i" aria-hidden="true">'+(cutting()?'🔥':'🌱')+'</i><span><b>'+(!a?'Lean Bulk oder Cut':cutting()?'Cut':'Lean Bulk')+'</b><small>'+(!a?'Muskeln aufbauen oder langsam Fett verlieren':rest>=1?'Noch '+num(rest)+' g Protein. Tipp für deinen Beispieltag.':'Protein für heute geschafft')+'</small></span>'+ico('right')+'</button>';}
+/* diary: Lean Bulk and the cut each have their own row; while one runs, only that one is shown */
+const line=(k,i,t,d)=>'<button type="button" class="m2-block-card v7-row ln-row" '+k+'><i class="v7-i" aria-hidden="true">'+i+'</i><span><b>'+t+'</b><small>'+d+'</small></span>'+ico('right')+'</button>';
+function row(){
+ const a=on(),rest=Math.max(0,goals.protein-eaten()),p=rest>=1?'Noch '+num(rest)+' g Protein. Tipp für deinen Beispieltag.':'Protein für heute geschafft';
+ if(a)return cutting()?line('data-lean','🔥','Cut',p):line('data-lean','🌱','Lean Bulk',p);
+ return (/lean|muscle|mass|fatloss|maintain/.test(prof().goal||'')?line('data-bulk','🌱','Lean Bulk','Muskeln aufbauen mit wenig Fett'):'')+(mayCut(calc())?line('data-cut','🔥','Cut','Langsam Fett verlieren, 300 kcal weniger am Tag'):'');
+}
+/* ---------- the cut in the rest of the app ---------- */
+const under=()=>{const r=cutting()&&calc();return r?Math.max(0,r.maintenance-goals.kcal):0;};
+/* day view: says why the goal is lower */
+const badge=()=>{if(!cutting())return '';const u=under();return '<button type="button" class="ln-badge" data-lean><i aria-hidden="true">🔥</i><b>Cut</b>'+(u?'<span>'+num(u)+' kcal unter deinem Bedarf</span>':'')+ico('right')+'</button>';};
+/* protein stays high, fat never below 0.7 g per kg, carbs take the rest */
+function macros(){if(!cutting())return {carbs:Math.round(goals.kcal*.5/4),fat:Math.round(goals.kcal*.25/9)};const fat=Math.round(Math.max(goals.kcal*.25/9,weight()*.7));return {fat,carbs:Math.max(50,Math.round((goals.kcal-goals.protein*4-fat*9)/4))};}
+/* amount panel: what is left after this food */
+function left(kcal,protein,day,old){
+ if(!cutting()||day!==todayKey())return '';const l=data.filter(e=>(e.date||todayKey())===day&&e!==old),k=Math.round(goals.kcal-l.reduce((s,e)=>s+(+e.kcal||0),0)-kcal),p=Math.max(0,Math.round(goals.protein-l.reduce((s,e)=>s+(+e.protein||0),0)-protein));
+ return k<0?'Damit liegst du heute über deinem Ziel. Ein Tag macht nichts aus.':p?'Danach bleiben heute '+num(k)+' kcal und '+num(p)+' g Protein.':'Danach bleiben heute '+num(k)+' kcal.';
+}
+/* filling for few calories: much protein, or vegetables and fruit */
+const share=f=>+f.kcal>0?Math.min(1,(+f.protein||0)*4/f.kcal):0,lite=f=>/^(Obst|Gemüse)$/.test(f.cat||'')&&f.kcal<=60,fits=f=>+f.kcal>0&&(share(f)>=.4&&f.kcal<=260&&f.protein>=8||lite(f));
+function cutFoods(){const s=get(),l=F.list.filter(f=>f.unit==='g'&&fits(f)&&!/ roh$|Pulver/.test(f.name)&&!(s.nq&&/Topfen|Skyr/.test(f.name))&&!(s.veg&&/^(Geflügel|Rind|Schwein|Wurst|Fisch)/.test(f.cat))),by=(a,b)=>share(b)-share(a);return [...l.filter(f=>!lite(f)).sort(by).slice(0,35),...l.filter(lite).sort(by).slice(0,25)];}
+/* extra points for ideas and dishes while the cut runs */
+const score=(kcal,protein)=>cutting()?share({kcal,protein})*90:0;
+/* recipes and weekly plan start with the cut, and go back afterwards; an own choice stays */
+function defaults(){const c=cutting();[['focus','Cut','Proteinreich'],['mealPlanFocus','cut','balanced']].forEach(([id,x,n])=>{const e=$(id);if(e&&e.value===(c?n:x))e.value=c?x:n;});try{window.renderRecipes?.();}catch(e){}}
+/* the goal in the profile switches the cut on and off */
+const save0=window.saveFitnessProfile;
+if(save0)window.saveFitnessProfile=function(){
+ const res=save0.apply(this,arguments),p=prof(),same=['age','height','weight'].every(k=>+p[k]===+$(k)?.value)&&p.goal===$('fitnessGoal')?.value;if(!same)return res;
+ const s=get(),r=calc();
+ if(p.goal==='fatloss'){
+  if(mayCut(r)){if(!(s.on&&s.c)){s.on=s.c=true;s.from=s.at=todayKey();s.k=s.e=0;}if(put(s))apply(s);}
+  else{if(s.on){s.on=s.c=false;put(s);}if(r){goals={kcal:r.maintenance,protein:goals.protein};try{localStorage.setItem('mfit_goals',JSON.stringify(goals));}catch(e){}if($('goalKcal'))$('goalKcal').value=goals.kcal;toast(r.teen?'Ein Cut geht erst ab 18. MFit rechnet mit deinem vollen Bedarf.':'Du bist schon schlank. MFit rechnet mit deinem vollen Bedarf.');}}
+ }else if(s.on&&s.c){s.on=s.c=false;s.k=0;put(s);}
+ defaults();U.refresh();return res;
+};
+document.addEventListener('click',e=>{if(e.target.closest('[data-cut]'))cutting()?open():intro(true);else if(e.target.closest('[data-bulk]'))on()?open():intro(false);});
 document.addEventListener('click',e=>{if(e.target.closest('[data-lean]'))open();});
-window.mfitLean={open,intro,row,on,day,trend,get};
+window.mfitLean={open,intro,row,on,day,trend,get,cutting,badge,macros,left,cutFoods,score};
 window.mfitSearch?.commands?.push(['Lean Bulk','lean bulk definiert trocken muskelaufbau zunehmen protein eiweiss was essen beispieltag ernahrungsplan',open,'Ernährung'],['Cut','cut cutten definieren sixpack bauch bauchfett proteinpulver fett verlieren abnehmen schlank trocken',()=>cutting()?open():intro(true),'Ernährung']);
-U.refresh();
+defaults();U.refresh();
 })();

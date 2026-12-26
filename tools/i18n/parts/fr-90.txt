@@ -217,8 +217,68 @@
 6743	Vérifie la quantité et les valeurs nutritionnelles. Les valeurs négatives ou trop élevées ne sont pas possibles.
 6744	Saisis un objectif quotidien de 1200 à 8000 kcal.
 6745	Saisis un objectif de protéines de 40 à 300 g.
-6746	Poids enregistré. Ton nouvel objectif quotidien : {} kcal et {} g de protéines.
-6747	Poids enregistré. Tes propres objectifs quotidiens ne changent pas.
-6748	Garder
-6749	Tes objectifs quotidiens précédents restent.
-6750	Tes propres objectifs restent, même si ton poids change.
+6746	Mon produit
+6747	Mes produits
+6748	Créer mon produit
+6749	Supprimer mon produit
+6750	Ici se trouvent les produits que tu crées ou corriges.
+6751	Rien ne correspond dans la liste. Cherche en ligne ou crée-le toi-même.
+6752	Modifier les valeurs
+6753	½ paquet
+6754	1 paquet ({} g)
+6755	1 paquet ({} ml)
+6756	Chercher un produit
+6757	Pas de connexion
+6758	Créer le produit
+6759	Scanner un autre code-barres
+6760	Saisir le code-barres
+6761	Saisir le numéro
+6762	Numéro sous le code-barres
+6763	Marque (facultatif)
+6764	Code-barres (facultatif)
+6765	Contenu du paquet (facultatif)
+6766	Valeurs nutritionnelles du paquet
+6767	Pour 100 g
+6768	Pour 100 ml
+6769	Sucre (g)
+6770	Enregistrer et continuer
+6771	Modifier le produit
+6772	Produit enregistré
+6773	Crée-le une fois. Au prochain scan, il apparaîtra tout de suite.
+6774	Ce produit n’est pas sur ton téléphone et la recherche en ligne ne répond pas pour le moment.
+6775	« Ne rien envoyer » est activé. MFit cherche donc seulement sur ton téléphone, et ce produit n’y est pas.
+6776	Il manque des informations sur ce produit. Complète-les à partir du paquet.
+6777	La caméra ne fonctionne pas pour le moment. Autorise-la dans les réglages de ton téléphone ou saisis le numéro.
+6778	Le numéro comporte 8 à 14 chiffres.
+6779	Un chiffre est faux. Compare-le avec le paquet.
+6780	Indique les calories pour 100 g, 900 au maximum.
+6781	Indique les calories pour 100 ml, 900 au maximum.
+6782	Les valeurs ne concordent pas. Compare-les avec le paquet.
+6783	Indique le contenu en g ou en ml.
+6784	Sèche (perdre du gras)
+6785	Ton besoin
+6786	Ce qui change dans tes repas
+6787	L’objectif du jour, les glucides et les lipides s’adaptent
+6788	Les idées, les recettes et le plan de la semaine montrent d’abord ce qui convient à la sèche
+6789	En ajoutant un aliment, tu vois ce qu’il te reste pour aujourd’hui
+6790	Passer à la prise de muscle propre
+6791	Passer à la sèche
+6792	Perdre du gras doucement, 300 kcal de moins par jour
+6793	{} kcal sous ton besoin
+6794	Avec ça, tu dépasses ton objectif aujourd’hui. Un jour ne change rien.
+6795	Il te restera {} kcal et {} g de protéines pour aujourd’hui.
+6796	Il te restera {} kcal pour aujourd’hui.
+6797	Une sèche n’est possible qu’à partir de 18 ans. MFit utilise ton besoin complet.
+6798	Tu es déjà mince. MFit utilise ton besoin complet.
+6799	Bien pour ta sèche
+6800	Rassasie avec peu de calories
+6801	D’abord ce qui est riche en protéines et rassasie longtemps. Cela convient à ta sèche.
+6802	La sèche a son propre espace
+6803	300 kcal de moins par jour. Repas, idées, recettes et plan de la semaine s’y adaptent.
+6804	Scan plus rapide
+6805	Scanne, choisis la quantité, c’est fait. Crée un produit inconnu une fois, ensuite MFit le connaît.
+6806	Poids enregistré. Ton nouvel objectif quotidien : {} kcal et {} g de protéines.
+6807	Poids enregistré. Tes propres objectifs quotidiens ne changent pas.
+6808	Garder
+6809	Tes objectifs quotidiens précédents restent.
+6810	Tes propres objectifs restent, même si ton poids change.

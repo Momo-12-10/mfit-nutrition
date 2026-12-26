@@ -217,8 +217,68 @@
 6743	Revisa la cantidad y los valores nutricionales. No se admiten valores negativos ni demasiado altos.
 6744	Introduce un objetivo diario de 1200 a 8000 kcal.
 6745	Introduce un objetivo de proteína de 40 a 300 g.
-6746	Peso guardado. Tu nuevo objetivo diario: {} kcal y {} g de proteína.
-6747	Peso guardado. Tus propios objetivos diarios no cambian.
-6748	Mantener
-6749	Tus objetivos diarios anteriores se mantienen.
-6750	Tus propios objetivos se mantienen aunque cambie tu peso.
+6746	Mi producto
+6747	Mis productos
+6748	Crear producto propio
+6749	Borrar producto propio
+6750	Aquí están los productos que creas o corriges tú.
+6751	No hay nada parecido en la lista. Busca en línea o créalo tú.
+6752	Cambiar valores
+6753	½ paquete
+6754	1 paquete ({} g)
+6755	1 paquete ({} ml)
+6756	Buscar producto
+6757	Sin conexión
+6758	Crear producto
+6759	Escanear otro código
+6760	Escribir el código
+6761	Escribir el número
+6762	Número debajo del código
+6763	Marca (opcional)
+6764	Código de barras (opcional)
+6765	Contenido del paquete (opcional)
+6766	Valores nutricionales del paquete
+6767	Por 100 g
+6768	Por 100 ml
+6769	Azúcar (g)
+6770	Guardar y seguir
+6771	Cambiar producto
+6772	Producto guardado
+6773	Créalo una vez. En el próximo escaneo aparecerá al instante.
+6774	Este producto no está en tu móvil y la búsqueda en línea no responde ahora.
+6775	«No enviar nada» está activado. Por eso MFit solo busca en tu móvil, y este producto no está ahí.
+6776	Faltan datos de este producto. Complétalos con el paquete.
+6777	La cámara no funciona ahora. Permítela en los ajustes de tu móvil o escribe el número.
+6778	El número tiene de 8 a 14 cifras.
+6779	Hay una cifra incorrecta. Compárala con el paquete.
+6780	Introduce las calorías por 100 g, como máximo 900.
+6781	Introduce las calorías por 100 ml, como máximo 900.
+6782	Los valores no cuadran. Compáralos con el paquete.
+6783	Introduce el contenido en g o ml.
+6784	Definición (perder grasa)
+6785	Tu gasto
+6786	Qué cambia en tu comida
+6787	El objetivo diario, los carbohidratos y las grasas se ajustan
+6788	Las ideas, las recetas y el plan semanal muestran primero lo que encaja con la definición
+6789	Al registrar comida ves lo que te queda para hoy
+6790	Cambiar a volumen limpio
+6791	Cambiar a definición
+6792	Perder grasa poco a poco, 300 kcal menos al día
+6793	{} kcal por debajo de tu gasto
+6794	Con esto superas hoy tu objetivo. Un día no importa.
+6795	Después te quedan hoy {} kcal y {} g de proteína.
+6796	Después te quedan hoy {} kcal.
+6797	La definición solo es posible desde los 18. MFit usa tu gasto completo.
+6798	Ya estás delgado. MFit usa tu gasto completo.
+6799	Bueno para tu definición
+6800	Sacia y tiene pocas calorías
+6801	Primero va lo que tiene mucha proteína y sacia. Eso encaja con tu definición.
+6802	Definición con su propia sección
+6803	300 kcal menos al día. La comida, las ideas, las recetas y el plan semanal se adaptan.
+6804	Escaneo más rápido
+6805	Escanea, elige la cantidad y listo. Los productos desconocidos los creas una vez y MFit ya los conoce.
+6806	Peso guardado. Tu nuevo objetivo diario: {} kcal y {} g de proteína.
+6807	Peso guardado. Tus propios objetivos diarios no cambian.
+6808	Mantener
+6809	Tus objetivos diarios anteriores se mantienen.
+6810	Tus propios objetivos se mantienen aunque cambie tu peso.
