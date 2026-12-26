@@ -17,7 +17,7 @@ try{
  const before=await p.evaluate(()=>[localStorage.mfit_entries,localStorage.mfit_workout_logs]);
  await p.evaluate(()=>{window.__b=null;window.mfitSaveFile=async x=>{window.__b=await x.text();return 'saved'}});await p.evaluate(()=>downloadMfitBackup());await p.waitForFunction(()=>window.__b);const file=await p.evaluate(()=>window.__b);
  await p.evaluate(()=>{localStorage.clear();localStorage.setItem('t_noseed','1');localStorage.setItem('mfit_setup_done','1');localStorage.setItem('mfit_legal_acceptance_v1',JSON.stringify({version:'1.0',terms:true,privacyAcknowledged:true}))});await p.reload();await ready(p);
- assert.equal(await p.evaluate(()=>JSON.parse(localStorage.mfit_workout_logs||'[]').length),0);p.on('dialog',d=>d.accept());
+ assert.equal(await p.evaluate(()=>JSON.parse(localStorage.mfit_workout_logs||'[]').length),0);await require('./lib/ask.cjs')(p);
  const nav=p.waitForNavigation({timeout:20000});await p.setInputFiles('#mfitBackupFile',{name:'b.json',mimeType:'application/json',buffer:Buffer.from(file)});await nav;await ready(p);
  assert.deepEqual((await p.evaluate(()=>[localStorage.mfit_entries,localStorage.mfit_workout_logs])).map(x=>JSON.parse(x)),before.map(x=>JSON.parse(x)));await c.close();console.log('storage, age, backup ok');}
 /* 4. update from an older version keeps the data, then the app starts without internet */

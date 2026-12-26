@@ -14,17 +14,17 @@ if(!String.prototype.replaceAll)String.prototype.replaceAll=function(a,b){return
 if(!W.structuredClone)W.structuredClone=function(v){return JSON.parse(JSON.stringify(v))};
 })()</script>
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
-<meta name="theme-color" content="#0a0d12"><meta name="description" content="MFit Performance – Ernährung, Fitness und Alltag in einer App"><meta name="mfit-version" content="294">
-<link rel="manifest" href="manifest.webmanifest?v=294">
-<link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=294">
-<link rel="icon" type="image/svg+xml" href="./icon.svg?v=294">
+<meta name="theme-color" content="#0a0d12"><meta name="description" content="MFit Performance – Ernährung, Fitness und Alltag in einer App"><meta name="mfit-version" content="295">
+<link rel="manifest" href="manifest.webmanifest?v=295">
+<link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=295">
+<link rel="icon" type="image/svg+xml" href="./icon.svg?v=295">
 <meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="MFit"><meta name="format-detection" content="telephone=no,date=no,address=no,email=no">
 <title>MFit</title>
 <meta property="og:type" content="website"><meta property="og:title" content="MFit · Training, Essen und Freunde in einer App"><meta property="og:description" content="Kostenlos, ohne Werbung. Deine Einträge bleiben auf deinem Handy."><meta property="og:url" content="https://momo-12-10.github.io/mfit-nutrition/"><meta property="og:image" content="https://momo-12-10.github.io/mfit-nutrition/icons/share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="./fonts/sofia-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="./mfit-base.css?v=294">
-<link rel="stylesheet" href="./mfit-design.css?v=294"><link rel="stylesheet" href="./mfit-motion.css?v=294"><link rel="stylesheet" href="./mfit-winter.css?v=294">
-<link rel="stylesheet" href="./mfit-seasons.css?v=294"><link rel="stylesheet" href="./mfit-extra.css?v=294">
+<link rel="stylesheet" href="./mfit-base.css?v=295">
+<link rel="stylesheet" href="./mfit-design.css?v=295"><link rel="stylesheet" href="./mfit-motion.css?v=295"><link rel="stylesheet" href="./mfit-winter.css?v=295">
+<link rel="stylesheet" href="./mfit-seasons.css?v=295"><link rel="stylesheet" href="./mfit-extra.css?v=295">
 <style>@layer legacy{
 .mfit-legal-gate[hidden]{display:none!important}
 .mfit-legal-gate{position:fixed;inset:0;z-index:100000;display:grid;place-items:center;overflow-y:auto;padding:22px 14px;background:rgba(5,8,12,.96);backdrop-filter:blur(16px)}
@@ -52,7 +52,7 @@ if(!W.structuredClone)W.structuredClone=function(v){return JSON.parse(JSON.strin
 (function(){if(!('serviceWorker' in navigator))return;var had=!!navigator.serviceWorker.controller,done=false;
 function go(){if(done)return;done=true;location.reload();}
 navigator.serviceWorker.addEventListener('controllerchange',function(){if(!had){had=true;return;}var a=document.activeElement;if(a&&/INPUT|TEXTAREA|SELECT/.test(a.tagName)){document.addEventListener('visibilitychange',function(){if(document.hidden)go();});}else go();});
-function reg(){navigator.serviceWorker.register('./sw.js?v=294',{updateViaCache:'none'}).catch(function(){})}
+function reg(){navigator.serviceWorker.register('./sw.js?v=295',{updateViaCache:'none'}).catch(function(){})}
 /* first visit: the app comes first, the offline copy afterwards */
 if(had)reg();else window.addEventListener('load',function(){setTimeout(reg,2500)});
 /* iPhone holt die App oft nur aus dem Hintergrund zurück: dann auch nach einer neuen Version sehen. */
@@ -76,15 +76,15 @@ W.addEventListener('load',function(){setTimeout(function(){if(ready()){try{if(ge
 W.mfitStartCheck={ready:ready};
 })();
 </script>
-<script src="./mfit-winter.js?v=294"></script>
-<script src="./mfit-seasons.js?v=294"></script>
+<script src="./mfit-winter.js?v=295"></script>
+<script src="./mfit-seasons.js?v=295"></script>
 <header class="brand-header mfit-app-header"><div class="mfit-header-inner"><div class="brand-lockup"><img src="./icon.svg" class="brand-logo" alt="MFit Logo"><div class="brand-copy"><div class="brand-eyebrow">DEIN PERFORMANCE-BEREICH</div><h1>M<span>FIT</span> <small>Performance</small></h1><p>Ernährung · Training · Fortschritt</p></div></div><div class="mfit-header-actions"><button type="button" class="mfit-header-profile" onclick="showTab('profile')" aria-label="Profil öffnen" title="Mein Profil"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></button><button type="button" class="header-settings" onclick="mfitToggleSettingsMenu()" aria-label="Menü öffnen" aria-expanded="false" aria-controls="mfitSettingsMenu" title="Menü"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M19 5l-2 2M7 17l-2 2"/></svg></button></div></div><div class="mfit-header-foot"><span class="mfit-header-status"><i></i> ERNÄHRUNG · TRAINING · FORTSCHRITT</span><span class="mfit-header-edition">MFIT PERFORMANCE</span></div></header>
 <div id="mfitSettingsMenu" class="mfit-settings-menu hidden" onclick="mfitCloseSettingsMenu()" aria-hidden="true">
  <div class="mfit-settings-popover" role="dialog" aria-modal="true" aria-labelledby="mfitMenuTitle" onclick="event.stopPropagation()">
   <div class="mfit-settings-popover-head"><div><span class="settings-kicker">MFIT QUICK MENU</span><h2 id="mfitMenuTitle">Dein Menü</h2></div><button type="button" class="mfit-menu-close" onclick="mfitCloseSettingsMenu()" aria-label="Menü schließen">×</button></div>
   <button type="button" class="mfit-menu-main-action" onclick="mfitOpenFullSettings()"><span aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M19 5l-2 2M7 17l-2 2"/></svg></span><span><b>App-Einstellungen</b><small>Darstellung, Bedienung, Datenschutz & mehr</small></span><i>›</i></button>
   <button type="button" class="mfit-menu-secondary-action" onclick="mfitCloseSettingsMenu();showTab('profile')"><span aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span><span><b>Mein Profil</b><small>Persönliche Angaben und Ziele</small></span><i>›</i></button>
-  <p class="m2-version">Version 294</p>
+  <p class="m2-version">Version 295</p>
  </div>
 </div>
 <div id="mfitLegalGate" class="mfit-legal-gate" hidden role="dialog" aria-modal="true" aria-labelledby="mfitLegalTitle">
@@ -210,7 +210,7 @@ W.mfitStartCheck={ready:ready};
 <div class="card"><h2>Lebensmittel-Vorlagen</h2><div id="presets"></div></div>
 </section>
 <section id="recipes" class="hidden">
-<div class="recipe-hero"><div class="recipe-hero-copy"><span class="recipe-kicker">MFIT FOOD STUDIO</span><h2>Gutes Essen. Starke Performance.</h2><p>Entdecke neue Mahlzeiten, speichere deine Favoriten und finde Ideen passend zu deinem Alltag.</p><div class="recipe-hero-stats"><span>Alltagstauglich</span><span>Protein & Energie</span></div></div><div class="recipe-hero-art" aria-hidden="true"><span></span><span></span><span></span></div></div><div class="card recipe-finder-card"><div class="row recipe-finder-heading"><div><span class="recipe-kicker">ENTDECKEN</span><h2>Rezeptfinder</h2></div><span class="pill" id="recipeCount">0 IDEEN</span></div><label for="recipeSearch">Rezept oder Zutat suchen</label><input id="recipeSearch" type="search" placeholder="z. B. Chicken, Beeren, Pasta …" oninput="renderRecipes()"><div class="recipe-filter-grid"><div><label>Ernährungsform</label><select id="diet" onchange="renderRecipes()"><option>Alle</option><option>Vegan</option><option>Vegetarisch</option><option>Pescetarisch</option><option>Omnivor</option></select></div><div><label>Fokus</label><select id="focus" onchange="renderRecipes()"><option>Proteinreich</option><option>Cut</option><option>Kalorienarm</option><option>Fettarm</option><option value="Fettreicher / energiereich">Energiereich</option><option>Ausgewogen</option></select></div></div><div class="recipe-toolbar"><button type="button" class="secondary" id="recipeFavoritesToggle" onclick="toggleRecipeFavoritesView()" aria-pressed="false">♡ Nur Favoriten</button><button type="button" class="secondary" onclick="pickRandomRecipe()">Zufällige Idee</button></div><div id="recipeList"></div></div>
+<div class="recipe-hero"><div class="recipe-hero-copy"><span class="recipe-kicker">MFIT FOOD STUDIO</span><h2>Gutes Essen. Starke Performance.</h2><p>Entdecke neue Mahlzeiten, speichere deine Favoriten und finde Ideen passend zu deinem Alltag.</p><div class="recipe-hero-stats"><span>Alltagstauglich</span><span>Protein & Energie</span></div></div><div class="recipe-hero-art" aria-hidden="true"><span></span><span></span><span></span></div></div><div class="card recipe-finder-card"><div class="row recipe-finder-heading"><div><span class="recipe-kicker">ENTDECKEN</span><h2>Rezeptfinder</h2></div><span class="pill" id="recipeCount">0 IDEEN</span></div><label for="recipeSearch">Rezept oder Zutat suchen</label><input id="recipeSearch" type="search" placeholder="z. B. Chicken, Beeren, Pasta …" oninput="renderRecipes()"><div class="recipe-filter-grid"><div><label>Ernährungsform</label><select id="diet" onchange="renderRecipes()"><option>Alle</option><option>Vegan</option><option>Vegetarisch</option><option>Pescetarisch</option><option>Omnivor</option></select></div><div><label>Fokus</label><select id="focus" onchange="renderRecipes()"><option>Proteinreich</option><option>Cut</option><option>Kalorienarm</option><option>Fettarm</option><option value="Fettreicher / energiereich">Energiereich</option><option>Ausgewogen</option></select></div></div><div class="recipe-toolbar"><button type="button" class="secondary" id="recipeFavoritesToggle" onclick="toggleRecipeFavoritesView()" aria-pressed="false">♡ Nur Favoriten</button><button type="button" class="secondary" onclick="pickRandomRecipe()">Zufällige Idee</button></div><button type="button" class="m2-link av-l" data-avoid><span>Was ich nicht esse</span></button><div id="recipeList"></div></div>
 <div class="card"><h2>Was ist in deiner Küche?</h2><textarea id="ingredients" rows="3" placeholder="z. B. Eier, Skyr, Reis, TK-Gemüse"></textarea><button style="width:100%;margin-top:10px" onclick="suggestFromIngredients()">Ideen aus meinen Zutaten</button><div id="ingredientIdeas" class="muted"></div></div>
 </section>
 <section id="shop" class="hidden">
@@ -219,7 +219,7 @@ W.mfitStartCheck={ready:ready};
 <div class="card"><h2 data-mfit-icon="calendar">7-Tage-Ernährungsplan</h2><p class="muted">Deine abwechslungsreiche Woche – passend zu deinen Vorlieben.</p>
 <div class="meal-budget-row"><div><label>Essensbudget (€)</label><input id="mealBudgetAmount" type="number" min="0" step="1" placeholder="z. B. 10"></div><div><label>Budget gilt pro</label><select id="mealBudgetPeriod"><option value="day">Tag</option><option value="week">Woche</option></select></div></div>
 <div class="meal-quick-grid"><div><label>Schwerpunkt</label><select id="mealPlanFocus"><option value="balanced">Ausgewogen & alltagstauglich</option><option value="protein">Proteinreich</option><option value="cut">Cut</option><option value="lowfat">Fettärmer</option><option value="energy">Energie- und fettreicher</option><option value="vegetarian">Vegetarisch</option><option value="vegan">Vegan</option><option value="budget">Preisbewusst</option></select></div><div><label>Mahlzeiten pro Tag</label><select id="mealPlanMeals"><option value="3">3 Mahlzeiten</option><option value="4">4 Mahlzeiten</option><option value="2">2 größere Mahlzeiten</option></select></div></div>
-<details class="meal-preferences"><summary><span>Unverträglichkeiten & Ausschlüsse</span><small>Optional · antippen zum Auswählen</small></summary><div class="meal-pref-content"><b>Lebensmittel, die vermieden werden sollen</b><p class="muted">Wähle alles aus, was auf dich zutrifft. Bei Allergien immer Zutatenlisten und mögliche Spuren prüfen.</p>
+<details class="meal-preferences"><summary><span>Unverträglichkeiten & Ausschlüsse</span><small>Optional · antippen zum Auswählen</small></summary><div class="meal-pref-content"><b>Lebensmittel, die vermieden werden sollen</b><p class="muted">Wähle alles aus, was auf dich zutrifft. Bei Allergien immer Zutatenlisten und mögliche Spuren prüfen.</p><button type="button" class="m2-link av-l" data-avoid><span>Was ich nicht esse</span></button>
 <div class="meal-pref-grid">
 <label><input type="checkbox" data-meal-exclude="dairy"> Milchprodukte / Milchprotein</label>
 <label><input type="checkbox" data-meal-exclude="lactose"> Laktose (Milchzucker)</label>
@@ -305,7 +305,7 @@ W.mfitStartCheck={ready:ready};
 <div class="card"><h2 data-mfit-icon="chart">Fortschrittsanalyse</h2><p class="muted">Deine letzten Gewichtseinträge und persönlichen Bestleistungen.</p><div id="weightProgress" class="muted">Noch keine Gewichtsdaten.</div></div>
 <div class="card"><h2 data-mfit-icon="strength">Muskelgruppen-Tracker</h2><p class="muted">Arbeitssätze der letzten 7 Tage, basierend auf deinen gespeicherten Trainingseinträgen.</p><div id="muscleTracker" class="muted">Noch keine Trainingsdaten.</div></div>
 <div class="card"><h2 data-mfit-icon="sleep">Regeneration</h2><p class="muted">Schlaf und subjektives Erholungsgefühl dokumentieren. Dies ist eine Orientierung, keine medizinische Bewertung.</p><div class="grid"><div><label>Schlaf letzte Nacht (Stunden)</label><input id="recoverySleep" type="number" min="0" max="24" step="0.5" placeholder="z. B. 8"></div><div><label>Muskelkater (1–10)</label><input id="recoverySoreness" type="number" min="1" max="10" value="3"></div><div><label>Energiegefühl (1–10)</label><input id="recoveryEnergy" type="number" min="1" max="10" value="7"></div></div><button style="width:100%;margin-top:12px" onclick="saveRecovery()">Erholung speichern</button><div id="recoverySummary" class="notice" style="margin-top:12px">Noch keine Erholungsdaten eingetragen.</div><div id="recoveryHistory" class="muted" style="margin-top:10px"></div></div>
-<div class="card" id="trainingNutrition"><h2>Trainingsernährung</h2><p class="muted">Vor dem Training (ca. 1–3 Stunden): leicht verdauliche Kohlenhydrate plus etwas Protein. Danach: eine normale Mahlzeit mit Protein und Kohlenhydraten. Timing und Menge an Hunger, Trainingsdauer und Verträglichkeit anpassen.</p><button class="secondary" onclick="alert('Pre-Workout: Banane + Skyr oder Brot + Topfen. Post-Workout: Reis mit Ei/Huhn/Tofu oder Skyr-Bowl. Passe Portionen an deinen Hunger und Tagesbedarf an.')">Ideen anzeigen</button></div></section>
+<div class="card" id="trainingNutrition"><h2>Trainingsernährung</h2><p class="muted">Vor dem Training (ca. 1–3 Stunden): leicht verdauliche Kohlenhydrate plus etwas Protein. Danach: eine normale Mahlzeit mit Protein und Kohlenhydraten. Timing und Menge an Hunger, Trainingsdauer und Verträglichkeit anpassen.</p><button class="secondary" onclick="mfitTell('Pre-Workout: Banane + Skyr oder Brot + Topfen. Post-Workout: Reis mit Ei/Huhn/Tofu oder Skyr-Bowl. Passe Portionen an deinen Hunger und Tagesbedarf an.')">Ideen anzeigen</button></div></section>
 <section id="settings" class="hidden">
 <div class="card settings-hub" id="settingsHub">
  <div class="settings-hub-top"><div><span class="settings-kicker">MFIT CONTROL CENTER</span><h2>Einstellungen</h2><p class="muted">Die wichtigsten Einstellungen – übersichtlich an einem Ort.</p></div><span class="settings-hub-icon"></span></div>
@@ -333,7 +333,7 @@ W.mfitStartCheck={ready:ready};
  <p class="muted">Vor dem Löschen ein Backup herunterladen. Das Löschen betrifft nur MFit-Daten in diesem Browser auf diesem Gerät. Es gibt ein MFit-Konto mit manueller Cloud-Sicherung; eine automatische Synchronisierung findet nicht statt.</p>
  <div id="mfitDataToolsStatus" class="muted" aria-live="polite"></div>
 </div>
-<div class="card" id="mfitAboutSettings"><h2 data-mfit-icon="info">Über MFit Performance</h2><div class="privacy-info-list"><div><b>Version 294 · Web-App</b><p>MFit ist derzeit eine installierbare Website (PWA), noch keine native App im Apple App Store oder Google Play Store.</p></div><div><b>Produktdaten</b><p>Enthält Daten von <a href="https://world.openfoodfacts.org" target="_blank" rel="noopener">Open Food Facts</a>, verfügbar unter der <a href="https://opendatacommons.org/licenses/odbl/1-0/" target="_blank" rel="noopener">Open Database License</a>.</p></div><div><b>Deine Daten</b><p>Profil-, Ernährungs-, Trainings- und Fortschrittsdaten werden lokal in diesem Browser gespeichert. Es gibt ein MFit-Konto mit manueller Cloud-Sicherung; eine automatische Synchronisierung findet nicht statt.</p></div><div><b>Externe Schnittstellen</b><p>Die Produktsuche kann Barcode- und Suchanfragen an Open Food Facts senden. Der Barcode-Scanner ist in der App enthalten. Rezeptbilder können von externen Bildservern geladen werden.</p></div></div></div>
+<div class="card" id="mfitAboutSettings"><h2 data-mfit-icon="info">Über MFit Performance</h2><div class="privacy-info-list"><div><b>Version 295 · Web-App</b><p>MFit ist derzeit eine installierbare Website (PWA), noch keine native App im Apple App Store oder Google Play Store.</p></div><div><b>Produktdaten</b><p>Enthält Daten von <a href="https://world.openfoodfacts.org" target="_blank" rel="noopener">Open Food Facts</a>, verfügbar unter der <a href="https://opendatacommons.org/licenses/odbl/1-0/" target="_blank" rel="noopener">Open Database License</a>.</p></div><div><b>Deine Daten</b><p>Profil-, Ernährungs-, Trainings- und Fortschrittsdaten werden lokal in diesem Browser gespeichert. Es gibt ein MFit-Konto mit manueller Cloud-Sicherung; eine automatische Synchronisierung findet nicht statt.</p></div><div><b>Externe Schnittstellen</b><p>Die Produktsuche kann Barcode- und Suchanfragen an Open Food Facts senden. Der Barcode-Scanner ist in der App enthalten. Rezeptbilder können von externen Bildservern geladen werden.</p></div></div></div>
 
 </section>
 <section id="profile" class="hidden">
@@ -388,9 +388,9 @@ W.mfitStartCheck={ready:ready};
 </section>
 </main>
 <nav class="mfit-nav"><button class="active" data-tab="home" onclick="showTab('home')"><span class="nav-icon"></span><span class="nav-label">Home</span></button><button data-tab="track" onclick="showTab('track')"><span class="nav-icon"></span><span class="nav-label">Track</span></button><button data-tab="recipes" onclick="showTab('recipes')"><span class="nav-icon"></span><span class="nav-label">Rezepte</span></button><button data-tab="shop" onclick="showTab('shop')"><span class="nav-icon"></span><span class="nav-label">Shop</span></button><button data-tab="fitness" onclick="showTab('fitness')"><span class="nav-icon"></span><span class="nav-label">Fitness</span></button><button data-tab="profile" onclick="showTab('profile')"><span class="nav-icon"></span><span class="nav-label">Profil</span></button></nav>
-<script src="./vendor/supabase.js?v=294"></script><script src="./app-core.js?v=294"></script><script src="./mfit-figures.js?v=294"></script><script src="./app.js?v=294"></script><script src="./mfit-plus.js?v=294"></script><script src="./workout-planner.js?v=294"></script><script src="./mfit-advanced.js?v=294"></script>
-<script src="./i18n.js?v=294"></script><script src="./mfit-cloud.js?v=294"></script><script src="./mfit-pro.js?v=294"></script><script src="./mfit-ultimate.js?v=294"></script><script src="./mfit-extras.js?v=294"></script><script src="./mfit-next.js?v=294"></script><script src="./mfit-ui.js?v=294"></script>
-<script src="./mfit-enhancements.js?v=294"></script><script src="./mfit-v165.js?v=294"></script><script src="./mfit-v193.js?v=294"></script><script src="./mfit-v194.js?v=294"></script>
+<script src="./vendor/supabase.js?v=295"></script><script src="./app-core.js?v=295"></script><script src="./mfit-figures.js?v=295"></script><script src="./app.js?v=295"></script><script src="./mfit-plus.js?v=295"></script><script src="./workout-planner.js?v=295"></script><script src="./mfit-advanced.js?v=295"></script>
+<script src="./i18n.js?v=295"></script><script src="./mfit-cloud.js?v=295"></script><script src="./mfit-pro.js?v=295"></script><script src="./mfit-ultimate.js?v=295"></script><script src="./mfit-extras.js?v=295"></script><script src="./mfit-next.js?v=295"></script><script src="./mfit-ui.js?v=295"></script>
+<script src="./mfit-enhancements.js?v=295"></script><script src="./mfit-v165.js?v=295"></script><script src="./mfit-v193.js?v=295"></script><script src="./mfit-v194.js?v=295"></script>
 
 
 <script>
@@ -468,66 +468,68 @@ W.mfitStartCheck={ready:ready};
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start,{once:true});else start();
 })();
 </script>
-<script src="./mfit-interval-timer.js?v=294"></script>
-<script src="./mfit-matchday.js?v=294"></script>
-<script src="./mfit-warmup.js?v=294"></script>
-<script src="./mfit-plate-calculator.js?v=294"></script>
-<script src="./mfit-workload.js?v=294"></script>
-<script src="./mfit-symptom-diary.js?v=294"></script>
-<script src="./mfit-season-plan.js?v=294"></script>
-<script src="./mfit-v181.js?v=294"></script><script src="./mfit-v191.js?v=294"></script>
-<script src="./mfit-v195.js?v=294"></script><script src="./mfit-v197.js?v=294"></script>
-<script src="./mfit-free-coach.js?v=294"></script>
-<script src="./mfit-calisthenics.js?v=294"></script>
-<script src="./mfit-foods.js?v=294"></script>
-<script src="./mfit-words.js?v=294"></script>
-<script src="./mfit-app.js?v=294"></script>
-<script src="./mfit-products.js?v=294"></script>
-<script src="./mfit-food-ui.js?v=294"></script>
-<script src="./mfit-plate.js?v=294"></script>
-<script src="./mfit-voice.js?v=294"></script>
-<script src="./mfit-session.js?v=294"></script>
-<script src="./mfit-train.js?v=294"></script>
-<script src="./mfit-circuit.js?v=294"></script>
-<script src="./mfit-body.js?v=294"></script>
-<script src="./mfit-plan4.js?v=294"></script>
-<script src="./mfit-calendar.js?v=294"></script>
-<script src="./mfit-recipes.js?v=294"></script>
-<script src="./mfit-goals.js?v=294"></script>
-<script src="./mfit-football.js?v=294"></script>
-<script src="./mfit-search.js?v=294"></script>
-<script src="./mfit-scan.js?v=294"></script>
-<script src="./mfit-skills.js?v=294"></script>
-<script src="./mfit-more.js?v=294"></script>
-<script src="./mfit-mission.js?v=294"></script>
-<script src="./mfit-motion.js?v=294"></script>
-<script src="./mfit-friends.js?v=294"></script>
-<script src="./mfit-fun.js?v=294"></script>
-<script src="./mfit-photos.js?v=294"></script>
-<script src="./mfit-supps.js?v=294"></script>
-<script src="./mfit-suppscan.js?v=294"></script>
-<script src="./mfit-circle.js?v=294"></script>
-<script src="./mfit-start30.js?v=294"></script>
-<script src="./mfit-private.js?v=294"></script>
-<script src="./mfit-vault.js?v=294"></script>
-<script src="./mfit-basics.js?v=294"></script>
-<script src="./mfit-welcome.js?v=294"></script>
-<script src="./mfit-notify.js?v=294"></script>
-<script src="./mfit-keep.js?v=294"></script>
-<script src="./mfit-play.js?v=294"></script>
-<script src="./mfit-pet.js?v=294"></script>
-<script src="./mfit-film.js?v=294"></script>
-<script src="./mfit-games.js?v=294"></script>
-<script src="./mfit-duel.js?v=294"></script>
-<script src="./mfit-fiber.js?v=294"></script>
-<script src="./mfit-lean.js?v=294"></script>
-<script src="./mfit-flex.js?v=294"></script>
-<script src="./mfit-account.js?v=294"></script>
-<script src="./mfit-trainer.js?v=294"></script>
-<script src="./mfit-plateau.js?v=294"></script>
-<script src="./mfit-import.js?v=294"></script>
-<script src="./mfit-rtext.js?v=294"></script>
-<script src="./mfit-home.js?v=294"></script>
-<script src="./mfit-tidy.js?v=294"></script>
+<script src="./mfit-interval-timer.js?v=295"></script>
+<script src="./mfit-matchday.js?v=295"></script>
+<script src="./mfit-warmup.js?v=295"></script>
+<script src="./mfit-plate-calculator.js?v=295"></script>
+<script src="./mfit-workload.js?v=295"></script>
+<script src="./mfit-symptom-diary.js?v=295"></script>
+<script src="./mfit-season-plan.js?v=295"></script>
+<script src="./mfit-v181.js?v=295"></script><script src="./mfit-v191.js?v=295"></script>
+<script src="./mfit-v195.js?v=295"></script><script src="./mfit-v197.js?v=295"></script>
+<script src="./mfit-free-coach.js?v=295"></script>
+<script src="./mfit-calisthenics.js?v=295"></script>
+<script src="./mfit-foods.js?v=295"></script>
+<script src="./mfit-words.js?v=295"></script>
+<script src="./mfit-app.js?v=295"></script>
+<script src="./mfit-products.js?v=295"></script>
+<script src="./mfit-food-ui.js?v=295"></script>
+<script src="./mfit-diet.js?v=295"></script>
+<script src="./mfit-plate.js?v=295"></script>
+<script src="./mfit-voice.js?v=295"></script>
+<script src="./mfit-session.js?v=295"></script>
+<script src="./mfit-train.js?v=295"></script>
+<script src="./mfit-circuit.js?v=295"></script>
+<script src="./mfit-body.js?v=295"></script>
+<script src="./mfit-plan4.js?v=295"></script>
+<script src="./mfit-calendar.js?v=295"></script>
+<script src="./mfit-recipes.js?v=295"></script>
+<script src="./mfit-goals.js?v=295"></script>
+<script src="./mfit-football.js?v=295"></script>
+<script src="./mfit-search.js?v=295"></script>
+<script src="./mfit-scan.js?v=295"></script>
+<script src="./mfit-nutri.js?v=295"></script>
+<script src="./mfit-skills.js?v=295"></script>
+<script src="./mfit-more.js?v=295"></script>
+<script src="./mfit-mission.js?v=295"></script>
+<script src="./mfit-motion.js?v=295"></script>
+<script src="./mfit-friends.js?v=295"></script>
+<script src="./mfit-fun.js?v=295"></script>
+<script src="./mfit-photos.js?v=295"></script>
+<script src="./mfit-supps.js?v=295"></script>
+<script src="./mfit-suppscan.js?v=295"></script>
+<script src="./mfit-circle.js?v=295"></script>
+<script src="./mfit-start30.js?v=295"></script>
+<script src="./mfit-private.js?v=295"></script>
+<script src="./mfit-vault.js?v=295"></script>
+<script src="./mfit-basics.js?v=295"></script>
+<script src="./mfit-welcome.js?v=295"></script>
+<script src="./mfit-notify.js?v=295"></script>
+<script src="./mfit-keep.js?v=295"></script>
+<script src="./mfit-play.js?v=295"></script>
+<script src="./mfit-pet.js?v=295"></script>
+<script src="./mfit-film.js?v=295"></script>
+<script src="./mfit-games.js?v=295"></script>
+<script src="./mfit-duel.js?v=295"></script>
+<script src="./mfit-fiber.js?v=295"></script>
+<script src="./mfit-lean.js?v=295"></script>
+<script src="./mfit-flex.js?v=295"></script>
+<script src="./mfit-account.js?v=295"></script>
+<script src="./mfit-trainer.js?v=295"></script>
+<script src="./mfit-plateau.js?v=295"></script>
+<script src="./mfit-import.js?v=295"></script>
+<script src="./mfit-rtext.js?v=295"></script>
+<script src="./mfit-home.js?v=295"></script>
+<script src="./mfit-tidy.js?v=295"></script>
 <script>(function(){function f(){if(!window.mfitUI||!document.querySelector('.mfit194-nav'))return setTimeout(f,300);window.mfitStarted=true;setTimeout(function(){if(window.mfitNoStorage)mfitUI.toast('Dieser Browser speichert nichts. Öffne MFit in Safari oder Chrome, nicht im privaten Modus.');else if(window.mfitStorageWasFull)mfitUI.toast('Speicher voll. Bitte zuerst ein Backup erstellen.')},2500)}addEventListener('load',function(){setTimeout(f,300)})})()</script>
 </body></html>
