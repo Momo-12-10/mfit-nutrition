@@ -363,3 +363,7 @@
 6889	Geri yüklenen veriler tam olarak kontrol edilemedi
 6890	Geri yükleme başarısız oldu ve MFit otomatik olarak eski hâle dönemedi. Lütfen tarayıcı verilerini silme. Güvenlik yedeği hâlâ duruyor
 6891	Geri yükleme iptal edildi. Verilerin eski hâlinde. Neden: {}
+6892	Bugün lifin mi eksik? MFit sana uygun yiyecekler önerir.
+6893	Bir kez gir; fikirler, tarifler ve planlar onu içermesin.
+6894	Hedefler uyum sağlıyor
+6895	Yeni kilonla MFit günlük hedeflerini yeniden hesaplar. Kendi hedeflerin kalır.

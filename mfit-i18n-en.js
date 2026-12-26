@@ -6476,5 +6476,9 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.en={
 "Sicherheitsbackup konnte nicht überprüft werden. Deine bisherigen Daten wurden nicht verändert":"Couldn't check the safety backup. Your data wasn't changed",
 "Die wiederhergestellten Daten konnten nicht vollständig überprüft werden":"Couldn't fully check the restored data",
 "Wiederherstellung fehlgeschlagen und die automatische Rücksicherung konnte nicht vollständig abgeschlossen werden. Bitte Browser-Speicher nicht löschen; Sicherheitsbackup-Schlüssel bleibt erhalten":"Restoring failed and MFit couldn't go back automatically. Please don't clear your browser data. The safety backup is still there",
-"Wiederherstellung abgebrochen. Deine vorherigen Daten wurden zurückgesichert. Ursache: {}":"Restore cancelled. Your data is back as it was. Reason: {}"
+"Wiederherstellung abgebrochen. Deine vorherigen Daten wurden zurückgesichert. Ursache: {}":"Restore cancelled. Your data is back as it was. Reason: {}",
+"Fehlen dir heute Ballaststoffe? MFit schlägt passendes Essen vor.":"Short on fiber today? MFit suggests food that fits.",
+"Einmal eintragen, und Ideen, Rezepte und Pläne lassen es weg.":"Enter it once, and ideas, recipes and plans leave it out.",
+"Ziele passen sich an":"Goals that adapt",
+"Mit neuem Gewicht rechnet MFit deine Tagesziele neu aus. Eigene Ziele bleiben.":"With a new weight, MFit recalculates your daily goals. Your own goals stay."
 };

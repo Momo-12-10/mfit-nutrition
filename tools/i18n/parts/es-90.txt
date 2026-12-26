@@ -363,3 +363,7 @@
 6889	No se han podido comprobar del todo los datos restaurados
 6890	La restauración ha fallado y MFit no ha podido volver atrás automáticamente. No borres los datos del navegador. La copia de seguridad previa sigue ahí
 6891	Restauración cancelada. Tus datos están como antes. Motivo: {}
+6892	¿Te falta fibra hoy? MFit te propone comida adecuada.
+6893	Indícalo una vez y las ideas, recetas y planes lo dejarán fuera.
+6894	Objetivos que se adaptan
+6895	Con un peso nuevo, MFit recalcula tus objetivos diarios. Los tuyos se mantienen.

@@ -6473,5 +6473,9 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.ru={
 "Sicherheitsbackup konnte nicht überprüft werden. Deine bisherigen Daten wurden nicht verändert":"Не удалось проверить страховочную копию. Твои данные не изменены",
 "Die wiederhergestellten Daten konnten nicht vollständig überprüft werden":"Не удалось полностью проверить восстановленные данные",
 "Wiederherstellung fehlgeschlagen und die automatische Rücksicherung konnte nicht vollständig abgeschlossen werden. Bitte Browser-Speicher nicht löschen; Sicherheitsbackup-Schlüssel bleibt erhalten":"Восстановление не удалось, автоматический откат не завершён. Не удаляй данные браузера; страховочная копия сохранена",
-"Wiederherstellung abgebrochen. Deine vorherigen Daten wurden zurückgesichert. Ursache: {}":"Восстановление отменено. Прежние данные возвращены. Причина: {}"
+"Wiederherstellung abgebrochen. Deine vorherigen Daten wurden zurückgesichert. Ursache: {}":"Восстановление отменено. Прежние данные возвращены. Причина: {}",
+"Fehlen dir heute Ballaststoffe? MFit schlägt passendes Essen vor.":"Сегодня не хватает клетчатки? MFit предложит подходящую еду.",
+"Einmal eintragen, und Ideen, Rezepte und Pläne lassen es weg.":"Укажи один раз, и идеи, рецепты и планы обойдутся без этого.",
+"Ziele passen sich an":"Цели подстраиваются",
+"Mit neuem Gewicht rechnet MFit deine Tagesziele neu aus. Eigene Ziele bleiben.":"При новом весе MFit пересчитает дневные цели. Твои собственные цели останутся."
 };
