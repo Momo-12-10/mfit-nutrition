@@ -20,9 +20,34 @@ function mfitAccentLabels(){
 new MutationObserver(mfitAccentLabels).observe(document.documentElement,{attributes:true,attributeFilter:['data-winter','data-season']});
 function resetThemeColor(){applyThemeColor(defaultThemeColor);}
 
+/* ---------- questions in the look of the app instead of the grey browser window ----------
+   mfitAsk(question, yes, {danger, no, input}) → true or false; with input the typed text or null. mfitTell(text) only has OK. */
+let mfitAskDone=null;
+function mfitAsk(text,yes,o={}){
+ mfitAskDone?.(false);
+ return new Promise(done=>{
+  const tr=t=>window.mfitTr?mfitTr(t):t,full=tr(String(text)),cut=full.search(/\?\s/)+1,head=cut>0&&cut<=90?full.slice(0,cut):!cut&&full.length<=90&&!full.includes('\n')?full:'',body=full.slice(head.length).trim();
+  const d=document.createElement('dialog'),box=document.createElement('div'),old=document.activeElement,el=(tag,t,c)=>{const x=document.createElement(tag);if(t)x.textContent=t;if(c)x.className=c;box.append(x);return x;};
+  d.id='mfitAsk';d.append(box);let label='';
+  if(head){const h=el('h2',head);h.id='mfitAskText';label=h.id;}
+  if(body){const p=el('p',body);p.id='mfitAskMore';label=(label+' '+p.id).trim();}
+  d.setAttribute('aria-labelledby',label);
+  let f;if(o.input){f=el('input');f.type='text';f.autocomplete='off';f.autocapitalize='characters';f.spellcheck=false;f.setAttribute('aria-label',full);f.addEventListener('keydown',e=>{if(e.key==='Enter')y.click();});}
+  const y=el('button',tr(yes),o.danger?'danger':'main'),n=o.tell?null:el('button',tr(o.no||'Abbrechen'));y.type='button';y.dataset.yes='';if(n){n.type='button';n.dataset.no='';}
+  const end=v=>{if(mfitAskDone!==end)return;mfitAskDone=null;try{d.close();}catch(e){}d.remove();if(old?.isConnected)old.focus({preventScroll:true});done(o.input?(v?f.value:null):v);};mfitAskDone=end;
+  y.onclick=()=>end(true);if(n)n.onclick=()=>end(false);
+  d.addEventListener('cancel',e=>{e.preventDefault();end(false);});d.addEventListener('click',e=>{if(e.target===d)end(false);});
+  /* Escape must not close the sheet below as well */
+  d.addEventListener('keydown',e=>{e.stopPropagation();if(e.key==='Escape'){e.preventDefault();end(false);}});
+  document.body.append(d);if(d.showModal)d.showModal();else{d.setAttribute('open','');d.setAttribute('role','alertdialog');}
+  (f||n||y).focus({preventScroll:true});
+ });
+}
+const mfitTell=text=>mfitAsk(text,'OK',{tell:true});
+
 const storage={get:key=>{try{return localStorage.getItem(key)}catch(e){return null}},set:(key,value)=>{try{localStorage.setItem(key,value);return true}catch(e){mfitStorageFull();return false}}};
 /* a full phone must never lose an entry silently */
-let mfitFullAt=0;function mfitStorageFull(){if(Date.now()-mfitFullAt<8000)return;mfitFullAt=Date.now();const t='Speicher voll. Bitte zuerst ein Backup erstellen.';if(window.mfitUI?.toast)mfitUI.toast(t);else setTimeout(()=>alert(window.mfitTr?mfitTr(t):t),0);}
+let mfitFullAt=0;function mfitStorageFull(){if(Date.now()-mfitFullAt<8000)return;mfitFullAt=Date.now();const t='Speicher voll. Bitte zuerst ein Backup erstellen.';if(window.mfitUI?.toast)mfitUI.toast(t);else setTimeout(()=>mfitTell(t),0);}
 /* ask the browser to keep the data (no question on iPhone and Chrome; Firefox would ask, so not there) */
 if(!/firefox/i.test(navigator.userAgent))addEventListener('load',()=>{try{navigator.storage?.persisted?.().then(on=>on||navigator.storage.persist()).catch(()=>{})}catch(e){}});
 /* numbers for people: comma, no needless zeros */
@@ -119,18 +144,18 @@ async function lookupBarcode(){
  try{
   const fields='code,product_name,product_name_de,generic_name,brands,quantity,product_quantity,product_quantity_unit,nutriments';
   let j=null,why='Produkt nicht gefunden';const mine=window.mfitScan?.byCode(code);
-  if(mine)j={status:1,product:{product_name:mine.name,brands:mine.brand,nutriments:{'energy-kcal_100g':mine.kcal,proteins_100g:mine.protein,carbohydrates_100g:mine.carbs,fat_100g:mine.fat,fiber_100g:mine.fiber,sugars_100g:mine.sugar}}};
+  if(mine)j={status:1,product:{product_name:mine.name,brands:mine.brand,nutriments:{'energy-kcal_100g':mine.kcal,proteins_100g:mine.protein,carbohydrates_100g:mine.carbs,fat_100g:mine.fat,fiber_100g:mine.fna?undefined:mine.fiber,sugars_100g:mine.sugar}}};
   else try{const ac=new AbortController(),tm=setTimeout(()=>ac.abort(),6000);const res=await fetch('https://world.openfoodfacts.org/api/v2/product/'+encodeURIComponent(code)+'.json?fields='+fields,{cache:'no-store',signal:ac.signal});clearTimeout(tm);if(res.ok)j=await res.json();else why='Netzwerkfehler '+res.status;}catch(e){why=navigator.onLine===false?'offline':e.message;}
   if(j?.status!==1||!j.product||!Object.keys(j.product.nutriments||{}).length){
    /* offline list on the phone */
    try{await window.mfitProducts?.load();}catch(e){}const l=window.mfitProducts?.byCode(code);
-   if(l)j={status:1,product:{product_name:l.name,brands:l.brand,nutriments:{'energy-kcal_100g':l.kcal,proteins_100g:l.protein,carbohydrates_100g:l.carbs,fat_100g:l.fat,fiber_100g:l.fiber,sugars_100g:l.sugar}}};
+   if(l)j={status:1,product:{product_name:l.name,brands:l.brand,nutriments:{'energy-kcal_100g':l.kcal,proteins_100g:l.protein,carbohydrates_100g:l.carbs,fat_100g:l.fat,fiber_100g:l.fna?undefined:l.fiber,sugars_100g:l.sugar}}};
    else if(j?.status!==1||!j.product)throw new Error(why);}
   const x=j.product,n=x.nutriments||{},name=x.product_name_de||x.product_name||x.generic_name;
   if(!name)throw new Error('Produktname fehlt in der Datenbank');
   $('foodName').value=(x.brands?x.brands+' – ':'')+name;
   $('unit').value='g';$('amount').value=100;
-  setNutritionFromProduct(n);mfitLookup={code,name,brand:x.brands||'',full:$('foodName').value,base:{...nutritionBase}};
+  setNutritionFromProduct(n);mfitLookup={code,name,brand:x.brands||'',full:$('foodName').value,base:{...nutritionBase},fna:!(Number(n.fiber_100g)>=0)};
   const savedPacks=JSON.parse(storage.get('mfit_pack_sizes')||'{}');
   const detectedPack=getPackAmount(x);const pack=detectedPack||savedPacks[code]||null;if(detectedPack){savedPacks[code]=detectedPack;storage.set('mfit_pack_sizes',JSON.stringify(savedPacks));}
   if(pack){$('packSize').value=pack.amount;$('unit').value=pack.unit;$('portionMode').value='whole';applyPortionMode();}
@@ -164,7 +189,7 @@ function setNutritionFromProduct(n){nutritionBase={kcal:Number(n['energy-kcal_10
   torch.onclick=async()=>{if(!scanner||!started)return;try{await scanner.applyVideoConstraints({advanced:[{torch:!torchOn}]});torchOn=!torchOn;torch.textContent=torchOn?'Licht ausschalten':'Licht einschalten';}catch(e){hint.textContent='Die Taschenlampe wird von dieser Kamera oder diesem Browser nicht unterstützt.'}};
   if(own&&onType){const type=document.createElement('button');type.textContent='Nummer eintippen';type.className='secondary';type.onclick=async()=>{await closeScanner();onType();};controls.append(type);}
   controls.append(torch,close);overlay.append(title,reader,hint,controls);document.body.append(overlay);
-  if(!window.Html5Qrcode)await new Promise((resolve,reject)=>{const script=document.createElement('script');script.src='./vendor/html5-qrcode.min.js?v=294';script.onload=resolve;script.onerror=()=>reject(new Error('Scanner-Bibliothek konnte nicht geladen werden'));document.head.append(script);});
+  if(!window.Html5Qrcode)await new Promise((resolve,reject)=>{const script=document.createElement('script');script.src='./vendor/html5-qrcode.min.js?v=295';script.onload=resolve;script.onerror=()=>reject(new Error('Scanner-Bibliothek konnte nicht geladen werden'));document.head.append(script);});
   if(finished)return;
   const formats=[Html5QrcodeSupportedFormats.EAN_13,Html5QrcodeSupportedFormats.EAN_8,Html5QrcodeSupportedFormats.UPC_A,Html5QrcodeSupportedFormats.UPC_E,Html5QrcodeSupportedFormats.CODE_128].filter(x=>x!==undefined);
   scanner=new Html5Qrcode('mfit-barcode-reader',{formatsToSupport:formats,verbose:false});
@@ -185,15 +210,15 @@ function addManualSteps(n){stepCount+=n;persistSteps();if($('stepStatus'))$('ste
 async function startStepCounter(){if(stepActive){stopStepCounter();return;}if(!('DeviceMotionEvent'in window)){$('stepStatus').textContent='Dieser Browser unterstützt keinen Bewegungssensor. Nutze die manuelle Schritt-Erfassung.';return;}try{if(typeof DeviceMotionEvent.requestPermission==='function'){const permission=await DeviceMotionEvent.requestPermission();if(permission!=='granted')throw new Error('Bewegungszugriff wurde nicht erlaubt.');}stepActive=true;stepLastPeak=0;stepBaseline=null;stepMotionHandler=e=>{const a=e.acceleration||e.accelerationIncludingGravity;if(!a)return;const mag=Math.sqrt((a.x||0)**2+(a.y||0)**2+(a.z||0)**2);if(stepBaseline===null)stepBaseline=mag;stepBaseline=stepBaseline*0.9+mag*0.1;const movement=Math.abs(mag-stepBaseline);const now=Date.now();if(movement>1.15&&now-stepLastPeak>320){stepLastPeak=now;stepCount++;persistSteps();}};window.addEventListener('devicemotion',stepMotionHandler);$('stepStatus').textContent='Schrittzähler läuft. Lass MFit geöffnet und das iPhone in deiner Tasche.';document.querySelector('[onclick="startStepCounter()"]')?.replaceChildren(document.createTextNode('Schrittzähler stoppen'));}catch(e){$('stepStatus').textContent='Schrittzähler nicht gestartet: '+e.message}}
 function stopStepCounter(){if(stepMotionHandler)window.removeEventListener('devicemotion',stepMotionHandler);stepMotionHandler=null;stepActive=false;if($('stepStatus'))$('stepStatus').textContent='Schrittzählung pausiert.';const b=document.querySelector('[onclick="startStepCounter()"]');if(b)b.textContent='Schrittzähler starten'}
 function renderWeightHistory(){const el=$('weightHistoryList');if(!el)return;el.innerHTML=weightHistory.length?weightHistory.slice(-7).reverse().map(x=>'<div class="item row"><span>'+new Date(x.date+'T12:00:00').toLocaleDateString('de-AT')+'</span><b>'+mfitNum(x.weight)+' kg</b></div>').join(''):'Noch keine Gewichtseinträge.'}
-function saveWeightLog(){const w=Number($('weightLogInput').value);if(!w||w<25||w>300){alert('Bitte ein gültiges Gewicht eintragen.');return;}weightHistory.push({date:mfitDateKey(),weight:w});weightHistory=weightHistory.slice(-MFIT_KEEP);storage.set('mfit_weight_history',JSON.stringify(weightHistory));$('weightLogInput').value='';renderWeightHistory()}
+function saveWeightLog(){const w=Number($('weightLogInput').value);if(!w||w<25||w>300){mfitSay('Bitte ein gültiges Gewicht eintragen.');return;}weightHistory.push({date:mfitDateKey(),weight:w});weightHistory=weightHistory.slice(-MFIT_KEEP);storage.set('mfit_weight_history',JSON.stringify(weightHistory));$('weightLogInput').value='';renderWeightHistory()}
 function showTab(t){['home','track','recipes','shop','fitness','profile','settings'].forEach(x=>{const el=$(x);if(el)el.classList.toggle('hidden',x!==t)});document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.tab===t));if(t==='recipes')renderRecipes();if(t==='fitness')renderFitness();if(t==='settings')window.mfitInitSettings?.()}
-const mfitSay=t=>window.mfitUI?mfitUI.toast(t):alert(t);
+const mfitSay=t=>window.mfitUI?mfitUI.toast(t):mfitTell(t);
 /* one entry: nothing below zero, at most 10 kg or 10 000 kcal */
 function mfitFoodValuesOk(amount){const v=id=>Number($(id)?.value||0),ok=(x,max)=>x>=0&&x<=max;return ok(amount,10000)&&ok(v('kcal'),10000)&&ok(v('drink'),10000)&&['protein','carbs','fat','fiber','sugar','addedSugar'].every(k=>ok(v(k),2000))&&['vitc','vitd','calcium','iron','magnesium','potassium','zinc','b12'].every(k=>ok(v(k),1e6));}
-function addFood(){let n=window.mfitDe?.($('foodName').value.trim())??$('foodName').value.trim(),a=Number($('amount').value)||0;if(!n||a<=0)return alert('Bitte Lebensmittel und Menge eintragen.');if(!mfitFoodValuesOk(a))return mfitSay('Bitte prüfe Menge und Nährwerte. Negative oder extrem hohe Werte gehen nicht.');let entry={date:selectedDate||mfitDateKey(),name:n,amount:a,unit:$('unit').value,meal:$('meal').value,kcal:Number($('kcal').value),protein:Number($('protein').value),carbs:Number($('carbs').value),fat:Number($('fat').value),fiber:Number($('fiber').value),sugar:Number($('sugar')?.value||0),addedSugar:Number($('addedSugar')?.value||0),freeSugar:Number($('addedSugar')?.value||0),drink:Number($('drink').value),vitc:Number($('vitc')?.value||0),vitd:Number($('vitd')?.value||0),calcium:Number($('calcium')?.value||0),iron:Number($('iron')?.value||0),magnesium:Number($('magnesium')?.value||0),potassium:Number($('potassium')?.value||0),zinc:Number($('zinc')?.value||0),b12:Number($('b12')?.value||0)};const code=$('barcode').value.replace(/\s/g,''),L=mfitLookup&&mfitLookup.code===code?mfitLookup:null;if(L&&n===L.full){entry.name=L.name;if(L.brand)entry.brand=String(L.brand).slice(0,60);}if(/^\d{8,14}$/.test(code)){entry.code=code;/* new or corrected products are kept for the next scan */if(entry.unit!=='Stück'&&entry.kcal>0&&(!L||n!==L.full||['kcal','protein','carbs','fat','fiber','sugar'].some(k=>Math.abs((Number(nutritionBase[k])||0)-(Number(L.base[k])||0))>.05)))window.mfitScan?.remember({...Object.fromEntries(['kcal','protein','carbs','fat','fiber','sugar'].map(k=>[k,entry[k]/a*100])),code,name:entry.name,brand:entry.brand||'',unit:entry.unit,pack:Number($('packSize').value)||0});}mfitLookup=null;nutritionBase=mfitEmptyBase();data.push(entry);if(entry.date===mfitDateKey())water+=entry.drink;['foodName','barcode'].forEach(x=>$(x).value='');$('portionMode').value='whole';$('packSize').value='';save();showTab('home')}
+function addFood(){let n=window.mfitDe?.($('foodName').value.trim())??$('foodName').value.trim(),a=Number($('amount').value)||0;if(!n||a<=0)return mfitSay('Bitte Lebensmittel und Menge eintragen.');if(!mfitFoodValuesOk(a))return mfitSay('Bitte prüfe Menge und Nährwerte. Negative oder extrem hohe Werte gehen nicht.');let entry={date:selectedDate||mfitDateKey(),name:n,amount:a,unit:$('unit').value,meal:$('meal').value,kcal:Number($('kcal').value),protein:Number($('protein').value),carbs:Number($('carbs').value),fat:Number($('fat').value),fiber:Number($('fiber').value),sugar:Number($('sugar')?.value||0),addedSugar:Number($('addedSugar')?.value||0),freeSugar:Number($('addedSugar')?.value||0),drink:Number($('drink').value),vitc:Number($('vitc')?.value||0),vitd:Number($('vitd')?.value||0),calcium:Number($('calcium')?.value||0),iron:Number($('iron')?.value||0),magnesium:Number($('magnesium')?.value||0),potassium:Number($('potassium')?.value||0),zinc:Number($('zinc')?.value||0),b12:Number($('b12')?.value||0)};const code=$('barcode').value.replace(/\s/g,''),L=mfitLookup&&mfitLookup.code===code?mfitLookup:null;if(L&&n===L.full){entry.name=L.name;if(L.brand)entry.brand=String(L.brand).slice(0,60);}if(L?.fna&&!entry.fiber)entry.fna=1;if(/^\d{8,14}$/.test(code)){entry.code=code;/* new or corrected products are kept for the next scan */if(entry.unit!=='Stück'&&entry.kcal>0&&(!L||n!==L.full||['kcal','protein','carbs','fat','fiber','sugar'].some(k=>Math.abs((Number(nutritionBase[k])||0)-(Number(L.base[k])||0))>.05)))window.mfitScan?.remember({...Object.fromEntries(['kcal','protein','carbs','fat','fiber','sugar'].map(k=>[k,entry[k]/a*100])),code,...(entry.fna?{fna:1}:{}),name:entry.name,brand:entry.brand||'',unit:entry.unit,pack:Number($('packSize').value)||0});}mfitLookup=null;nutritionBase=mfitEmptyBase();data.push(entry);if(entry.date===mfitDateKey())water+=entry.drink;['foodName','barcode'].forEach(x=>$(x).value='');$('portionMode').value='whole';$('packSize').value='';save();showTab('home')}
 function removeWater(n){n=Number(n);if(!Number.isFinite(n)||n<=0)return;mfitRollWaterDay();water=Math.max(0,water-n);save()}
 function addWater(n){n=Number(n);if(!Number.isFinite(n)||n<=0)return;mfitRollWaterDay();water+=n;waterQuickEntries.push({id:String(Date.now())+'-'+Math.random().toString(36).slice(2,8),ml:n,time:new Date().toLocaleTimeString('de-AT',{hour:'2-digit',minute:'2-digit'})});waterQuickEntries=waterQuickEntries.slice(-50);storage.set('mfit_water_quick_entries',JSON.stringify(waterQuickEntries));save()}
-function addCustomWater(){const el=$('customWaterAmount'),n=Number(el?.value);if(!Number.isFinite(n)||n<=0||n>5000){alert('Bitte eine Menge zwischen 1 und 5000 ml eingeben.');return;}addWater(n);el.value=''}
+function addCustomWater(){const el=$('customWaterAmount'),n=Number(el?.value);if(!Number.isFinite(n)||n<=0||n>5000){mfitSay('Bitte eine Menge zwischen 1 und 5000 ml eingeben.');return;}addWater(n);el.value=''}
 function removeQuickWater(id){const i=waterQuickEntries.findIndex(x=>String(x.id)===String(id));if(i<0)return;water=Math.max(0,water-(Number(waterQuickEntries[i].ml)||0));waterQuickEntries.splice(i,1);storage.set('mfit_water_quick_entries',JSON.stringify(waterQuickEntries));save()}
 function renderWaterQuickHistory(){const el=$('waterQuickHistory');if(!el)return;el.innerHTML=waterQuickEntries.length?waterQuickEntries.slice().reverse().map(x=>'<div class="item row" style="gap:12px"><div><b>'+Number(x.ml)+' ml</b><div class="muted">'+esc(x.time||'')+'</div></div><button type="button" class="danger smallbtn" onclick="removeQuickWater(\''+String(x.id)+'\')">Eintrag löschen</button></div>').join(''):'<div class="muted">Noch keine Wassereinträge. Jeder Eintrag erscheint hier einzeln.</div>';}
 function render(){
@@ -274,8 +299,8 @@ let recipeFavorites=new Set((()=>{try{const v=JSON.parse(storage.get('mfit_recip
 let showRecipeFavorites=false;
 function toggleRecipeFavorite(name){if(recipeFavorites.has(name))recipeFavorites.delete(name);else recipeFavorites.add(name);storage.set('mfit_recipe_favorites',JSON.stringify([...recipeFavorites]));renderRecipes()}
 function toggleRecipeFavoritesView(){showRecipeFavorites=!showRecipeFavorites;const b=$('recipeFavoritesToggle');if(b){b.classList.toggle('active',showRecipeFavorites);b.setAttribute('aria-pressed',String(showRecipeFavorites));b.textContent=showRecipeFavorites?'♥ Favoriten anzeigen':'♡ Nur Favoriten';}renderRecipes()}
-function pickRandomRecipe(){const list=recipes.filter(x=>(($('diet')?.value||'Alle')==='Alle'||x.diet===($('diet')?.value||'Alle'))&&(!showRecipeFavorites||recipeFavorites.has(x.name)));if(!list.length){$('recipeSearch').value='';renderRecipes();return;}const chosen=list[Math.floor(Math.random()*list.length)];$('recipeSearch').value=chosen.name;showRecipeFavorites=false;const b=$('recipeFavoritesToggle');if(b){b.classList.remove('active');b.setAttribute('aria-pressed','false');b.textContent='♡ Nur Favoriten';}renderRecipes();const card=[...document.querySelectorAll('.recipe-card')].find(el=>el.dataset.recipe===chosen.name);card?.scrollIntoView({behavior:'smooth',block:'center'});}
-function renderRecipes(){const d=$('diet')?.value||'Alle',focus=$('focus')?.value||'Proteinreich',q=($('recipeSearch')?.value||'').trim().toLocaleLowerCase('de');let r=recipes.filter(x=>(d==='Alle'||x.diet===d)&&(focus!=='Cut'||x.kcal<=600)&&(!showRecipeFavorites||recipeFavorites.has(x.name))&&(!q||[x.name,x.desc,x.diet].join(' ').toLocaleLowerCase('de').includes(q)));r.sort((a,b)=>focus==='Proteinreich'?b.p-a.p:focus==='Kalorienarm'?a.kcal-b.kcal:focus==='Fettarm'?((a.fatLevel==='low'?0:a.fatLevel==='high'?2:1)-(b.fatLevel==='low'?0:b.fatLevel==='high'?2:1)):focus==='Fettreicher / energiereich'?((b.fatLevel==='high'?2:b.fatLevel==='low'?0:1)-(a.fatLevel==='high'?2:a.fatLevel==='low'?0:1)):(b.p/b.kcal)-(a.p/a.kcal));if($('recipeCount'))$('recipeCount').textContent=r.length+' IDEEN';$('recipeList').innerHTML=r.length?'<div class="recipe-grid">'+r.map(x=>{const safeName=String(x.name).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');const safeDesc=String(x.desc||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');return `<article class="recipe-card" data-recipe="${safeName}"><div class="recipe-image-wrap"><img class="recipe-photo" src="${x.image}" alt="${safeName}" loading="lazy" onerror="this.parentElement.classList.add('image-unavailable');this.remove()"><span class="recipe-image-label">MFIT FOOD IDEA</span></div><div class="recipe-content"><div class="recipe-title-row"><div class="recipe-title">${safeName}</div><button type="button" class="favorite-button ${recipeFavorites.has(x.name)?'is-favorite':''}" aria-label="${recipeFavorites.has(x.name)?'Favorit entfernen':'Als Favorit speichern'}" aria-pressed="${recipeFavorites.has(x.name)}" onclick="toggleRecipeFavorite('${safeName.replace(/'/g,'&#39;')}')">${recipeFavorites.has(x.name)?'♥':'♡'}</button></div><span class="pill">${x.diet}</span><div class="recipe-desc" style="margin-top:9px">${safeDesc}</div><div class="recipe-meta"><span class="recipe-chip">${x.kcal} kcal</span><span class="recipe-chip">${x.p} g Protein</span></div></div></article>`}).join('')+'</div>':'<div class="recipe-empty"><span></span><b>Keine passenden Rezepte gefunden</b><p>Ändere deine Suche oder wähle einen anderen Filter.</p><button type="button" class="secondary" onclick="$(\'recipeSearch\').value=\'\';showRecipeFavorites=false;renderRecipes()">Filter zurücksetzen</button></div>'}
+function pickRandomRecipe(){const list=recipes.filter(x=>(window.mfitDiet?.recipeOk(x)??true)&&(($('diet')?.value||'Alle')==='Alle'||x.diet===($('diet')?.value||'Alle'))&&(!showRecipeFavorites||recipeFavorites.has(x.name)));if(!list.length){$('recipeSearch').value='';renderRecipes();return;}const chosen=list[Math.floor(Math.random()*list.length)];$('recipeSearch').value=chosen.name;showRecipeFavorites=false;const b=$('recipeFavoritesToggle');if(b){b.classList.remove('active');b.setAttribute('aria-pressed','false');b.textContent='♡ Nur Favoriten';}renderRecipes();const card=[...document.querySelectorAll('.recipe-card')].find(el=>el.dataset.recipe===chosen.name);card?.scrollIntoView({behavior:'smooth',block:'center'});}
+function renderRecipes(){const d=$('diet')?.value||'Alle',focus=$('focus')?.value||'Proteinreich',q=($('recipeSearch')?.value||'').trim().toLocaleLowerCase('de');let r=recipes.filter(x=>(window.mfitDiet?.recipeOk(x)??true)&&(d==='Alle'||x.diet===d)&&(focus!=='Cut'||x.kcal<=600)&&(!showRecipeFavorites||recipeFavorites.has(x.name))&&(!q||[x.name,x.desc,x.diet].join(' ').toLocaleLowerCase('de').includes(q)));r.sort((a,b)=>focus==='Proteinreich'?b.p-a.p:focus==='Kalorienarm'?a.kcal-b.kcal:focus==='Fettarm'?((a.fatLevel==='low'?0:a.fatLevel==='high'?2:1)-(b.fatLevel==='low'?0:b.fatLevel==='high'?2:1)):focus==='Fettreicher / energiereich'?((b.fatLevel==='high'?2:b.fatLevel==='low'?0:1)-(a.fatLevel==='high'?2:a.fatLevel==='low'?0:1)):(b.p/b.kcal)-(a.p/a.kcal));if($('recipeCount'))$('recipeCount').textContent=r.length+' IDEEN';$('recipeList').innerHTML=r.length?'<div class="recipe-grid">'+r.map(x=>{const safeName=String(x.name).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');const safeDesc=String(x.desc||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');return `<article class="recipe-card" data-recipe="${safeName}"><div class="recipe-image-wrap"><img class="recipe-photo" src="${x.image}" alt="${safeName}" loading="lazy" onerror="this.parentElement.classList.add('image-unavailable');this.remove()"><span class="recipe-image-label">MFIT FOOD IDEA</span></div><div class="recipe-content"><div class="recipe-title-row"><div class="recipe-title">${safeName}</div><button type="button" class="favorite-button ${recipeFavorites.has(x.name)?'is-favorite':''}" aria-label="${recipeFavorites.has(x.name)?'Favorit entfernen':'Als Favorit speichern'}" aria-pressed="${recipeFavorites.has(x.name)}" onclick="toggleRecipeFavorite('${safeName.replace(/'/g,'&#39;')}')">${recipeFavorites.has(x.name)?'♥':'♡'}</button></div><span class="pill">${x.diet}</span><div class="recipe-desc" style="margin-top:9px">${safeDesc}</div><div class="recipe-meta"><span class="recipe-chip">${x.kcal} kcal</span><span class="recipe-chip">${x.p} g Protein</span></div></div></article>`}).join('')+'</div>':'<div class="recipe-empty"><span></span><b>Keine passenden Rezepte gefunden</b><p>Ändere deine Suche oder wähle einen anderen Filter.</p><button type="button" class="secondary" onclick="$(\'recipeSearch\').value=\'\';showRecipeFavorites=false;renderRecipes()">Filter zurücksetzen</button></div>'}
 const pantryRecipeIdeas=[
  {name:'Protein-Skyr-Bowl',needs:['skyr','beeren'],optional:['haferflocken','banane','honig','nuesse'],steps:'Skyr cremig rühren, Beeren und gewünschte Toppings darauf verteilen.',time:'5 Min.',type:'Süß · proteinreich'},
  {name:'Bananen-Pancakes',needs:['banane','ei'],optional:['haferflocken','milch','skyr','zimt'],steps:'Banane zerdrücken, mit Ei und optional Haferflocken verrühren. In einer beschichteten Pfanne portionsweise ausbacken.',time:'12 Min.',type:'Süß · vegetarisch'},
@@ -305,7 +330,7 @@ function suggestFromIngredients(){
 }
 function calcTargets(age,sex,height,weight,activity,goal,sessions,gym){const bmr=10*weight+6.25*height-5*age+(sex==='male'?5:-161);const sportBonus=Math.min(350,Math.max(0,sessions)*55+Math.max(0,gym)*25);const maintenance=Math.round((bmr*activity+sportBonus)/50)*50;let kcal=maintenance+({lean:150,muscle:200,maintain:0,recomp:0,performance:100,endurance:0,strength:100,fatloss:-300,mass:300}[goal]||0);const teen=age<18;if(teen)kcal=maintenance;const protein=Math.round(weight*2);const steps=activity<=1.2?7000:activity<=1.375?8000:activity<=1.55?9000:10000;return{bmr:Math.round(bmr),maintenance,kcal,protein,steps,teen};}
 function calculateFitness(){const age=Number($('age').value),height=Number($('height').value),weight=Number($('weight').value);const wrong=!age&&!height&&!weight?'Bitte Alter, Größe und Gewicht gültig eintragen.':!(age>=14&&age<=100)?'Bitte ein Alter von 14 bis 100 eintragen.':!(height>=120&&height<=250)?'Bitte die Größe in cm eintragen, z. B. 178.':!(weight>=30&&weight<=350)?'Bitte das Gewicht in kg eintragen, z. B. 72.':'';if(wrong){$('fitnessResult').textContent=wrong;mfitSay(wrong);return null;}const r=calcTargets(age,$('sex').value,height,weight,Number($('activity').value),$('fitnessGoal').value,Number($('sportSessions').value)||0,Number($('gymDays').value)||0);$('fitnessResult').innerHTML='<b>Deine ungefähren Richtwerte</b><br>Erhaltung: '+r.maintenance+' kcal/Tag<br>Zielwert: '+r.kcal+' kcal/Tag<br>Protein: '+r.protein+' g/Tag<br>Schritte: etwa '+r.steps.toLocaleString('de-AT')+' pro Tag<br>Grundumsatz (geschätzt): '+r.bmr+' kcal';$('fitnessAdvice').textContent=r.teen?'Du bist unter 18: Dein Körper wächst noch. Die App setzt bei „Fett verlieren“ deshalb keinen automatischen Kaloriendefizitwert. Bitte besprich Abnehmziele mit Arzt/Ärztin oder Sporternährungsfachkraft.':'Die Werte sind Startschätzungen, keine exakten Vorgaben. Passe sie anhand von Energie, Leistung und längerfristigem Verlauf vorsichtig an.';return r;}
-function saveFitnessProfile(){const r=calculateFitness();if(!r)return;const profile={age:Number($('age').value),sex:$('sex').value,height:Number($('height').value),weight:Number($('weight').value),goal:$('fitnessGoal').value,activity:Number($('activity').value),sessions:Number($('sportSessions').value)||0,sports:$('sports').value,gym:Number($('gymDays').value)||0,steps:Number($('currentSteps').value)||r.steps};storage.set('mfit_profile',JSON.stringify(profile));goals={kcal:r.kcal,protein:r.protein};storage.set('mfit_goals',JSON.stringify(goals));$('goalKcal').value=goals.kcal;$('goalProtein').value=goals.protein;render();alert('Dein Profil und deine geschätzten Ziele wurden gespeichert.');}
+function saveFitnessProfile(){const r=calculateFitness();if(!r)return;const profile={age:Number($('age').value),sex:$('sex').value,height:Number($('height').value),weight:Number($('weight').value),goal:$('fitnessGoal').value,activity:Number($('activity').value),sessions:Number($('sportSessions').value)||0,sports:$('sports').value,gym:Number($('gymDays').value)||0,steps:Number($('currentSteps').value)||r.steps};storage.set('mfit_profile',JSON.stringify(profile));goals={kcal:r.kcal,protein:r.protein};storage.set('mfit_goals',JSON.stringify(goals));$('goalKcal').value=goals.kcal;$('goalProtein').value=goals.protein;render();if(!window.mfitQuiet)mfitSay('Dein Profil und deine geschätzten Ziele wurden gespeichert.');}
 let mfitOnboardingStep=1;
 function mfitOnboardingNext(step){
  const target=Number(step);if(!Number.isInteger(target)||target<1||target>3)return;
@@ -688,6 +713,34 @@ function mfitCaptureLocalData(){
  }
  return data;
 }
+/* The safety copy lies next to the data, so it is packed (LZW, 15 bits per character); otherwise a large backup would need the space twice */
+const MFIT_PACK='mfitpack1:';
+function mfitPack(text){
+ const b=new TextEncoder().encode(text),known=new Map(),out=[];let next=256,codes=0,acc=0,free=15;
+ const put=(v,n)=>{while(n){const k=Math.min(n,free);acc=acc<<k|(v>>>(n-k)&((1<<k)-1));n-=k;free-=k;if(!free){out.push(acc+32);acc=0;free=15;}}};
+ const emit=c=>put(c,32-Math.clz32(255+codes++));
+ if(b.length){let cur=b[0];for(let i=1;i<b.length;i++){const k=cur*256+b[i],hit=known.get(k);if(hit!==undefined)cur=hit;else{emit(cur);known.set(k,next++);cur=b[i];}}emit(cur);}
+ if(free<15)out.push((acc<<free)+32);
+ let s='';for(let i=0;i<out.length;i+=8192)s+=String.fromCharCode.apply(null,out.slice(i,i+8192));
+ return MFIT_PACK+b.length+':'+s;
+}
+/* copies from before the packing are plain text and stay readable */
+function mfitUnpack(raw){
+ if(!raw.startsWith(MFIT_PACK))return raw;
+ const head=raw.indexOf(':',MFIT_PACK.length),size=Number(raw.slice(MFIT_PACK.length,head)),bad=()=>new Error('Das lokale Sicherheitsbackup ist ungültig.');
+ if(head<0||!Number.isInteger(size)||size<0||size>64*1024*1024)throw bad();
+ const out=new Uint8Array(size),from=[],len=[];let at=0,pos=head+1,acc=0,left=0;
+ const take=n=>{let v=0;while(n){if(!left){if(pos>=raw.length)throw bad();acc=raw.charCodeAt(pos++)-32;left=15;}const k=Math.min(n,left);v=v<<k|(acc>>>(left-k)&((1<<k)-1));left-=k;n-=k;}return v;};
+ /* every new entry is the text of the last code plus one more letter, so it already stands in the output */
+ for(let i=0;at<size;i++){
+  const c=take(32-Math.clz32(255+i)),start=at;
+  if(c<256)out[at++]=c;else{const e=c-256;if(e>=from.length)throw bad();for(let j=0;j<len[e]&&at<size;j++)out[at++]=out[from[e]+j];}
+  from.push(start);len.push(at-start+1);
+ }
+ return new TextDecoder().decode(out);
+}
+/* a full phone answers in the language of the browser, so MFit says it itself */
+function mfitStoreOrSay(key,value,text){try{localStorage.setItem(key,value);}catch(e){throw new Error(text);}}
 /* Backup files can come from anywhere: no html tags in texts, no quotes in ids, dates and units, no odd key names */
 const MFIT_PLAIN_KEYS=/^(id|i|ids|sessionId|date|d|day|created|done|start|end|on|time|unit|u|type|kind|code|c|key|k|status)$/;
 function mfitScrubText(s,plain){s=s.replace(/<(?=[a-z\/!?])/gi,'');return plain?s.replace(/["'<>`\\]/g,''):s;}
@@ -720,13 +773,13 @@ function mfitApplyDataSnapshot(entries,options={}){
  const ownerId=Object.prototype.hasOwnProperty.call(options,'ownerId')?(typeof options.ownerId==='string'&&options.ownerId?options.ownerId:null):oldOwner;
  if(options.saveSafety!==false){
   const backup={app:'MFit Performance',formatVersion:1,savedAt:new Date().toISOString(),ownerId:oldOwner,data:oldData};
-  const serialized=JSON.stringify(backup);
-  localStorage.setItem(MFIT_SAFETY_BACKUP_KEY,serialized);
-  if(localStorage.getItem(MFIT_SAFETY_BACKUP_KEY)!==serialized)throw new Error('Sicherheitsbackup konnte nicht überprüft werden. Deine bisherigen Daten wurden nicht verändert.');
+  const serialized=JSON.stringify(backup),packed=mfitPack(serialized);
+  mfitStoreOrSay(MFIT_SAFETY_BACKUP_KEY,packed,'Auf diesem Gerät ist zu wenig Speicher frei. Deine Daten wurden nicht verändert.');
+  if(localStorage.getItem(MFIT_SAFETY_BACKUP_KEY)!==packed||mfitUnpack(packed)!==serialized)throw new Error('Sicherheitsbackup konnte nicht überprüft werden. Deine bisherigen Daten wurden nicht verändert.');
  }
  try{
   Object.keys(oldData).forEach(k=>localStorage.removeItem(k));
-  Object.keys(clean).forEach(k=>localStorage.setItem(k,clean[k]));
+  Object.keys(clean).forEach(k=>mfitStoreOrSay(k,clean[k],'Auf diesem Gerät ist zu wenig Speicher frei.'));
   if(ownerId)localStorage.setItem(MFIT_CLOUD_OWNER_KEY,ownerId);
   else localStorage.removeItem(MFIT_CLOUD_OWNER_KEY);
   const check=mfitCaptureLocalData();
@@ -774,28 +827,100 @@ function restoreMfitBackup(event){
    const payload=JSON.parse(String(reader.result||''));
    if(!payload||payload.app!=='MFit Performance'||payload.formatVersion!==1||!payload.data||typeof payload.data!=='object'||Array.isArray(payload.data))throw new Error('Ungültiges MFit-Backup');
    const entries=mfitValidateDataSnapshot(payload.data);
-   if(!confirm('Backup vom '+(payload.exportedAt?new Date(payload.exportedAt).toLocaleString('de-AT'):'unbekannten Datum')+' wiederherstellen? Vorher wird ein Sicherheitsbackup deiner aktuellen Daten erstellt.')){input.value='';return;}
+   if(!await mfitAsk('Backup vom '+(payload.exportedAt?new Date(payload.exportedAt).toLocaleString('de-AT'):'unbekannten Datum')+' wiederherstellen? Vorher wird ein Sicherheitsbackup deiner aktuellen Daten erstellt.','Wiederherstellen')){input.value='';return;}
    mfitApplyDataSnapshot(entries,{ownerId:Object.prototype.hasOwnProperty.call(payload,'ownerId')?payload.ownerId:localStorage.getItem(MFIT_CLOUD_OWNER_KEY),saveSafety:true});
    let lost=0;if(Array.isArray(payload.photos))lost=await (window.mfitPhotos?.unpack(payload.photos)??payload.photos.length);
-   if(lost)alert('Deine Daten sind wieder da. '+lost+' Fotos konnten nicht gespeichert werden, der Speicher ist voll.');
+   if(lost)await mfitTell('Deine Daten sind wieder da. '+lost+' Fotos konnten nicht gespeichert werden, der Speicher ist voll.');
    if($('backupStatus'))$('backupStatus').textContent='Backup sicher wiederhergestellt. Ein Sicherheitsbackup deiner vorherigen Daten liegt lokal bereit. MFit wird neu geladen …';
    setTimeout(()=>location.reload(),500);
-  }catch(e){if($('backupStatus'))$('backupStatus').textContent='Backup konnte nicht wiederhergestellt werden: '+e.message+'.';}
+  }catch(e){if($('backupStatus'))$('backupStatus').textContent='Backup konnte nicht wiederhergestellt werden: '+e.message.replace(/\.$/,'')+'.';}
   input.value='';
  };
  reader.onerror=()=>{if($('backupStatus'))$('backupStatus').textContent='Die Datei konnte nicht gelesen werden.';input.value='';};
  reader.readAsText(file);
 }
-function restoreMfitSafetyBackup(){
+async function restoreMfitSafetyBackup(){
  try{
   const raw=localStorage.getItem(MFIT_SAFETY_BACKUP_KEY);
   if(!raw)throw new Error('Auf diesem Gerät ist noch kein Sicherheitsbackup vorhanden.');
-  const payload=JSON.parse(raw);
+  const payload=JSON.parse(mfitUnpack(raw));
   if(!payload||payload.app!=='MFit Performance'||payload.formatVersion!==1)throw new Error('Das lokale Sicherheitsbackup ist ungültig.');
   const entries=mfitValidateDataSnapshot(payload.data);
-  if(!confirm('Das lokale Sicherheitsbackup vom '+new Date(payload.savedAt).toLocaleString('de-AT')+' wiederherstellen? Die aktuellen MFit-Daten werden ersetzt.'))return;
+  if(!await mfitAsk('Das lokale Sicherheitsbackup vom '+new Date(payload.savedAt).toLocaleString('de-AT')+' wiederherstellen? Die aktuellen MFit-Daten werden ersetzt.','Wiederherstellen'))return;
   mfitApplyDataSnapshot(entries,{ownerId:payload.ownerId||null,saveSafety:false});
   if($('backupStatus'))$('backupStatus').textContent='Sicherheitsbackup wiederhergestellt. MFit wird neu geladen …';
   setTimeout(()=>location.reload(),500);
  }catch(e){if($('backupStatus'))$('backupStatus').textContent='Sicherheitsbackup konnte nicht wiederhergestellt werden: '+e.message;}
 }
+
+/* ---------- one set of line icons, drawn for MFit, instead of emojis that look different on every phone ----------
+   mfitSym('🔑') gives the drawing for this sign; an unknown sign stays as it is. Greetings, games, moods and reactions keep their emojis. */
+const MFIT_SYM={
+ '☁':'<path d="M7 18a4 4 0 0 1-.5-8 6 6 0 0 1 11.5 1.5A3.3 3.3 0 0 1 17.5 18z"/>',
+ '🔑':'<circle cx="8" cy="15.5" r="4"/><path d="M11 12.5 19.5 4M16 7.5l2.5 2.5"/>',
+ '🔐':'<rect x="5" y="10.5" width="14" height="9.5" rx="2.5"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5M12 14v2.5"/>',
+ '📥':'<path d="M12 4v10M8 10.5l4 4 4-4M4.5 15.5V18a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-2.5"/>',
+ '📱':'<rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M11 18h2"/>',
+ '📄':'<path d="M13.5 3H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V7.5zM13.5 3v4.5H18M9 12.5h6M9 16h4"/>',
+ '🚪':'<path d="M13 4H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h6M10 12h10M16.5 8.5 20 12l-3.5 3.5"/>',
+ '🗑':'<path d="M5 7h14M10 7V4.5h4V7M7 7l1 13h8l1-13M10.5 11v5M13.5 11v5"/>',
+ '📬':'<rect x="3.5" y="5.5" width="17" height="13" rx="2.5"/><path d="m4.5 7.5 7.5 5.5 7.5-5.5"/>',
+ '⏳':'<path d="M7 3.5h10M7 20.5h10M8 3.5V7c0 2.5 4 3.5 4 5s-4 2.5-4 5v3.5M16 3.5V7c0 2.5-4 3.5-4 5s4 2.5 4 5v3.5"/>',
+ '🥣':'<path d="M3.5 12h17a8.5 7.5 0 0 1-5.5 7H9a8.5 7.5 0 0 1-5.5-7zM9 5c-1 1.2 1 2 0 3.5M13 4c-1 1.2 1 2.5 0 4.5"/>',
+ '🍝':'<circle cx="12" cy="12" r="4.5"/><path d="M4 4v4a1.8 1.8 0 0 0 3 1.3M4 4v16M20 4c-1.5 1.5-2 3.5-2 6h2zM20 4v16"/>',
+ '🥗':'<path d="M3.5 12.5h17a8.5 7.5 0 0 1-5.5 7H9a8.5 7.5 0 0 1-5.5-7zM7 12.5C5.5 9 8 7 10.5 8 11 5 15 4 16 7c2.5 0 3.5 3 2 5.5M12 12.5c0-1.5.5-2.5 1.5-3.5"/>',
+ '🍎':'<path d="M12 8c-2-1.7-7-1.5-7 4.2 0 4 2.7 8.3 5 8.3.9 0 1.2-.5 2-.5s1.1.5 2 .5c2.3 0 5-4.3 5-8.3C19 6.5 14 6.3 12 8zM12 8c0-2 .8-3.7 2.8-4.5"/>',
+ '🍽':'<path d="M6 3v7a2 2 0 0 0 4 0V3M8 12v9M17 3c-2 2-3 5-3 8h3m0-8v18"/>',
+ '🔥':'<path d="M12 3c1 4 5.5 5.5 5.5 11a5.5 5.5 0 0 1-11 0c0-2.2 1-3.3 1.7-4.3.8 1.1 1.6 1.7 2.3 1.7C10.2 8.5 10.3 5.5 12 3z"/>',
+ '🌱':'<path d="M12 20.5v-9M12 13.5C12 9.5 9 7 4.5 7c0 4.5 3 6.5 7.5 6.5zM12 11.5c0-4 3-7 7.5-7 0 4.5-3 7-7.5 7z"/>',
+ '🌿':'<path d="M5 19.5C5 10 10 4.5 19.5 4.5c0 9.5-5 14-11 13.5M5 19.5c1.5-4 4.5-7 8.5-9"/>',
+ '🏆':'<path d="M7.5 4h9v5.5a4.5 4.5 0 0 1-9 0zM7.5 5.5H4.5c0 3 1 4.5 3.3 5M16.5 5.5h3c0 3-1 4.5-3.3 5M12 14v3.5M8.5 20.5h7M10 20.5c0-2 .7-3 2-3s2 1 2 3"/>',
+ '🎥':'<rect x="3" y="7" width="12.5" height="10.5" rx="2.5"/><path d="m15.5 11 5-3v8.5l-5-3z"/>',
+ '🗓':'<rect x="4" y="5" width="16" height="15.5" rx="2.5"/><path d="M8.5 3v4M15.5 3v4M4 10h16M8 14h.01M12 14h.01M16 14h.01M8 17h.01M12 17h.01"/>',
+ '🔄':'<path d="M19.5 10A8 8 0 0 0 5 8.5M4.5 4.5v4h4M4.5 14A8 8 0 0 0 19 15.5M19.5 19.5v-4h-4"/>',
+ '💪':'<path d="M6.5 7v10M3.5 9.5v5M17.5 7v10M20.5 9.5v5M6.5 12h11"/>',
+ '🌍':'<circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.5 2.5 3.5 5.3 3.5 8.5s-1 6-3.5 8.5c-2.5-2.5-3.5-5.3-3.5-8.5s1-6 3.5-8.5z"/>',
+ '🫁':'<path d="M12 4v7.5M12 11.5 9.5 13M12 11.5l2.5 1.5M9.5 8C6 8 4 13 4 17c0 2.5 1.5 3 3 2.5s2.5-1.5 2.5-3zM14.5 8c3.5 0 5.5 5 5.5 9 0 2.5-1.5 3-3 2.5s-2.5-1.5-2.5-3z"/>',
+ '🚀':'<path d="M9 14.5c0-5 3-9.5 10.5-10.5C18.5 11.5 14.5 15 9.5 15zM9 11H5.5l2-3.5h3M13 15v3.5l3.5-2v-3M5 15.5c-1 1-1.2 2.5-1.2 4.7 2.2 0 3.7-.2 4.7-1.2"/><circle cx="14.5" cy="9.5" r="1.3"/>',
+ '🛒':'<path d="M3 4.5h2.3l2.2 10.5h10l2-7.5H6"/><circle cx="9" cy="19" r="1.3"/><circle cx="16.5" cy="19" r="1.3"/>',
+ '🌾':'<path d="M12 21V8M12 8c-1.7-1.2-1.7-3.5 0-5 1.7 1.5 1.7 3.8 0 5zM12 13c-3 0-4.5-1.5-4.5-4.5C10.5 8.5 12 10 12 13zM12 13c3 0 4.5-1.5 4.5-4.5C13.5 8.5 12 10 12 13zM12 18c-3 0-4.5-1.5-4.5-4.5 3 0 4.5 1.5 4.5 4.5zM12 18c3 0 4.5-1.5 4.5-4.5-3 0-4.5 1.5-4.5 4.5z"/>',
+ '📈':'<path d="M4 4v14a2 2 0 0 0 2 2h14M7.5 15l4-4.5 3 2.5L19.5 7M16 7h3.5v3.5"/>',
+ '📊':'<path d="M5 20v-7M12 20V5M19 20v-10M3 20h18"/>',
+ '📋':'<path d="M9 5H7a2 2 0 0 0-2 2v11.5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><rect x="9" y="3.5" width="6" height="3.5" rx="1.2"/><path d="M9 11.5h6M9 15.5h4"/>',
+ '⚡':'<path d="M13 3 5.5 13.5H11L10 21l8-11h-5.5z"/>',
+ '🧹':'<path d="M19.5 4 12 11.5M9 9.5l5.5 5.5c-1 3-4 5-8.5 5.5l-2-2C4.5 14 6 10.5 9 9.5zM7.5 17l2-2"/>',
+ '👥':'<circle cx="9" cy="8.5" r="3.3"/><path d="M3 19.5a6 6 0 0 1 12 0M15.5 5.5a3.3 3.3 0 0 1 0 6M17.5 14a6 6 0 0 1 3.5 5.5"/>',
+ '🔢':'<path d="M9.5 4 7.5 20M16.5 4l-2 16M4.5 9h16M3.5 15h16"/>',
+ '🎡':'<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="2"/><path d="M12 3.5V10M12 14v6.5M3.5 12H10M14 12h6.5"/>',
+ '🎯':'<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12h.01"/>',
+ '🏠':'<path d="M4 11.5 12 4l8 7.5M6 10v9.5h12V10M10 19.5V14h4v5.5"/>',
+ '🐾':'<path d="M12 12c-2.5 0-5 3-5 5.2 0 1.8 1.3 2.5 2.7 2.3.9-.2 1.5-.5 2.3-.5s1.4.3 2.3.5c1.4.2 2.7-.5 2.7-2.3C17 15 14.5 12 12 12z"/><ellipse cx="5.5" cy="11.5" rx="1.5" ry="2"/><ellipse cx="9.5" cy="6.5" rx="1.6" ry="2.2"/><ellipse cx="14.5" cy="6.5" rx="1.6" ry="2.2"/><ellipse cx="18.5" cy="11.5" rx="1.5" ry="2"/>',
+ '✨':'<path d="M11 4.5c.7 4.5 2.5 6.3 7 7-4.5.7-6.3 2.5-7 7-.7-4.5-2.5-6.3-7-7 4.5-.7 6.3-2.5 7-7zM18.5 3v4M16.5 5h4M19 17v3M17.5 18.5h3"/>',
+ '🥚':'<path d="M12 3.5c3.5 0 6.5 5.5 6.5 10a6.5 6.5 0 0 1-13 0c0-4.5 3-10 6.5-10z"/>',
+ '🌸':'<circle cx="12" cy="12" r="2"/><path d="M12 10c-2.5-2-2.5-6.5 0-6.5s2.5 4.5 0 6.5zM14 11.4c1.2-3 5.4-4.3 6.2-2s-3.1 4.1-6.2 2zM13.2 13.7c3.2.2 5.8 3.8 3.8 5.2s-4.7-2.1-3.8-5.2zM10.8 13.7c.9 3.1-1.8 6.6-3.8 5.2s.6-5 3.8-5.2zM10 11.4c-3.1 2.1-7 .2-6.2-2s5-1 6.2 2z"/>',
+ '🔔':'<path d="M18 9.5a6 6 0 0 0-12 0c0 6-2.5 6.5-2.5 8h17c0-1.5-2.5-2-2.5-8M10 20.5h4"/>',
+ '⏱':'<circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.5v4l2.5 1.5M9.5 3h5M12 3v3M18 6.5l1.5 1.5"/>',
+ '👾':'<path d="M5 11.5a7 7 0 0 1 14 0v8l-2.3-1.7L14.3 20 12 18l-2.3 2-2.4-2.2L5 19.5zM9.5 11h.01M14.5 11h.01M9.5 14.5c1.5 1 3.5 1 5 0"/>',
+ '🪙':'<ellipse cx="12" cy="7" rx="7" ry="3"/><path d="M5 7v5c0 1.7 3.1 3 7 3s7-1.3 7-3V7M5 12v5c0 1.7 3.1 3 7 3s7-1.3 7-3v-5"/>',
+ '📷':'<path d="M4 8.5a2 2 0 0 1 2-2h2.200L9.700 4.500h4.600l1.500 2H18a2 2 0 0 1 2 2V17a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/><circle cx="12" cy="12.700" r="3.500"/>',
+ '🎞':'<rect x="4" y="4.5" width="16" height="15" rx="2.5"/><path d="M8 4.5v15M16 4.5v15M4 9.5h4M4 14.5h4M16 9.5h4M16 14.5h4"/>',
+ '🎬':'<circle cx="12" cy="12" r="8.5"/><path d="M10 8.5v7l5.5-3.5z"/>',
+ '🚑':'<rect x="3.5" y="6.5" width="17" height="13" rx="2.5"/><path d="M9 6.5V4.5h6v2M12 10v6M9 13h6"/>',
+ '🌙':'<path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z"/>',
+ '🛡':'<path d="M12 3.5 5 6v5.5c0 4.5 2.8 7.3 7 9 4.2-1.7 7-4.5 7-9V6zM9 12l2.2 2.2L15 10"/>',
+ '🎆':'<path d="M12 8.5V3.5M12 20.5v-5M8.5 12h-5M20.5 12h-5M9.5 9.5 6 6M18 18l-3.5-3.5M14.5 9.5 18 6M6 18l3.5-3.5"/>',
+ '💊':'<rect x="2.5" y="8" width="19" height="8" rx="4" transform="rotate(-45 12 12)"/><path d="m9.2 9.2 5.6 5.6"/>',
+ '🎉':'<rect x="4" y="9" width="16" height="4" rx="1"/><path d="M5.5 13v7h13v-7M12 9v11M12 9C9 9 7 7.5 7.5 5.5S11 4 12 9zM12 9c3 0 5-1.5 4.5-3.5S13 4 12 9z"/>',
+ '📞':'<path d="M6.5 4H9l1.5 4.5L8.5 10c1 2.5 3 4.5 5.5 5.5l1.5-2L20 15v2.5A2.5 2.5 0 0 1 17.5 20C10 20 4 14 4 6.5A2.5 2.5 0 0 1 6.5 4z"/>',
+ '🧭':'<circle cx="12" cy="12" r="8.5"/><path d="m15.5 8.5-2 5-5 2 2-5z"/>',
+ '💬':'<path d="M5 5h14a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1h-7l-4.5 3.5V16H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/>',
+ '💼':'<rect x="3.5" y="7.5" width="17" height="12" rx="2.5"/><path d="M9 7.5V5.5a1.5 1.5 0 0 1 1.5-1.5h3A1.5 1.5 0 0 1 15 5.5v2M3.5 12.5h17M12 11.5v2"/>',
+ '✅':'<circle cx="12" cy="12" r="8.5"/><path d="m8.5 12.5 2.5 2.5 4.5-5.5"/>',
+ '💧':'<path d="M12 3s6.5 7 6.5 11.5a6.5 6.5 0 0 1-13 0C5.5 10 12 3 12 3z"/>',
+ '📝':'<path d="M12 20h8M4.5 19.5l1-4L16 5a2.1 2.1 0 0 1 3 3L8.5 18.5z"/>',
+ '🏃':'<circle cx="15" cy="4.5" r="1.8"/><path d="m8 21 3-5-3-3 2.5-5 4 2 1 3 3 .5M10.5 8 7 9.5 6 13m6 0 3 3v5"/>',
+ '🍗':'<path d="M13.5 14.5c-3 1.5-6 .5-6-3 0-4.5 4-8 8-8 3 0 5 2 5 5 0 4-3.5 6-7 6zM9 14l-3 3M6 17a1.7 1.7 0 1 0-1.5 2A1.7 1.7 0 1 0 7 18z"/>',
+ '💚':'<path d="M12 20C6.5 16 3.5 13 3.5 9.3A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8.5 2.3C20.5 13 17.5 16 12 20z"/>'
+};
+Object.entries({'🏋':'💪','🧘':'🏠','📅':'🗓','🔁':'🔄','😴':'🌙','🎁':'🎉'}).forEach(([a,b])=>{MFIT_SYM[a]=MFIT_SYM[b];});
+const mfitSym=e=>{const d=MFIT_SYM[String(e).replace(/\uFE0F/g,'')];return d?'<svg class="sy" viewBox="0 0 24 24" aria-hidden="true">'+d+'</svg>':e;};

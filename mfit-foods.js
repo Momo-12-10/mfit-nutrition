@@ -794,6 +794,7 @@ Fajita mit Huhn|155|10|16|5.3|2|2.5|300|Portion
 Moussaka|140|7|8|8.7|1.7|3|350|Portion
 Gyros|215|20|2|14.1|0.3|0.8|200|Portion
 Souvlaki|175|22|1.5|9|0.3|0.7|180|Portion
+Cevapcici|240|17|1|18.5|0|0.5|150|Portion
 Paella|140|8|17|4.2|0.9|1|400|Portion
 Ratatouille|55|1.2|5|3.1|1.9|3.8|300|Portion
 Shakshuka|85|4.8|4.5|5.1|1.2|3.3|300|Portion
@@ -1157,7 +1158,7 @@ Starbucks Caffè Latte|54|3.5|5|2.2|0|5|355|Tall
 Bubble Tea Milchtee|75|0.7|15.5|1.2|0|11|500|Becher
 Churros mit Zucker|390|5|48|20|2|13|60|Portion
 Donut mit Schokoglasur|420|5.5|50|22|2|23|60|Stück
-#Tiefkühl & Fertiggerichte
+#Tiefkühl
 Dr. Oetker Ristorante Mozzarella|253|10|24|12.5|1.7|3|335|Pizza
 Dr. Oetker Ristorante Salami|274|10|25|14.5|1.8|3|320|Pizza
 Dr. Oetker Ristorante Prosciutto|226|9.8|25|9.3|1.6|3|330|Pizza
@@ -1176,16 +1177,17 @@ Lasagne Bolognese tiefgekühlt|140|7|12.5|6.8|1.2|3|400|Packung
 Kroketten tiefgekühlt|190|3|24|8.5|2.5|0.7|150|Portion
 Potato Wedges tiefgekühlt|155|2.5|23|5.5|3|0.5|150|Portion
 Frühlingsrollen tiefgekühlt|195|5|24|8.5|2|3|50|Stück
+Germknödel tiefgekühlt|285|7|50|6|2|15|150|Stück
+Marillenknödel tiefgekühlt|190|4.5|34|3.5|1.5|11|70|Stück
+Apfelstrudel tiefgekühlt|230|3|33|9.5|2|15|150|Stück
+Topfenstrudel tiefgekühlt|245|7|30|10.5|1|14|150|Stück
+#Fertiggerichte
 Ravioli in Tomatensauce Dose|82|3|13.5|1.7|1|3|400|Portion
 Maggi 5 Minuten Terrine Spaghetti|95|2.8|16|2.1|1|3|305|Becher
 Knorr Spaghetteria Carbonara|120|4|18|3.5|0.8|2|300|Portion
 Yum Yum Instantnudeln zubereitet|75|1.6|10|3.2|0.5|0.5|360|Packung
 Cup Noodles zubereitet|85|2|11|3.5|0.7|0.8|320|Becher
-Germknödel tiefgekühlt|285|7|50|6|2|15|150|Stück
-Marillenknödel tiefgekühlt|190|4.5|34|3.5|1.5|11|70|Stück
 Kaiserschmarrn fertig|240|7|35|7.5|1.2|14|250|Portion
-Apfelstrudel tiefgekühlt|230|3|33|9.5|2|15|150|Stück
-Topfenstrudel tiefgekühlt|245|7|30|10.5|1|14|150|Stück
 Käsespätzle fertig|195|8|21|8.5|1.2|1.5|350|Portion
 #Limo & Energy
 Coca-Cola|42|0|10.6|0|0|10.6|330|Dose
@@ -1224,8 +1226,10 @@ High Protein Joghurt|61|10|5|0.1|0|4.5|200|Becher
 High Protein Milchreis|89|8.5|11|1.2|0.3|4.5|180|Becher
 Protein Chips|400|38|33|12|6|3|40|Packung`;
 const norm=s=>String(s||'').toLowerCase().replace(/ı/g,'i').replace(/œ/g,'oe').replace(/ä/g,'a').replace(/ö/g,'o').replace(/ü/g,'u').replace(/ß/g,'ss').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9а-я]+/g,' ').trim();
+/* other words people use for the same food */
+const MORE={'Manner Neapolitaner':'schnitten waffeln','Manner Neapolitaner Vollkorn':'schnitten waffeln','Neapolitaner-Waffeln':'schnitten'};
 const foods=[],cats=[];let cat='';
-RAW.split('\n').forEach(l=>{if(l[0]==='#'){cat=l.slice(1);cats.push(cat);return;}const p=l.split('|'),n=p.slice(1,8).map(Number),ml=cat==='Getränke'||cat==='Limo & Energy'||/^(Starbucks|Bubble Tea|Eiskaffee)/.test(p[0])||p[8]==='Glas'||p[0]==='Isotonisches Getränk'||/^Protein(shake|drink)/.test(p[0]);foods.push({name:p[0],kcal:n[0],protein:n[1],carbs:n[2],fat:n[3],fiber:n[4],sugar:n[5],portion:n[6],label:p[8],cat,unit:ml?'ml':'g',drink:ml,key:norm(p[0])});});
+RAW.split('\n').forEach(l=>{if(l[0]==='#'){cat=l.slice(1);cats.push(cat);return;}const p=l.split('|'),n=p.slice(1,8).map(Number),ml=cat==='Getränke'||cat==='Limo & Energy'||/^(Starbucks|Bubble Tea|Eiskaffee)/.test(p[0])||p[8]==='Glas'||p[0]==='Isotonisches Getränk'||/^Protein(shake|drink)/.test(p[0]);foods.push({name:p[0],kcal:n[0],protein:n[1],carbs:n[2],fat:n[3],fiber:n[4],sugar:n[5],portion:n[6],label:p[8],cat,unit:ml?'ml':'g',drink:ml,key:norm(p[0])+(MORE[p[0]]?' '+MORE[p[0]]:''),...(p[0]==='Manner Neapolitaner'?{boost:3}:{})});});
 const SYN={kartoffel:'erdapfel',kartoffeln:'erdapfel',pommes:'pommes',quark:'topfen',brotchen:'semmel',hahnchen:'huhn',hahnchenbrust:'huhnerbrust',hendl:'huhn',poulet:'huhn',paradeiser:'tomate',aubergine:'melanzani',blumenkohl:'karfiol',rosenkohl:'kohlsprossen',hackfleisch:'faschiertes',hack:'faschiertes',sahne:'obers',pfannkuchen:'palatschinken',pilze:'champignons',pfifferlinge:'eierschwammerl',aprikose:'marille',aprikosen:'marillen',pflaume:'zwetschken',pflaumen:'zwetschken',frikadelle:'faschierte laibchen',feldsalat:'vogerlsalat',meerrettich:'kren',eis:'speiseeis',weisskohl:'weisskraut',rotkohl:'rotkraut',joghurt:'joghurt',jogurt:'joghurt',yoghurt:'joghurt',eier:'ei',nudel:'nudeln',pasta:'nudeln',reiswaffeln:'reiswaffel',wurstel:'frankfurter',wiener:'wiener',doner:'kebap',kebab:'kebap',whey:'whey',eiweisspulver:'whey',proteinpulver:'proteinpulver',haferbrei:'haferbrei',porridge:'haferbrei',sprudel:'mineralwasser',coke:'cola',brause:'limonade',pute:'puten',truthahn:'puten',kichererbse:'kichererbsen',bohne:'bohnen',nuss:'nusse',cashew:'cashews',mandel:'mandeln',walnuss:'walnusse',beere:'beeren',erdbeere:'erdbeeren',ruhreier:'ruhrei',steak:'steak',schnitzel:'schnitzel',kakao:'kakao'};
 const dist=(a,b,m)=>{if(Math.abs(a.length-b.length)>m)return 9;let r=Array.from({length:b.length+1},(_,i)=>i);for(let i=1;i<=a.length;i++){let q=[i],lo=i;for(let j=1;j<=b.length;j++){q[j]=Math.min(r[j]+1,q[j-1]+1,r[j-1]+(a[i-1]===b[j-1]?0:1));lo=Math.min(lo,q[j]);}if(lo>m)return 9;r=q;}return r[b.length];};
 function scoreKey(key,terms){
@@ -1234,8 +1238,21 @@ function scoreKey(key,terms){
  return s-key.length*.15-(/ mit | in | im /.test(key)?7:0)+(/ (gekocht|gebraten|natur|frisch)$/.test(key)?4:/ (roh|trocken|pulver)$/.test(key)?-3:0);
 }
 const synOf=t=>SYN[t]||(t.length>4?SYN[Object.keys(SYN).find(k=>k.length>4&&dist(t,k,t.length>7?2:1)<=(t.length>7?2:1))]:null);
-const terms=q=>norm(q).split(' ').filter(Boolean).map(t=>{const s=synOf(t);return s&&s!==t?[t,...s.split(' ')]:[t];});
-window.mfitFoods={list:foods,cats,norm,
+/* "magertopfen", "mannerschnitten": a word no food knows is cut into two that exist */
+let voc=null;const known=w=>voc.has(w)||w in SYN;
+function split(q){
+ if(!voc){voc=new Set(['mager']);foods.forEach(f=>f.key.split(' ').forEach(w=>w.length>2&&voc.add(w)));}
+ return norm(q).split(' ').filter(Boolean).flatMap(t=>{if(t.length<7||known(t)||[...voc].some(w=>w.startsWith(t)))return [t];let b=null;for(let i=3;i<=t.length-3;i++){const x=t.slice(0,i),y=t.slice(i);for(const [p,q] of [[x,y],[x.replace(/(s|n)$/,''),y]])if(p.length>2&&known(p)&&(known(q)||q.length>4&&[...voc].some(w=>w.startsWith(q)))&&(!b||Math.min(p.length,q.length)>Math.min(b[0].length,b[1].length)))b=[p,q];}return b||[t];}).join(' ');
+}
+const terms=q=>split(q).split(' ').filter(Boolean).map(t=>{const s=synOf(t);return s&&s!==t?[t,...s.split(' ')]:[t];});
+/* the big groups people look for first: whole categories, plus single foods from others */
+const GROUPS={
+ 'Fleisch und Wurst':['🥩',['Geflügel','Rind & Kalb','Schwein & Wild','Wurst & Schinken'],['Cevapcici','Faschierte Laibchen','Gyros','Souvlaki','Minisalami Snack']],
+ 'Fisch und Meeresfrüchte':['🐟',['Fisch & Meeresfrüchte'],['Thunfischsalat','Lachs mit Gemüse','Fischcurry','Iglo Fischstäbchen','Iglo Schlemmerfilet Bordelaise']],
+ 'Tiefkühl':['🧊',['Tiefkühl'],['Beerenmischung tiefgekühlt','Blattspinat tiefgekühlt','Gemüsemischung tiefgekühlt','Wok-Gemüse tiefgekühlt','Fischstäbchen','Chicken Nuggets','Pommes aus dem Ofen']],
+ 'Fertiggerichte':['🍲',['Fertiggerichte'],['Lasagne Bolognese tiefgekühlt','Tortellini mit Käse gekocht','Tortellini mit Fleisch gekocht','Ravioli mit Spinat','Gnocchi','Schupfnudeln','Baked Beans','Falafel','Milchreis Becher','High Protein Milchreis','Germknödel tiefgekühlt']]};
+const group=n=>{const g=GROUPS[n];return g?[...g[1].map(c=>[c,foods.filter(f=>f.cat===c)]),['Passt auch dazu',g[2].map(x=>foods.find(f=>f.name===x)).filter(Boolean)]].filter(x=>x[1].length):[];};
+window.mfitFoods={list:foods,groups:Object.entries(GROUPS).map(([n,g])=>[n,g[0]]),group,cats,norm,syn:synOf,split,
  search(q,limit=40,extra=[]){const t=terms(q);if(!t.length)return [];const L=window.mfitLang?.()||'de',alt=f=>{if(L==='de')return 0;if(!f.tk||f.tl!==L){Object.defineProperty(f,'tk',{value:norm(window.mfitTr(f.name)),configurable:true});Object.defineProperty(f,'tl',{value:L,configurable:true});}return scoreKey(f.tk,t);};
   return [...extra,...foods].map(f=>{const s=Math.max(scoreKey(f.key||norm(f.name),t),alt(f));return [s>0?s+(f.boost||0):0,f];}).filter(x=>x[0]>0).sort((a,b)=>b[0]-a[0]).slice(0,limit).map(x=>x[1]);}};
 })();

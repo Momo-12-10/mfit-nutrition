@@ -1,6 +1,6 @@
 
-function saveGoals(){const kc=Math.round(Number($('goalKcal').value)),pr=Math.round(Number($('goalProtein').value));if(!(kc>=1200&&kc<=8000))return mfitSay('Bitte ein Tagesziel von 1200 bis 8000 kcal eintragen.');if(!(pr>=40&&pr<=300))return mfitSay('Bitte ein Protein-Ziel von 40 bis 300 g eintragen.');goals={kcal:kc,protein:pr};storage.set('mfit_goals',JSON.stringify(goals));render();alert('Ziele gespeichert.')}
-function copyShopping(){const txt=shopItems.filter(x=>!x.done).map(x=>'[ ] '+x.name+' – '+(x.qty||'1')+' · '+(shopEstimatedPrice(x)===null?'kein Richtpreis':shopEstimatedPrice(x).toFixed(2).replace('.',',')+' €')).join('\n');if(navigator.clipboard?.writeText){navigator.clipboard.writeText(txt).then(()=>alert('Einkaufsliste kopiert.')).catch(()=>alert(txt||'Noch nichts auf der Liste.'))}else alert(txt||'Noch nichts auf der Liste.')}
+function saveGoals(){const kc=Math.round(Number($('goalKcal').value)),pr=Math.round(Number($('goalProtein').value));if(!(kc>=1200&&kc<=8000))return mfitSay('Bitte ein Tagesziel von 1200 bis 8000 kcal eintragen.');if(!(pr>=40&&pr<=300))return mfitSay('Bitte ein Protein-Ziel von 40 bis 300 g eintragen.');goals={kcal:kc,protein:pr};storage.set('mfit_goals',JSON.stringify(goals));render();mfitSay('Ziele gespeichert.')}
+function copyShopping(){const txt=shopItems.filter(x=>!x.done).map(x=>'[ ] '+x.name+' – '+(x.qty||'1')+' · '+(shopEstimatedPrice(x)===null?'kein Richtpreis':shopEstimatedPrice(x).toFixed(2).replace('.',',')+' €')).join('\n');if(navigator.clipboard?.writeText){navigator.clipboard.writeText(txt).then(()=>mfitSay('Einkaufsliste kopiert.')).catch(()=>(txt?mfitTell(txt):mfitSay('Noch nichts auf der Liste.')))}else (txt?mfitTell(txt):mfitSay('Noch nichts auf der Liste.'))}
 let reminderCheckTimer=null;
 function getReminderSettings(){try{return Object.assign({waterEnabled:true,waterTime:'12:30',waterMin:750,mealEnabled:true,mealTime:'14:00',mealName:'Mittagessen'},JSON.parse(storage.get('mfit_reminder_settings')||'{}'))}catch(e){return {waterEnabled:true,waterTime:'12:30',waterMin:750,mealEnabled:true,mealTime:'14:00',mealName:'Mittagessen'}}}
 function loadReminderSettings(){const s=getReminderSettings();if(!$('reminderWaterEnabled'))return;$('reminderWaterEnabled').checked=!!s.waterEnabled;$('reminderWaterTime').value=s.waterTime;$('reminderWaterMin').value=s.waterMin;$('reminderMealEnabled').checked=!!s.mealEnabled;$('reminderMealTime').value=s.mealTime;$('reminderMealName').value=s.mealName;updateReminderStatus()}
@@ -66,7 +66,7 @@ async function enableReminder(){
   const permission=await Notification.requestPermission();
   if(permission!=='granted'){if(status)status.textContent='Mitteilungen nicht erlaubt. Bitte prüfe die Geräte-Einstellungen.';return;}
   if(status)status.textContent='Push wird eingerichtet …';
-  const registrationRequest=navigator.serviceWorker.register('./sw.js?v=294',{updateViaCache:'none'});
+  const registrationRequest=navigator.serviceWorker.register('./sw.js?v=295',{updateViaCache:'none'});
   await registrationRequest;
   const registration=await Promise.race([
    navigator.serviceWorker.ready,
@@ -88,13 +88,13 @@ let workoutLogs=(()=>{try{const v=JSON.parse(storage.get('mfit_workout_logs')||'
 let recoveryLogs=(()=>{try{const v=JSON.parse(storage.get('mfit_recovery_logs')||'[]');return Array.isArray(v)?v.filter(x=>x&&typeof x==='object'):[]}catch(e){return []}})();
 function addWorkout(){
  const exercise=$('workoutExercise').value.trim(),muscle=$('workoutMuscle').value,date=$('workoutDate').value||localDate(),sets=Number($('workoutSets').value),reps=Number($('workoutReps').value),weight=Number($('workoutWeight').value);
- if(!exercise||!Number.isFinite(sets)||sets<1||sets>20||!Number.isFinite(reps)||reps<1||reps>100||!Number.isFinite(weight)||weight<0||weight>1000){alert('Bitte Übung, Sätze, Wiederholungen und ein gültiges Gewicht eintragen.');return}
+ if(!exercise||!Number.isFinite(sets)||sets<1||sets>20||!Number.isFinite(reps)||reps<1||reps>100||!Number.isFinite(weight)||weight<0||weight>1000){mfitSay('Bitte Übung, Sätze, Wiederholungen und ein gültiges Gewicht eintragen.');return}
  workoutLogs.push({id:Date.now(),exercise,muscle,date,sets,reps,weight});workoutLogs=workoutLogs.slice(-4000);storage.set('mfit_workout_logs',JSON.stringify(workoutLogs));$('workoutExercise').value='';$('workoutStatus').textContent='Trainingseintrag gespeichert.';renderFitness();
 }
 
 const workoutTemplates={push:[['Bankdrücken','Brust'],['Schulterdrücken','Schultern'],['Seitheben','Schultern'],['Trizepsdrücken','Trizeps']],pull:[['Latzug','Rücken'],['Rudern','Rücken'],['Face Pulls','Schultern'],['Bizepscurls','Bizeps']],legs:[['Kniebeugen','Beine'],['Beinpresse','Beine'],['Beinbeuger','Beine'],['Wadenheben','Waden']],upper:[['Bankdrücken','Brust'],['Rudern','Rücken'],['Schulterdrücken','Schultern'],['Bizepscurls','Bizeps']]};
 function useWorkoutTemplate(key){const plan=workoutTemplates[key];if(!plan)return;const first=plan[0];$('workoutExercise').value=first[0];$('workoutMuscle').value=first[1];$('workoutSets').value=3;$('workoutReps').value=10;$('templateHint').textContent=plan.map((x,i)=>(i+1)+'. '+x[0]).join(' · ')+' — Übung für Übung eintragen.';$('workoutExercise').scrollIntoView({behavior:'smooth',block:'center'});}
-function removeWorkout(id){if(!confirm('Diesen Trainingseintrag wirklich löschen?'))return;workoutLogs=workoutLogs.filter(x=>Number(x.id)!==Number(id));storage.set('mfit_workout_logs',JSON.stringify(workoutLogs));renderFitness();}
+async function removeWorkout(id){if(!await mfitAsk('Diesen Trainingseintrag wirklich löschen?','Löschen',{danger:true}))return;workoutLogs=workoutLogs.filter(x=>Number(x.id)!==Number(id));storage.set('mfit_workout_logs',JSON.stringify(workoutLogs));renderFitness();}
 function renderFitness(){
  const now=localDate(),cutoff=new Date();cutoff.setDate(cutoff.getDate()-6);const since=localDate(cutoff),recent=workoutLogs.filter(x=>x.date>=since&&x.date<=now);
  if($('workoutCount'))$('workoutCount').textContent=String(workoutLogs.length);
@@ -110,7 +110,7 @@ function renderFitness(){
 }
 function saveRecovery(){
  const sleep=Number($('recoverySleep').value),soreness=Number($('recoverySoreness').value),energy=Number($('recoveryEnergy').value);
- if($('recoverySleep').value===''||!Number.isFinite(sleep)||sleep<0||sleep>24||!Number.isInteger(soreness)||soreness<1||soreness>10||!Number.isInteger(energy)||energy<1||energy>10){alert('Bitte Schlafstunden (0–24), Muskelkater und Energie (je 1–10) gültig eintragen.');return}
+ if($('recoverySleep').value===''||!Number.isFinite(sleep)||sleep<0||sleep>24||!Number.isInteger(soreness)||soreness<1||soreness>10||!Number.isInteger(energy)||energy<1||energy>10){mfitSay('Bitte Schlafstunden (0–24), Muskelkater und Energie (je 1–10) gültig eintragen.');return}
  const today=localDate(),entry={date:today,sleep,soreness,energy},i=recoveryLogs.findIndex(x=>x.date===today);if(i>=0)recoveryLogs[i]=entry;else recoveryLogs.push(entry);
  recoveryLogs=recoveryLogs.slice(-MFIT_KEEP);storage.set('mfit_recovery_logs',JSON.stringify(recoveryLogs));renderRecovery();
 }
@@ -125,7 +125,7 @@ document.querySelectorAll('.theme-swatch').forEach(b=>b.addEventListener('click'
 applyThemeColor(storage.get('mfit_theme_color')||defaultThemeColor,false);
 $('diet').addEventListener('change',renderRecipes);$('focus').addEventListener('change',renderRecipes);$('unit').addEventListener('change',recalculateNutrition);
 $('shoppingItems').innerHTML=['Skyr','Eier','Haferflocken','Reis','Linsen','Tofu','Hähnchenbrust','Brokkoli','Beeren','Bananen'].map(x=>`<label><input type="checkbox" value="${x}" style="width:auto;margin-right:8px">${x}</label>`).join('');
-renderPresets();render();renderSteps();renderWeightHistory();loadProfile();startSmartReminders();if($('workoutDate'))$('workoutDate').value=localDate();if(!storage.get('mfit_setup_done')&&!storage.get('mfit_profile'))$('setupOverlay').style.display='block';if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js?v=294',{updateViaCache:'none'}).then(reg=>{reg.update();if(localStorage.getItem('mfit_push_enabled')==='1')reg.pushManager.getSubscription().then(sub=>sub?new Promise(r=>setTimeout(r,3000)).then(()=>syncMfitPushSettings(sub)):null).catch(error=>console.warn('MFit Push-Abo konnte nicht aktualisiert werden:',error));}).catch(error=>console.warn('MFit Service Worker:',error)));
+renderPresets();render();renderSteps();renderWeightHistory();loadProfile();startSmartReminders();if($('workoutDate'))$('workoutDate').value=localDate();if(!storage.get('mfit_setup_done')&&!storage.get('mfit_profile'))$('setupOverlay').style.display='block';if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js?v=295',{updateViaCache:'none'}).then(reg=>{reg.update();if(localStorage.getItem('mfit_push_enabled')==='1')reg.pushManager.getSubscription().then(sub=>sub?new Promise(r=>setTimeout(r,3000)).then(()=>syncMfitPushSettings(sub)):null).catch(error=>console.warn('MFit Push-Abo konnte nicht aktualisiert werden:',error));}).catch(error=>console.warn('MFit Service Worker:',error)));
 
 /* v34 — Wochenplanung, Einkauf, Trainingsgenerator */
 const shopCatalogData=[
@@ -173,7 +173,7 @@ const weekMeals=[
 function persistShop(){storage.set('mfit_shop_items',JSON.stringify(shopItems));renderShopItems()}
 function addShopItem(name,qty){name=String(name||'').trim();if(!name)return;const found=shopItems.find(x=>x.name.toLowerCase()===name.toLowerCase()&&!x.done);if(found){found.qty=found.qty||qty||'1';}else shopItems.push({id:Date.now()+Math.random(),name,qty:qty||'1',done:false,store:'',price:''});persistShop()}
 function addCatalogShopItem(i){const x=shopCatalogData[i];if(x)addShopItem(x[0],x[2])}
-function addCustomShopItem(){const n=$('shopCustom').value.trim(),q=$('shopCustomQty').value.trim()||'1';if(!n)return alert('Bitte einen Produktnamen eingeben.');addShopItem(n,q);$('shopCustom').value='';$('shopCustomQty').value=''}
+function addCustomShopItem(){const n=$('shopCustom').value.trim(),q=$('shopCustomQty').value.trim()||'1';if(!n)return mfitSay('Bitte einen Produktnamen eingeben.');addShopItem(n,q);$('shopCustom').value='';$('shopCustomQty').value=''}
 function renderShopCatalog(){const q=($('shopSearch')?.value||'').toLowerCase();const el=$('shopCatalog');if(!el)return;const matches=shopCatalogData.map((x,i)=>({...{x,i}})).filter(o=>(window.mfitBoth||String)(o.x[0]+' · '+o.x[1]).toLowerCase().includes(q)).slice(0,16);el.innerHTML=matches.map(o=>'<button type="button" class="shop-product" onclick="addCatalogShopItem('+o.i+')"><span><b>'+esc(o.x[0])+'</b><small>'+esc(o.x[1])+'</small></span><span>＋</span></button>').join('')||'<p class="muted">Kein Treffer – füge das Produkt als eigenes Produkt hinzu.</p>'}
 const shopPriceData={
 'Skyr':[1.39,500,'g'],'Magerquark':[1.09,250,'g'],'Naturjoghurt':[1.19,500,'g'],'Milch':[1.39,1000,'ml'],'Hüttenkäse':[1.49,200,'g'],'Topfen':[1.49,250,'g'],'Käse light':[2.49,200,'g'],'Mozzarella':[0.99,125,'g'],'Eier':[2.79,10,'stk'],
@@ -210,7 +210,7 @@ function toggleShopItem(id,v){const x=shopItems.find(x=>String(x.id)===String(id
 function updateShopItem(id,k,v){const x=shopItems.find(x=>String(x.id)===String(id));if(x){x[k]=v;storage.set('mfit_shop_items',JSON.stringify(shopItems));renderShopItems()}}
 function removeShopItem(id){shopItems=shopItems.filter(x=>String(x.id)!==String(id));persistShop()}
 function clearCompletedShopItems(){shopItems=shopItems.filter(x=>!x.done);persistShop()}
-function copyShopping(){const txt=shopItems.filter(x=>!x.done).map(x=>'[ ] '+x.name+' – '+(x.qty||'1')+(x.store?' · '+x.store:'')+(x.price?' · '+x.price+' €':'')).join('\n');if(navigator.clipboard?.writeText){navigator.clipboard.writeText(txt).then(()=>alert('Einkaufsliste kopiert.')).catch(()=>alert(txt||'Noch nichts auf der Liste.'))}else alert(txt||'Noch nichts auf der Liste.')}
+function copyShopping(){const txt=shopItems.filter(x=>!x.done).map(x=>'[ ] '+x.name+' – '+(x.qty||'1')+(x.store?' · '+x.store:'')+(x.price?' · '+x.price+' €':'')).join('\n');if(navigator.clipboard?.writeText){navigator.clipboard.writeText(txt).then(()=>mfitSay('Einkaufsliste kopiert.')).catch(()=>(txt?mfitTell(txt):mfitSay('Noch nichts auf der Liste.')))}else (txt?mfitTell(txt):mfitSay('Noch nichts auf der Liste.'))}
 function mealRecipeCost(meal){
  return meal.ingredients.reduce((sum,[name,qty])=>{
   const price=shopEstimatedPrice({name,qty});
@@ -222,7 +222,7 @@ function generateMealWeek(){
  try{
   const f=$('mealPlanFocus')?.value||'balanced',n=Math.min(4,Math.max(2,Number($('mealPlanMeals')?.value)||3)),excluded=selectedMealExclusions();
   const custom=($('mealPlanAvoidCustom')?.value||'').toLowerCase().split(',').map(x=>x.trim()).filter(Boolean).flatMap(x=>{const d=String(window.mfitDe?.(x)??x).toLowerCase();return d===x?[x]:[x,d];});
-  let pool=weekMeals.filter(x=>Array.isArray(x.focus)&&(f==='cut'?x.focus.includes('protein')&&!x.focus.includes('energy'):x.focus.includes(f))&&mealAllowed(x,excluded,custom));
+  let pool=weekMeals.filter(x=>Array.isArray(x.focus)&&(f==='cut'?x.focus.includes('protein')&&!x.focus.includes('energy'):x.focus.includes(f))&&mealAllowed(x,excluded,custom)&&(window.mfitDiet?.mealOk(x)??true));
   if(!pool.length){if(output)output.innerHTML='<div class="notice">Mit diesen Ausschlüssen gibt es gerade keine passenden Gerichte. Entferne einzelne Ausschlüsse oder wähle einen anderen Schwerpunkt.</div>';if(addButton)addButton.disabled=true;mealWeekData=[];return;}
   const amount=Number($('mealBudgetAmount')?.value)||0,period=$('mealBudgetPeriod')?.value||'day';
   const cost=meal=>{try{return mealRecipeCost(meal)||0;}catch(e){return 0;}};
@@ -256,7 +256,7 @@ function renderMealWeek(){
  el.innerHTML='<div class="notice">Deine gespeicherten Tagesrichtwerte: '+(goals.kcal||'–')+' kcal und '+(goals.protein||'–')+' g Protein. Die Gerichte sind Vorschläge, keine exakt berechneten Nährwertpläne. Du kannst jederzeit neu generieren.</div>'+costSummary+warning+mealWeekData.map((day,d)=>'<div class="meal-day"><b>'+day.day+'</b><span class="meal-day-cost">'+dailyCosts[d].toFixed(2).replace('.',',')+' €</span>'+day.meals.map((meal,i)=>'<div class="meal-plan-item"><span class="pill">Mahlzeit '+(i+1)+'</span><strong>'+meal.name+'</strong><small>'+meal.ingredients.map(x=>x[0]+' ('+x[1]+')').join(' · ')+'</small></div>').join('')+'</div>').join('');
  $('addWeekShopBtn').disabled=!mealWeekData.length;
 }
-function addMealWeekToShopping(){if(!mealWeekData.length)return;const merged={};mealWeekData.forEach(d=>d.meals.forEach(m=>m.ingredients.forEach(([name,qty])=>{merged[name]=(merged[name]?merged[name]+' + ':'')+qty})));Object.entries(merged).forEach(([name,qty])=>addShopItem(name,qty));showTab('shop');$('mealWeek').scrollIntoView({behavior:'smooth',block:'start'});alert('Die Zutaten deiner 7-Tage-Woche wurden auf die Einkaufsliste gesetzt.')}
+function addMealWeekToShopping(){if(!mealWeekData.length)return;const merged={};mealWeekData.forEach(d=>d.meals.forEach(m=>m.ingredients.forEach(([name,qty])=>{merged[name]=(merged[name]?merged[name]+' + ':'')+qty})));Object.entries(merged).forEach(([name,qty])=>addShopItem(name,qty));showTab('shop');$('mealWeek').scrollIntoView({behavior:'smooth',block:'start'});mfitSay('Die Zutaten deiner 7-Tage-Woche wurden auf die Einkaufsliste gesetzt.')}
 
 /* v44 — zusätzliche Gerichte für mehr Abwechslung */
 weekMeals.push(
@@ -321,7 +321,7 @@ function loadGeneratedExercise(d,i){const x=generatedPlan[d-1]?.exercises[i];if(
 const recipeFatLevels={'Skyr-Beeren-Bowl':'low','Hähnchen-Reis-Bowl':'low','Linsen-Tofu-Pfanne':'medium','Hähnchen-Avocado-Wrap':'high','Protein-Pancakes':'medium','Lachs-Reis-Teller':'high'};recipes.forEach(r=>{r.fatLevel=recipeFatLevels[r.name]||'medium'});
 const baseRenderRecipes=renderRecipes;
 renderRecipes=function(){baseRenderRecipes();const f=$('focus').value;document.querySelectorAll('.recipe-card').forEach(card=>{const title=card.querySelector('.recipe-title')?.textContent;const b=document.createElement('button');b.className='secondary';b.style.width='100%';b.style.marginTop='12px';b.textContent='＋ Zutaten auf Einkaufsliste';b.onclick=()=>addRecipeIngredients(title);card.querySelector('.recipe-content')?.appendChild(b)})};
-function addRecipeIngredients(title){const r=weekMeals.find(x=>x.name===title)||weekMeals.find(x=>title.toLowerCase().includes(x.name.toLowerCase().split(' ')[0]));if(!r){alert('Für dieses Rezept sind noch keine Zutaten hinterlegt.');return}r.ingredients.forEach(x=>addShopItem(x[0],x[1]));alert('Zutaten hinzugefügt.');}
+function addRecipeIngredients(title){const r=weekMeals.find(x=>x.name===title)||weekMeals.find(x=>title.toLowerCase().includes(x.name.toLowerCase().split(' ')[0]));if(!r){mfitSay('Für dieses Rezept sind noch keine Zutaten hinterlegt.');return}r.ingredients.forEach(x=>addShopItem(x[0],x[1]));mfitSay('Zutaten hinzugefügt.');}
 const originalShowTab=showTab;
 showTab=function(t){originalShowTab(t);if(t==='shop'){renderShopCatalog();renderShopItems()}};
 document.querySelectorAll('#fitnessGoal option').forEach(o=>{});
@@ -453,7 +453,7 @@ renderShopCatalog();renderShopItems();
 })();
 
 async function clearMfitLocalData(){
- if(!confirm('Möchtest du wirklich alle lokalen MFit-Daten und Einstellungen auf diesem Gerät löschen? Auch die lokale Cloud-Anmeldung wird von diesem Gerät entfernt. Deine bereits gespeicherten Cloud-Daten in Supabase bleiben erhalten. Dieser Schritt kann nicht rückgängig gemacht werden. Erstelle vorher bei Bedarf ein Backup.'))return;
+ if(!await mfitAsk('Möchtest du wirklich alle lokalen MFit-Daten und Einstellungen auf diesem Gerät löschen? Auch die lokale Cloud-Anmeldung wird von diesem Gerät entfernt. Deine bereits gespeicherten Cloud-Daten in Supabase bleiben erhalten. Dieser Schritt kann nicht rückgängig gemacht werden. Erstelle vorher bei Bedarf ein Backup.','Alles löschen',{danger:true}))return;
  const status=document.getElementById('backupStatus')||document.getElementById('mfitDataToolsStatus');
  try{
   await disableMfitPush();
