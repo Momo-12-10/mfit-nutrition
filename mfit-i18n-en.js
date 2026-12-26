@@ -6091,5 +6091,14 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.en={
 "Passend zur Jahreszeit":"Matches the season",
 "Die Figur konnte nicht geladen werden. Prüfe dein Internet.":"The figure couldn't be loaded. Check your internet.",
 "Mann oder Frau":"Man or woman",
-"Unter „Meine Figur“ kannst du jetzt auch eine sportliche Frau wählen. Alle Übungen und Bilder passen sich an.":"Under “My figure” you can now also choose an athletic woman. All exercises and pictures change with her."
+"Unter „Meine Figur“ kannst du jetzt auch eine sportliche Frau wählen. Alle Übungen und Bilder passen sich an.":"Under “My figure” you can now also choose an athletic woman. All exercises and pictures change with her.",
+"Zwei Apps, ein Konto":"Two apps, one account",
+"MFit merkt jetzt selbst, wenn dein Konto und dein Handy nicht zusammenpassen, und fragt dich.":"MFit now notices by itself when your account and your phone don't match, and asks you.",
+"Angemeldet. Die Sicherung in deinem Konto ist fast leer. Öffne die App oder das Handy mit deinen alten Einträgen, dort fragt MFit dich nach dem Sichern.":"Signed in. The backup in your account is almost empty. Open the app or phone with your old entries; MFit will ask you to back up there.",
+"Deine Einträge sichern?":"Back up your entries?",
+"Auf diesem Handy sind viel mehr Einträge als in deinem Konto.":"This phone has many more entries than your account.",
+"Sichere sie jetzt. Danach meldest du dich in der anderen App an, und alles ist wieder da.":"Back them up now. Then sign in in the other app and everything is back.",
+"Mit „Einwilligen und sichern“ stimmst du zu, dass alle deine Einträge, auch Gesundheitsdaten, verschlüsselt in deinem Konto gespeichert werden.":"By tapping “Agree and back up” you consent to all your entries, including health data, being stored encrypted in your account.",
+"Einwilligen und sichern":"Agree and back up",
+"Jetzt nicht":"Not now"
 };

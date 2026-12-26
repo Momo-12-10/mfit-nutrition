@@ -6516,3 +6516,11 @@
 6516	The figure couldn't be loaded. Check your internet.
 6517	Man or woman	Mann oder Frau
 6518	Under “My figure” you can now also choose an athletic woman. All exercises and pictures change with her.
+6519	Two apps, one account	Zwei Apps, ein Konto
+6520	MFit now notices by itself when your account and your phone don't match, and asks you.
+6521	Signed in. The backup in your account is almost empty. Open the app or phone with your old entries; MFit will ask you to back up there.
+6522	Back up your entries?	Deine Einträge sichern?
+6523	This phone has many more entries than your account.
+6524	Back them up now. Then sign in in the other app and everything is back.
+6525	By tapping “Agree and back up” you consent to all your entries, including health data, being stored encrypted in your account.
+6526	Agree and back up	Einwilligen und sichern
