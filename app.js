@@ -105,7 +105,7 @@ function renderFitness(){
  const groups=['Brust','Rücken','Schultern','Bizeps','Trizeps','Beine','Gesäß','Bauch','Waden','Ganzkörper'];
  if($('muscleTracker'))$('muscleTracker').innerHTML=groups.map(g=>{const n=recent.filter(x=>x.muscle===g).reduce((a,x)=>a+(Number(x.sets)||0),0);return '<div class="item"><div class="row"><span>'+g+'</span><b>'+n+' Sätze</b></div><div class="progress"><span style="width:'+Math.min(100,n/20*100)+'%"></span></div></div>'}).join('');
 
- const wh=weightHistory.slice(-7);if($('weightProgress'))$('weightProgress').innerHTML=wh.length?'<div class="grid">'+wh.map(x=>'<div class="item"><div class="muted">'+esc(x.date)+'</div><b>'+Number(x.weight).toFixed(1)+' kg</b></div>').join('')+'</div>':'Noch keine Gewichtsdaten. Trage dein Gewicht im Profil ein.';
+ const wh=weightHistory.slice(-7);if($('weightProgress'))$('weightProgress').innerHTML=wh.length?'<div class="grid">'+wh.map(x=>'<div class="item"><div class="muted">'+esc(x.date)+'</div><b>'+mfitNum(x.weight)+' kg</b></div>').join('')+'</div>':'Noch keine Gewichtsdaten. Trage dein Gewicht im Profil ein.';
  renderRecovery();window.mfitRenderProgressDashboard?.();
 }
 function saveRecovery(){
@@ -116,8 +116,8 @@ function saveRecovery(){
 }
 function renderRecovery(){
  const latest=recoveryLogs.slice().sort((a,b)=>b.date.localeCompare(a.date))[0];
- if($('recoverySummary'))$('recoverySummary').textContent=latest?'Letzter Check-in ('+latest.date+'): '+latest.sleep+' Std. Schlaf · Muskelkater '+latest.soreness+'/10 · Energie '+latest.energy+'/10. Höre auf deinen Körper und passe die Belastung bei Bedarf an.':'Noch keine Erholungsdaten eingetragen.';
- if($('recoveryHistory'))$('recoveryHistory').innerHTML=recoveryLogs.slice(-7).reverse().map(x=>'<div class="item row"><span>'+esc(x.date)+' · '+x.sleep+' Std. Schlaf</span><span>Muskelkater '+x.soreness+'/10 · Energie '+x.energy+'/10</span></div>').join('');
+ if($('recoverySummary'))$('recoverySummary').textContent=latest?'Letzter Check-in ('+latest.date+'): '+mfitNum(latest.sleep)+' Std. Schlaf · Muskelkater '+latest.soreness+'/10 · Energie '+latest.energy+'/10. Höre auf deinen Körper und passe die Belastung bei Bedarf an.':'Noch keine Erholungsdaten eingetragen.';
+ if($('recoveryHistory'))$('recoveryHistory').innerHTML=recoveryLogs.slice(-7).reverse().map(x=>'<div class="item row"><span>'+esc(x.date)+' · '+mfitNum(x.sleep)+' Std. Schlaf</span><span>Muskelkater '+x.soreness+'/10 · Energie '+x.energy+'/10</span></div>').join('');
 }
 
 if($('themeColorPicker'))$('themeColorPicker').addEventListener('input',e=>applyThemeColor(e.target.value));
