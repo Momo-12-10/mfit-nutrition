@@ -16,10 +16,10 @@ function ten(){
  const show=()=>{b.querySelector('.f-chips').innerHTML=Object.keys(NAME).map(x=>'<button type="button" data-k="'+x+'" aria-pressed="'+(x===k)+'">'+NAME[x]+'</button>').join('');b.querySelector('.kt-l').innerHTML=l.length?l.map(x=>'<div>'+mfitThumb(x[0])+'<b>'+x[0]+'</b></div>').join(''):'<p class="m2-empty">Heute ist Pause besser für dich.</p>';b.querySelector('[data-go]').disabled=!l.length;};show();
  b.addEventListener('click',e=>{const d=e.target.closest('button')?.dataset;if(!d)return;if(d.k){k=d.k;l=choose(k);show();}else if('mix' in d){l=choose(k);show();}else if('go' in d){if(window.mfitSession?.active()||window.mfitCircuit.active())return toast('Es läuft bereits ein Training.');const g=l;closeSheet();window.mfitCircuit.quick({title:'10 Minuten: '+NAME[k],work:40,rest:20,n:Math.round(10/g.length),ex:g.map(x=>({name:x[0],muscle:x[1],reps:10}))});}});
 }
-const tenButton=k=>k===todayKey()&&!trained().has(k)&&!window.mfitSession?.active()?'<button type="button" class="secondary m2-block kt-b" data-keep="ten"><span aria-hidden="true">⏱️</span> Keine Zeit? Nur 10 Minuten</button>':'';
+const tenButton=k=>k===todayKey()&&!trained().has(k)&&!window.mfitSession?.active()?'<button type="button" class="secondary m2-block kt-b" data-keep="ten"><span aria-hidden="true">'+mfitSym('⏱️')+'</span> Keine Zeit? Nur 10 Minuten</button>':'';
 
 /* ---------- joker ---------- */
-function jokerSheet(){const s=U.streak(true);sheet('Dein Joker','<div class="kj"><span aria-hidden="true">🛡️</span><p><b>'+s.n+(s.n===1?' Tag':' Tage')+' in Folge</b></p></div><p>Vergisst du einen Tag, rettet der Joker deine Serie. Das klappt einmal pro Woche und nie zweimal hintereinander.</p><p class="kj-s '+(s.week?'off':'on')+'">'+(s.week?'Diese Woche schon benutzt. Am Montag bekommst du einen neuen.':'Dein Joker für diese Woche ist bereit.')+'</p><p class="m2-fine">Für die Serie zählt jeder Tag mit einem Eintrag. Ein Ruhetag vom Training schadet ihr nicht.</p>');}
+function jokerSheet(){const s=U.streak(true);sheet('Dein Joker','<div class="kj"><span aria-hidden="true">'+mfitSym('🛡️')+'</span><p><b>'+s.n+(s.n===1?' Tag':' Tage')+' in Folge</b></p></div><p>Vergisst du einen Tag, rettet der Joker deine Serie. Das klappt einmal pro Woche und nie zweimal hintereinander.</p><p class="kj-s '+(s.week?'off':'on')+'">'+(s.week?'Diese Woche schon benutzt. Am Montag bekommst du einen neuen.':'Dein Joker für diese Woche ist bereit.')+'</p><p class="m2-fine">Für die Serie zählt jeder Tag mit einem Eintrag. Ein Ruhetag vom Training schadet ihr nicht.</p>');}
 
 /* ---------- move a missed session ---------- */
 const sh=()=>{const s=obj('mfit_shift_v264');return s.w===weekStart(todayKey())?s:{}},moved=k=>{const s=obj('mfit_shift_v264');return s.w===weekStart(k)&&s.m&&Number.isInteger(s.m[k])?s.m[k]:null;};
@@ -38,15 +38,15 @@ function proposal(){
 }
 function shiftCard(){
  if(backCard()||sh().no)return '';const p=proposal();if(!p)return '';
- return '<section class="m2-block-card lw-card"><i aria-hidden="true">🔁</i><span><b>'+(p.miss===1?'Ein Training ist ausgefallen':p.miss+' Trainings sind ausgefallen')+'</b><small>Kein Problem. So passt es noch in diese Woche:</small></span><ul class="ks-l">'+p.l.map(x=>'<li><b>'+(x[0]===todayKey()?'Heute':wd(x[0]))+'</b><span>'+esc(x[1])+'</span></li>').join('')+'</ul><div><button type="button" data-keep="shift">Verschieben</button><button type="button" class="secondary" data-keep="noshift">So lassen</button></div></section>';
+ return '<section class="m2-block-card lw-card"><i aria-hidden="true">'+mfitSym('🔁')+'</i><span><b>'+(p.miss===1?'Ein Training ist ausgefallen':p.miss+' Trainings sind ausgefallen')+'</b><small>Kein Problem. So passt es noch in diese Woche:</small></span><ul class="ks-l">'+p.l.map(x=>'<li><b>'+(x[0]===todayKey()?'Heute':wd(x[0]))+'</b><span>'+esc(x[1])+'</span></li>').join('')+'</ul><div><button type="button" data-keep="shift">Verschieben</button><button type="button" class="secondary" data-keep="noshift">So lassen</button></div></section>';
 }
 /* ---------- gentle restart ---------- */
 const LEN=9,bk=()=>obj('mfit_back_v264'),backOn=()=>{const d=bk().d;return !!d&&between(d,todayKey())>=0&&between(d,todayKey())<LEN;};
 const gap=()=>{const l=[...trained()].filter(d=>d<=todayKey()).sort();return l.length<3?null:{last:l.at(-1),n:between(l.at(-1),todayKey())};};
 function backCard(){
- if(backOn()){const n=LEN-between(bk().d,todayKey());return '<section class="m2-block-card lw-card on"><i aria-hidden="true">🌱</i><span><b>Sanfter Einstieg</b><small>'+(n===1?'Noch heute':'Noch '+n+' Tage')+' mit weniger Sätzen und Gewicht.</small></span><button type="button" class="m2-link" data-keep="backoff">Beenden</button></section>';}
+ if(backOn()){const n=LEN-between(bk().d,todayKey());return '<section class="m2-block-card lw-card on"><i aria-hidden="true">'+mfitSym('🌱')+'</i><span><b>Sanfter Einstieg</b><small>'+(n===1?'Noch heute':'Noch '+n+' Tage')+' mit weniger Sätzen und Gewicht.</small></span><button type="button" class="m2-link" data-keep="backoff">Beenden</button></section>';}
  const g=gap();if(!g||g.n<10||bk().no===g.last)return '';
- return '<section class="m2-block-card lw-card"><i aria-hidden="true">👋</i><span><b>Schön, dass du wieder da bist!</b><small>Deine Pause war '+g.n+' Tage lang. Fang leichter an, dann geht es schnell wieder bergauf. Nach Fieber warte, bis du ein paar Tage gesund bist.</small></span><div><button type="button" data-keep="back">Sanft starten</button><button type="button" class="secondary" data-keep="noback">Normal weiter</button></div></section>';
+ return '<section class="m2-block-card lw-card"><i aria-hidden="true">'+mfitSym('💚')+'</i><span><b>Schön, dass du wieder da bist!</b><small>Deine Pause war '+g.n+' Tage lang. Fang leichter an, dann geht es schnell wieder bergauf. Nach Fieber warte, bis du ein paar Tage gesund bist.</small></span><div><button type="button" data-keep="back">Sanft starten</button><button type="button" class="secondary" data-keep="noback">Normal weiter</button></div></section>';
 }
 const softer=ex=>{if(backOn())ex.forEach(e=>e.sets.forEach(x=>{const k=parseFloat(x.kg);if(k>0)x.kg=String(Math.max(.5,Math.round(k*.85*2)/2));}));return ex;};
 

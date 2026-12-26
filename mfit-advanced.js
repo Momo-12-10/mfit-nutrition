@@ -95,7 +95,7 @@
  }
  window.mfitSaveQuickMeal=function(){
   const name=$('mfitQuickMealName')?.value.trim(),food=$('foodName')?.value.trim(),amount=Number($('amount')?.value);
-  if(!name||!food||!amount){alert('Bitte zuerst Lebensmittel, Menge und einen Namen im Tracking-Bereich eintragen.');return;}
+  if(!name||!food||!amount){mfitSay('Bitte zuerst Lebensmittel, Menge und einen Namen im Tracking-Bereich eintragen.');return;}
   const m={name,food,amount,unit:$('unit').value,meal:$('meal').value,kcal:Number($('kcal').value)||0,protein:Number($('protein').value)||0,carbs:Number($('carbs').value)||0,fat:Number($('fat').value)||0,fiber:Number($('fiber').value)||0,sugar:Number($('sugar').value)||0,addedSugar:Number($('addedSugar').value)||0,drink:Number($('drink').value)||0};
   quickMeals=quickMeals.filter(x=>x.name.toLowerCase()!==name.toLowerCase());quickMeals.unshift(m);quickMeals=quickMeals.slice(0,20);write('mfit_quick_meals_v104',quickMeals);$('mfitQuickMealName').value='';renderQuickMeals();$('mfitQuickMealList').insertAdjacentHTML('afterbegin','<p class="mfit-analytics-note">Favorit auf diesem Gerät gespeichert.</p>');
  };
