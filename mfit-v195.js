@@ -48,6 +48,8 @@ function ensureLabel(el){
  label.textContent=el.getAttribute('aria-label')||el.getAttribute('placeholder')||el.getAttribute('title')||id.replace(/^mfit195-field-/,'Feld ').replace(/([A-Z])/g,' $1').replace(/[-_]/g,' ').trim();
  el.before(label);
 }
+/* hearts, tiles, filters, tabs and small row buttons are never the main button of a card, even when they come first */
+const NOT_MAIN='.favorite-button,.shop-product,.anatomy-filter-chip,.anatomy-sub-chip,.smallbtn,[data-history-mode]';
 function normalizeCardActions(root){
  const cards=[];
  const nearest=root.closest?.('.card,.mfit193-merged-card');if(nearest)cards.push(nearest);
@@ -59,9 +61,10 @@ function normalizeCardActions(root){
    !btn.matches('.mfit-card-collapse-toggle,.mfit193-merged-toggle,.theme-swatch,.mfit-collapse-menu-toggle,[data-action-role="toggle"],[data-action-role="icon"]')&&
    !btn.classList.contains('danger')
   );
-  const primary=buttons.find(btn=>!btn.classList.contains('secondary')&&!btn.classList.contains('mfit195-secondary-action'));
-  if(!primary)return;
-  primary.classList.add('mfit195-primary-action');
+  const first=buttons.find(btn=>!btn.classList.contains('secondary'));
+  const primary=first?.matches(NOT_MAIN)?null:buttons.find(btn=>!btn.classList.contains('secondary')&&!btn.classList.contains('mfit195-secondary-action'));
+  if(!first)return;
+  primary?.classList.add('mfit195-primary-action');
   buttons.forEach(btn=>{if(btn!==primary&&!btn.classList.contains('secondary'))btn.classList.add('mfit195-secondary-action');});
  });
 }
