@@ -13,7 +13,7 @@ const weigh=async(p,v)=>{await p.evaluate(()=>mfitUI.act('weight'));await p.fill
 const want=(p,w,goal='maintain')=>p.evaluate(([w,g,P])=>{const r=calcTargets(P.age,P.sex,P.height,w,P.activity,g,0,0);return {kcal:r.kcal,protein:r.protein};},[w,goal,P]);
 /* worked out by MFit: follows, says so, and the page shows it */
 let p=await open({mfit_profile:J(P),mfit_goals:J({kcal:2750,protein:160})});const old=await want(p,80);assert.deepEqual(old,{kcal:2750,protein:160});
-await weigh(p,90);const neu=await want(p,90);assert.notDeepEqual(neu,old);let s=await st(p);assert.deepEqual([s.g,s.s,s.p,s.f],[neu,neu,90,[neu.kcal,neu.protein,90]]);assert.match(await toast(p),/Dein neues Tagesziel/);assert.match(await p.textContent('.m2-energy'),new RegExp(String(neu.kcal).replace(/(\d)(\d{3})$/,'$1\\D?$2')));
+await weigh(p,90);const neu=await want(p,90);assert.notDeepEqual(neu,old);let s=await st(p);assert.deepEqual([s.g,s.s,s.p,s.f],[neu,neu,90,[neu.kcal,neu.protein,90]]);assert.match(await toast(p),/Dein neues Tagesziel/);/* drawn in the next frame */await p.waitForFunction(k=>document.querySelector('.m2-energy').textContent.replace(/\D/g,'').includes(k),String(neu.kcal));
 /* the button keeps the old goals, and they stay from then on */
 await p.click('#m2Toast button');s=await st(p);assert.deepEqual([s.g,s.p],[old,90]);await weigh(p,95);s=await st(p);assert.deepEqual([s.g,s.p],[old,95]);assert.match(await toast(p),/eigenen Tagesziele bleiben/);await p.reload();await p.waitForSelector('.m2-hello');assert.deepEqual((await st(p)).g,old);await p.context().close();
 /* set by hand: stays; only one of both by hand: the other follows */
