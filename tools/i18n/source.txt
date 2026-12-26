@@ -6852,3 +6852,8 @@
 6853	Change goal and learn more
 6854	This is a guide based on your entries, not a medical statement.
 6855	Ćevapčići	Cevapcici
+6856	Meat and sausage	Fleisch und Wurst
+6857	Fish and seafood	Fisch und Meeresfrüchte
+6858	Ready meals	Fertiggerichte
+6859	Also fits here	Passt auch dazu
+6860	Your brand is missing? Scan the barcode and MFit will know it.

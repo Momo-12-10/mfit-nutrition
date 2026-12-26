@@ -6437,5 +6437,10 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.ru={
 "Du musst nicht alles heute schaffen. Steigere dich langsam und trink genug dazu.":"Не нужно успеть всё сегодня. Увеличивай постепенно и пей достаточно.",
 "Ziel ändern und mehr erfahren":"Изменить цель и узнать больше",
 "Das ist ein Richtwert aus deinen Einträgen, keine medizinische Aussage.":"Это ориентир по твоим записям, а не медицинское заключение.",
-"Cevapcici":"Чевапчичи"
+"Cevapcici":"Чевапчичи",
+"Fleisch und Wurst":"Мясо и колбаса",
+"Fisch und Meeresfrüchte":"Рыба и морепродукты",
+"Fertiggerichte":"Готовые блюда",
+"Passt auch dazu":"Тоже сюда подходит",
+"Deine Marke ist nicht dabei? Scanne den Barcode, dann kennt MFit sie.":"Нет твоей марки? Отсканируй штрихкод, и MFit её запомнит."
 };

@@ -1158,7 +1158,7 @@ Starbucks Caffè Latte|54|3.5|5|2.2|0|5|355|Tall
 Bubble Tea Milchtee|75|0.7|15.5|1.2|0|11|500|Becher
 Churros mit Zucker|390|5|48|20|2|13|60|Portion
 Donut mit Schokoglasur|420|5.5|50|22|2|23|60|Stück
-#Tiefkühl & Fertiggerichte
+#Tiefkühl
 Dr. Oetker Ristorante Mozzarella|253|10|24|12.5|1.7|3|335|Pizza
 Dr. Oetker Ristorante Salami|274|10|25|14.5|1.8|3|320|Pizza
 Dr. Oetker Ristorante Prosciutto|226|9.8|25|9.3|1.6|3|330|Pizza
@@ -1177,16 +1177,17 @@ Lasagne Bolognese tiefgekühlt|140|7|12.5|6.8|1.2|3|400|Packung
 Kroketten tiefgekühlt|190|3|24|8.5|2.5|0.7|150|Portion
 Potato Wedges tiefgekühlt|155|2.5|23|5.5|3|0.5|150|Portion
 Frühlingsrollen tiefgekühlt|195|5|24|8.5|2|3|50|Stück
+Germknödel tiefgekühlt|285|7|50|6|2|15|150|Stück
+Marillenknödel tiefgekühlt|190|4.5|34|3.5|1.5|11|70|Stück
+Apfelstrudel tiefgekühlt|230|3|33|9.5|2|15|150|Stück
+Topfenstrudel tiefgekühlt|245|7|30|10.5|1|14|150|Stück
+#Fertiggerichte
 Ravioli in Tomatensauce Dose|82|3|13.5|1.7|1|3|400|Portion
 Maggi 5 Minuten Terrine Spaghetti|95|2.8|16|2.1|1|3|305|Becher
 Knorr Spaghetteria Carbonara|120|4|18|3.5|0.8|2|300|Portion
 Yum Yum Instantnudeln zubereitet|75|1.6|10|3.2|0.5|0.5|360|Packung
 Cup Noodles zubereitet|85|2|11|3.5|0.7|0.8|320|Becher
-Germknödel tiefgekühlt|285|7|50|6|2|15|150|Stück
-Marillenknödel tiefgekühlt|190|4.5|34|3.5|1.5|11|70|Stück
 Kaiserschmarrn fertig|240|7|35|7.5|1.2|14|250|Portion
-Apfelstrudel tiefgekühlt|230|3|33|9.5|2|15|150|Stück
-Topfenstrudel tiefgekühlt|245|7|30|10.5|1|14|150|Stück
 Käsespätzle fertig|195|8|21|8.5|1.2|1.5|350|Portion
 #Limo & Energy
 Coca-Cola|42|0|10.6|0|0|10.6|330|Dose
@@ -1244,7 +1245,14 @@ function split(q){
  return norm(q).split(' ').filter(Boolean).flatMap(t=>{if(t.length<7||known(t)||[...voc].some(w=>w.startsWith(t)))return [t];let b=null;for(let i=3;i<=t.length-3;i++){const x=t.slice(0,i),y=t.slice(i);for(const [p,q] of [[x,y],[x.replace(/(s|n)$/,''),y]])if(p.length>2&&known(p)&&(known(q)||q.length>4&&[...voc].some(w=>w.startsWith(q)))&&(!b||Math.min(p.length,q.length)>Math.min(b[0].length,b[1].length)))b=[p,q];}return b||[t];}).join(' ');
 }
 const terms=q=>split(q).split(' ').filter(Boolean).map(t=>{const s=synOf(t);return s&&s!==t?[t,...s.split(' ')]:[t];});
-window.mfitFoods={list:foods,cats,norm,syn:synOf,split,
+/* the big groups people look for first: whole categories, plus single foods from others */
+const GROUPS={
+ 'Fleisch und Wurst':['🥩',['Geflügel','Rind & Kalb','Schwein & Wild','Wurst & Schinken'],['Cevapcici','Faschierte Laibchen','Gyros','Souvlaki','Minisalami Snack']],
+ 'Fisch und Meeresfrüchte':['🐟',['Fisch & Meeresfrüchte'],['Thunfischsalat','Lachs mit Gemüse','Fischcurry','Iglo Fischstäbchen','Iglo Schlemmerfilet Bordelaise']],
+ 'Tiefkühl':['🧊',['Tiefkühl'],['Beerenmischung tiefgekühlt','Blattspinat tiefgekühlt','Gemüsemischung tiefgekühlt','Wok-Gemüse tiefgekühlt','Fischstäbchen','Chicken Nuggets','Pommes aus dem Ofen']],
+ 'Fertiggerichte':['🍲',['Fertiggerichte'],['Lasagne Bolognese tiefgekühlt','Tortellini mit Käse gekocht','Tortellini mit Fleisch gekocht','Ravioli mit Spinat','Gnocchi','Schupfnudeln','Baked Beans','Falafel','Milchreis Becher','High Protein Milchreis','Germknödel tiefgekühlt']]};
+const group=n=>{const g=GROUPS[n];return g?[...g[1].map(c=>[c,foods.filter(f=>f.cat===c)]),['Passt auch dazu',g[2].map(x=>foods.find(f=>f.name===x)).filter(Boolean)]].filter(x=>x[1].length):[];};
+window.mfitFoods={list:foods,groups:Object.entries(GROUPS).map(([n,g])=>[n,g[0]]),group,cats,norm,syn:synOf,split,
  search(q,limit=40,extra=[]){const t=terms(q);if(!t.length)return [];const L=window.mfitLang?.()||'de',alt=f=>{if(L==='de')return 0;if(!f.tk||f.tl!==L){Object.defineProperty(f,'tk',{value:norm(window.mfitTr(f.name)),configurable:true});Object.defineProperty(f,'tl',{value:L,configurable:true});}return scoreKey(f.tk,t);};
   return [...extra,...foods].map(f=>{const s=Math.max(scoreKey(f.key||norm(f.name),t),alt(f));return [s>0?s+(f.boost||0):0,f];}).filter(x=>x[0]>0).sort((a,b)=>b[0]-a[0]).slice(0,limit).map(x=>x[1]);}};
 })();

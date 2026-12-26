@@ -327,3 +327,8 @@
 6853	Cambiar objetivo y saber más
 6854	Es un valor orientativo según tus registros, no una valoración médica.
 6855	Ćevapčići
+6856	Carne y embutidos
+6857	Pescado y marisco
+6858	Platos preparados
+6859	También encaja aquí
+6860	¿Falta tu marca? Escanea el código y MFit la conocerá.

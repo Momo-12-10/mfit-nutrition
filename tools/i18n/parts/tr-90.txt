@@ -327,3 +327,8 @@
 6853	Hedefi değiştir ve daha fazlasını öğren
 6854	Bu, kayıtlarına dayalı bir kılavuz değerdir, tıbbi bir değerlendirme değildir.
 6855	Ćevapčići
+6856	Et ve şarküteri
+6857	Balık ve deniz ürünleri
+6858	Hazır yemekler
+6859	Buraya da uyar
+6860	Markan yok mu? Barkodu tara, MFit onu tanısın.

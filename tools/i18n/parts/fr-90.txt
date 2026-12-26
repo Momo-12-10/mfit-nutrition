@@ -327,3 +327,8 @@
 6853	Modifier l’objectif et en savoir plus
 6854	C’est un repère d’après tes entrées, pas un avis médical.
 6855	Ćevapčići
+6856	Viande et charcuterie
+6857	Poisson et fruits de mer
+6858	Plats préparés
+6859	Va aussi ici
+6860	Ta marque n’y est pas ? Scanne le code-barres et MFit la connaîtra.

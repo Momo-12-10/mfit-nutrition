@@ -132,3 +132,5 @@ main button.av-l,.m2-sheet button.av-l{display:flex;align-items:center;justify-c
 .m2-sheet .av-n{margin:22px 0 0;padding:12px 14px;border-radius:14px;background:var(--surface2);color:var(--text)}.f-av{margin:4px 0 0;color:var(--accent-text,var(--accent));font-size:15px}
 /* what is missing */
 .kf-two .nu-b{grid-column:1/-1}.nu .fi-t{margin-top:8px}.m2-sheet .nu h3{margin:26px 0 6px}.m2-sheet .nu h3:first-child{margin-top:4px}.nu .fi-t+p{margin:14px 0 6px}.nu-g{flex:none;font-style:normal;font-weight:700;white-space:nowrap}
+/* big food groups */
+.f-gr{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:18px 0 4px}.m2-sheet .f-gr button{display:flex;align-items:center;justify-content:flex-start;gap:10px;min-height:60px;height:auto;margin:0;padding:10px 12px;background:var(--surface2);color:var(--text);text-align:left;font-size:15px;line-height:1.25;border-radius:var(--r)}.f-gr i{font:normal 24px/1 sans-serif;flex:none}.f-gr span{min-width:0;overflow-wrap:anywhere}@media(max-width:360px){.m2-sheet .f-gr button{gap:8px;padding:10px;font-size:14px}.f-gr i{font-size:20px}}.f-gh{margin:10px 0 0;font:700 24px/1.2 var(--display)}
