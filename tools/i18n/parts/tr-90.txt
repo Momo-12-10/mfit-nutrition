@@ -217,3 +217,63 @@
 6743	Lütfen miktarı ve besin değerlerini kontrol et. Eksi veya aşırı yüksek değerler olmaz.
 6744	Lütfen 1200 ile 8000 kcal arasında bir günlük hedef gir.
 6745	Lütfen 40 ile 300 g arasında bir protein hedefi gir.
+6746	Kendi ürünüm
+6747	Ürünlerim
+6748	Kendi ürününü ekle
+6749	Kendi ürününü sil
+6750	Kendin eklediğin veya düzelttiğin ürünler burada durur.
+6751	Listede uygun bir şey yok. İnternette ara veya kendin ekle.
+6752	Değerleri değiştir
+6753	½ paket
+6754	1 paket ({} g)
+6755	1 paket ({} ml)
+6756	Ürün ara
+6757	Bağlantı yok
+6758	Ürün ekle
+6759	Başka barkod tara
+6760	Barkodu yaz
+6761	Numarayı yaz
+6762	Barkodun altındaki numara
+6763	Marka (isteğe bağlı)
+6764	Barkod (isteğe bağlı)
+6765	Paket içeriği (isteğe bağlı)
+6766	Paketteki besin değerleri
+6767	100 g başına
+6768	100 ml başına
+6769	Şeker (g)
+6770	Kaydet ve devam et
+6771	Ürünü değiştir
+6772	Ürün kaydedildi
+6773	Bir kez ekle. Bir sonraki taramada hemen çıkar.
+6774	Bu ürün telefonunda yok ve internet araması şu anda yanıt vermiyor.
+6775	“Hiçbir şey gönderme” açık. Bu yüzden MFit yalnızca telefonunda arar ve bu ürün orada yok.
+6776	Bu ürünün bazı bilgileri eksik. Paketten tamamla.
+6777	Kamera şu anda çalışmıyor. Telefon ayarlarından izin ver veya numarayı yaz.
+6778	Numara 8 ile 14 haneli olur.
+6779	Bir rakam yanlış. Paketle karşılaştır.
+6780	100 g başına kaloriyi gir, en fazla 900.
+6781	100 ml başına kaloriyi gir, en fazla 900.
+6782	Besin değerleri birbirini tutmuyor. Paketle karşılaştır.
+6783	İçeriği g veya ml olarak gir.
+6784	Definasyon (yağ yakma)
+6785	İhtiyacın
+6786	Beslenmende değişenler
+6787	Günlük hedef, karbonhidrat ve yağ buna göre ayarlanır
+6788	Fikirler, tarifler ve haftalık plan önce definasyona uyanları gösterir
+6789	Kaydederken bugün için ne kaldığını görürsün
+6790	Temiz kas yapımına geç
+6791	Definasyona geç
+6792	Yavaşça yağ yak, günde 300 kcal daha az
+6793	İhtiyacından {} kcal az
+6794	Bununla bugün hedefini aşıyorsun. Bir gün sorun değil.
+6795	Bundan sonra bugün {} kcal ve {} g protein kalır.
+6796	Bundan sonra bugün {} kcal kalır.
+6797	Definasyon ancak 18 yaşından itibaren mümkün. MFit tam ihtiyacını kullanır.
+6798	Zaten incesin. MFit tam ihtiyacını kullanır.
+6799	Definasyonun için iyi
+6800	Tok tutar, kalorisi az
+6801	Önce bol proteinli ve uzun süre tok tutanlar gelir. Bu, definasyonuna uyar.
+6802	Definasyon artık ayrı bir bölüm
+6803	Günde 300 kcal daha az. Yemek, fikirler, tarifler ve haftalık plan buna uyar.
+6804	Daha hızlı barkod tarama
+6805	Tara, miktarı seç, bitti. Bilinmeyen ürünü bir kez ekle, sonra MFit onu tanır.

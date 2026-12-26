@@ -118,7 +118,6 @@
 118	Your shopping list	Deine Einkaufsliste
 119	Add products, set quantities and plan your shopping. The list stays on this device.
 120	Search or select a product
-121	Custom product	Eigenes Produkt
 122	Quantity	Menge
 123	+ Add your own product	+ Eigenes Produkt hinzufügen
 124	My list	Meine Liste
@@ -6743,3 +6742,63 @@
 6743	Please check the amount and nutrition values. Negative or extremely high values aren’t possible.
 6744	Please enter a daily goal from 1200 to 8000 kcal.
 6745	Please enter a protein goal from 40 to 300 g.
+6746	My product	Eigenes Produkt
+6747	My products	Eigene Produkte
+6748	Add my own product	Eigenes Produkt anlegen
+6749	Delete my product	Eigenes Produkt löschen
+6750	Products you add or correct yourself show up here.
+6751	Nothing in the list fits. Search online or add it yourself.
+6752	Edit values	Werte ändern
+6753	½ pack	½ Packung
+6754	1 pack ({} g)	1 Packung ({} g)
+6755	1 pack ({} ml)	1 Packung ({} ml)
+6756	Find product	Produkt suchen
+6757	No connection	Keine Verbindung
+6758	Add product	Produkt anlegen
+6759	Scan another barcode	Anderen Barcode scannen
+6760	Type in the barcode	Barcode eintippen
+6761	Type the number	Nummer eintippen
+6762	Number below the barcode	Nummer unter dem Strichcode
+6763	Brand (optional)	Marke (optional)
+6764	Barcode (optional)
+6765	Pack contents (optional)	Inhalt der Packung (optional)
+6766	Nutrition facts from the pack
+6767	Per 100 g	Je 100 g
+6768	Per 100 ml	Je 100 ml
+6769	Sugar (g)	Zucker (g)
+6770	Save and continue	Speichern und weiter
+6771	Edit product	Produkt ändern
+6772	Product saved	Produkt gespeichert
+6773	Add it once. It will be there right away on your next scan.
+6774	This product is not on your phone, and the online search is not responding right now.
+6775	“Send nothing” is on. MFit therefore only searches your phone, and this product is not there.
+6776	Some details are missing for this product. Add them from the pack.
+6777	The camera is not working right now. Allow it in your phone settings or type in the number.
+6778	The number has 8 to 14 digits.
+6779	One digit is wrong. Compare it with the pack.
+6780	Please enter the calories per 100 g, 900 at most.
+6781	Please enter the calories per 100 ml, 900 at most.
+6782	The nutrition facts do not add up. Please compare them with the pack.
+6783	Please enter the contents in g or ml.
+6784	Cut (lose fat)	Cut (Fett verlieren)
+6785	Your need	Dein Bedarf
+6786	What changes with your food
+6787	Daily goal, carbs and fat adjust
+6788	Ideas, recipes and weekly plan show what fits the cut first
+6789	When you log food, you see what is left for today
+6790	Switch to lean bulk	Zu Lean Bulk wechseln
+6791	Switch to the cut	Zum Cut wechseln
+6792	Lose fat slowly, 300 kcal less a day
+6793	{} kcal below your need	{} kcal unter deinem Bedarf
+6794	This puts you over your goal today. One day does not matter.
+6795	That leaves {} kcal and {} g protein for today.
+6796	That leaves {} kcal for today.
+6797	A cut is only possible from 18. MFit uses your full need.
+6798	You are already lean. MFit uses your full need.
+6799	Good for your cut	Gut für deinen Cut
+6800	Filling and low in calories
+6801	First come foods with lots of protein that keep you full. That fits your cut.
+6802	Cut with its own area	Cut als eigener Bereich
+6803	300 kcal less a day. Food, ideas, recipes and weekly plan follow it.
+6804	Faster barcode scan	Schneller Barcode-Scan
+6805	Scan, choose the amount, done. Add unknown products once and MFit knows them from then on.
