@@ -106,3 +106,6 @@ main .ci-hero .ci-go{color:#fff}.ci-p em{display:none}.ci-p .me .ci-n b{padding:
 .m2-sheet .m3-stage .m3-slow{position:absolute;right:66px;bottom:10px;width:auto;min-width:48px;height:46px;min-height:46px;padding:0 12px;border-radius:99px;background:rgba(255,255,255,.82);color:#14181a;font-weight:700;font-size:16px;box-shadow:none}.m2-sheet .m3-stage .m3-slow[aria-pressed=true]{background:var(--accent);color:#17130a}
 .m3-br{position:absolute;left:12px;top:12px;margin:0;padding:6px 13px;border-radius:99px;background:rgba(20,24,26,.78);color:#fff;font-size:15px;font-weight:600;pointer-events:none}.m3-br.out{background:#1d6f42}.m3-view{margin:12px 0 0}.m3-view button{flex:1}
 .m3-stage{background:radial-gradient(90% 75% at 50% 42%,#eef2f4,#d3dbdf)}
+.m2-streak small,.m2-streak span,main small{overflow-wrap:break-word}main p a[href$="html"]{display:inline-block;padding:9px 2px}
+.m2-meal small{white-space:normal;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2}
+main #mfitCloudForm .m2-segctl button{box-shadow:none!important}main #mfitCloudForm .m2-searchrow{align-items:stretch}main #mfitCloudForm .m2-searchrow>*{margin:0!important;height:auto!important;min-height:52px}

@@ -64,5 +64,5 @@ function settings(){
 }
 let tries=0;const st=setInterval(()=>{if(settings()||++tries>40)clearInterval(st);},250);
 window.mfitAccount={paint,lost,change};window.addEventListener('mfit-cloud',paint);paint();
-window.mfitSearch?.commands?.push(['Passwort ändern oder vergessen','passwort vergessen neu zurücksetzen e-mail konto anmelden login',()=>{window.mfit194Navigate('profile','account');setTimeout(()=>window.mfitCloudInfo?.().user?change():lost(),250);},'Konto']);
+window.mfitSearch?.commands?.push(['Passwort ändern','passwort vergessen neu zurücksetzen e-mail konto anmelden login',()=>{window.mfit194Navigate('profile','account');setTimeout(()=>window.mfitCloudInfo?.().user?change():lost(),250);},'Konto']);
 })();
