@@ -66,7 +66,7 @@ async function enableReminder(){
   const permission=await Notification.requestPermission();
   if(permission!=='granted'){if(status)status.textContent='Mitteilungen nicht erlaubt. Bitte prüfe die Geräte-Einstellungen.';return;}
   if(status)status.textContent='Push wird eingerichtet …';
-  const registrationRequest=navigator.serviceWorker.register('./sw.js?v=293',{updateViaCache:'none'});
+  const registrationRequest=navigator.serviceWorker.register('./sw.js?v=294',{updateViaCache:'none'});
   await registrationRequest;
   const registration=await Promise.race([
    navigator.serviceWorker.ready,
@@ -125,7 +125,7 @@ document.querySelectorAll('.theme-swatch').forEach(b=>b.addEventListener('click'
 applyThemeColor(storage.get('mfit_theme_color')||defaultThemeColor,false);
 $('diet').addEventListener('change',renderRecipes);$('focus').addEventListener('change',renderRecipes);$('unit').addEventListener('change',recalculateNutrition);
 $('shoppingItems').innerHTML=['Skyr','Eier','Haferflocken','Reis','Linsen','Tofu','Hähnchenbrust','Brokkoli','Beeren','Bananen'].map(x=>`<label><input type="checkbox" value="${x}" style="width:auto;margin-right:8px">${x}</label>`).join('');
-renderPresets();render();renderSteps();renderWeightHistory();loadProfile();startSmartReminders();if($('workoutDate'))$('workoutDate').value=localDate();if(!storage.get('mfit_setup_done')&&!storage.get('mfit_profile'))$('setupOverlay').style.display='block';if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js?v=293',{updateViaCache:'none'}).then(reg=>{reg.update();if(localStorage.getItem('mfit_push_enabled')==='1')reg.pushManager.getSubscription().then(sub=>sub?new Promise(r=>setTimeout(r,3000)).then(()=>syncMfitPushSettings(sub)):null).catch(error=>console.warn('MFit Push-Abo konnte nicht aktualisiert werden:',error));}).catch(error=>console.warn('MFit Service Worker:',error)));
+renderPresets();render();renderSteps();renderWeightHistory();loadProfile();startSmartReminders();if($('workoutDate'))$('workoutDate').value=localDate();if(!storage.get('mfit_setup_done')&&!storage.get('mfit_profile'))$('setupOverlay').style.display='block';if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js?v=294',{updateViaCache:'none'}).then(reg=>{reg.update();if(localStorage.getItem('mfit_push_enabled')==='1')reg.pushManager.getSubscription().then(sub=>sub?new Promise(r=>setTimeout(r,3000)).then(()=>syncMfitPushSettings(sub)):null).catch(error=>console.warn('MFit Push-Abo konnte nicht aktualisiert werden:',error));}).catch(error=>console.warn('MFit Service Worker:',error)));
 
 /* v34 — Wochenplanung, Einkauf, Trainingsgenerator */
 const shopCatalogData=[
@@ -222,7 +222,7 @@ function generateMealWeek(){
  try{
   const f=$('mealPlanFocus')?.value||'balanced',n=Math.min(4,Math.max(2,Number($('mealPlanMeals')?.value)||3)),excluded=selectedMealExclusions();
   const custom=($('mealPlanAvoidCustom')?.value||'').toLowerCase().split(',').map(x=>x.trim()).filter(Boolean).flatMap(x=>{const d=String(window.mfitDe?.(x)??x).toLowerCase();return d===x?[x]:[x,d];});
-  let pool=weekMeals.filter(x=>Array.isArray(x.focus)&&x.focus.includes(f)&&mealAllowed(x,excluded,custom));
+  let pool=weekMeals.filter(x=>Array.isArray(x.focus)&&(f==='cut'?x.focus.includes('protein')&&!x.focus.includes('energy'):x.focus.includes(f))&&mealAllowed(x,excluded,custom));
   if(!pool.length){if(output)output.innerHTML='<div class="notice">Mit diesen Ausschlüssen gibt es gerade keine passenden Gerichte. Entferne einzelne Ausschlüsse oder wähle einen anderen Schwerpunkt.</div>';if(addButton)addButton.disabled=true;mealWeekData=[];return;}
   const amount=Number($('mealBudgetAmount')?.value)||0,period=$('mealBudgetPeriod')?.value||'day';
   const cost=meal=>{try{return mealRecipeCost(meal)||0;}catch(e){return 0;}};

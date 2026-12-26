@@ -9,7 +9,7 @@ await p.addInitScript(o=>{if(!localStorage.t){localStorage.t='1';Object.entries(
 const G=p=>p.evaluate(()=>({...goals})),W=(n,k)=>JSON.stringify(Array.from({length:n},(_,i)=>({date:D((n-1-i)*3),weight:+(80+k*i*3/30.4).toFixed(2)})));
 try{
 /* start from the diary, goals follow, example day fits the goals */
-let p=await phone('de',390,{mfit_profile:P(20)});await p.evaluate(()=>mfit194Navigate('nutrition','diary'));await p.click('[data-lean]');await p.click('[data-go]');await p.waitForSelector('.ln-m');
+let p=await phone('de',390,{mfit_profile:P(20)});await p.evaluate(()=>mfit194Navigate('nutrition','diary'));await p.click('#m2Diary [data-bulk]');await p.click('[data-go]');await p.waitForSelector('.ln-m');
 const g=await G(p),r=await p.evaluate(()=>calcTargets(20,'male',185,80,1.55,'lean',0,4));assert.equal(g.kcal,r.maintenance+150);assert.equal(g.protein,160);assert.equal(await p.locator('.ln-m').count(),5);
 /* every variant exists in the food list and stays close to the goals, also for light and heavy people */
 const fit=await p.evaluate(()=>{const o=[],old={...goals};for(const kc of [1900,2600,3300])for(const veg of [false,true])for(let q=0;q<5;q++){goals.kcal=kc;const d=mfitLean.day({veg,m:[q,q,q,q,q]}),k=d.reduce((a,m)=>a+m.kcal,0),pr=d.reduce((a,m)=>a+m.protein,0);o.push([kc,veg,q,Math.round(k),Math.round(pr),d.every(m=>m.l.length>=2)]);}goals.kcal=old.kcal;return o;});

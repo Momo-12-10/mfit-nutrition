@@ -134,3 +134,7 @@ main .k-map .k-turn{flex-direction:column;align-items:stretch;gap:8px}
 #mfitAsk button:focus-visible{outline:2px solid var(--text);outline-offset:2px}
 @media(min-width:700px){#mfitAsk[open]{align-items:center}#mfitAsk>div{border-radius:24px}}
 @media(prefers-reduced-motion:reduce){#mfitAsk>div,#mfitAsk::backdrop{animation:none}}html.mfit-reduced-motion #mfitAsk>div,body.mfit-reduced-motion #mfitAsk>div{animation:none}
+/* v294: cut */
+.ln-c{display:flex;align-items:center;justify-content:space-between;gap:6px;margin:16px 0 0;padding:14px;border-radius:18px;background:var(--surface2);text-align:center}.ln-c span{min-width:0}.ln-c b{display:block;font:700 22px/1.1 var(--display)}.ln-c small{color:var(--muted);font-size:13px}.ln-c i{font:700 20px/1 var(--display);color:var(--muted)}
+main button.ln-badge{display:flex;align-items:center;gap:8px;width:100%;min-height:44px;margin:12px 0 0;padding:8px 12px;border-radius:14px;background:var(--surface2);color:var(--text);font-size:15px;font-weight:500;text-align:left;box-shadow:none}.ln-badge i{font-style:normal}.ln-badge span{flex:1;min-width:0;color:var(--muted)}.ln-badge b+svg{margin-left:auto}.ln-badge svg{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-width:2.2}
+.p-em{flex:none;width:22px;font:normal 20px/1 sans-serif;text-align:center}.m2-sheet .p-link .p-em~svg{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:2.2}.m2-sheet-body .f-left{margin:10px 0 14px}.ln .ln-c+.m2-sum{margin-top:18px}
