@@ -113,3 +113,48 @@
 6639	Vos compagnons montent sur le podium et tu vois ce qu’il te manque pour la place suivante.
 6640	Figure 3D façon studio
 6641	De face, de côté et de dos, au ralenti, avec zoom et repère de respiration.
+6642	Du muscle, peu de gras
+6643	Prendre du muscle avec peu de gras
+6644	Prends du muscle avec le moins de gras possible.
+6645	Manger un peu plus
+6646	Juste un petit plus, pas de régime
+6647	Assez de protéines
+6648	Réparties sur toute la journée
+6649	Progresser à l’entraînement
+6650	Ton corps sait ainsi à quoi sert la nourriture
+6651	Cela remplace tes objectifs quotidiens actuels.
+6652	Commencer le Lean Bulk
+6653	Arrêter le Lean Bulk
+6654	Lean Bulk terminé. Tes objectifs quotidiens restent.
+6655	Indique d’abord ton âge, ta taille et ton poids.
+6656	Ta journée type
+6657	Flocons d’avoine au fromage blanc
+6658	Œufs et pain complet
+6659	Tofu et riz
+6660	Pâtes aux lentilles
+6661	Pain et cottage cheese
+6662	Yaourt aux fruits rouges
+6663	Lait, banane et amandes
+6664	Skyr aux fruits rouges
+6665	Steak et pommes de terre
+6666	Tempeh et riz
+6667	Œufs et pommes de terre
+6668	Repas ajouté
+6669	Poids des aliments cuits quand c’est précisé. Si tu ne supportes pas quelque chose, change le repas.
+6670	Ton poids
+6671	{} kg par mois
+6672	Tu grandis encore, donc MFit ne juge pas ton poids. Mange à ta faim et cherche à devenir plus fort à l’entraînement.
+6673	Pèse-toi 2 à 3 fois par semaine, de préférence le matin. Après deux semaines, tu verras ici si tout va bien.
+6674	C’est trop peu pour prendre du muscle. Mange un peu plus.
+6675	C’est un peu trop rapide. Un tout petit peu moins suffit.
+6676	C’est parfait. Continue comme ça.
+6677	150 kcal de plus par jour
+6678	100 kcal de moins par jour
+6679	Objectif quotidien ajusté
+6680	Riches en protéines
+6681	Ton objectif de protéines
+6682	Pour prendre du muscle, {} à {} g par jour suffisent. Au-delà, le gain est minime. En cas de maladie des reins, demande d’abord à ton médecin.
+6683	Toutes les valeurs sont des estimations. Ta faim et ton énergie comptent plus que le chiffre.
+6684	Encore {} g de protéines. Touche pour voir ta journée type.
+6685	Protéines du jour atteintes
+6686	Du muscle avec peu de gras : journée type à enregistrer, objectif de protéines et suivi de ton poids.

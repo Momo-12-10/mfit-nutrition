@@ -113,3 +113,48 @@
 6639	Vuestras mascotas suben al podio y ves cuánto te falta para el siguiente puesto.
 6640	Figura 3D como en un estudio
 6641	De frente, de lado y de espaldas, a cámara lenta, con zoom y guía de respiración.
+6642	Músculo con poca grasa
+6643	Gana músculo con poca grasa
+6644	Gana músculo sumando la menor grasa posible.
+6645	Come un poco más
+6646	Solo un pequeño extra, sin dieta
+6647	Suficiente proteína
+6648	Repartida durante todo el día
+6649	Progresa en el entrenamiento
+6650	Así tu cuerpo sabe para qué es la comida
+6651	Esto sustituye tus objetivos diarios actuales.
+6652	Empezar Lean Bulk
+6653	Terminar Lean Bulk
+6654	Lean Bulk terminado. Tus objetivos diarios se mantienen.
+6655	Primero indica tu edad, altura y peso.
+6656	Tu día de ejemplo
+6657	Avena con queso quark
+6658	Huevos con pan integral
+6659	Tofu con arroz
+6660	Pasta con lentejas
+6661	Pan con requesón
+6662	Yogur con frutos rojos
+6663	Leche, plátano y almendras
+6664	Skyr con frutos rojos
+6665	Filete con patatas
+6666	Tempeh con arroz
+6667	Huevos con patatas
+6668	Comida registrada
+6669	Los pesos son de alimentos ya cocinados donde se indica. Si algo te sienta mal, cambia la comida.
+6670	Tu peso
+6671	{} kg al mes
+6672	Todavía estás creciendo, por eso MFit no valora tu peso. Come hasta saciarte y céntrate en ganar fuerza al entrenar.
+6673	Pésate 2 o 3 veces por semana, mejor por la mañana. En dos semanas verás aquí si vas bien.
+6674	Es poco para ganar músculo. Come un poco más.
+6675	Va un poco rápido. Basta con un poquito menos.
+6676	Justo lo ideal. Sigue así.
+6677	150 kcal más al día
+6678	100 kcal menos al día
+6679	Objetivo diario ajustado
+6680	Ricos en proteína
+6681	Tu objetivo de proteína
+6682	Para ganar músculo bastan de {} a {} g al día. Más apenas aporta. Si tienes una enfermedad renal, consulta antes a tu médico.
+6683	Todos los valores son estimaciones. Tu hambre y tu energía cuentan más que la cifra.
+6684	Faltan {} g de proteína. Toca para ver tu día de ejemplo.
+6685	Proteína de hoy conseguida
+6686	Gana músculo con poca grasa: día de ejemplo para registrar, objetivo de proteína y control de tu peso.

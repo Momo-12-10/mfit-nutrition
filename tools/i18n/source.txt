@@ -6639,3 +6639,48 @@
 6639	Your companions stand on the podium, and you can see how far it is to the next place.
 6640	A studio-quality 3D figure
 6641	From the front, side and back, in slow motion, with zoom and a breathing cue.
+6642	Muscle with little fat	Muskeln mit wenig Fett
+6643	Build muscle with little fat
+6644	Build muscle while gaining as little fat as possible.
+6645	Eat a little more	Ein bisschen mehr essen
+6646	Just a small extra, no diet
+6647	Enough protein	Genug Protein
+6648	Spread over the whole day	Über den ganzen Tag verteilt
+6649	Progress in training	Im Training steigern
+6650	It tells your body what the food is for
+6651	This replaces your current daily goals.
+6652	Start lean bulk	Lean Bulk starten
+6653	End lean bulk	Lean Bulk beenden
+6654	Lean bulk has ended. Your daily goals stay.
+6655	Enter your age, height and weight first.
+6656	Your example day	Dein Beispieltag
+6657	Oats with quark	Haferflocken mit Topfen
+6658	Eggs with wholegrain bread
+6659	Tofu with rice	Tofu mit Reis
+6660	Lentil pasta	Linsen-Nudeln
+6661	Bread with cottage cheese	Brot mit Hüttenkäse
+6662	Yogurt with berries	Joghurt mit Beeren
+6663	Milk, banana and almonds	Milch, Banane und Mandeln
+6664	Skyr with berries	Skyr mit Beeren
+6665	Steak with potatoes	Steak mit Erdäpfeln
+6666	Tempeh with rice	Tempeh mit Reis
+6667	Eggs with potatoes	Eier mit Erdäpfeln
+6668	Meal logged	Mahlzeit eingetragen
+6669	Weights are for cooked or fried food where stated. If something doesn’t agree with you, swap the meal.
+6670	Your weight	Dein Gewicht
+6671	{} kg per month	{} kg pro Monat
+6672	You’re still growing, so MFit doesn’t rate your weight. Eat until you’re full and focus on getting stronger in training.
+6673	Weigh yourself 2 to 3 times a week, ideally in the morning. After two weeks you’ll see here if you’re on track.
+6674	That’s too little for new muscle. Eat a bit more.
+6675	That’s a little too fast. Slightly less is enough.
+6676	Just right. Keep it up.	Genau richtig. Mach so weiter.
+6677	150 kcal more per day	Täglich 150 kcal mehr
+6678	100 kcal less per day	Täglich 100 kcal weniger
+6679	Daily goal adjusted	Tagesziel angepasst
+6680	High in protein	Hier steckt viel Protein drin
+6681	Your protein goal	Dein Protein-Ziel
+6682	{} to {} g a day is enough to build muscle. More adds very little. If you have kidney disease, ask your doctor first.
+6683	All values are estimates. Your hunger and energy matter more than the number.
+6684	{} g protein to go. Tap for your example day.
+6685	Protein done for today	Protein für heute geschafft
+6686	Build muscle with little fat: an example day to log, a protein goal and a look at your weight.

@@ -113,3 +113,48 @@
 6639	Yol arkadaşlarınız kürsüde ve bir üst sıraya ne kadar kaldığını görüyorsun.
 6640	Stüdyo kalitesinde 3D figür
 6641	Önden, yandan ve arkadan, ağır çekimde, yakınlaştırma ve nefes göstergesiyle.
+6642	Az yağla kas
+6643	Az yağla kas yap
+6644	Kas yaparken mümkün olduğunca az yağ al.
+6645	Biraz daha fazla ye
+6646	Sadece küçük bir fazlalık, diyet yok
+6647	Yeterli protein
+6648	Tüm güne yayılmış
+6649	Antrenmanda ilerle
+6650	Vücuduna yemeğin ne için olduğunu söyler
+6651	Bu, mevcut günlük hedeflerinin yerini alır.
+6652	Lean Bulk’a başla
+6653	Lean Bulk’ı bitir
+6654	Lean Bulk bitti. Günlük hedeflerin kalıyor.
+6655	Önce yaşını, boyunu ve kilonu gir.
+6656	Örnek günün
+6657	Lorlu yulaf ezmesi
+6658	Tam buğday ekmekli yumurta
+6659	Pilavlı tofu
+6660	Mercimekli makarna
+6661	Taneli peynirli ekmek
+6662	Meyveli yoğurt
+6663	Süt, muz ve badem
+6664	Meyveli skyr
+6665	Patatesli biftek
+6666	Pilavlı tempeh
+6667	Patatesli yumurta
+6668	Öğün kaydedildi
+6669	Belirtilen yerlerde ağırlıklar pişmiş haliyledir. Bir şey sana dokunuyorsa öğünü değiştir.
+6670	Kilon
+6671	Ayda {} kg
+6672	Hâlâ büyüyorsun, bu yüzden MFit kilonu değerlendirmiyor. Doyana kadar ye ve antrenmanda güçlenmeye odaklan.
+6673	Haftada 2–3 kez, tercihen sabah tartıl. İki hafta sonra yolunda olup olmadığını burada görürsün.
+6674	Yeni kas için bu az. Biraz daha fazla ye.
+6675	Bu biraz hızlı. Birazcık daha azı yeter.
+6676	Tam kararında. Böyle devam et.
+6677	Günde 150 kcal fazla
+6678	Günde 100 kcal az
+6679	Günlük hedef ayarlandı
+6680	Bol proteinli
+6681	Protein hedefin
+6682	Kas yapmak için günde {} ila {} g yeter. Fazlası pek bir şey katmaz. Böbrek hastalığın varsa önce doktoruna sor.
+6683	Tüm değerler tahminidir. Açlığın ve enerjin sayıdan daha önemlidir.
+6684	{} g protein kaldı. Örnek günün için dokun.
+6685	Bugünkü protein tamam
+6686	Az yağla kas: kaydedilebilir örnek gün, protein hedefi ve kilo takibi.

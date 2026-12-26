@@ -113,3 +113,9 @@ main .m2-empty{padding:6px 0;margin:4px 0 8px}
 main .k-map .k-turn{flex-direction:column;align-items:stretch;gap:8px}
 @media(max-width:350px){main .fb-two.bd-two>button>b{font-size:21px}main .fb-two.bd-two>button{padding-left:13px;padding-right:13px}}
 @media(max-width:350px){main #m2Goals .pl-two>button{gap:8px;padding-left:10px;padding-right:8px}main #m2Goals .pl-two small{font-size:14px}}
+/* ---------- v288: Lean Bulk ---------- */
+.ln-h{display:flex;align-items:center;gap:14px}.ln-h i{font:normal 44px/1 sans-serif}.ln-h p{margin:0;font-size:18px}.ln-r{list-style:none;margin:14px 0;padding:0}.ln-r li{padding:11px 0;border-bottom:1px solid var(--line)}.ln-r b,.ln-r span{display:block}.ln-r span{color:var(--muted);font-size:15px}
+.ln-m{margin:12px 0 0;padding:14px 16px;border-radius:18px;background:var(--surface2)}.ln-m>div:first-child{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 10px;font-size:14px;color:var(--muted)}.ln-m em{font-style:normal}.ln-m small{font-size:14px;font-weight:600}.ln-m h4{margin:4px 0 6px;font:700 19px/1.25 var(--display)}
+.ln-m ul{list-style:none;margin:0;padding:0}.ln-m li{display:flex;justify-content:space-between;gap:12px;padding:4px 0;font-size:16px}.ln-m li b{font-weight:600;white-space:nowrap}.ln-b{display:flex;gap:8px;margin-top:10px}.m2-sheet .ln-b button{flex:1;margin:0;min-height:46px;padding:0 10px;background:var(--surface);display:inline-flex;align-items:center;justify-content:center;gap:6px}
+.ln-w b{font:700 22px var(--display)}.ln-w p{margin:4px 0 10px}.ln .fi-t{margin-top:14px}
+.m2-sheet .ln-b svg{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:2.2}.ln h3{margin:26px 0 8px}.ln .m2-rowhead{margin-top:26px;flex-wrap:wrap;gap:2px 12px}.ln .m2-rowhead h3{margin:0}.ln .f-chips{margin-top:10px}

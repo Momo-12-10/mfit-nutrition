@@ -1,0 +1,73 @@
+/* MFit v288: Lean Bulk. Build muscle with little extra fat: a small plus in calories, enough protein, an example day that can be
+   logged, and a look at the weight trend. Under 18 there is no surplus to reach and no rating of the weight.
+   New key: mfit_lean_v288 {on, veg, p:protein, k:extra kcal, at:day of the last change, m:[variant per meal]} */
+(function(){
+'use strict';
+const U=window.mfitUI,F=window.mfitFoods,{sheet,closeSheet,toast,ico,esc,num,todayKey}=U,KEY='mfit_lean_v288',$=id=>document.getElementById(id);
+const obj=v=>v&&typeof v==='object'&&!Array.isArray(v)?v:{},read=k=>{try{return obj(JSON.parse(localStorage.getItem(k)))}catch(e){return {}}};
+const get=()=>{const v=read(KEY);return {on:v.on===1,veg:v.veg===1,p:+v.p>=40&&+v.p<=300?Math.round(+v.p):0,k:Math.max(-100,Math.min(350,Math.round(+v.k)||0)),at:/^\d{4}-\d{2}-\d{2}$/.test(v.at)?v.at:'',m:Array.isArray(v.m)?v.m.slice(0,5).map(x=>Math.max(0,Math.round(+x)||0)):[]};};
+const put=s=>{try{localStorage.setItem(KEY,JSON.stringify({...s,on:s.on?1:0,veg:s.veg?1:0}));return true}catch(e){toast('Speicher voll. Bitte zuerst ein Backup erstellen.');return false}};
+const prof=()=>read('mfit_profile'),on=()=>get().on,weight=()=>+weightHistory.at(-1)?.weight||+prof().weight||0;
+function calc(){const p=prof(),w=weight();if(!(p.age>=14&&p.height>=120&&w>=30))return null;return {...calcTargets(+p.age,p.sex||'male',+p.height,w,+p.activity||1.375,'lean',+p.sessions||0,+p.gym||0),w};}
+/* the goals of the whole app follow */
+function apply(s){const r=calc();if(!r)return false;const kc=r.teen?r.maintenance:r.kcal+s.k,pr=s.p||r.protein;goals={kcal:kc,protein:pr};try{localStorage.setItem('mfit_goals',JSON.stringify(goals));const p=prof();p.goal='lean';localStorage.setItem('mfit_profile',JSON.stringify(p));}catch(e){}if($('fitnessGoal'))$('fitnessGoal').value='lean';if($('goalKcal'))$('goalKcal').value=kc;if($('goalProtein'))$('goalProtein').value=pr;return true;}
+function start(){if(!calc()){closeSheet();window.mfit194Navigate('profile','details');return toast('Trag zuerst Alter, Größe und Gewicht ein.');}const s=get();s.on=true;s.k=0;s.at=todayKey();if(put(s)){apply(s);U.refresh();open();}}
+
+/* [title, meal of the diary, variants [name, vegetarian, "food|grams"]] */
+const DAY=[
+ ['Frühstück','Frühstück',[['Haferflocken mit Topfen',1,['Haferflocken|80','Topfen mager|200','Banane|120','Walnüsse|20']],['Eier mit Vollkornbrot',1,['Ei gekocht|165','Vollkornbrot|150','Hüttenkäse|150','Tomate|100']],['Skyr-Bowl',1,['Skyr natur|300','Haferflocken|70','Heidelbeeren|125','Erdnussbutter|25']]]],
+ ['Mittagessen','Mittagessen',[['Huhn mit Reis',0,['Hühnerbrust gebraten|120','Reis gekocht|280','Brokkoli|150','Olivenöl|10']],['Nudeln mit Thunfisch',0,['Thunfisch im eigenen Saft|130','Nudeln gekocht|280','Tomatensauce|150','Olivenöl|10']],['Tofu mit Reis',1,['Räuchertofu|175','Reis gekocht|250','Paprika rot|150','Edamame|60']],['Linsen-Nudeln',1,['Linsen gekocht|250','Nudeln gekocht|180','Tomatensauce|150','Hirtenkäse|60']]]],
+ ['Snack','Snack',[['Brot mit Hüttenkäse',1,['Vollkornbrot|100','Hüttenkäse|100','Apfel|150']],['Joghurt mit Beeren',1,['Griechisches Joghurt 2 %|250','Himbeeren|125','Honig|15','Mandeln|20']],['Milch, Banane und Mandeln',1,['Milch 1,5 %|300','Banane|120','Mandeln|30']]]],
+ ['Nach dem Training','Snack',[['Skyr mit Beeren',1,['Skyr natur|250','Heidelbeeren|125']],['Topfen mit Beeren und Honig',1,['Topfen mager|250','Himbeeren|125','Honig|15']]]],
+ ['Abendessen','Abendessen',[['Lachs mit Erdäpfeln',0,['Lachs gebraten|130','Erdäpfel gekocht|350','Gemischter Salat ohne Dressing|150','Olivenöl|10']],['Steak mit Erdäpfeln',0,['Rindersteak mager|180','Erdäpfel gekocht|350','Fisolen|150','Olivenöl|10']],['Tempeh mit Reis',1,['Tempeh|150','Reis gekocht|250','Brokkoli|150','Sojasauce|15']],['Eier mit Erdäpfeln',1,['Ei gekocht|165','Erdäpfel gekocht|350','Gemischter Salat ohne Dressing|150','Hirtenkäse|50']]]]
+];
+const PIECE={'Ei gekocht':55,'Banane':60,'Apfel':150,'Vollkornbrot':50,'Thunfisch im eigenen Saft':130},food=n=>F.list.find(f=>f.name===n),label=n=>window.mfitPlate?.label(n)||n;
+const amount=(n,g)=>{const s=PIECE[n]||(g<=30?5:10);return Math.max(s,Math.round(g/s)*s);};
+const sum=l=>l.reduce((a,[f,g])=>({kcal:a.kcal+f.kcal*g/100,protein:a.protein+f.protein*g/100}),{kcal:0,protein:0});
+function day(s=get()){
+ const raw=DAY.map((d,i)=>{const v=d[2].filter(x=>!s.veg||x[1]),x=v[(s.m[i]||0)%v.length];return {t:d[0],meal:d[1],n:v.length,name:x[0],l:x[2].map(q=>{const [n,g]=q.split('|');return [food(n),+g]}).filter(q=>q[0])};}),f=Math.max(.6,Math.min(1.7,goals.kcal/raw.reduce((a,m)=>a+sum(m.l).kcal,0)));
+ return raw.map(m=>{const l=m.l.map(([x,g])=>[x,amount(x.name,g*f)]);return {...m,l,...sum(l)};});
+}
+/* weight per month from the last four weeks, null while there are too few days */
+function trend(from){
+ const a=mfitAddDays(todayKey(),-28),lo=from>a?from:a,m=new Map();weightHistory.forEach(x=>{if(x.date>=lo&&x.date<=todayKey()&&+x.weight>25)m.set(x.date,+x.weight);});
+ const pt=[...m].map(([d,w])=>[Math.round((mfitParseDate(d)-mfitParseDate(lo))/864e5),w]);if(pt.length<4||Math.max(...pt.map(q=>q[0]))-Math.min(...pt.map(q=>q[0]))<14)return null;
+ const mx=pt.reduce((s,q)=>s+q[0],0)/pt.length,my=pt.reduce((s,q)=>s+q[1],0)/pt.length;return pt.reduce((s,q)=>s+(q[0]-mx)*(q[1]-my),0)/pt.reduce((s,q)=>s+(q[0]-mx)**2,0)*30.4;
+}
+function verdict(r,s){
+ if(r.teen)return ['','Du wächst noch, deshalb bewertet MFit dein Gewicht nicht. Iss dich satt und achte darauf, dass du im Training stärker wirst.'];
+ const t=trend(s.at);if(t===null)return ['','Wiege dich 2- bis 3-mal pro Woche, am besten morgens. Nach zwei Wochen siehst du hier, ob es passt.'];
+ const lo=r.w*.004,hi=r.w*.0135;if(t<lo)return [t,'Das ist zu wenig für neue Muskeln. Iss ein bisschen mehr.',s.k<350?150:0];if(t>hi)return [t,'Das geht etwas zu schnell. Ein kleines bisschen weniger reicht.',s.k>-100?-100:0];return [t,'Genau richtig. Mach so weiter.'];
+}
+const GOOD=['Topfen mager','Hühnerbrust gebraten','Skyr natur','Thunfisch im eigenen Saft','Hüttenkäse','Räuchertofu','Linsen gekocht','Ei gekocht'],MEAT=/Hühner|Thunfisch/;
+const eaten=()=>data.filter(e=>(e.date||todayKey())===todayKey()).reduce((a,e)=>a+(+e.protein||0),0);
+
+function intro(){const r=calc();const b=sheet('Lean Bulk','<div class="ln-h"><i aria-hidden="true">🌱</i><p>Muskeln aufbauen und dabei möglichst wenig Fett zunehmen.</p></div><ul class="ln-r"><li><b>Ein bisschen mehr essen</b><span>Nur ein kleines Plus, keine Diät</span></li><li><b>Genug Protein</b><span>Über den ganzen Tag verteilt</span></li><li><b>Im Training steigern</b><span>Das sagt dem Körper, wofür er das Essen braucht</span></li></ul>'+(r?'<div class="m2-sum"><span><b>'+num(r.teen?r.maintenance:r.kcal)+'</b><small>kcal am Tag</small></span><span><b>'+num(r.protein)+' g</b><small>Protein am Tag</small></span></div><p class="m2-fine">Deine bisherigen Tagesziele werden damit ersetzt.</p>':'')+'<button type="button" class="m2-block" data-go>Lean Bulk starten</button>');b.querySelector('[data-go]').onclick=start;}
+function open(){
+ if(!on())return intro();const b=sheet('Lean Bulk','<div class="ln"></div>',{tall:true}),el=b.querySelector('.ln');let D=[],G=[];
+ const show=()=>{const s=get(),r=calc();if(!r){el.innerHTML='<p>Trag zuerst Alter, Größe und Gewicht ein.</p>';return;}D=day(s);const T=sum(D.flatMap(m=>m.l)),v=eaten(),rest=Math.max(0,goals.protein-v),V=verdict(r,s);G=GOOD.filter(n=>!s.veg||!MEAT.test(n)).map(food).filter(Boolean).slice(0,5);
+  el.innerHTML='<div class="m2-sum"><span><b>'+num(goals.kcal)+'</b><small>kcal am Tag</small></span><span><b>'+num(goals.protein)+' g</b><small>Protein am Tag</small></span></div><div class="fi-t"><div><b>'+num(v)+' g</b><span>'+(rest>=1?'Noch '+num(rest)+' g bis zum Ziel':'Ziel erreicht')+'</span></div><span class="m2-bar"><span style="width:'+Math.min(100,v/goals.protein*100)+'%"></span></span></div>'
+  +'<div class="m2-rowhead"><h3>Dein Beispieltag</h3><span>'+num(T.kcal)+' kcal · '+num(T.protein)+' g Protein</span></div><div class="f-chips" role="group" aria-label="Ernährung"><button type="button" data-v="0" aria-pressed="'+!s.veg+'">Alles</button><button type="button" data-v="1" aria-pressed="'+s.veg+'">Vegetarisch</button></div>'
+  +D.map((m,i)=>'<article class="ln-m"><div><small>'+m.t+'</small><em>'+num(m.kcal)+' kcal · '+num(m.protein)+' g Protein</em></div><h4>'+m.name+'</h4><ul>'+m.l.map(([f,g])=>'<li><span>'+esc(label(f.name))+'</span><b>'+num(g)+' '+f.unit+'</b></li>').join('')+'</ul><div class="ln-b"><button type="button" class="secondary" data-swap="'+i+'">Tauschen</button><button type="button" class="secondary" data-log="'+i+'">'+ico('plus')+'Eintragen</button></div></article>').join('')
+  +'<p class="m2-fine">Alles gewogen wie angegeben, gekocht oder gebraten. Verträgst du etwas nicht, tausch die Mahlzeit.</p>'
+  +'<h3>Dein Gewicht</h3><div class="ln-w">'+(V[0]!==''?'<b>'+(V[0]>0?'+':V[0]<0?'−':'')+num(Math.abs(V[0]),1)+' kg pro Monat</b>':'')+'<p>'+V[1]+'</p>'+(V[2]?'<button type="button" class="secondary m2-block" data-k="'+V[2]+'">'+(V[2]>0?'Täglich 150 kcal mehr':'Täglich 100 kcal weniger')+'</button>':'')+(V[0]===''&&!r.teen?'<button type="button" class="secondary m2-block" data-act="weight">Gewicht eintragen</button>':'')+'</div>'
+  +'<h3>Hier steckt viel Protein drin</h3><div class="fi-l">'+G.map((f,i)=>'<button type="button" data-f="'+i+'"><span><b>'+esc(label(f.name))+'</b><small>'+num(f.portion)+' '+f.unit+'</small></span><em>'+num(f.protein*f.portion/100)+' g</em>'+ico('plus')+'</button>').join('')+'</div>'
+  +'<h3>Dein Protein-Ziel</h3><div class="fi-g"><div class="z-step"><button type="button" data-p="-5" aria-label="Weniger">−</button><b>'+num(goals.protein)+' g</b><button type="button" data-p="5" aria-label="Mehr">+</button></div></div><p class="m2-fine">Für den Muskelaufbau reichen '+num(Math.round(r.w*1.6/5)*5)+' bis '+num(Math.round(r.w*2.2/5)*5)+' g am Tag. Mehr bringt kaum etwas. Bei einer Nierenkrankheit frag zuerst deinen Arzt.</p>'
+  +'<p class="m2-fine">Alle Werte sind Schätzungen. Dein Hunger und deine Energie zählen mehr als die Zahl.</p><button type="button" class="m2-link" data-end>Lean Bulk beenden</button>';};
+ show();
+ b.addEventListener('click',e=>{const q=e.target.closest('button');if(!q)return;const d=q.dataset,s=get();
+  if(d.v){s.veg=d.v==='1';s.m=[];put(s);show();}
+  else if(d.swap){s.m=DAY.map((x,i)=>s.m[i]||0);s.m[+d.swap]=((s.m[+d.swap]||0)+1)%D[+d.swap].n;put(s);show();}
+  else if(d.log){const m=D[+d.log],undo=window.mfitFood.log(m.l,m.meal);show();toast('Mahlzeit eingetragen',{label:'Rückgängig',run:()=>{undo();if(b.isConnected)show();}});}
+  else if(d.k){s.k=Math.max(-100,Math.min(350,s.k+ +d.k));s.at=todayKey();if(put(s)){apply(s);U.refresh();show();toast('Tagesziel angepasst');}}
+  else if(d.p){const r=calc();s.p=Math.max(Math.round(r.w*1.2),Math.min(Math.round(r.w*2.5),(Math.round(goals.protein/5)*5)+ +d.p));if(put(s)){apply(s);U.refresh();show();}}
+  else if(d.f)window.mfitFood.show(G[d.f]);
+  else if('end' in d){s.on=false;put(s);closeSheet();U.refresh();toast('Lean Bulk ist beendet. Deine Tagesziele bleiben.');}});
+}
+/* diary: one row, with the protein that is still open */
+function row(){const a=on();if(!a&&!/lean|muscle|mass/.test(prof().goal||''))return '';const rest=Math.max(0,goals.protein-eaten());return '<button type="button" class="m2-block-card v7-row ln-row" data-lean><i class="v7-i" aria-hidden="true">🌱</i><span><b>Lean Bulk</b><small>'+(!a?'Muskeln aufbauen mit wenig Fett':rest>=1?'Noch '+num(rest)+' g Protein. Tipp für deinen Beispieltag.':'Protein für heute geschafft')+'</small></span>'+ico('right')+'</button>';}
+document.addEventListener('click',e=>{if(e.target.closest('[data-lean]'))open();});
+window.mfitLean={open,row,on,day,trend,get};
+window.mfitSearch?.commands?.push(['Lean Bulk','lean bulk definiert trocken muskelaufbau zunehmen protein eiweiss was essen beispieltag ernahrungsplan',open,'Ernährung']);
+U.refresh();
+})();
