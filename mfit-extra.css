@@ -109,3 +109,7 @@ main .ci-hero .ci-go{color:#fff}.ci-p em{display:none}.ci-p .me .ci-n b{padding:
 .m2-streak small,.m2-streak span,main small{overflow-wrap:break-word}main p a[href$="html"]{display:inline-block;padding:9px 2px}
 .m2-meal small{white-space:normal;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2}
 main #mfitCloudForm .m2-segctl button{box-shadow:none!important}main #mfitCloudForm .m2-searchrow{align-items:stretch}main #mfitCloudForm .m2-searchrow>*{margin:0!important;height:auto!important;min-height:52px}
+main .m2-empty{padding:6px 0;margin:4px 0 8px}
+main .k-map .k-turn{flex-direction:column;align-items:stretch;gap:8px}
+@media(max-width:350px){main .fb-two.bd-two>button>b{font-size:21px}main .fb-two.bd-two>button{padding-left:13px;padding-right:13px}}
+@media(max-width:350px){main #m2Goals .pl-two>button{gap:8px;padding-left:10px;padding-right:8px}main #m2Goals .pl-two small{font-size:14px}}

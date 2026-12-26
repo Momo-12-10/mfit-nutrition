@@ -75,6 +75,8 @@ function renderSub(){
 }
 function setActive(main){activeMain=main;nav.querySelectorAll('button').forEach(b=>{const on=b.dataset.main===main;b.classList.toggle('active',on);b.setAttribute('aria-current',on?'page':'false')});renderSub();}
 function navigate(main,subId){
+ /* without a page: the last one or the first one, never an empty screen */
+ if(!subId){const l=subpages[main]||[];subId=(l.find(x=>x.id===activeSub[main])||l[0])?.id||subId;}
  const item=(subpages[main]||[]).find(x=>x.id===subId);
  const base=item?.legacy||navItems.find(x=>x.id===main)?.legacy||'home';
  if(item)activeSub[main]=item.id;
