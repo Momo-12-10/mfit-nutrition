@@ -10,7 +10,10 @@ module.exports=async(name,fn)=>{
  const ready=async p=>{await p.waitForFunction(()=>window.mfitScan&&window.mfitLean?.badge&&window.mfitFiber&&window.mfitStarted&&!document.getElementById('m2Splash'));await p.waitForTimeout(700)};
  const phone=async(L='de',W=390,over={},net)=>{const c=await b.newContext({viewport:{width:W,height:844},isMobile:true,hasTouch:true,serviceWorkers:'block',reducedMotion:'reduce'});await c.route('https://**/*',r=>net?net(r):r.abort());const p=await c.newPage();p.setDefaultTimeout(12000);p.on('pageerror',e=>errors.push(e.message));p.on('dialog',d=>d.accept());
   await p.addInitScript(o=>{if(!localStorage.t){localStorage.t='1';Object.entries(o).forEach(([k,v])=>localStorage.setItem(k,v));}},{mfit_legal_acceptance_v1:JSON.stringify({version:'1.0',terms:true,privacyAcknowledged:true}),mfit_fold_v268:'open',mfit_setup_done:'1',mfit_seen_version:V,mfit_language:L,...over});
-  await p.goto('http://127.0.0.1:'+srv.address().port+'/');await ready(p);return p;};
+  await p.goto('http://127.0.0.1:'+srv.address().port+'/');await ready(p);
+  /* the app draws pages in the next frame: after every tap or call wait two frames before anything is read */
+  const frames=()=>raw(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)))).catch(()=>{}),raw=p.evaluate.bind(p);for(const k of ['click','evaluate','press','fill']){const o=p[k].bind(p);p[k]=async(...x)=>{const r=await o(...x);await frames();return r;};}const it=p.innerText.bind(p);p.innerText=async(...x)=>{await frames();return it(...x);};
+  return p;};
  const shot=async(p,n)=>{if(process.env.SHOT)await p.screenshot({path:process.env.SHOT+n+'.png'})};
  /* text of a part, and that nothing is wider than the phone */
  const fit=async(p,q,n)=>{await p.waitForTimeout(300);const [t,o]=await p.evaluate(q=>{const e=document.querySelector(q);return [e.innerText,e.scrollWidth-e.clientWidth]},q);if(o>1)throw Error(n+' too wide '+o);return t;};
