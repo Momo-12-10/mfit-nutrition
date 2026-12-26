@@ -30,8 +30,5 @@ jobs:
           npx playwright install --with-deps chromium
       - name: Diagnose
         run: |
-          for i in 1 2 3; do echo "== original $i"; timeout 120 node tests/mfit-v249-languages.cjs || true; done
-          for i in 1 2 3; do echo "== diag $i"; timeout 120 node tests/diag.cjs || true; done
-          git fetch -q origin d3d3b3c || git fetch -q --unshallow origin
-          git worktree add -q ../alt d3d3b3c && cp -r node_modules ../alt/ && cd ../alt
-          for i in 1 2 3; do echo "== v288 $i"; timeout 120 node tests/mfit-v249-languages.cjs || true; done
+          for i in 1 2 3 4 5; do echo "== original $i"; timeout 120 node tests/mfit-v249-languages.cjs || exit 1; done
+          node tests/mfit-v293-start-page.cjs
