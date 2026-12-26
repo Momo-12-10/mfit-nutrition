@@ -6726,3 +6726,17 @@
 6726	You need about {} kcal to maintain.
 6727	No quark or skyr	Ohne Topfen und Skyr
 6728	With protein powder	Mit Proteinpulver
+6729	Please wait a minute. Then you can send the email again.
+6730	Didn’t get the confirmation email?
+6731	Confirm your email	Bestätige deine E-Mail
+6732	Open the email from MFit and tap the link. Then you can sign in.
+6733	Send email again	E-Mail nochmal senden
+6734	Send again in {} s	Nochmal senden in {} s
+6735	The email is on its way. If your account is already confirmed, none will come. Then just sign in.
+6736	You’ll get a new email with a link. Use it to confirm your account.
+6737	This link no longer works	Der Link geht nicht mehr
+6738	Links in emails only work for a short time and only once.
+6739	Get a new link	Neuen Link holen
+6740	Your account may already be confirmed anyway. Try signing in first.
+6741	New confirmation email	Neue E-Mail zum Bestätigen
+6742	This link no longer works, but you’re already signed in.

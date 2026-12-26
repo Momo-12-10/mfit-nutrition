@@ -6309,5 +6309,19 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.en={
 "Das ist ein großes Minus. Achte auf Schlaf, Energie und Kraft, und mach es höchstens 12 Wochen.":"That’s a big deficit. Watch your sleep, energy and strength, and do it for 12 weeks at most.",
 "Zum Halten brauchst du etwa {} kcal.":"You need about {} kcal to maintain.",
 "Ohne Topfen und Skyr":"No quark or skyr",
-"Mit Proteinpulver":"With protein powder"
+"Mit Proteinpulver":"With protein powder",
+"Bitte warte eine Minute. Dann kannst du die E-Mail noch einmal schicken.":"Please wait a minute. Then you can send the email again.",
+"Keine E-Mail zum Bestätigen bekommen?":"Didn’t get the confirmation email?",
+"Bestätige deine E-Mail":"Confirm your email",
+"Öffne die E-Mail von MFit und tippe auf den Link. Danach kannst du dich anmelden.":"Open the email from MFit and tap the link. Then you can sign in.",
+"E-Mail nochmal senden":"Send email again",
+"Nochmal senden in {} s":"Send again in {} s",
+"Die E-Mail ist unterwegs. Ist dein Konto schon bestätigt, kommt keine. Dann melde dich einfach an.":"The email is on its way. If your account is already confirmed, none will come. Then just sign in.",
+"Du bekommst eine neue E-Mail mit einem Link. Damit bestätigst du dein Konto.":"You’ll get a new email with a link. Use it to confirm your account.",
+"Der Link geht nicht mehr":"This link no longer works",
+"Links aus E-Mails gelten nur kurz und nur ein Mal.":"Links in emails only work for a short time and only once.",
+"Neuen Link holen":"Get a new link",
+"Vielleicht ist dein Konto trotzdem schon bestätigt. Versuch zuerst, dich anzumelden.":"Your account may already be confirmed anyway. Try signing in first.",
+"Neue E-Mail zum Bestätigen":"New confirmation email",
+"Der Link geht nicht mehr. Du bist aber schon angemeldet.":"This link no longer works, but you’re already signed in."
 };

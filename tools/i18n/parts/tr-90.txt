@@ -200,3 +200,17 @@
 6726	Kilonu korumak için yaklaşık {} kcal gerekir.
 6727	Lor ve skyr yok
 6728	Protein tozuyla
+6729	Bir dakika bekle. Sonra e-postayı tekrar gönderebilirsin.
+6730	Onay e-postası gelmedi mi?
+6731	E-postanı onayla
+6732	MFit’ten gelen e-postayı aç ve bağlantıya dokun. Sonra giriş yapabilirsin.
+6733	E-postayı tekrar gönder
+6734	{} sn sonra tekrar gönder
+6735	E-posta yolda. Hesabın zaten onaylıysa e-posta gelmez. O zaman doğrudan giriş yap.
+6736	İçinde bağlantı olan yeni bir e-posta alacaksın. Hesabını onunla onaylarsın.
+6737	Bağlantı artık çalışmıyor
+6738	E-postadaki bağlantılar kısa süre ve yalnızca bir kez geçerlidir.
+6739	Yeni bağlantı al
+6740	Hesabın yine de onaylanmış olabilir. Önce giriş yapmayı dene.
+6741	Yeni onay e-postası
+6742	Bağlantı artık çalışmıyor ama zaten giriş yaptın.

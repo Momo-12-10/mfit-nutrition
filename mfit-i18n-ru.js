@@ -6306,5 +6306,19 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.ru={
 "Das ist ein großes Minus. Achte auf Schlaf, Energie und Kraft, und mach es höchstens 12 Wochen.":"Это большой дефицит. Следи за сном, энергией и силой, и не дольше 12 недель.",
 "Zum Halten brauchst du etwa {} kcal.":"Для поддержания нужно около {} ккал.",
 "Ohne Topfen und Skyr":"Без творога и скира",
-"Mit Proteinpulver":"С протеином"
+"Mit Proteinpulver":"С протеином",
+"Bitte warte eine Minute. Dann kannst du die E-Mail noch einmal schicken.":"Подожди минуту. Потом письмо можно отправить ещё раз.",
+"Keine E-Mail zum Bestätigen bekommen?":"Не пришло письмо для подтверждения?",
+"Bestätige deine E-Mail":"Подтверди свою почту",
+"Öffne die E-Mail von MFit und tippe auf den Link. Danach kannst du dich anmelden.":"Открой письмо от MFit и нажми на ссылку. После этого можно войти.",
+"E-Mail nochmal senden":"Отправить письмо ещё раз",
+"Nochmal senden in {} s":"Отправить ещё раз через {} с",
+"Die E-Mail ist unterwegs. Ist dein Konto schon bestätigt, kommt keine. Dann melde dich einfach an.":"Письмо уже в пути. Если аккаунт уже подтверждён, оно не придёт. Тогда просто войди.",
+"Du bekommst eine neue E-Mail mit einem Link. Damit bestätigst du dein Konto.":"Ты получишь новое письмо со ссылкой. С её помощью подтверди аккаунт.",
+"Der Link geht nicht mehr":"Ссылка больше не работает",
+"Links aus E-Mails gelten nur kurz und nur ein Mal.":"Ссылки из писем действуют недолго и только один раз.",
+"Neuen Link holen":"Получить новую ссылку",
+"Vielleicht ist dein Konto trotzdem schon bestätigt. Versuch zuerst, dich anzumelden.":"Возможно, аккаунт всё равно уже подтверждён. Сначала попробуй войти.",
+"Neue E-Mail zum Bestätigen":"Новое письмо для подтверждения",
+"Der Link geht nicht mehr. Du bist aber schon angemeldet.":"Ссылка больше не работает, но вход уже выполнен."
 };

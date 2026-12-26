@@ -5,6 +5,11 @@
  const KEY='sb_publishable_FxKsCX9D9SiNN1cgwDt2DA_GPs8SkW7';
  const OWNER_KEY='__mfit_cloud_owner_v1';
  let db=null,user=null,busy=false,recoveryMode=false;
+ /* v291: a link from a mail that no longer works comes back as "#error=…"; mfit-account.js explains it */
+ (()=>{const h=new URLSearchParams(location.hash.slice(1)),q=new URLSearchParams(location.search),e=h.get('error_code')||q.get('error_code')||h.get('error')||q.get('error');if(!e)return;window.mfitInvite=true;window.mfitDeadLink=e;['error','error_code','error_description'].forEach(k=>q.delete(k));history.replaceState(null,'',location.pathname+(String(q)?'?'+q:''));})();
+ /* the last mail asked for on this phone: {k:'signup'|'recovery',m,t} */
+ const MAIL='__mfit_cloud_mail_v1',mailed=(k,m)=>{try{localStorage.setItem(MAIL,JSON.stringify({k,m,t:Date.now()}))}catch(e){}},forget=()=>{try{localStorage.removeItem(MAIL)}catch(e){}};
+ window.mfitCloudMail=()=>{try{const v=JSON.parse(localStorage.getItem(MAIL));return v&&typeof v.m==='string'?v:null}catch(e){return null}};
  const byId=id=>document.getElementById(id);
  function say(msg){const n=byId('mfitCloudStatus');if(n)n.textContent=msg;}
  function client(){
@@ -36,7 +41,7 @@
  window.mfitCloudRekey=()=>{if(confirm('Neues Passwort und neuen Rettungscode festlegen? MFit macht dabei gleich eine neue Sicherung von diesem Handy. Das alte Passwort und der alte Code gelten dann nicht mehr.'))window.mfitCloudUpload(true);};
  function lock(v){busy=v;document.querySelectorAll('#mfitCloudAccount button').forEach(b=>b.disabled=v);}
  function credentials(){return {email:(byId('mfitCloudEmail')?.value||'').trim(),password:byId('mfitCloudPassword')?.value||''};}
- const DE=[[/invalid login credentials/i,'E-Mail oder Passwort ist falsch.'],[/email not confirmed/i,'Bitte bestätige zuerst den Link in deiner E-Mail.'],[/already registered/i,'Für diese E-Mail gibt es schon ein Konto. Melde dich an.'],[/rate limit|too many/i,'Zu viele Versuche. Bitte warte ein paar Minuten.'],[/failed to fetch|network|load failed/i,'Keine Verbindung zum Server. Prüfe dein Internet und versuche es erneut.'],[/unable to validate email|invalid.*email/i,'Diese E-Mail-Adresse ist ungültig.'],[/weak|at least \d+ char/i,'Das Passwort ist zu schwach.'],[/not authorized/i,'MFit kann an diese Adresse noch keine E-Mails schicken. Melde es bitte über „Problem melden“.'],[/different from the old/i,'Das neue Passwort ist gleich wie das alte.'],[/reauth/i,'Bitte ändere das Passwort über „Passwort vergessen?“.'],[/expired|otp|invalid.*link/i,'Der Link ist abgelaufen. Hol dir einen neuen.']];
+ const DE=[[/invalid login credentials/i,'E-Mail oder Passwort ist falsch.'],[/email not confirmed/i,'Bitte bestätige zuerst den Link in deiner E-Mail.'],[/already registered/i,'Für diese E-Mail gibt es schon ein Konto. Melde dich an.'],[/only request this after/i,'Bitte warte eine Minute. Dann kannst du die E-Mail noch einmal schicken.'],[/rate limit|too many/i,'Zu viele Versuche. Bitte warte ein paar Minuten.'],[/failed to fetch|network|load failed/i,'Keine Verbindung zum Server. Prüfe dein Internet und versuche es erneut.'],[/unable to validate email|invalid.*email/i,'Diese E-Mail-Adresse ist ungültig.'],[/weak|at least \d+ char/i,'Das Passwort ist zu schwach.'],[/not authorized/i,'MFit kann an diese Adresse noch keine E-Mails schicken. Melde es bitte über „Problem melden“.'],[/different from the old/i,'Das neue Passwort ist gleich wie das alte.'],[/reauth/i,'Bitte ändere das Passwort über „Passwort vergessen?“.'],[/expired|otp|invalid.*link/i,'Der Link ist abgelaufen. Hol dir einen neuen.']];
  const german=t=>(DE.find(x=>x[0].test(t))||[0,t])[1];
  async function run(fn){if(busy)return;lock(true);say('Einen Moment …');try{await fn()}catch(e){say(german(e&&e.message?e.message:String(e)))}finally{lock(false);tell();if(byId('mfitCloudStatus')?.textContent==='Einen Moment …')say('')}}
  function snapshot(){return window.mfitCaptureLocalData?window.mfitCaptureLocalData():(()=>{const d={};for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k&&k.startsWith('mfit_'))d[k]=localStorage.getItem(k)}return d})()}
@@ -49,13 +54,14 @@
   if(error)throw error;
   /* Supabase answers a known address with a user without identities and sends no mail */
   if(!data.session&&data.user&&Array.isArray(data.user.identities)&&!data.user.identities.length)throw Error('Für diese E-Mail gibt es schon ein Konto. Melde dich an.');
-  if(data.session)show(data.session);
+  if(data.session)show(data.session);else mailed('signup',email);
   say(data.session?'Konto erstellt und angemeldet.':'Bitte bestätige den Link in deiner E-Mail. Danach kannst du dich anmelden.');
+  if(!data.session)window.mfitAccount?.confirm(email);
  });
  window.mfitCloudSignIn=()=>run(async()=>{
   const {email,password}=credentials();if(!email||!password)throw Error('Bitte E-Mail-Adresse und Passwort eingeben.');
-  const {data,error}=await client().auth.signInWithPassword({email,password});if(error)throw error;
-  show(data.session);await bringBack(password);
+  const {data,error}=await client().auth.signInWithPassword({email,password});if(error){if(/not confirmed/i.test(error.message))window.mfitAccount?.confirm(email);throw error;}
+  forget();show(data.session);await bringBack(password);
  });
  /* ---------- the old state comes back after signing in ---------- */
  const REAL=['entries','workout_logs','endurance_v210','weight_history','profile','body_measurements','recovery_logs','recovery_pro','templates_v231','own_recipes_v270','saved_meals_v230','custom_exercises_v80','gpx_sessions_v181','workload_logs_v1','symptom_diary_v1','matches_v242','notes_v254','events_v237','active_plan_v210','program_v267','water_history','cycle_v263','shop_items','meal_plan_v240','pantry_v230','session_v210','live_draft'];
@@ -112,14 +118,15 @@
   if(password.length<8)throw Error('Das neue Passwort muss mindestens 8 Zeichen haben.');
   const {data,error}=await client().auth.updateUser({password});
   if(error)throw error;
-  recoveryMode=false;
+  recoveryMode=false;forget();
   if(byId('mfitCloudNewPassword'))byId('mfitCloudNewPassword').value='';
   show(data.user?{user:data.user}:null);
   say('Dein neues Passwort wurde gespeichert. Du kannst dich jetzt mit dem neuen Passwort anmelden.');
  });
  /* the windows for passwords are in mfit-account.js; errors come back in plain German */
  const plain=async f=>{try{return await f()}catch(e){throw Error(german(e&&e.message?e.message:String(e)))}};
- window.mfitCloudLost=email=>plain(async()=>{const {error}=await client().auth.resetPasswordForEmail(email,{redirectTo:location.origin+location.pathname});if(error)throw error;});
+ window.mfitCloudLost=email=>plain(async()=>{const {error}=await client().auth.resetPasswordForEmail(email,{redirectTo:location.origin+location.pathname});if(error)throw error;mailed('recovery',email);});
+ window.mfitCloudResend=email=>plain(async()=>{const {error}=await client().auth.resend({type:'signup',email,options:{emailRedirectTo:location.origin+location.pathname}});if(error)throw error;mailed('signup',email);tell();});
  window.mfitCloudChange=(old,password)=>plain(async()=>{if(!user)throw Error('Bitte zuerst anmelden.');const a=await client().auth.signInWithPassword({email:user.email,password:old});if(a.error)throw /invalid/i.test(a.error.message)?Error('Dein jetziges Passwort stimmt nicht.'):a.error;const {error}=await client().auth.updateUser({password});if(error)throw error;});
  window.mfitCloudOthers=()=>run(async()=>{const {error}=await client().auth.signOut({scope:'others'});if(error)throw error;window.mfitUI?.toast('Alle anderen Geräte sind abgemeldet');});
  window.mfitCloudSignOut=()=>run(async()=>{

@@ -200,3 +200,17 @@
 6726	Para mantenerte necesitas unas {} kcal.
 6727	Sin quark ni skyr
 6728	Con proteína en polvo
+6729	Espera un minuto. Después puedes volver a enviar el correo.
+6730	¿No te ha llegado el correo de confirmación?
+6731	Confirma tu correo
+6732	Abre el correo de MFit y toca el enlace. Después podrás iniciar sesión.
+6733	Reenviar correo
+6734	Reenviar en {} s
+6735	El correo está en camino. Si tu cuenta ya está confirmada, no llegará ninguno. En ese caso, inicia sesión.
+6736	Recibirás un correo nuevo con un enlace. Con él confirmas tu cuenta.
+6737	El enlace ya no funciona
+6738	Los enlaces de los correos duran poco y solo sirven una vez.
+6739	Pedir un enlace nuevo
+6740	Puede que tu cuenta ya esté confirmada. Prueba primero a iniciar sesión.
+6741	Nuevo correo de confirmación
+6742	El enlace ya no funciona, pero ya has iniciado sesión.

@@ -200,3 +200,17 @@
 6726	Pour te maintenir, il te faut environ {} kcal.
 6727	Sans fromage blanc ni skyr
 6728	Avec protéine en poudre
+6729	Attends une minute. Ensuite, tu pourras renvoyer l’e-mail.
+6730	Pas reçu l’e-mail de confirmation ?
+6731	Confirme ton e-mail
+6732	Ouvre l’e-mail de MFit et touche le lien. Ensuite, tu pourras te connecter.
+6733	Renvoyer l’e-mail
+6734	Renvoyer dans {} s
+6735	L’e-mail est en route. Si ton compte est déjà confirmé, tu n’en recevras pas. Dans ce cas, connecte-toi simplement.
+6736	Tu vas recevoir un nouvel e-mail avec un lien. Il te permet de confirmer ton compte.
+6737	Ce lien ne marche plus
+6738	Les liens reçus par e-mail sont valables peu de temps et une seule fois.
+6739	Obtenir un nouveau lien
+6740	Ton compte est peut-être déjà confirmé. Essaie d’abord de te connecter.
+6741	Nouvel e-mail de confirmation
+6742	Ce lien ne marche plus, mais tu es déjà connecté.
