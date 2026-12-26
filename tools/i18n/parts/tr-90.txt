@@ -214,3 +214,6 @@
 6740	Hesabın yine de onaylanmış olabilir. Önce giriş yapmayı dene.
 6741	Yeni onay e-postası
 6742	Bağlantı artık çalışmıyor ama zaten giriş yaptın.
+6743	Lütfen miktarı ve besin değerlerini kontrol et. Eksi veya aşırı yüksek değerler olmaz.
+6744	Lütfen 1200 ile 8000 kcal arasında bir günlük hedef gir.
+6745	Lütfen 40 ile 300 g arasında bir protein hedefi gir.

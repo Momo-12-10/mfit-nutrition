@@ -214,3 +214,6 @@
 6740	Ton compte est peut-être déjà confirmé. Essaie d’abord de te connecter.
 6741	Nouvel e-mail de confirmation
 6742	Ce lien ne marche plus, mais tu es déjà connecté.
+6743	Vérifie la quantité et les valeurs nutritionnelles. Les valeurs négatives ou trop élevées ne sont pas possibles.
+6744	Saisis un objectif quotidien de 1200 à 8000 kcal.
+6745	Saisis un objectif de protéines de 40 à 300 g.

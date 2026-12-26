@@ -214,3 +214,6 @@
 6740	Puede que tu cuenta ya esté confirmada. Prueba primero a iniciar sesión.
 6741	Nuevo correo de confirmación
 6742	El enlace ya no funciona, pero ya has iniciado sesión.
+6743	Revisa la cantidad y los valores nutricionales. No se admiten valores negativos ni demasiado altos.
+6744	Introduce un objetivo diario de 1200 a 8000 kcal.
+6745	Introduce un objetivo de proteína de 40 a 300 g.

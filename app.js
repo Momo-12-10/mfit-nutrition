@@ -1,5 +1,5 @@
 
-function saveGoals(){goals={kcal:Math.max(1,Number($('goalKcal').value)||2800),protein:Math.max(1,Number($('goalProtein').value)||150)};storage.set('mfit_goals',JSON.stringify(goals));render();alert('Ziele gespeichert.')}
+function saveGoals(){const kc=Math.round(Number($('goalKcal').value)),pr=Math.round(Number($('goalProtein').value));if(!(kc>=1200&&kc<=8000))return mfitSay('Bitte ein Tagesziel von 1200 bis 8000 kcal eintragen.');if(!(pr>=40&&pr<=300))return mfitSay('Bitte ein Protein-Ziel von 40 bis 300 g eintragen.');goals={kcal:kc,protein:pr};storage.set('mfit_goals',JSON.stringify(goals));render();alert('Ziele gespeichert.')}
 function copyShopping(){const txt=shopItems.filter(x=>!x.done).map(x=>'[ ] '+x.name+' – '+(x.qty||'1')+' · '+(shopEstimatedPrice(x)===null?'kein Richtpreis':shopEstimatedPrice(x).toFixed(2).replace('.',',')+' €')).join('\n');if(navigator.clipboard?.writeText){navigator.clipboard.writeText(txt).then(()=>alert('Einkaufsliste kopiert.')).catch(()=>alert(txt||'Noch nichts auf der Liste.'))}else alert(txt||'Noch nichts auf der Liste.')}
 let reminderCheckTimer=null;
 function getReminderSettings(){try{return Object.assign({waterEnabled:true,waterTime:'12:30',waterMin:750,mealEnabled:true,mealTime:'14:00',mealName:'Mittagessen'},JSON.parse(storage.get('mfit_reminder_settings')||'{}'))}catch(e){return {waterEnabled:true,waterTime:'12:30',waterMin:750,mealEnabled:true,mealTime:'14:00',mealName:'Mittagessen'}}}
@@ -66,7 +66,7 @@ async function enableReminder(){
   const permission=await Notification.requestPermission();
   if(permission!=='granted'){if(status)status.textContent='Mitteilungen nicht erlaubt. Bitte prüfe die Geräte-Einstellungen.';return;}
   if(status)status.textContent='Push wird eingerichtet …';
-  const registrationRequest=navigator.serviceWorker.register('./sw.js?v=291',{updateViaCache:'none'});
+  const registrationRequest=navigator.serviceWorker.register('./sw.js?v=292',{updateViaCache:'none'});
   await registrationRequest;
   const registration=await Promise.race([
    navigator.serviceWorker.ready,
@@ -112,7 +112,7 @@ function saveRecovery(){
  const sleep=Number($('recoverySleep').value),soreness=Number($('recoverySoreness').value),energy=Number($('recoveryEnergy').value);
  if($('recoverySleep').value===''||!Number.isFinite(sleep)||sleep<0||sleep>24||!Number.isInteger(soreness)||soreness<1||soreness>10||!Number.isInteger(energy)||energy<1||energy>10){alert('Bitte Schlafstunden (0–24), Muskelkater und Energie (je 1–10) gültig eintragen.');return}
  const today=localDate(),entry={date:today,sleep,soreness,energy},i=recoveryLogs.findIndex(x=>x.date===today);if(i>=0)recoveryLogs[i]=entry;else recoveryLogs.push(entry);
- recoveryLogs=recoveryLogs.slice(-90);storage.set('mfit_recovery_logs',JSON.stringify(recoveryLogs));renderRecovery();
+ recoveryLogs=recoveryLogs.slice(-MFIT_KEEP);storage.set('mfit_recovery_logs',JSON.stringify(recoveryLogs));renderRecovery();
 }
 function renderRecovery(){
  const latest=recoveryLogs.slice().sort((a,b)=>b.date.localeCompare(a.date))[0];
@@ -125,7 +125,7 @@ document.querySelectorAll('.theme-swatch').forEach(b=>b.addEventListener('click'
 applyThemeColor(storage.get('mfit_theme_color')||defaultThemeColor,false);
 $('diet').addEventListener('change',renderRecipes);$('focus').addEventListener('change',renderRecipes);$('unit').addEventListener('change',recalculateNutrition);
 $('shoppingItems').innerHTML=['Skyr','Eier','Haferflocken','Reis','Linsen','Tofu','Hähnchenbrust','Brokkoli','Beeren','Bananen'].map(x=>`<label><input type="checkbox" value="${x}" style="width:auto;margin-right:8px">${x}</label>`).join('');
-renderPresets();render();renderSteps();renderWeightHistory();loadProfile();startSmartReminders();if($('workoutDate'))$('workoutDate').value=localDate();if(!storage.get('mfit_setup_done')&&!storage.get('mfit_profile'))$('setupOverlay').style.display='block';if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js?v=291',{updateViaCache:'none'}).then(reg=>{reg.update();if(localStorage.getItem('mfit_push_enabled')==='1')reg.pushManager.getSubscription().then(sub=>sub?new Promise(r=>setTimeout(r,3000)).then(()=>syncMfitPushSettings(sub)):null).catch(error=>console.warn('MFit Push-Abo konnte nicht aktualisiert werden:',error));}).catch(error=>console.warn('MFit Service Worker:',error)));
+renderPresets();render();renderSteps();renderWeightHistory();loadProfile();startSmartReminders();if($('workoutDate'))$('workoutDate').value=localDate();if(!storage.get('mfit_setup_done')&&!storage.get('mfit_profile'))$('setupOverlay').style.display='block';if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js?v=292',{updateViaCache:'none'}).then(reg=>{reg.update();if(localStorage.getItem('mfit_push_enabled')==='1')reg.pushManager.getSubscription().then(sub=>sub?new Promise(r=>setTimeout(r,3000)).then(()=>syncMfitPushSettings(sub)):null).catch(error=>console.warn('MFit Push-Abo konnte nicht aktualisiert werden:',error));}).catch(error=>console.warn('MFit Service Worker:',error)));
 
 /* v34 — Wochenplanung, Einkauf, Trainingsgenerator */
 const shopCatalogData=[
@@ -184,7 +184,27 @@ const shopPriceData={
 'Olivenöl':[5.49,750,'ml'],'Nüsse':[2.99,200,'g'],'Erdnussmus':[3.49,350,'g'],'Chiasamen':[2.49,200,'g'],'Leinsamen':[1.49,250,'g'],'Tomatenpassata':[0.99,500,'g'],'Mais':[0.89,1,'dose'],'Gemüsebrühe':[1.19,1,'pack'],'Gewürze':[1.49,1,'pack']
 };
 const shopStoreFactor={'Hofer':1,'Lidl':1.02,'Penny':1.04,'SPAR':1.12,'BILLA':1.15};
-function shopEstimatedPrice(item){const data=shopPriceData[item.name];if(!data)return null;const price=data[0],pack=data[1],baseUnit=data[2],qty=String(item.qty||'1').toLowerCase();let amount=null,unit=baseUnit;const m=new RegExp('(\\d+\\s*\\/\\s*\\d+|\\d+(?:[.,]\\d+)?)\\s*(kg|g|ml|l|stück|st\\.?|stk|dose|packung|pack)','i').exec(qty);if(m){amount=m[1].includes('/')?m[1].split('/').reduce((n,v)=>n/Number(v.trim()),Number(m[1].split('/')[0].trim())):Number(m[1].replace(',','.'));const u=m[2].toLowerCase();if(u==='kg'||u==='l')amount*=1000;if(['stück','st.','st','stk'].includes(u))unit='stk';else if(u==='dose')unit='dose';else if(['pack','packung'].includes(u))unit='pack';else if(u==='ml'||u==='l')unit='ml';else unit='g';}let multiplier=1;if(amount!==null&&unit===baseUnit)multiplier=amount/pack;return Math.max(0,price*multiplier*(shopStoreFactor[$('store')?.value]||1));}
+/* grams of one piece, slice or can, so "80 g Paprika" and "2 Scheiben Brot" cost only their share */
+const shopPieceGrams={'Äpfel':180,'Orangen':200,'Kartoffeln':120,'Tomaten':100,'Karotten':80,'Zwiebeln':90,'Mozzarella':125,'Tofu':200,'Lachs':125,'Hähnchenbrust':180,'Putenbrust':180,'Vollkornbrot':45,'Bananen':120,'Avocado':200,'Brokkoli':500,'Paprika':160,'Gurken':400,'Zucchini':250,'Salat':300,'Wraps':60,'Eier':55,'Thunfisch':150,'Kichererbsen':240,'Kidneybohnen':240,'Mais':285};
+const shopUnits=[[/^kg/,'g',1000],[/^(g|gr|gramm)$/,'g',1],[/^ml/,'g',1],[/^cl/,'g',10],[/^(l|liter)$/,'g',1000],[/^(el|esslöffel)$/,'g',15],[/^(tl|teelöffel)$/,'g',5],[/^(st|stk|stück|scheiben?|pcs?|pieces?|pièces?|piezas?|adet|шт)$/,'stk',1],[/^(dosen?|cans?|latas?|boîtes?|kutu|банк.*)$/,'dose',1],[/^(pack.*|pkg|paquet.*|paket.*|пач.*|упак.*|becher|flaschen?|gläser|glas|netze?|beutel)$/,'pack',1]];
+/* how many packs a quantity such as "200 g + 1/2 Stück" or "2 x 500 g" needs; null when it cannot be told */
+function shopPacks(name,qty,pack,base){
+ let packs=0,known=false;
+ String(qty||'1').toLowerCase().replace(/(\d)\s*½/g,'$1.5').replace(/½/g,'0.5').split('+').forEach(part=>{
+  const m=part.match(/(?:(\d+)\s*[x×]\s*)?(\d+\s*\/\s*\d+|\d+(?:[.,]\d+)?)\s*([a-zà-ÿа-я]*)/);if(!m)return;
+  const [a,b]=m[2].split('/'),n=(m[1]?Number(m[1]):1)*(b?Number(a)/Number(b):Number(a.replace(',','.')));if(!Number.isFinite(n))return;
+  let p=null;
+  if(!m[3])p=n>1&&(base==='stk'||base==='dose')?n/pack:n;
+  else{const u=shopUnits.find(x=>x[0].test(m[3]));if(!u)return;const v=n*u[2],one=shopPieceGrams[name],has=base==='ml'?'g':base;
+   if(u[1]==='pack'||u[1]===has)p=u[1]==='pack'?n:v/pack;
+   else if(u[1]==='dose')p=n;
+   else if(one&&has==='g'&&u[1]==='stk')p=v*one/pack;
+   else if(one&&u[1]==='g')p=v/one/pack;}
+  if(p!==null){packs+=p;known=true;}
+ });
+ return known?packs:null;
+}
+function shopEstimatedPrice(item){const d=shopPriceData[item.name];if(!d)return null;return Math.max(0,d[0]*(shopPacks(item.name,item.qty,d[1],d[2])??1)*(shopStoreFactor[$('store')?.value]||1));}
 function renderShopItems(){const el=$('shoppingItems');if(!el)return;const store=$('store')?.value||'Hofer';let total=0;el.innerHTML=shopItems.length?shopItems.map(x=>{const price=shopEstimatedPrice(x);if(price!==null&&!x.done)total+=price;return '<div class="shop-line '+(x.done?'done':'')+'"><label class="shop-check"><input type="checkbox" '+(x.done?'checked':'')+' onchange="toggleShopItem(\''+shopId(x.id)+'\',this.checked)"><span><b>'+esc(x.name)+'</b><small>'+esc(x.qty||'1')+'</small></span></label><div class="shop-price-fields"><span class="shop-estimate">'+(price===null?'Kein Richtpreis':price.toFixed(2).replace('.',',')+' €')+'</span><button class="danger smallbtn" onclick="removeShopItem(\''+shopId(x.id)+'\')">×</button></div></div>';}).join(''):'<p class="muted">Deine Einkaufsliste ist noch leer. Füge oben Produkte hinzu oder übernimm die Zutaten deines Wochenplans.</p>';const count=$('shopCount');if(count)count.textContent=shopItems.filter(x=>!x.done).length+' offen';if($('shopBudgetSummary'))$('shopBudgetSummary').textContent='Geschätzter Einkauf bei '+store+': '+total.toFixed(2).replace('.',',')+' € · Budget: '+(Number($('budget')?.value)||0).toFixed(2).replace('.',',')+' € · Richtwerte, keine Livepreise.';}
 function toggleShopItem(id,v){const x=shopItems.find(x=>String(x.id)===String(id));if(x)x.done=!!v;persistShop()}
 function updateShopItem(id,k,v){const x=shopItems.find(x=>String(x.id)===String(id));if(x){x[k]=v;storage.set('mfit_shop_items',JSON.stringify(shopItems));renderShopItems()}}

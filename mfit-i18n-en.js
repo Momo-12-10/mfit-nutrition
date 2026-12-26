@@ -6323,5 +6323,8 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.en={
 "Neuen Link holen":"Get a new link",
 "Vielleicht ist dein Konto trotzdem schon bestätigt. Versuch zuerst, dich anzumelden.":"Your account may already be confirmed anyway. Try signing in first.",
 "Neue E-Mail zum Bestätigen":"New confirmation email",
-"Der Link geht nicht mehr. Du bist aber schon angemeldet.":"This link no longer works, but you’re already signed in."
+"Der Link geht nicht mehr. Du bist aber schon angemeldet.":"This link no longer works, but you’re already signed in.",
+"Bitte prüfe Menge und Nährwerte. Negative oder extrem hohe Werte gehen nicht.":"Please check the amount and nutrition values. Negative or extremely high values aren’t possible.",
+"Bitte ein Tagesziel von 1200 bis 8000 kcal eintragen.":"Please enter a daily goal from 1200 to 8000 kcal.",
+"Bitte ein Protein-Ziel von 40 bis 300 g eintragen.":"Please enter a protein goal from 40 to 300 g."
 };

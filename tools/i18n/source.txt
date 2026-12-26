@@ -6740,3 +6740,6 @@
 6740	Your account may already be confirmed anyway. Try signing in first.
 6741	New confirmation email	Neue E-Mail zum Bestätigen
 6742	This link no longer works, but you’re already signed in.
+6743	Please check the amount and nutrition values. Negative or extremely high values aren’t possible.
+6744	Please enter a daily goal from 1200 to 8000 kcal.
+6745	Please enter a protein goal from 40 to 300 g.

@@ -6320,5 +6320,8 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.ru={
 "Neuen Link holen":"Получить новую ссылку",
 "Vielleicht ist dein Konto trotzdem schon bestätigt. Versuch zuerst, dich anzumelden.":"Возможно, аккаунт всё равно уже подтверждён. Сначала попробуй войти.",
 "Neue E-Mail zum Bestätigen":"Новое письмо для подтверждения",
-"Der Link geht nicht mehr. Du bist aber schon angemeldet.":"Ссылка больше не работает, но вход уже выполнен."
+"Der Link geht nicht mehr. Du bist aber schon angemeldet.":"Ссылка больше не работает, но вход уже выполнен.",
+"Bitte prüfe Menge und Nährwerte. Negative oder extrem hohe Werte gehen nicht.":"Проверь количество и пищевую ценность. Отрицательные или слишком большие значения не подходят.",
+"Bitte ein Tagesziel von 1200 bis 8000 kcal eintragen.":"Введи дневную цель от 1200 до 8000 ккал.",
+"Bitte ein Protein-Ziel von 40 bis 300 g eintragen.":"Введи цель по белку от 40 до 300 г."
 };
