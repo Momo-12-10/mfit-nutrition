@@ -217,3 +217,8 @@
 6743	Vérifie la quantité et les valeurs nutritionnelles. Les valeurs négatives ou trop élevées ne sont pas possibles.
 6744	Saisis un objectif quotidien de 1200 à 8000 kcal.
 6745	Saisis un objectif de protéines de 40 à 300 g.
+6746	Poids enregistré. Ton nouvel objectif quotidien : {} kcal et {} g de protéines.
+6747	Poids enregistré. Tes propres objectifs quotidiens ne changent pas.
+6748	Garder
+6749	Tes objectifs quotidiens précédents restent.
+6750	Tes propres objectifs restent, même si ton poids change.

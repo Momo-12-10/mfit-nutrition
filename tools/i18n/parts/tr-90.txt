@@ -217,3 +217,8 @@
 6743	Lütfen miktarı ve besin değerlerini kontrol et. Eksi veya aşırı yüksek değerler olmaz.
 6744	Lütfen 1200 ile 8000 kcal arasında bir günlük hedef gir.
 6745	Lütfen 40 ile 300 g arasında bir protein hedefi gir.
+6746	Kilo kaydedildi. Yeni günlük hedefin: {} kcal ve {} g protein.
+6747	Kilo kaydedildi. Kendi günlük hedeflerin aynı kalıyor.
+6748	Eskisi kalsın
+6749	Önceki günlük hedeflerin kalıyor.
+6750	Kilon değişse de kendi hedeflerin aynı kalır.

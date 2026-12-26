@@ -217,3 +217,8 @@
 6743	Revisa la cantidad y los valores nutricionales. No se admiten valores negativos ni demasiado altos.
 6744	Introduce un objetivo diario de 1200 a 8000 kcal.
 6745	Introduce un objetivo de proteína de 40 a 300 g.
+6746	Peso guardado. Tu nuevo objetivo diario: {} kcal y {} g de proteína.
+6747	Peso guardado. Tus propios objetivos diarios no cambian.
+6748	Mantener
+6749	Tus objetivos diarios anteriores se mantienen.
+6750	Tus propios objetivos se mantienen aunque cambie tu peso.

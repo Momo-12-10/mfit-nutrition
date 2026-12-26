@@ -17,7 +17,9 @@ const mayCut=r=>!!r&&!r.teen&&bmi()>=20.5;
 /* the lowest own goal: a quarter below the need and clearly above the resting need */
 const floor=r=>Math.ceil(Math.max(r.bmr*1.15,r.maintenance*.75)/50)*50;
 function kcalOf(r,s){return r.teen?r.maintenance:s.c&&s.e?Math.min(r.maintenance,Math.max(floor(r),s.e)):s.c?Math.round(Math.max(r.bmr,r.maintenance-400,r.maintenance-300+s.k)/10)*10:r.kcal+s.k;}
-function calc(){const p=prof(),w=weight();if(!(p.age>=14&&p.height>=120&&w>=30))return null;return {...calcTargets(+p.age,p.sex||'male',+p.height,w,+p.activity||1.375,'lean',+p.sessions||0,+p.gym||0),w};}
+function calc(w=weight()){const p=prof();if(!(p.age>=14&&p.height>=120&&w>=30))return null;return {...calcTargets(+p.age,p.sex||'male',+p.height,w,+p.activity||1.375,'lean',+p.sessions||0,+p.gym||0),w};}
+/* what the goals would be at this weight, null without Lean Bulk or cut */
+window.mfitLeanGoals=w=>{const s=get(),r=s.on?calc(w):null;return r&&{kcal:kcalOf(r,s),protein:s.p||r.protein};};
 /* the goals of the whole app follow */
 function apply(s){const r=calc();if(!r)return false;const kc=kcalOf(r,s),pr=s.p||r.protein;goals={kcal:kc,protein:pr};try{localStorage.setItem('mfit_goals',JSON.stringify(goals));const p=prof();p.goal=s.c?'fatloss':'lean';localStorage.setItem('mfit_profile',JSON.stringify(p));}catch(e){}if($('fitnessGoal'))$('fitnessGoal').value=s.c?'fatloss':'lean';if($('goalKcal'))$('goalKcal').value=kc;if($('goalProtein'))$('goalProtein').value=pr;return true;}
 function start(c){if(c&&calc()&&!mayCut(calc()))return;if(!calc()){closeSheet();window.mfit194Navigate('profile','details');return toast('Trag zuerst Alter, Größe und Gewicht ein.');}const s=get();s.on=true;s.c=!!c;s.from=c?todayKey():'';s.k=0;s.at=todayKey();if(put(s)){apply(s);U.refresh();open();}}

@@ -6323,5 +6323,10 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.ru={
 "Der Link geht nicht mehr. Du bist aber schon angemeldet.":"Ссылка больше не работает, но вход уже выполнен.",
 "Bitte prüfe Menge und Nährwerte. Negative oder extrem hohe Werte gehen nicht.":"Проверь количество и пищевую ценность. Отрицательные или слишком большие значения не подходят.",
 "Bitte ein Tagesziel von 1200 bis 8000 kcal eintragen.":"Введи дневную цель от 1200 до 8000 ккал.",
-"Bitte ein Protein-Ziel von 40 bis 300 g eintragen.":"Введи цель по белку от 40 до 300 г."
+"Bitte ein Protein-Ziel von 40 bis 300 g eintragen.":"Введи цель по белку от 40 до 300 г.",
+"Gewicht gespeichert. Dein neues Tagesziel: {} kcal und {} g Protein.":"Вес сохранён. Твоя новая цель на день: {} ккал и {} г белка.",
+"Gewicht gespeichert. Deine eigenen Tagesziele bleiben.":"Вес сохранён. Твои собственные цели не меняются.",
+"Altes behalten":"Оставить",
+"Deine bisherigen Tagesziele bleiben.":"Прежние цели на день остаются.",
+"Eigene Ziele bleiben, auch wenn sich dein Gewicht ändert.":"Собственные цели не меняются, даже если меняется вес."
 };

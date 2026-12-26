@@ -6326,5 +6326,10 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.en={
 "Der Link geht nicht mehr. Du bist aber schon angemeldet.":"This link no longer works, but you’re already signed in.",
 "Bitte prüfe Menge und Nährwerte. Negative oder extrem hohe Werte gehen nicht.":"Please check the amount and nutrition values. Negative or extremely high values aren’t possible.",
 "Bitte ein Tagesziel von 1200 bis 8000 kcal eintragen.":"Please enter a daily goal from 1200 to 8000 kcal.",
-"Bitte ein Protein-Ziel von 40 bis 300 g eintragen.":"Please enter a protein goal from 40 to 300 g."
+"Bitte ein Protein-Ziel von 40 bis 300 g eintragen.":"Please enter a protein goal from 40 to 300 g.",
+"Gewicht gespeichert. Dein neues Tagesziel: {} kcal und {} g Protein.":"Weight saved. Your new daily goal: {} kcal and {} g protein.",
+"Gewicht gespeichert. Deine eigenen Tagesziele bleiben.":"Weight saved. Your own daily goals stay the same.",
+"Altes behalten":"Keep old",
+"Deine bisherigen Tagesziele bleiben.":"Your previous daily goals stay.",
+"Eigene Ziele bleiben, auch wenn sich dein Gewicht ändert.":"Your own goals stay, even if your weight changes."
 };

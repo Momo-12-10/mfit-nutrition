@@ -6743,3 +6743,8 @@
 6743	Please check the amount and nutrition values. Negative or extremely high values aren’t possible.
 6744	Please enter a daily goal from 1200 to 8000 kcal.
 6745	Please enter a protein goal from 40 to 300 g.
+6746	Weight saved. Your new daily goal: {} kcal and {} g protein.
+6747	Weight saved. Your own daily goals stay the same.
+6748	Keep old	Altes behalten
+6749	Your previous daily goals stay.
+6750	Your own goals stay, even if your weight changes.
