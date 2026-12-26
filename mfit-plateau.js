@@ -3,24 +3,25 @@
 (function(){
 'use strict';
 const U=window.mfitUI,{sheet,closeSheet,toast,ico,esc,num,todayKey,weekStart,mapMuscle}=U,shift=mfitAddDays,parse=mfitParseDate,KEY='mfit_plateau_v270',DAY=/^\d{4}-\d{2}-\d{2}$/;
-const low=s=>String(s).trim().toLocaleLowerCase('de'),gap=(a,b)=>Math.round((parse(b)-parse(a))/864e5);
+const lows=new Map(),low=s=>{let v=lows.get(s);if(v===undefined)lows.set(s,v=String(s).trim().toLocaleLowerCase('de'));return v;},gap=(a,b)=>Math.round((parse(b)-parse(a))/864e5);
 const get=()=>{let v=null;try{v=JSON.parse(localStorage.getItem(KEY))}catch(e){}const o=x=>x&&typeof x==='object'&&!Array.isArray(x)?x:{};v=o(v);return {x:o(v.x),no:o(v.no)};},put=o=>{try{localStorage.setItem(KEY,JSON.stringify(o));return true}catch(e){toast('Speicher voll. Bitte zuerst ein Backup erstellen.');return false}};
 const est=(kg,r)=>kg>0?kg*(r>1?1+Math.min(r,15)/30:1):r;
 /* best set of every training day */
-function points(name){
- const l=workoutLogs.filter(x=>low(x.exercise)===low(name)&&DAY.test(x.date)&&x.date<=todayKey()&&!/^(zirkel|zaehler)-/.test(String(x.sessionId||''))),wt=l.filter(x=>+x.weight>0).length*2>=l.length,m=new Map();
+const byName=()=>{const m=new Map();workoutLogs.forEach(x=>{const k=low(x.exercise),l=m.get(k);if(l)l.push(x);else m.set(k,[x]);});return m;};
+function points(name,rows){
+ const n=low(name),t=todayKey(),l=(rows||workoutLogs).filter(x=>low(x.exercise)===n&&DAY.test(x.date)&&x.date<=t&&!/^(zirkel|zaehler)-/.test(String(x.sessionId||''))),wt=l.filter(x=>+x.weight>0).length*2>=l.length,m=new Map();
  l.forEach(x=>{const kg=+x.weight||0,r=+x.reps||0;if(!r||wt!==kg>0)return;const s=est(kg,r),o=m.get(x.date);if(!o||s>o.s)m.set(x.date,{d:x.date,s,kg,r,unit:x.unit||'Wdh.',mu:x.muscle});});return {wt,p:[...m.values()].sort((a,b)=>a.d.localeCompare(b.d))};
 }
 /* no new best for 18 days or more although it was trained at least three times */
-function check(name){
- const {wt,p}=points(name),t=todayKey(),from=shift(t,-120),q=p.filter(x=>x.d>=from);if(q.length<5||gap(q.at(-1).d,t)>14)return null;
+function check(name,rows){
+ const {wt,p}=points(name,rows),t=todayKey(),from=shift(t,-120),q=p.filter(x=>x.d>=from);if(q.length<5||gap(q.at(-1).d,t)>14)return null;
  let b=q[0];q.forEach(x=>{if(x.s>b.s*1.01)b=x;});const after=q.filter(x=>x.d>b.d),n=gap(b.d,q.at(-1).d);if(after.length<3||n<18)return null;
  return {name,wt,p:q,best:b,after,days:n,mu:mapMuscle(b.mu||''),unit:b.unit};
 }
 const running=n=>{const v=get().x[n];return v&&DAY.test(v.d)&&gap(v.d,todayKey())<=21?v:null;},used=(n,v)=>workoutLogs.some(x=>low(x.exercise)===low(n)&&Number(x.id)>v.t);
 function all(){
- const g=get(),t=todayKey();const c={};workoutLogs.forEach(x=>{if(x.exercise&&x.date>=shift(t,-120))c[x.exercise]=(c[x.exercise]||0)+1;});
- return Object.keys(c).filter(n=>c[n]>=4&&!running(n)&&!(g.no[n]&&gap(g.no[n],t)<21)).map(check).filter(Boolean).sort((a,b)=>b.days-a.days).slice(0,4);
+ const g=get(),t=todayKey();const c={},from=shift(t,-120),rows=byName();workoutLogs.forEach(x=>{if(x.exercise&&x.date>=from)c[x.exercise]=(c[x.exercise]||0)+1;});
+ return Object.keys(c).filter(n=>c[n]>=4&&!running(n)&&!(g.no[n]&&gap(g.no[n],t)<21)).map(n=>check(n,rows.get(low(n)))).filter(Boolean).sort((a,b)=>b.days-a.days).slice(0,4);
 }
 /* ---------- the likely reason, from what is written down ---------- */
 const avg=l=>l.length?l.reduce((a,x)=>a+x,0)/l.length:null;

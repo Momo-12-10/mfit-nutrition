@@ -329,7 +329,13 @@ function load(lang,done){if(lang==='de-AT'||window.mfitI18n?.[lang])return done(
 if(active()!=='de-AT'&&document.readyState==='loading')for(const l of OWN(active())?[active()]:['en',active()])document.write('<script src="'+here.replace('XX',l)+'"><\/script>');
 /* dates and numbers follow the language */
 const loc=l=>{const a=LANGS[active()]?.[1];return a&&(l===undefined||/^de/.test(String(l)))?a:l;};
-for(const [P,names] of [[Date.prototype,['toLocaleDateString','toLocaleTimeString','toLocaleString']],[Number.prototype,['toLocaleString']]])for(const k of names){const f=P[k];P[k]=function(l,o){return f.call(this,loc(l),o);};}
+/* building a formatter is slow, so each kind is made once. Dates only when the options name a part of the date, then both ways give the same text. */
+const made=new Map();
+function formatter(P,k,l,o,zone){
+ if(P===Date.prototype&&(k!=='toLocaleDateString'||!o||!(o.weekday||o.year||o.month||o.day)))return null;
+ const key=(P===Date.prototype?'d'+zone+' ':'n')+l+(o?JSON.stringify(o):'');let c=made.get(key);if(!c)made.set(key,c=P===Date.prototype?new Intl.DateTimeFormat(l,o):new Intl.NumberFormat(l,o));return c;
+}
+for(const [P,names] of [[Date.prototype,['toLocaleDateString','toLocaleTimeString','toLocaleString']],[Number.prototype,['toLocaleString']]])for(const k of names){const f=P[k];P[k]=function(l,o){l=loc(l);const c=typeof l==='string'&&formatter(P,k,l,o,P===Date.prototype?this.getTimezoneOffset():0);return c&&!(P===Date.prototype&&isNaN(this))?c.format(P===Date.prototype?this:Number(this)):f.call(this,l,o);};}
 for(const k of ['alert','confirm','prompt']){const f=window[k];if(f)window[k]=function(m,...r){return f.call(window,tr(m),...r);};}
 {const C=window.CanvasRenderingContext2D?.prototype;if(C)for(const k of ['fillText','measureText']){const f=C[k];C[k]=function(t,...r){return f.call(this,tr(String(t)),...r);};}}
 window.mfitTr=(s,lang)=>tr(s,lang);/* Turkish has a dotted and a dotless i, and many type without the special letters */
