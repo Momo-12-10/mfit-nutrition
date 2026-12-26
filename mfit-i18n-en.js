@@ -6206,5 +6206,19 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.en={
 "Hell":"Light",
 "Wie das Handy":"Same as phone",
 "Einfacher anmelden":"Easier account page",
-"Konto, Passwörter und Sicherung auf einer klaren Seite. Mit Hilfe, wenn du das Passwort vergisst.":"Account, passwords and backup on one clear page. With help if you forget your password."
+"Konto, Passwörter und Sicherung auf einer klaren Seite. Mit Hilfe, wenn du das Passwort vergisst.":"Account, passwords and backup on one clear page. With help if you forget your password.",
+"Bestenliste":"Leaderboard",
+"Endet heute":"Ends today",
+"Du führst mit 1 Punkt Vorsprung.":"You lead by 1 point.",
+"Du führst mit {} Punkten Vorsprung.":"You lead by {} points.",
+"Gleichstand an der Spitze!":"A tie at the top!",
+"Trainier heute, dann führst du.":"Train today and you’ll take the lead.",
+"Noch 1 Punkt bis Platz {}.":"1 more point to place {}.",
+"Noch {} Punkte bis Platz {}.":"{} more points to place {}.",
+"Blickwinkel":"View",
+"Seite":"Side",
+"Schönere Bestenliste":"A nicer leaderboard",
+"Eure Begleiter stehen auf dem Podest, und du siehst, wie viel dir zum nächsten Platz fehlt.":"Your companions stand on the podium, and you can see how far it is to the next place.",
+"3D-Figur wie im Studio":"A studio-quality 3D figure",
+"Von vorne, der Seite und hinten, in Zeitlupe, mit Zoom und Atem-Anzeige.":"From the front, side and back, in slow motion, with zoom and a breathing cue."
 };

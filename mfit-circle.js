@@ -76,7 +76,14 @@ function paste(){const b=sheet('Einladung einfügen','<p>Kopiere die Nachricht d
 /* ---------- screens ---------- */
 const when=d=>d>=todayKey()?'heute':d===shift(todayKey(),-1)?'gestern':parse(d).toLocaleDateString('de-AT',{weekday:'short',day:'numeric',month:'short'}),hue=s=>[...s].reduce((a,c)=>(a*31+c.charCodeAt(0))%360,7),face=(x,c='')=>'<i class="ci-a '+c+'" style="--h:'+hue(x.id)+'" translate="no" aria-hidden="true">'+esc([...x.r.n][0].toUpperCase())+'</i>',nm=x=>'<b translate="no">'+esc(x.r.n)+'</b>'+(x.me?' <em>(du)</em>':'');
 const unit=(t,v)=>t==='p'?(v===1?'Punkt':'Punkte'):t==='d'?(v===1?'Tag':'Tage'):(v===1?'Woche':'Wochen');
-const podium=(l,t)=>{const p=l.slice(0,3);return p.length<2?'':'<div class="ci-p n'+p.length+'">'+[p[1],p[0],p[2]].filter(Boolean).map(x=>'<div class="p'+x.pl+(x.me?' me':'')+'">'+(x.pl===1&&x.v?'<span class="ci-k" aria-hidden="true">👑</span>':'')+face(x,'big')+'<span class="ci-n">'+nm(x)+'</span><strong>'+num(x.v)+'</strong><u>'+x.pl+'</u></div>').join('')+'</div>';};
+/* the companion stands on the podium; people without one get their letter */
+const buddy=x=>x.r.p&&window.mfitPet?.art?'<span class="ci-b" aria-hidden="true">'+window.mfitPet.art(x.r.p[0],x.r.p[1],'',x.r.p[2])+'</span>':face(x,'big');
+const daysLeft=()=>{const n=7-(parse(todayKey()).getDay()+6)%7;return n===1?'Endet heute':'Noch '+n+' Tage';};
+/* one sentence: how far it is to the next place */
+function chase(l){const m=l.find(x=>x.me);if(!m||l.length<2)return '';if(m.pl===1){const n=l.find(x=>!x.me);const d=m.v-n.v;return !m.v?'Trainier heute, dann führst du.':d>0?'Du führst mit '+num(d)+(d===1?' Punkt':' Punkten')+' Vorsprung.':'Gleichstand an der Spitze!';}
+ const up=l.filter(x=>x.v>m.v).at(-1),d=up.v-m.v;return 'Noch '+num(d)+(d===1?' Punkt':' Punkte')+' bis Platz '+up.pl+'.';}
+const line=x=>'<li class="'+(x.me?'me':'')+'"><u>'+x.pl+'</u>'+face(x)+'<div>'+nm(x)+'</div><strong>'+num(x.v)+'</strong></li>';
+const podium=(l,t)=>{const p=l.slice(0,3);return p.length<2?'':'<div class="ci-p n'+p.length+'">'+[p[1],p[0],p[2]].filter(Boolean).map(x=>'<div class="p'+x.pl+(x.me?' me':'')+'">'+(x.pl===1&&x.v?'<span class="ci-k" aria-hidden="true">👑</span>':'')+buddy(x)+'<span class="ci-n">'+nm(x)+'</span><strong>'+num(x.v)+'</strong><u>'+x.pl+'</u></div>').join('')+'</div>';};
 const dots=r=>'<span class="ci-d" aria-hidden="true">'+Array.from({length:7},(_,i)=>'<s class="'+(i<thisWeek(r).d?'on':'')+'"></s>').join('')+'</span>';
 let tab='p';
 function body(){
@@ -90,7 +97,7 @@ function body(){
 }
 function paint(){const b=document.querySelector('#m2Sheet .ci');if(b)b.innerHTML=body();}
 function open(){
- if(!active())return join();const b=sheet('Freunde','<div class="ci">'+body()+'</div>',{tall:true});
+ if(!active())return join();const b=sheet('Bestenliste','<div class="ci">'+body()+'</div>',{tall:true});
  b.addEventListener('click',e=>{const q=e.target.closest('button');if(!q)return;const d=q.dataset;if(d.ct){tab=d.ct;paint();}else if(d.ch){const s=get(),k=+d.e,o=s.ch[d.ch],off=o&&o[0]===k&&o[1]===todayKey();if(off)delete s.ch[d.ch];else s.ch[d.ch]=[k,todayKey()];put({ch:s.ch});if(!off){window.mfitMotion?.burst(q,null,14);toast(live()?'Angefeuert':'Angefeuert. Dein Freund sieht es mit deinem nächsten Link.');}paint();sync(true);}else if(d.ci==='send')send();else if(d.ci==='paste')paste();else if(d.ci==='set')settings();});
  if(get().code)sync(true).then(()=>{paint();});
 }
@@ -104,7 +111,7 @@ function settings(){
 async function leave(){const s=get();if(s.code)try{await call('mfit_circle_leave',{p_code:s.code,p_member:me(),p_secret:s.secret});}catch(e){if(e.message!=='missing')return false;}clearTimeout(timer);localStorage.removeItem(KEY);state='';sent='';last=0;return true;}
 function card(){
  soon();if(!active())return '<section class="m2-block-card ci-card"><div class="m2-rowhead"><h2>Freunde</h2></div><div class="ci-j" aria-hidden="true"><i style="--h:210">L</i><i style="--h:42">M</i><i style="--h:330">S</i></div><p>Bestenliste für dich und deine Freunde: Wer trainiert diese Woche am meisten, und was machen die anderen gerade?</p><button type="button" class="m2-block" data-cx="join">Gruppe starten</button><button type="button" class="secondary m2-block" data-cx="paste">Einladung einfügen</button></section>';
- const l=table();return '<section class="m2-block-card ci-card"><div class="m2-rowhead"><h2>Freunde</h2><span>Diese Woche</span></div>'+(l.length>1?podium(l,'p'):'<p class="m2-empty">Noch bist du allein hier. Schick deinen Freunden den Link.</p>')+'<button type="button" class="m2-block" data-cx="open">Bestenliste öffnen</button></section>';
+ const l=table(),c=chase(l),rest=l.slice(3,6),mi=l.findIndex(x=>x.me);if(mi>5)rest[2]=l[mi];return '<section class="m2-block-card ci-card'+(l.length>1?' ci-hero':'')+'"><div class="m2-rowhead"><h2>Bestenliste</h2><span>'+daysLeft()+'</span></div>'+(l.length>1?podium(l,'p')+(c?'<p class="ci-go">'+c+'</p>':'')+(rest.length?'<ul class="ci-r ci-mini">'+rest.map(line).join('')+'</ul>':''):'<p class="m2-empty">Noch bist du allein hier. Schick deinen Freunden den Link.</p>')+'<button type="button" class="m2-block" data-cx="open">Bestenliste öffnen</button></section>';
 }
 /* one line on the start page, only for people with friends in the app */
 function row(){

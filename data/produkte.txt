@@ -3294,7 +3294,6 @@ Waffel-Schnitten|Choco Bistro|511|5.7|60|27||41.1|30||4061458066068|2|
 Caotina Original pure sensation|Chocolat Suisse|389|5|81.3|3.5||77.6|250|m|7612100801369|1|
 Dark|Chocomel|80|3.7|9.5|2.7||9.2|250|m|8712800188346|1|
 Schokoladengetränk|Chocomel|86|3.4|11.6|2.7||11.4|200|m|87124903|1|
-Feine Schokolade Hojicha Matcha|Chocqlate|590|7.3|43.6|45|9|28.3|30||4260378270801|2|
 Reine Schokolade Haselnuss|Chocqlate|592|7.8|34|45|10.7|27|30||4260378271174|2|
 Erdnuss Chocs|Chocóla|507|9.9|59|24.9||54.3|30||24584395|2|
 Butterkeks mini wilde Tiere|Choko Bistro|432|7.4|77|10||21|30||4061458028080|2|
@@ -4790,7 +4789,6 @@ High Protein Joghurterzeugnis Blaubeere|Ehrmann|60|10|6|0.3||4|150||400297145320
 High Protein Kefir Maracuja Drink|Ehrmann|55|6|4.5|1.4||4.1|250|m|4002971779400|1|
 High Protein Vanilla Mousse|Ehrmann|76|10|5|1.8||4|150||4002971283907|0|
 High protein Yoghurt erzeugnis|Ehrmann|60|10|6|0.3||4|200||4002971453102|0|
-High Vitamine Yogur + 5 vitamine|Ehrmann|48|4.4|11|1.3||4|200||4002971452907|0|
 Hihg protein yoghurt|Ehrmann|62|10|6|0.6||4|200||4002971454307|0|
 Himbeerjoghurt|Ehrmann|80|3.2|10|3||9|150||4002971067408|0|
 Joghurt nach griechischer Art|Ehrmann|123|4|5|9.7||5|150||4002971006407|0|
@@ -14013,7 +14011,6 @@ Vegane Bio Pastete|Tofu life|313|4.2|7.2|29||0.5|20||4061458069717|5|
 Vegane Bio Streichcreme Avocado|Tofu Life|363|5|5.6|35||3.3|20||4061458069809|5|
 Vegane Bio Streichcreme Paprika-Chili|Tofu Life|355|6.6|4.3|34||4|20||4061458199360|5|
 Tomatensauce aus Kirschtomaten|Tomati|49|1.1|5.2|2.3|1.4|3.4|30||4260047360079|3|
-Joghurt Light Salat Dressing|Tonoli|107|14|5.6|8.5|0.4|3.1|150||40788012|0|
 Tafel-Senf|Tonoli|105|5.7|3|6.3|4|1.3|10||40122465|6|
 Zartbitterschokolade|Tony's Chocolonely|563|7.8|30.7|42.3||27.1|30||8719956490699|2|
 Snack poppé saveur paprika|Too Good|403|18.2|58.4|8.9|7|8.8|21||3245550079084|2|

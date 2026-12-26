@@ -57,7 +57,7 @@
 // Release v181: daily overview, local GPX import, mobility timer and share image
 // Release v182: Web Push receive handler and notification navigation
 // Release v199: local-date correctness and reliable training-tool controls
-const CACHE='mfit-performance-v286';
+const CACHE='mfit-performance-v287';
 const FILES=['./mfit-v197.js','./','./index.html','./manifest.webmanifest','./icon.svg','./apple-touch-icon.png','./mfit-base.css','./mfit-design.css','./mfit-motion.css','./mfit-motion.js','./mfit-winter.css','./mfit-seasons.css','./mfit-extra.css','./mfit-seasons.js','./mfit-pet.js','./mfit-winter.js','./mfit-fun.js','./mfit-photos.js','./mfit-supps.js','./mfit-suppscan.js','./mfit-circle.js','./mfit-start30.js','./mfit-private.js','./mfit-vault.js','./mfit-basics.js','./mfit-welcome.js','./mfit-notify.js','./mfit-keep.js','./mfit-play.js','./mfit-film.js','./mfit-games.js','./mfit-duel.js','./mfit-fiber.js','./mfit-flex.js','./mfit-account.js','./mfit-trainer.js','./mfit-plateau.js','./mfit-import.js','./mfit-rtext.js','./mfit-home.js','./mfit-tidy.js','./mfit-app.js','./mfit-voice.js','./mfit-session.js','./mfit-foods.js','./mfit-products.js','./mfit-plate.js','./mfit-plan4.js','./mfit-body.js','./mfit-mission.js','./mfit-train.js','./mfit-circuit.js','./mfit-calendar.js','./mfit-recipes.js','./mfit-goals.js','./mfit-football.js','./mfit-search.js','./mfit-words.js','./mfit-more.js','./mfit-skills.js','./mfit-friends.js','./mfit-food-ui.js','./mfit-figures.js','./vendor/supabase.js','./icons/icon-192.png','./mfit-calisthenics.js','./fonts/sofia-sans-condensed-cyrillic-wght-normal.woff2','./fonts/sofia-sans-condensed-latin-ext-wght-normal.woff2','./fonts/sofia-sans-condensed-latin-wght-normal.woff2','./fonts/sofia-sans-cyrillic-wght-normal.woff2','./fonts/sofia-sans-latin-ext-wght-normal.woff2','./fonts/sofia-sans-latin-wght-normal.woff2','./mfit-v195.js','./app-core.js','./app.js','./mfit-plus.js','./i18n.js','./workout-planner.js','./mfit-advanced.js','./mfit-cloud.js','./mfit-pro.js','./mfit-ultimate.js','./mfit-extras.js','./mfit-next.js','./mfit-ui.js','./mfit-enhancements.js','./mfit-v165.js','./mfit-v181.js','./mfit-v191.js','./mfit-v193.js','./mfit-v194.js','./privacy.html','./impressum.html','./nutzungsbedingungen.html','./mfit-interval-timer.js','./mfit-matchday.js','./mfit-warmup.js','./mfit-plate-calculator.js','./mfit-workload.js','./mfit-symptom-diary.js','./mfit-season-plan.js','./mfit-free-coach.js'];
 
 /* every push has to show something. If the thing is already done today, the text becomes a short praise. */
@@ -95,7 +95,7 @@ self.addEventListener('activate',event=>{
  // Bilder und 3D-Modell im Hintergrund für offline laden
  caches.open(CACHE).then(async cache=>{for(const f of EXTRA){try{if(!await cache.match(f))await cache.add(f)}catch(e){}}});
 });
-const VERSION='286';
+const VERSION='287';
 /* the woman was chosen: her pictures and model for offline use as well */
 self.addEventListener('message',event=>{if(event.data?.type==='mfit-woman')event.waitUntil(caches.open(CACHE).then(async c=>{for(const f of ['./models/mfit-body-w.bin',...[...FILES,...EXTRA].filter(f=>/^\.\/img\/(ex|hero)\//.test(f)).map(f=>f.replace('./img/','./img/w/'))])try{if(!await c.match(f))await c.add(f)}catch(e){}}));});
 /* after a repaired start: put missing files back for offline use */

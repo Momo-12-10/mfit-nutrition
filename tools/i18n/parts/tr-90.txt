@@ -101,3 +101,15 @@
 6627	Telefondaki gibi
 6628	Daha kolay hesap
 6629	Hesap, şifreler ve yedek tek bir açık sayfada. Şifreni unutursan yardım da var.
+6630	Sıralama
+6631	Bugün bitiyor
+6632	1 puanla öndesin.
+6633	{} puanla öndesin.
+6634	Zirvede beraberlik!
+6635	Bugün çalış, öne geç.
+6636	{}. sıra için 1 puan daha.
+6637	{} puan daha, sonra {}. sıra.
+6638	Daha güzel sıralama
+6639	Yol arkadaşlarınız kürsüde ve bir üst sıraya ne kadar kaldığını görüyorsun.
+6640	Stüdyo kalitesinde 3D figür
+6641	Önden, yandan ve arkadan, ağır çekimde, yakınlaştırma ve nefes göstergesiyle.

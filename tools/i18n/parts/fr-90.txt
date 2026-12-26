@@ -101,3 +101,15 @@
 6627	Comme le téléphone
 6628	Un compte plus simple
 6629	Compte, mots de passe et sauvegarde sur une page claire. Avec de l’aide si tu oublies ton mot de passe.
+6630	Classement
+6631	Se termine aujourd’hui
+6632	Tu mènes d’1 point.
+6633	Tu mènes de {} points.
+6634	Égalité en tête !
+6635	Entraîne-toi aujourd’hui et tu prends la tête.
+6636	Encore 1 point pour la place {}.
+6637	Encore {} points pour la place {}.
+6638	Un plus beau classement
+6639	Vos compagnons montent sur le podium et tu vois ce qu’il te manque pour la place suivante.
+6640	Figure 3D façon studio
+6641	De face, de côté et de dos, au ralenti, avec zoom et repère de respiration.

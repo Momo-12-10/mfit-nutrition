@@ -6627,3 +6627,15 @@
 6627	Same as phone	Wie das Handy
 6628	Easier account page	Einfacher anmelden
 6629	Account, passwords and backup on one clear page. With help if you forget your password.
+6630	Leaderboard	Bestenliste
+6631	Ends today	Endet heute
+6632	You lead by 1 point.	Du führst mit 1 Punkt Vorsprung.
+6633	You lead by {} points.	Du führst mit {} Punkten Vorsprung.
+6634	A tie at the top!	Gleichstand an der Spitze!
+6635	Train today and you’ll take the lead.
+6636	1 more point to place {}.	Noch 1 Punkt bis Platz {}.
+6637	{} more points to place {}.
+6638	A nicer leaderboard	Schönere Bestenliste
+6639	Your companions stand on the podium, and you can see how far it is to the next place.
+6640	A studio-quality 3D figure
+6641	From the front, side and back, in slow motion, with zoom and a breathing cue.

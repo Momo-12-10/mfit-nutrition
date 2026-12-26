@@ -94,3 +94,15 @@ html[lang=tr] .f-meals button{white-space:normal;line-height:1.12}
 #mfitCloudRekey{display:none!important}.ac-g.one label{font-size:19px;font-weight:700}#profileGoals .ac-g.one{margin-top:24px}
 #settings:has(.mfit-settings-page:not(.hidden)) #mfitHandy{display:none}#appAppearance>.row,#privacyCenter>.row,#dataBackup>.row h2{display:none}.st-d{margin:14px 0}.st-del{margin-top:16px}.st-del button{width:100%}.st-d>div>*+*{margin-top:14px}
 main #acBox [data-ac=save],main #profileGoals button[onclick*=saveFitness],main #mfitCloudPasswordRecovery button{background:var(--accent)!important;color:var(--on-accent)!important}
+/* ---------- v287: leaderboard ---------- */
+main .m2-block-card.ci-hero{position:relative;overflow:hidden;color:#fff;--text:#fff;--muted:#c9d3ff;background:radial-gradient(120% 70% at 50% 34%,rgba(255,226,120,.34),transparent 62%),linear-gradient(170deg,#3a2f9b,#1c2a6b 58%,#132048)}
+.ci-hero .m2-rowhead span{padding:5px 12px;border-radius:99px;background:rgba(255,255,255,.14);color:#fff;font-size:14px;font-weight:600}.ci-hero .ci-p{margin:22px 0 14px}.ci-hero .ci-p u{background:linear-gradient(180deg,color-mix(in srgb,var(--c) 78%,#fff),color-mix(in srgb,var(--c) 62%,#2b2450));color:#241c05;box-shadow:inset 0 3px 0 rgba(255,255,255,.55)}
+.ci-b{display:block;width:78px;height:78px;margin-bottom:-2px}.ci-p .p1 .ci-b{width:98px;height:98px}.ci-b svg{display:block;width:100%;height:100%}.ci-p>div .ci-k{position:relative;z-index:1;margin-bottom:-12px}.ci-p .ci-n{order:4}.ci-p strong{order:5;font-size:22px}.ci-p u{order:3}
+.ci-go{margin:0 0 6px;padding:11px 14px;border-radius:15px;background:rgba(255,255,255,.12);text-align:center;font-weight:700;font-size:17px}.ci-mini{margin:8px 0 4px}.ci-mini li{padding:8px 0}.ci-mini li.me{margin:4px -8px;padding:8px}.ci-hero .ci-r li{border-color:rgba(255,255,255,.14)}.ci-hero .ci-r li.me{background:rgba(255,255,255,.16)}
+.ci-r li:nth-child(1)>u,.ci-r li:nth-child(2)>u,.ci-r li:nth-child(3)>u{color:var(--text)}@media(max-width:350px){.ci-b{width:64px;height:64px}.ci-p .p1 .ci-b{width:82px;height:82px}}
+main .ci-hero .ci-go{color:#fff}.ci-p em{display:none}.ci-p .me .ci-n b{padding:1px 10px;border-radius:99px;background:var(--accent);color:#17130a}
+.m2-sheet .ci-p u{background:linear-gradient(180deg,color-mix(in srgb,var(--c) 78%,#fff),color-mix(in srgb,var(--c) 70%,#6b5a3a));color:#241c05;box-shadow:inset 0 3px 0 rgba(255,255,255,.55)}
+/* ---------- v287: 3D window ---------- */
+.m2-sheet .m3-stage .m3-slow{position:absolute;right:66px;bottom:10px;width:auto;min-width:48px;height:46px;min-height:46px;padding:0 12px;border-radius:99px;background:rgba(255,255,255,.82);color:#14181a;font-weight:700;font-size:16px;box-shadow:none}.m2-sheet .m3-stage .m3-slow[aria-pressed=true]{background:var(--accent);color:#17130a}
+.m3-br{position:absolute;left:12px;top:12px;margin:0;padding:6px 13px;border-radius:99px;background:rgba(20,24,26,.78);color:#fff;font-size:15px;font-weight:600;pointer-events:none}.m3-br.out{background:#1d6f42}.m3-view{margin:12px 0 0}.m3-view button{flex:1}
+.m3-stage{background:radial-gradient(90% 75% at 50% 42%,#eef2f4,#d3dbdf)}

@@ -101,3 +101,15 @@
 6627	Como el móvil
 6628	Cuenta más sencilla
 6629	Cuenta, contraseñas y copia en una página clara. Con ayuda si olvidas la contraseña.
+6630	Clasificación
+6631	Termina hoy
+6632	Vas primero por 1 punto.
+6633	Vas primero por {} puntos.
+6634	¡Empate en cabeza!
+6635	Entrena hoy y te pones primero.
+6636	Falta 1 punto para el puesto {}.
+6637	Faltan {} puntos para el puesto {}.
+6638	Clasificación más bonita
+6639	Vuestras mascotas suben al podio y ves cuánto te falta para el siguiente puesto.
+6640	Figura 3D como en un estudio
+6641	De frente, de lado y de espaldas, a cámara lenta, con zoom y guía de respiración.

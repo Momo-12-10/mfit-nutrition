@@ -6203,5 +6203,19 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.ru={
 "Hell":"Светлая",
 "Wie das Handy":"Как на телефоне",
 "Einfacher anmelden":"Удобнее аккаунт",
-"Konto, Passwörter und Sicherung auf einer klaren Seite. Mit Hilfe, wenn du das Passwort vergisst.":"Аккаунт, пароли и копия на одной понятной странице. С помощью, если пароль забыт."
+"Konto, Passwörter und Sicherung auf einer klaren Seite. Mit Hilfe, wenn du das Passwort vergisst.":"Аккаунт, пароли и копия на одной понятной странице. С помощью, если пароль забыт.",
+"Bestenliste":"Рейтинг",
+"Endet heute":"Заканчивается сегодня",
+"Du führst mit 1 Punkt Vorsprung.":"Ты впереди на 1 балл.",
+"Du führst mit {} Punkten Vorsprung.":"Ты впереди, отрыв в баллах: {}.",
+"Gleichstand an der Spitze!":"Ничья на вершине!",
+"Trainier heute, dann führst du.":"Потренируйся сегодня и выйдешь вперёд.",
+"Noch 1 Punkt bis Platz {}.":"Ещё 1 балл до места {}.",
+"Noch {} Punkte bis Platz {}.":"Ещё баллов: {}, до места {}.",
+"Blickwinkel":"Ракурс",
+"Seite":"Сбоку",
+"Schönere Bestenliste":"Рейтинг стал красивее",
+"Eure Begleiter stehen auf dem Podest, und du siehst, wie viel dir zum nächsten Platz fehlt.":"Ваши питомцы стоят на пьедестале, и ты видишь, сколько не хватает до следующего места.",
+"3D-Figur wie im Studio":"3D-фигура как в студии",
+"Von vorne, der Seite und hinten, in Zeitlupe, mit Zoom und Atem-Anzeige.":"Спереди, сбоку и сзади, замедленно, с увеличением и подсказкой дыхания."
 };
