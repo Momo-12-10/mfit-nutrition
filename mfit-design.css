@@ -786,3 +786,10 @@ main .recipe-card .pill{background:var(--surface)}main .recipe-title+button{marg
 html[data-mfit-theme="light"]{color-scheme:light}
 /* v250: voice and music */
 .vo-mode{margin:12px 0 4px}.vo-mode .f-chips{display:grid;grid-template-columns:1fr 1fr;margin:0}.vo-mode .f-chips button{width:100%}.vo-mode .m2-fine{margin:8px 0 0}
+
+/* line icons (mfitSym in app-core.js) take the size of the text around them */
+svg.sy{display:inline-block;width:1em;height:1em;flex:none;vertical-align:-.14em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;color:var(--accent-text)}
+i>svg.sy{display:block;margin:auto}.v7-i svg.sy,.tn-h svg.sy{color:#fff}.ac-r.red svg.sy{color:inherit}:is(.ac-mail,.sc-hero,.sc-scan) svg.sy{stroke-width:1.4}
+button.m2-block>span>svg.sy,.bs-ice svg.sy{font-size:20px;color:inherit;margin-right:4px}.fx-d span svg.sy{color:var(--muted)}
+.bs-list button>i>svg.sy,.nw-l button>i>svg.sy{width:25px;height:25px;color:var(--accent-text);stroke:currentColor;stroke-width:1.8}.m2-meal .fx-e svg.sy{width:24px;height:24px}
+.m2-sheet .p-link .p-em svg.sy,main button.ln-badge i svg.sy{width:22px;height:22px;stroke:currentColor;stroke-width:1.8;color:var(--accent-text)}

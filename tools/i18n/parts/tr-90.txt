@@ -282,9 +282,94 @@
 6808	Eskisi kalsın
 6809	Önceki günlük hedeflerin kalıyor.
 6810	Kilon değişse de kendi hedeflerin aynı kalır.
-6811	Kiloyu değiştir
-6812	Tüm kilolar
-6813	Değiştirmek veya silmek için bir kayda dokun.
-6814	Kilo silindi
-6815	Kilo silindi. Günlük hedefin buna göre değişti.
-6816	Lütfen tarihi kontrol et.
+6811	Vazgeç
+6812	Geri yükle
+6813	Değiştir
+6814	Ayrıl
+6815	Sil
+6816	Geri çek
+6817	Değiştir
+6818	Yenile
+6819	Bağla
+6820	Verileri yükle
+6821	Antrenmandan önce: muz + skyr veya ekmek + quark. Sonra: yumurtalı, tavuklu ya da tofulu pilav veya skyr kasesi. Porsiyonları açlığına ve günlük ihtiyacına göre ayarla.
+6822	“Hiçbir şey gönderme” açılsın mı? Canlı grubundan ayrılırsın. Çevrimiçi arama, bulut, canlı grup ve sesli giriş çalışmaz.
+6823	“Hiçbir şey gönderme” açılsın mı? Uygulama kapalıyken gelen hatırlatmalar kapatılır. Çevrimiçi arama, bulut, canlı grup ve sesli giriş çalışmaz.
+6824	“Hiçbir şey gönderme” açılsın mı? Canlı grubundan ayrılırsın. Uygulama kapalıyken gelen hatırlatmalar kapatılır. Çevrimiçi arama, bulut, canlı grup ve sesli giriş çalışmaz.
+6825	Hepsini sil
+6826	Bu egzersiz kaldırılsın mı? Yaptığın setler silinir.
+6827	belirtilmemiş
+6828	Belirtilmemiş
+6829	Bu ürünler değer belirtmiyor. Gerçek miktarın daha yüksek olabilir.
+6830	ve {} tane daha
+6831	Pakette lif değeri yoksa alanı boş bırak.
+6832	Bugün en az {} / {} g lif aldın. Bazı ürünlerde bilgi yok, yani daha fazla olabilir. Tam buğday ekmeği, yulaf, mercimek, çilekgiller ve sebzelerde bol bulunur.
+6833	Yemediklerim
+6834	Tüm öneriler, tarifler ve planlar için geçerli. Yine her şeyi kaydedebilirsin.
+6835	Beslenme şeklim
+6836	Çıkardıklarım
+6837	Tek tek yiyecekler
+6838	örn. lor veya mantar
+6839	Yemediğin yiyecek
+6840	Alerjin varsa:
+6841	Her zaman pakete bak. MFit her içeriği bilmez, eser miktarları hiç bilmez.
+6842	Seçimin yalnızca bu telefonda kalır. Yedeğe ve hesabına girmez.
+6843	Hepsini sıfırla
+6844	En az 2 harf gir.
+6845	60’tan fazla yiyecek eklenemez.
+6846	“Yemediklerim” listende.
+6847	Şu anda uygun fikir yok. Aşağıda kendi tabağını hazırla.
+6848	Listene uyan yemek yok.
+6849	Bazı öğünler için listene uyan bir şey yok. Onları kendin hazırla.
+6850	Et
+6851	Gluten
+6852	Soya yoğurtlu ve çilekgilli yulaf
+6853	Muzlu pirinç patlağı
+6854	Pilavlı fasulye
+6855	Humuslu ekmek
+6856	Muz ve kabak çekirdeği
+6857	Çilekgilli soya yoğurdu
+6858	Biberli nohut
+6859	Patatesli mercimek
+6860	Fasulyeli ve mısırlı pilav
+6861	Avokadolu pirinç patlağı
+6862	Elma ve kabak çekirdeği
+6863	Neyim eksik?
+6864	Bugünkü lif
+6865	/ {} g
+6866	Bugünlük tamam. Canın ne istiyorsa onu ye.
+6867	Bugün henüz kayıt yok. Bunlar başlangıç için iyi fikirler.
+6868	Kalan yaklaşık miktar:
+6869	Bir üründe değer yok. Belki daha fazlasını yedin bile.
+6870	{} üründe değer yok. Belki daha fazlasını yedin bile.
+6871	Şimdi bunlar işe yarar
+6872	Şu anda listene uyan öneri yok.
+6873	Hepsini bugün tamamlaman gerekmez. Yavaşça artır ve yeterince su iç.
+6874	Hedefi değiştir ve daha fazlasını öğren
+6875	Bu, kayıtlarına dayalı bir kılavuz değerdir, tıbbi bir değerlendirme değildir.
+6876	Ćevapčići
+6877	Et ve şarküteri
+6878	Balık ve deniz ürünleri
+6879	Hazır yemekler
+6880	Buraya da uyar
+6881	Markan yok mu? Barkodu tara, MFit onu tanısın.
+6882	Bu cihazda yeterli boş alan yok
+6883	Bu cihazda yeterli boş alan yok. Verilerin değiştirilmedi
+6884	Geçersiz yedek biçimi
+6885	Yedekte geçerli MFit verisi yok
+6886	Bir yedek anahtarı çok uzun
+6887	Yedek 4 MB'tan büyük, güvenlik için geri yüklenmedi
+6888	Güvenlik yedeği kontrol edilemedi. Verilerin değiştirilmedi
+6889	Geri yüklenen veriler tam olarak kontrol edilemedi
+6890	Geri yükleme başarısız oldu ve MFit otomatik olarak eski hâle dönemedi. Lütfen tarayıcı verilerini silme. Güvenlik yedeği hâlâ duruyor
+6891	Geri yükleme iptal edildi. Verilerin eski hâlinde. Neden: {}
+6892	Bugün lifin mi eksik? MFit sana uygun yiyecekler önerir.
+6893	Bir kez gir; fikirler, tarifler ve planlar onu içermesin.
+6894	Hedefler uyum sağlıyor
+6895	Yeni kilonla MFit günlük hedeflerini yeniden hesaplar. Kendi hedeflerin kalır.
+6896	Kiloyu değiştir
+6897	Tüm kilolar
+6898	Değiştirmek veya silmek için bir kayda dokun.
+6899	Kilo silindi
+6900	Kilo silindi. Günlük hedefin buna göre değişti.
+6901	Lütfen tarihi kontrol et.
