@@ -38,7 +38,11 @@ function day(s=get()){
  const raw=DAY.map((d,i)=>{const v=d[2].filter(x=>(!s.veg||x[1])&&ok(s,x[2].join())),x=v[(s.m[i]||0)%v.length];return {t:d[0],meal:d[1],n:v.length,name:x[0],l:x[2].map(q=>{const [n,g]=q.split('|');return [food(n),+g]}).filter(q=>q[0])};});
  /* in a cut the protein foods and vegetables stay, the sides get smaller */
  const fix=x=>s.c&&(x.kcal<40||x.protein*4/x.kcal>.3),A=raw.flatMap(m=>m.l),h=s.c?Math.min(1,goals.kcal/2300):1,fk=sum(A.filter(q=>fix(q[0]))).kcal*h,f=Math.max(s.c?.35:.6,Math.min(1.7,(goals.kcal-fk)/sum(A.filter(q=>!fix(q[0]))).kcal));
- return raw.map(m=>{const l=m.l.map(([x,g])=>[x,amount(x.name,g*(fix(x)?h:f))]);return {...m,l,...sum(l)};});
+ const out=raw.map(m=>({...m,l:m.l.map(([x,g])=>[x,amount(x.name,g*(fix(x)?h:f))])}));
+ /* whole pieces and round amounts shift the total: add or take single portions of the sides until it fits, at most three each */
+ const mv=out.flatMap(m=>m.l).filter(q=>!fix(q[0])&&q[0].kcal>60).map(q=>({q,n:0,s:PIECE[q[0].name]||(q[1]<=30?5:10)}));
+ for(let k=0;k<30;k++){const d=goals.kcal-sum(out.flatMap(m=>m.l)).kcal;if(Math.abs(d)<15)break;let b=null,bv=Math.abs(d)-1;for(const x of mv){const z=d>0?1:-1;if(Math.abs(x.n+z)>3||x.q[1]+z*x.s<=0)continue;const v=Math.abs(d-z*x.s*x.q[0].kcal/100)+Math.abs(x.n)*12+(x.q[0].fat>50?25:0);if(v<bv){bv=v;b=[x,z];}}if(!b)break;b[0].n+=b[1];b[0].q[1]+=b[1]*b[0].s;}
+ return out.map(m=>({...m,...sum(m.l)}));
 }
 /* weight per month from the last four weeks, null while there are too few days */
 function trend(from){
