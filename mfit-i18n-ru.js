@@ -2857,7 +2857,7 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.ru={
 "Darstellung, Bedienung, Datenschutz & mehr":"Вид, управление, приватность и другое",
 "Persönliche Angaben und Ziele":"Личные данные и цели",
 "Version":"Версия",
-"BEVOR DU STARTES":"ПЕРЕД НАЧАЛОМ",
+"BEVOR DU STARTEST":"ПЕРЕД НАЧАЛОМ",
 "Kurz bestätigen":"Короткое подтверждение",
 "Bitte öffne die Informationen und bestätige beide Punkte, bevor du MFit verwendest.":"Открой информацию и подтверди оба пункта перед использованием MFit.",
 "Nutzungsbedingungen":"Условия использования",

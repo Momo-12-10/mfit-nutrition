@@ -8,10 +8,16 @@ function applyThemeColor(color,save=true){
  document.documentElement.style.setProperty('--accent',valid);
  document.documentElement.dataset.accent=mfitAccentColors[valid].toLowerCase();
  if($('themeColorPicker'))$('themeColorPicker').value=valid;
- if($('themeColorName'))$('themeColorName').textContent='Farbe '+mfitAccentColors[valid];
  document.querySelectorAll('.theme-swatch').forEach(b=>b.classList.toggle('selected',b.dataset.color.toLowerCase()===valid));
+ mfitAccentLabels();
  if(save)storage.set('mfit_theme_color',valid);
 }
+/* with a season look the first colour is the season's own one: swatch and name say so */
+function mfitAccentLabels(){
+ const root=document.documentElement.dataset,season=root.winter||root.season,name=c=>season&&c===defaultThemeColor?'Passend zur Jahreszeit':'Farbe '+mfitAccentColors[c];
+ document.querySelectorAll('.theme-swatch').forEach(b=>{const t=name(b.dataset.color.toLowerCase());b.setAttribute('aria-label',t);b.title=t;b.setAttribute('aria-pressed',String(b.classList.contains('selected')));if(b.classList.contains('selected')&&$('themeColorName'))$('themeColorName').textContent=t;});
+}
+new MutationObserver(mfitAccentLabels).observe(document.documentElement,{attributes:true,attributeFilter:['data-winter','data-season']});
 function resetThemeColor(){applyThemeColor(defaultThemeColor);}
 
 const storage={get:key=>{try{return localStorage.getItem(key)}catch(e){return null}},set:(key,value)=>{try{localStorage.setItem(key,value);return true}catch(e){mfitStorageFull();return false}}};
