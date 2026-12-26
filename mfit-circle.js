@@ -67,7 +67,7 @@ function join(code,from){
 }
 function receive(s){
  const r=read(s);if(!r)return false;
- if(r.code){if(r.code===get().code&&active()){open();toast('Du bist schon in dieser Gruppe');}else if(get().code&&active()&&Object.keys(get().fr).length&&!confirm('Du bist schon in einer Gruppe. Möchtest du in die neue wechseln?'))open();else join(r.code);return true;}
+ if(r.code){if(r.code===get().code&&active()){open();toast('Du bist schon in dieser Gruppe');}else if(get().code&&active()&&Object.keys(get().fr).length)mfitAsk('Du bist schon in einer Gruppe. Möchtest du in die neue wechseln?','Wechseln').then(y=>y?join(r.code):open());else join(r.code);return true;}
  if(r.id===me()){toast('Das ist dein eigener Link');return true;}const fr=get().fr;if(!fr[r.id]&&Object.keys(fr).length>=30){toast('Mehr als 30 Freunde gehen nicht.');return true;}
  fr[r.id]=r.r;put({fr,lk:[...new Set([...(get().lk||[]),r.id])],hide:get().hide.filter(x=>x!==r.id)});U.refresh();if(active()){open();toast('Stand aktualisiert');}else join('',r.r.n);return true;
 }
@@ -105,7 +105,7 @@ function settings(){
  const s=get(),l=[...table().filter(x=>!x.me),...Object.entries(s.fr).filter(([k])=>s.hide.includes(k)).map(([id,r])=>({id,r,h:1}))],b=sheet('Name und Einstellungen',LIST+'<label for="ciN">Dein Spitzname</label><input id="ciN" maxlength="24" autocomplete="nickname" value="'+esc(name())+'"><label class="ci-c"><input type="checkbox" id="ciS"'+(s.show?' checked':'')+'><span>Auch zeigen, welches Training ich gemacht habe</span></label><button type="button" class="m2-block" data-ok>Speichern</button>'+(l.length?'<h3>Freunde ausblenden</h3><div class="ci-h">'+l.map(x=>'<label class="ci-c"><input type="checkbox" data-h="'+x.id+'"'+(x.h?' checked':'')+'><span translate="no">'+esc(x.r.n)+'</span></label>').join('')+'</div>':'')+'<button type="button" class="secondary m2-block" data-paste>Andere Einladung einfügen</button><button type="button" class="m2-link" data-out>Gruppe verlassen und meinen Stand löschen</button>',{tall:true});
  b.addEventListener('change',e=>{const h=e.target.dataset.h;if(h){const x=get().hide.filter(k=>k!==h);if(e.target.checked)x.push(h);put({hide:x});U.refresh();}});
  b.querySelector('[data-ok]').onclick=()=>{const n=txt(b.querySelector('#ciN').value,24);if(!n)return toast('Bitte einen Namen eingeben.');F().setName(n);put({show:b.querySelector('#ciS').checked});sync(true);U.refresh();open();};b.querySelector('[data-paste]').onclick=paste;
- b.querySelector('[data-out]').onclick=async()=>{if(!confirm('Gruppe wirklich verlassen? Deine Trainings bleiben in deiner App.'))return;if(await leave()){closeSheet();U.refresh();toast('Du hast die Gruppe verlassen');}else toast('Das geht nur mit Internet. Versuch es bitte später noch einmal.');};
+ b.querySelector('[data-out]').onclick=async()=>{if(!await mfitAsk('Gruppe wirklich verlassen? Deine Trainings bleiben in deiner App.','Verlassen',{danger:true}))return;if(await leave()){closeSheet();U.refresh();toast('Du hast die Gruppe verlassen');}else toast('Das geht nur mit Internet. Versuch es bitte später noch einmal.');};
 }
 /* the own row has to be gone from the server before the key to it is thrown away */
 async function leave(){const s=get();if(s.code)try{await call('mfit_circle_leave',{p_code:s.code,p_member:me(),p_secret:s.secret});}catch(e){if(e.message!=='missing')return false;}clearTimeout(timer);localStorage.removeItem(KEY);state='';sent='';last=0;return true;}
