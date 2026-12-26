@@ -6388,5 +6388,11 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.en={
 "Cut als eigener Bereich":"Cut with its own area",
 "300 kcal weniger am Tag. Essen, Ideen, Rezepte und Wochenplan richten sich danach.":"300 kcal less a day. Food, ideas, recipes and weekly plan follow it.",
 "Schneller Barcode-Scan":"Faster barcode scan",
-"Scannen, Menge wählen, fertig. Unbekannte Produkte legst du einmal an, danach kennt MFit sie.":"Scan, choose the amount, done. Add unknown products once and MFit knows them from then on."
+"Scannen, Menge wählen, fertig. Unbekannte Produkte legst du einmal an, danach kennt MFit sie.":"Scan, choose the amount, done. Add unknown products once and MFit knows them from then on.",
+"keine Angabe":"not stated",
+"Keine Angabe":"Not stated",
+"Diese Produkte nennen keinen Wert. Deine echte Menge kann höher sein.":"These products give no value. Your real amount can be higher.",
+"und {} weitere":"and {} more",
+"Steht kein Wert für Ballaststoffe auf der Packung, lass das Feld leer.":"If the pack gives no fibre value, leave the field empty.",
+"Heute sind es mindestens {} von {} g Ballaststoffen. Bei manchen Produkten fehlt die Angabe, es kann also mehr sein. Viel steckt in Vollkornbrot, Haferflocken, Linsen, Beeren und Gemüse.":"Today you’re at {} of {} g of fibre or more. Some products don’t list it, so it can be higher. Wholegrain bread, oats, lentils, berries and vegetables have plenty."
 };

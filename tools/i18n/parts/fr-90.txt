@@ -277,3 +277,9 @@
 6803	300 kcal de moins par jour. Repas, idées, recettes et plan de la semaine s’y adaptent.
 6804	Scan plus rapide
 6805	Scanne, choisis la quantité, c’est fait. Crée un produit inconnu une fois, ensuite MFit le connaît.
+6806	non indiqué
+6807	Non indiqué
+6808	Ces produits n’indiquent pas de valeur. Ta quantité réelle peut être plus élevée.
+6809	et {} autres
+6810	Si le paquet n’indique pas les fibres, laisse le champ vide.
+6811	Aujourd’hui, tu en es à au moins {} g de fibres sur {}. Certains produits ne l’indiquent pas, ce peut donc être plus. Le pain complet, l’avoine, les lentilles, les baies et les légumes en contiennent beaucoup.

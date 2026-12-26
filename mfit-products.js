@@ -7,7 +7,7 @@ function load(){
  return busy||(busy=fetch('./data/produkte.txt?v='+V).then(r=>{if(!r.ok)throw Error(r.status);return r.text();}).then(async t=>{
   const L=t.split('\n'),cats=(L.find(l=>l.startsWith('#gruppen '))||'').slice(9).split('|'),o=[];let t0=performance.now();
   for(const l of L){if(!l||l[0]==='#')continue;const p=l.split('|');if(p.length<13)continue;
-   o.push({name:p[0],brand:p[1],kcal:+p[2],protein:+p[3],carbs:+p[4],fat:+p[5],fiber:+p[6]||0,sugar:+p[7]||0,portion:+p[8],label:'Portion',unit:p[9]==='m'?'ml':'g',drink:p[9]==='m'&&cats[+p[11]]==='Getränke',code:p[10],cat:cats[+p[11]],at:p[12]==='A',k:' '+n(p[1]+' '+p[0])});
+   o.push({name:p[0],brand:p[1],kcal:+p[2],protein:+p[3],carbs:+p[4],fat:+p[5],fiber:+p[6]||0,...(p[6]===''?{fna:1}:{}),sugar:+p[7]||0,portion:+p[8],label:'Portion',unit:p[9]==='m'?'ml':'g',drink:p[9]==='m'&&cats[+p[11]]==='Getränke',code:p[10],cat:cats[+p[11]],at:p[12]==='A',k:' '+n(p[1]+' '+p[0])});
    if(performance.now()-t0>14){await new Promise(r=>setTimeout(r));t0=performance.now();}}
   list=o;return o;}).catch(e=>{busy=null;throw e;}));
 }

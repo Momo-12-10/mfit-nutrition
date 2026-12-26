@@ -6802,3 +6802,9 @@
 6803	300 kcal less a day. Food, ideas, recipes and weekly plan follow it.
 6804	Faster barcode scan	Schneller Barcode-Scan
 6805	Scan, choose the amount, done. Add unknown products once and MFit knows them from then on.
+6806	not stated	keine Angabe
+6807	Not stated	Keine Angabe
+6808	These products give no value. Your real amount can be higher.
+6809	and {} more	und {} weitere
+6810	If the pack gives no fibre value, leave the field empty.
+6811	Today you’re at {} of {} g of fibre or more. Some products don’t list it, so it can be higher. Wholegrain bread, oats, lentils, berries and vegetables have plenty.

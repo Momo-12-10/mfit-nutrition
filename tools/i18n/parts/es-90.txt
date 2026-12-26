@@ -277,3 +277,9 @@
 6803	300 kcal menos al día. La comida, las ideas, las recetas y el plan semanal se adaptan.
 6804	Escaneo más rápido
 6805	Escanea, elige la cantidad y listo. Los productos desconocidos los creas una vez y MFit ya los conoce.
+6806	sin dato
+6807	Sin dato
+6808	Estos productos no indican el valor. Tu cantidad real puede ser mayor.
+6809	y {} más
+6810	Si el paquete no indica la fibra, deja el campo vacío.
+6811	Hoy llevas al menos {} de {} g de fibra. Algunos productos no la indican, así que puede ser más. El pan integral, la avena, las lentejas, los frutos rojos y las verduras tienen mucha.

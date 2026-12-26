@@ -6385,5 +6385,11 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.ru={
 "Cut als eigener Bereich":"Сушка отдельным разделом",
 "300 kcal weniger am Tag. Essen, Ideen, Rezepte und Wochenplan richten sich danach.":"На 300 ккал меньше в день. Питание, идеи, рецепты и план на неделю подстраиваются.",
 "Schneller Barcode-Scan":"Быстрый скан штрихкода",
-"Scannen, Menge wählen, fertig. Unbekannte Produkte legst du einmal an, danach kennt MFit sie.":"Сканируй, выбери количество, готово. Незнакомый продукт добавь один раз, дальше MFit его знает."
+"Scannen, Menge wählen, fertig. Unbekannte Produkte legst du einmal an, danach kennt MFit sie.":"Сканируй, выбери количество, готово. Незнакомый продукт добавь один раз, дальше MFit его знает.",
+"keine Angabe":"не указано",
+"Keine Angabe":"Не указано",
+"Diese Produkte nennen keinen Wert. Deine echte Menge kann höher sein.":"У этих продуктов нет значения. На самом деле может быть больше.",
+"und {} weitere":"и ещё {}",
+"Steht kein Wert für Ballaststoffe auf der Packung, lass das Feld leer.":"Если на упаковке нет клетчатки, оставь поле пустым.",
+"Heute sind es mindestens {} von {} g Ballaststoffen. Bei manchen Produkten fehlt die Angabe, es kann also mehr sein. Viel steckt in Vollkornbrot, Haferflocken, Linsen, Beeren und Gemüse.":"Сегодня не меньше {} из {} г клетчатки. У некоторых продуктов нет данных, так что может быть больше. Её много в цельнозерновом хлебе, овсянке, чечевице, ягодах и овощах."
 };

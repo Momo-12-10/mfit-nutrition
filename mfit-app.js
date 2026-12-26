@@ -100,7 +100,7 @@ function gauge(p){
 function ring(p){const r=30,c=2*Math.PI*r;return '<svg class="m2-ring" viewBox="0 0 72 72" aria-hidden="true"><g transform="rotate(-90 36 36)"><circle cx="36" cy="36" r="'+r+'" class="track"/>'+(p>0?'<circle cx="36" cy="36" r="'+r+'" class="fill" stroke-dasharray="'+clamp(p,0,1)*c+' '+c+'"/>':'')+'</g></svg>';}
 function macros(rows){
  const mg=window.mfitLean?.macros()||{carbs:Math.round(goals.kcal*.5/4),fat:Math.round(goals.kcal*.25/9)},goalsM=[['protein','Protein',goals.protein,'mfit197TodayProtein'],['carbs','Kohlenhydrate',mg.carbs],['fat','Fett',mg.fat],['fiber','Ballaststoffe',window.mfitFiber?.goal()||30]];
- return '<div class="m2-macros">'+goalsM.map(([f,l,g,id])=>{const v=total(rows,f);return '<div class="m-'+f+'"'+(f==='fiber'?' data-fiber role="button" tabindex="0"':'')+'><small>'+l+'</small><b><span'+(id?' data-id="'+id+'"':'')+'>'+num(v)+'</span><i>/ '+num(g)+' g</i></b><span class="m2-bar"><span style="width:'+clamp(v/Math.max(1,g)*100,0,100)+'%"></span></span></div>'}).join('')+'</div>';
+ return '<div class="m2-macros">'+goalsM.map(([f,l,g,id])=>{const v=total(rows,f);return '<div class="m-'+f+'"'+(f==='fiber'?' data-fiber role="button" tabindex="0"':'')+'><small>'+l+'</small><b><span'+(id?' data-id="'+id+'"':'')+'>'+(f==='fiber'&&window.mfitFiber?.gaps(rows).length?'≥ ':'')+num(v)+'</span><i>/ '+num(g)+' g</i></b><span class="m2-bar"><span style="width:'+clamp(v/Math.max(1,g)*100,0,100)+'%"></span></span></div>'}).join('')+'</div>';
 }
 function weekStrip(sel){
  const start=weekStart(todayKey()),t=todayKey();
