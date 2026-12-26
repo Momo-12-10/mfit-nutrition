@@ -38,7 +38,7 @@
  const tell=()=>window.dispatchEvent(new Event('mfit-cloud'));
  window.mfitCloudInfo=()=>({user:user&&!recoveryMode?{email:user.email}:null,last:user?last():null,locked:!!(user&&window.mfitVault?.has(user.id)),other:!!(user&&owner()&&owner()!==user.id)});
  function vaultButton(){autoState='';autoRow();const b=byId('mfitCloudRekey');if(b)b.hidden=!(user&&window.mfitVault?.has(user.id));}
- window.mfitCloudRekey=()=>{if(confirm('Neues Passwort und neuen Rettungscode festlegen? MFit macht dabei gleich eine neue Sicherung von diesem Handy. Das alte Passwort und der alte Code gelten dann nicht mehr.'))window.mfitCloudUpload(true);};
+ window.mfitCloudRekey=async()=>{if(await mfitAsk('Neues Passwort und neuen Rettungscode festlegen? MFit macht dabei gleich eine neue Sicherung von diesem Handy. Das alte Passwort und der alte Code gelten dann nicht mehr.','Neu festlegen'))window.mfitCloudUpload(true);};
  function lock(v){busy=v;document.querySelectorAll('#mfitCloudAccount button').forEach(b=>b.disabled=v);}
  function credentials(){return {email:(byId('mfitCloudEmail')?.value||'').trim(),password:byId('mfitCloudPassword')?.value||''};}
  const DE=[[/invalid login credentials/i,'E-Mail oder Passwort ist falsch.'],[/email not confirmed/i,'Bitte bestätige zuerst den Link in deiner E-Mail.'],[/already registered/i,'Für diese E-Mail gibt es schon ein Konto. Melde dich an.'],[/only request this after/i,'Bitte warte eine Minute. Dann kannst du die E-Mail noch einmal schicken.'],[/rate limit|too many/i,'Zu viele Versuche. Bitte warte ein paar Minuten.'],[/failed to fetch|network|load failed/i,'Keine Verbindung zum Server. Prüfe dein Internet und versuche es erneut.'],[/unable to validate email|invalid.*email/i,'Diese E-Mail-Adresse ist ungültig.'],[/weak|at least \d+ char/i,'Das Passwort ist zu schwach.'],[/not authorized/i,'MFit kann an diese Adresse noch keine E-Mails schicken. Melde es bitte über „Problem melden“.'],[/different from the old/i,'Das neue Passwort ist gleich wie das alte.'],[/reauth/i,'Bitte ändere das Passwort über „Passwort vergessen?“.'],[/expired|otp|invalid.*link/i,'Der Link ist abgelaufen. Hol dir einen neuen.']];
@@ -152,7 +152,7 @@
  const AT={other:'Pausiert: Ein anderes Handy hat zuletzt gesichert. Lade zuerst die Cloud-Daten oder sichere einmal von Hand.',small:'Pausiert: Auf diesem Handy sind viel weniger Daten als in der letzten Sicherung. Sichere einmal von Hand, wenn das stimmt.'};let autoState='';
  async function autoRun(force){const r=await auto(force);if(r!=='off'&&r!=='fresh')autoState=r;autoRow();if(AT[r])window.mfitUI?.toast('Die automatische Sicherung ist pausiert.',{label:'Ansehen',run:()=>window.mfit194Navigate('profile','account')});return r;}
  function autoRow(){const r=byId('mfitAutoRow'),b=byId('mfitAutoBackup'),i=byId('mfitAutoInfo');if(!r)return;r.hidden=!(user&&window.mfitVault?.has(user.id)&&last());b.checked=localStorage.getItem(AUTO)==='1';const l=last();i.textContent=AT[autoState]||(l?.t?'Letzte Sicherung: '+new Date(l.t).toLocaleDateString('de-AT',{day:'numeric',month:'long',year:'numeric'}):'');}
- byId('mfitAutoBackup')?.addEventListener('change',e=>{if(e.target.checked){if(!confirm('Automatisch sichern? MFit schickt dann einmal pro Woche alle deine Einträge, auch Gesundheitsdaten, verschlüsselt in dein Konto. Du kannst es jederzeit ausschalten.')){e.target.checked=false;return;}localStorage.setItem(AUTO,'1');autoRun();}else localStorage.removeItem(AUTO);});
+ byId('mfitAutoBackup')?.addEventListener('change',async e=>{if(e.target.checked){if(!await mfitAsk('Automatisch sichern? MFit schickt dann einmal pro Woche alle deine Einträge, auch Gesundheitsdaten, verschlüsselt in dein Konto. Du kannst es jederzeit ausschalten.','Einschalten')){e.target.checked=false;return;}localStorage.setItem(AUTO,'1');autoRun();}else localStorage.removeItem(AUTO);});
  window.mfitCloudAuto=autoRun;
  window.mfitCloudUpload=fresh=>run(async()=>{
   if(!user)throw Error('Bitte zuerst anmelden.');
@@ -160,7 +160,7 @@
   if(!consent)throw Error('Vor dem Cloud-Upload ist deine ausdrückliche Einwilligung zur Verarbeitung der eingetragenen Gesundheitsdaten erforderlich.');
   const linked=owner();
   if(linked&&linked!==user.id)throw Error('Upload gesperrt: Die lokalen Daten gehören einem anderen Konto. Stelle zuerst das Cloud-Backup des angemeldeten Kontos wieder her.');
-  if(!linked&&!confirm('Diese lokalen MFit-Daten sind noch keinem Konto zugeordnet. Möchtest du sie dem Konto '+(user.email||'')+' zuordnen und in dessen Cloud sichern?'))return;
+  if(!linked&&!await mfitAsk('Diese lokalen MFit-Daten sind noch keinem Konto zugeordnet. Möchtest du sie dem Konto '+(user.email||'')+' zuordnen und in dessen Cloud sichern?','Zuordnen'))return;
   const data=snapshot();if(!Object.keys(data).length)throw Error('Es wurden keine lokalen MFit-Daten gefunden.');
   data.__mfit_health_data_consent={version:'1.0',acceptedAt:new Date().toISOString(),purpose:'Ausdrückliche Einwilligung nach Art. 9 Abs. 2 lit. a DSGVO für die von dir ausgewählten Gesundheitsdaten.'};
   if(!window.mfitVault)throw Error('Die Verschlüsselung wurde nicht geladen. Bitte die App neu öffnen. Es wurde nichts gesendet.');
@@ -178,8 +178,8 @@
  window.mfitCloudDeleteAccount=()=>run(async()=>{
   if(!user)throw Error('Bitte zuerst anmelden.');
   const email=user.email||'';
-  if(!confirm('ACHTUNG: Dein MFit-Konto und dein Cloud-Backup werden dauerhaft gelöscht. Deine lokalen Daten auf diesem Gerät bleiben erhalten. Möchtest du fortfahren?'))return;
-  const typed=prompt('Zur Bestätigung gib exakt LÖSCHEN ein.');
+  if(!await mfitAsk('ACHTUNG: Dein MFit-Konto und dein Cloud-Backup werden dauerhaft gelöscht. Deine lokalen Daten auf diesem Gerät bleiben erhalten. Möchtest du fortfahren?','Weiter',{danger:true}))return;
+  const typed=await mfitAsk('Zur Bestätigung gib exakt LÖSCHEN ein.','Konto löschen',{danger:true,input:true});
   if(typed!=='LÖSCHEN')throw Error('Löschung abgebrochen. Es wurde nichts geändert.');
   if(typeof window.disableMfitPush==='function')await window.disableMfitPush();
   const {data,error}=await client().functions.invoke('delete-mfit-account',{body:{confirmation:'DELETE_MY_ACCOUNT'}});
@@ -191,7 +191,7 @@
  });
  window.mfitCloudDownload=()=>run(async()=>{
   if(!user)throw Error('Bitte zuerst anmelden.');
-  if(!confirm('Cloud-Daten dieses Kontos auf dieses Gerät laden? Die aktuellen lokalen MFit-Daten werden ersetzt. Vorher wird automatisch ein Sicherheitsbackup erstellt.'))return;
+  if(!await mfitAsk('Cloud-Daten dieses Kontos auf dieses Gerät laden? Die aktuellen lokalen MFit-Daten werden ersetzt. Vorher wird automatisch ein Sicherheitsbackup erstellt.','Daten laden'))return;
   const row=await fullRow();if(!row)throw Error('Noch kein Cloud-Backup für dieses Konto vorhanden.');
   await load(row);
  });
