@@ -464,3 +464,13 @@
 6990	Arama en üstte, liste kısa. Bir egzersize dokun ve onu 3D olarak gör.
 6991	Gelişim daha düzenli
 6992	Yedi yerine beş sekme. Dayanıklılık «Performans» altında, toparlanma «Vücut» altında.
+6993	Önce bunun gerçekten arkadaşın olduğunu kontrol et.
+6994	Bu gerçekten {} mi?
+6995	MFit bu kişiyi tanımıyor. Belki MFit’i yeniden kurdu. Ama başka biri de olabilir.
+6996	En iyisi kendisine sor. O zamana kadar plan ve ilerleme paylaşılmaz.
+6997	Hayır, artık paylaşma
+6998	Evet, paylaşmaya devam et
+6999	“Hayır” dersen bu kişi gizlenir. Planların kalır. Bunu grup ayarlarından değiştirebilirsin.
+7000	Yeniden paylaşıyorsunuz
+7001	Artık hiçbir şey paylaşılmıyor
+7002	Bu gerçekten arkadaşın mı?

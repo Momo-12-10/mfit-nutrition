@@ -6989,3 +6989,13 @@
 6990	Search at the top, a short list. Tap an exercise to see it in 3D.
 6991	Clearer progress	Fortschritt übersichtlicher
 6992	Five tabs instead of seven. Endurance is under Performance, recovery under Body.
+6993	First check that this is really your friend.
+6994	Is this really {}?	Ist das wirklich {}?
+6995	MFit doesn’t recognize this person. Maybe they set up MFit again. But it could also be someone else.
+6996	It’s best to ask them in person. Until then you won’t share any plans or progress.
+6997	No, stop sharing	Nein, nicht mehr teilen
+6998	Yes, keep sharing	Ja, weiter teilen
+6999	If you choose “No”, this person is hidden. Your plans stay. You can change this in the group settings.
+7000	You’re sharing again	Ihr teilt wieder
+7001	Nothing is shared anymore	Es wird nichts mehr geteilt
+7002	Is this really your friend?
