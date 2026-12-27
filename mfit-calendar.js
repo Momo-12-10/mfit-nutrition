@@ -55,7 +55,7 @@ function open(k){
 }
 function addEvent(k){
  let ty='spiel';const b=sheet('Termin eintragen','<div class="f-chips">'+Object.keys(TYPES).map(x=>'<button type="button" data-ty="'+x+'" aria-pressed="'+(x===ty)+'">'+TYPES[x]+'</button>').join('')+'</div><label for="evD">Tag</label><input id="evD" type="date" value="'+k+'"><label for="evT">Uhrzeit (wenn du sie weißt)</label><input id="evT" type="time"><label for="evN">Beschreibung</label><input id="evN" maxlength="60" placeholder="z. B. Heimspiel"><button type="button" class="m2-block" data-ok>Speichern</button>');
- b.addEventListener('click',e=>{const q=e.target.closest('button');if(!q)return;if(q.dataset.ty){ty=q.dataset.ty;b.querySelectorAll('[data-ty]').forEach(x=>x.setAttribute('aria-pressed',x===q));}else if('ok' in q.dataset){const d=$('evD').value;if(!DAY.test(d))return toast('Bitte einen Tag wählen.');if(write('mfit_events_v237',[...events(),{id:Date.now(),date:d,time:$('evT').value,type:ty,title:$('evN').value.trim()}].slice(-400))){U.refresh();open(d);toast('Termin gespeichert');}}});
+ b.addEventListener('click',e=>{const q=e.target.closest('button');if(!q)return;if(q.dataset.ty){ty=q.dataset.ty;b.querySelectorAll('[data-ty]').forEach(x=>x.setAttribute('aria-pressed',x===q));}else if('ok' in q.dataset){const d=$('evD').value;if(!DAY.test(d))return toast('Bitte einen Tag wählen.');if(write('mfit_events_v237',[...events(),{id:Date.now(),date:d,time:$('evT').value,type:ty,title:$('evN').value.trim()}].slice(-MFIT_KEEP))){U.refresh();open(d);toast('Termin gespeichert');}}});
 }
 /* ---------- edit or add a saved workout ---------- */
 function edit(k,s,draft){

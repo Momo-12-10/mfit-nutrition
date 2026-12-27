@@ -9,7 +9,7 @@
   const date=$m('mfitMeasureDate')?.value||(typeof localDate==='function'?localDate():new Date().toISOString().slice(0,10)),entry={date};let count=0;
   for(const [key] of fields){const el=$m('mfitMeasure'+key[0].toUpperCase()+key.slice(1)),raw=el?.value;if(raw==='')continue;const value=Number(raw);if(!Number.isFinite(value)||value<=0||value>250){$m('mfitMeasurementStatus').textContent='Bitte prüfe die eingetragenen Werte.';return;}entry[key]=Math.round(value*10)/10;count++;}
   if(!count){$m('mfitMeasurementStatus').textContent='Trage mindestens ein Körpermaß ein.';return;}
-  measurements=measurements.filter(x=>x.date!==date);measurements.push(entry);measurements.sort((a,b)=>a.date.localeCompare(b.date));measurements=measurements.slice(-120);
+  measurements=measurements.filter(x=>x.date!==date);measurements.push(entry);measurements.sort((a,b)=>a.date.localeCompare(b.date));measurements=measurements.slice(-MFIT_KEEP);
   localStorage.setItem('mfit_body_measurements',JSON.stringify(measurements));
   for(const [key] of fields){const el=$m('mfitMeasure'+key[0].toUpperCase()+key.slice(1));if(el)el.value='';}
   $m('mfitMeasurementStatus').textContent='Messung gespeichert. Deine bisherigen Einträge bleiben erhalten.';window.mfitRenderBodyMeasurements();
@@ -34,7 +34,7 @@
   else if(average!==null)cards.push(['Protein im Überblick','Dein dokumentierter Schnitt liegt bei '+Math.round(average)+' g pro getracktem Tag. '+(typeof goals!=='undefined'&&average<goals.protein*.8?'Prüfe, ob über den Tag verteilt passende Proteinquellen dabei sind.':'Vergleiche den Wert mit deinem persönlichen Ziel und deinem Hungergefühl.')]);
   if(training.length)cards.push(['Trainingsrhythmus','Du hast an '+training.length+' von 7 Tagen Training eingetragen. Plane auch ausreichend Erholung ein.']);
   else cards.push(['Training dokumentieren','Erfasse deine Einheiten mit Übung, Sätzen, Wiederholungen und Gewicht, damit Fortschritte sichtbar werden.']);
-  if(recovery)cards.push(['Regeneration','Letzter Check-in: '+recovery.sleep+' h Schlaf, Energie '+recovery.energy+'/10 und Muskelkater '+recovery.soreness+'/10. Nutze das als Orientierung, nicht als medizinische Bewertung.']);
+  if(recovery)cards.push(['Regeneration','Letzter Check-in: '+mfitNum(recovery.sleep)+' h Schlaf, Energie '+recovery.energy+'/10 und Muskelkater '+recovery.soreness+'/10. Nutze das als Orientierung, nicht als medizinische Bewertung.']);
   else cards.push(['Erholung ergänzen','Ein kurzer Check-in zu Schlaf, Energie und Muskelkater macht deine Trainingsdaten aussagekräftiger.']);
   insight.innerHTML=cards.slice(0,3).map(x=>'<div class="mfit-coach-item"><b>'+safe(x[0])+'</b><small>'+safe(x[1])+'</small></div>').join('');
   const totalFoods=data.length,totalWorkouts=workoutLogs.length;

@@ -31,10 +31,10 @@ function trend(){const w=weightHistory.filter(x=>/^\d{4}-/.test(x.date)&&x.weigh
 function weightCard(){
  const page=$('mfit197-progress-body');if(!page)return;let el=$('m2WeightCard');if(!el){el=document.createElement('div');el.id='m2WeightCard';const h=page.querySelector('.m2-pagetitle');h?h.after(el):page.prepend(el);}
  const a=trend(),from=shift(todayKey(),-89),p=a.filter(x=>x.date>=from);
- if(p.length<2){el.innerHTML='<section class="m2-block-card"><h2>Gewichtstrend</h2><p class="m2-empty">Ab zwei Einträgen siehst du hier eine geglättete Kurve. Tagesschwankungen durch Wasser und Essen fallen dann weniger auf.</p><button type="button" class="secondary m2-block" data-mx="weight">Gewicht eintragen</button></section>';return;}
+ if(p.length<2){el.innerHTML='<section class="m2-block-card"><h2>Gewichtstrend</h2><p class="m2-empty">Ab zwei Einträgen siehst du hier eine geglättete Kurve. Tagesschwankungen durch Wasser und Essen fallen dann weniger auf.</p><button type="button" class="secondary m2-block" data-mx="weight">Gewicht eintragen</button>'+(weightHistory.length?'<button type="button" class="secondary m2-block" data-mx="weights">Alle Gewichte</button>':'')+'</section>';return;}
  const W=340,H=190,L=36,R=12,T=14,B=26,vs=p.flatMap(x=>[x.w,x.t]),lo=Math.floor(Math.min(...vs)-.5),hi=Math.ceil(Math.max(...vs)+.5),t0=+parse(p[0].date),t1=+parse(p.at(-1).date),x=k=>L+(parse(k)-t0)/Math.max(1,t1-t0)*(W-L-R),y=v=>T+(hi-v)/(hi-lo)*(H-T-B),l=p.at(-1);
  const m=p.filter(q=>q.date<=shift(l.date,-28)).at(-1),d=m?l.t-m.t:null;
- el.innerHTML='<section class="m2-block-card"><div class="m2-charthead"><div><small>Gewichtstrend</small><b>'+num(l.t,1)+' kg</b></div>'+(d!=null?'<span>'+(d>0?'+':'')+num(d,1)+' kg in 4 Wochen</span>':'')+'</div><svg class="m2-chart" viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Gewichtstrend von '+num(p[0].t,1)+' auf '+num(l.t,1)+' kg">'+[lo,(lo+hi)/2,hi].map(v=>'<line x1="'+L+'" x2="'+(W-R)+'" y1="'+y(v)+'" y2="'+y(v)+'"/><text x="'+(L-6)+'" y="'+(y(v)+4)+'" text-anchor="end">'+num(v,1)+'</text>').join('')+p.map(q=>'<circle class="w-dot" cx="'+x(q.date).toFixed(1)+'" cy="'+y(q.w).toFixed(1)+'" r="3"/>').join('')+'<polyline points="'+p.map(q=>x(q.date).toFixed(1)+','+y(q.t).toFixed(1)).join(' ')+'"/><text x="'+L+'" y="'+(H-6)+'">'+fmt(p[0].date,{day:'numeric',month:'numeric'})+'</text><text x="'+(W-R)+'" y="'+(H-6)+'" text-anchor="end">'+fmt(l.date,{day:'numeric',month:'numeric'})+'</text></svg><p class="m2-fine">Punkte sind deine Messungen, die Linie ist der geglättete Trend der letzten 90 Tage.</p><button type="button" class="secondary m2-block" data-mx="weight">Gewicht eintragen</button></section>';
+ el.innerHTML='<section class="m2-block-card"><div class="m2-charthead"><div><small>Gewichtstrend</small><b>'+num(l.t,1)+' kg</b></div>'+(d!=null?'<span>'+(d>0?'+':'')+num(d,1)+' kg in 4 Wochen</span>':'')+'</div><svg class="m2-chart" viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Gewichtstrend von '+num(p[0].t,1)+' auf '+num(l.t,1)+' kg">'+[lo,(lo+hi)/2,hi].map(v=>'<line x1="'+L+'" x2="'+(W-R)+'" y1="'+y(v)+'" y2="'+y(v)+'"/><text x="'+(L-6)+'" y="'+(y(v)+4)+'" text-anchor="end">'+num(v,1)+'</text>').join('')+p.map(q=>'<circle class="w-dot" cx="'+x(q.date).toFixed(1)+'" cy="'+y(q.w).toFixed(1)+'" r="3"/>').join('')+'<polyline points="'+p.map(q=>x(q.date).toFixed(1)+','+y(q.t).toFixed(1)).join(' ')+'"/><text x="'+L+'" y="'+(H-6)+'">'+fmt(p[0].date,{day:'numeric',month:'numeric'})+'</text><text x="'+(W-R)+'" y="'+(H-6)+'" text-anchor="end">'+fmt(l.date,{day:'numeric',month:'numeric'})+'</text></svg><p class="m2-fine">Punkte sind deine Messungen, die Linie ist der geglättete Trend der letzten 90 Tage.</p><button type="button" class="secondary m2-block" data-mx="weight">Gewicht eintragen</button><button type="button" class="secondary m2-block" data-mx="weights">Alle Gewichte</button></section>';
 }
 
 /* ---------- numbers for a period ---------- */
@@ -200,7 +200,7 @@ document.addEventListener('click',e=>{
  else if('yr' in d)year();
  else if(d.month)story(Number(d.month));
  else if(d.mx==='habits')editHabits();
- else if(d.mx==='weight')U.act('weight');
+ else if(d.mx==='weight'||d.mx==='weights')U.act(d.mx);
  else if(d.mx==='week')weekStory();
  else if(d.mx==='lastweek'){wrWeek=shift(wk(todayKey()),-7);window.mfit194Navigate('progress','reports');reports();}
 });

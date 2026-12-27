@@ -66,7 +66,7 @@ async function enableReminder(){
   const permission=await Notification.requestPermission();
   if(permission!=='granted'){if(status)status.textContent='Mitteilungen nicht erlaubt. Bitte prüfe die Geräte-Einstellungen.';return;}
   if(status)status.textContent='Push wird eingerichtet …';
-  const registrationRequest=navigator.serviceWorker.register('./sw.js?v=295',{updateViaCache:'none'});
+  const registrationRequest=navigator.serviceWorker.register('./sw.js?v=296',{updateViaCache:'none'});
   await registrationRequest;
   const registration=await Promise.race([
    navigator.serviceWorker.ready,
@@ -89,7 +89,7 @@ let recoveryLogs=(()=>{try{const v=JSON.parse(storage.get('mfit_recovery_logs')|
 function addWorkout(){
  const exercise=$('workoutExercise').value.trim(),muscle=$('workoutMuscle').value,date=$('workoutDate').value||localDate(),sets=Number($('workoutSets').value),reps=Number($('workoutReps').value),weight=Number($('workoutWeight').value);
  if(!exercise||!Number.isFinite(sets)||sets<1||sets>20||!Number.isFinite(reps)||reps<1||reps>100||!Number.isFinite(weight)||weight<0||weight>1000){mfitSay('Bitte Übung, Sätze, Wiederholungen und ein gültiges Gewicht eintragen.');return}
- workoutLogs.push({id:Date.now(),exercise,muscle,date,sets,reps,weight});workoutLogs=workoutLogs.slice(-4000);storage.set('mfit_workout_logs',JSON.stringify(workoutLogs));$('workoutExercise').value='';$('workoutStatus').textContent='Trainingseintrag gespeichert.';renderFitness();
+ const next=[...workoutLogs,{id:Date.now(),exercise,muscle,date,sets,reps,weight}];if(!storage.set('mfit_workout_logs',JSON.stringify(next)))return;workoutLogs=next;$('workoutExercise').value='';$('workoutStatus').textContent='Trainingseintrag gespeichert.';renderFitness();
 }
 
 const workoutTemplates={push:[['Bankdrücken','Brust'],['Schulterdrücken','Schultern'],['Seitheben','Schultern'],['Trizepsdrücken','Trizeps']],pull:[['Latzug','Rücken'],['Rudern','Rücken'],['Face Pulls','Schultern'],['Bizepscurls','Bizeps']],legs:[['Kniebeugen','Beine'],['Beinpresse','Beine'],['Beinbeuger','Beine'],['Wadenheben','Waden']],upper:[['Bankdrücken','Brust'],['Rudern','Rücken'],['Schulterdrücken','Schultern'],['Bizepscurls','Bizeps']]};
@@ -105,7 +105,7 @@ function renderFitness(){
  const groups=['Brust','Rücken','Schultern','Bizeps','Trizeps','Beine','Gesäß','Bauch','Waden','Ganzkörper'];
  if($('muscleTracker'))$('muscleTracker').innerHTML=groups.map(g=>{const n=recent.filter(x=>x.muscle===g).reduce((a,x)=>a+(Number(x.sets)||0),0);return '<div class="item"><div class="row"><span>'+g+'</span><b>'+n+' Sätze</b></div><div class="progress"><span style="width:'+Math.min(100,n/20*100)+'%"></span></div></div>'}).join('');
 
- const wh=weightHistory.slice(-7);if($('weightProgress'))$('weightProgress').innerHTML=wh.length?'<div class="grid">'+wh.map(x=>'<div class="item"><div class="muted">'+esc(x.date)+'</div><b>'+Number(x.weight).toFixed(1)+' kg</b></div>').join('')+'</div>':'Noch keine Gewichtsdaten. Trage dein Gewicht im Profil ein.';
+ const wh=weightHistory.slice(-7);if($('weightProgress'))$('weightProgress').innerHTML=wh.length?'<div class="grid">'+wh.map(x=>'<div class="item"><div class="muted">'+esc(x.date)+'</div><b>'+mfitNum(x.weight)+' kg</b></div>').join('')+'</div>':'Noch keine Gewichtsdaten. Trage dein Gewicht im Profil ein.';
  renderRecovery();window.mfitRenderProgressDashboard?.();
 }
 function saveRecovery(){
@@ -116,8 +116,8 @@ function saveRecovery(){
 }
 function renderRecovery(){
  const latest=recoveryLogs.slice().sort((a,b)=>b.date.localeCompare(a.date))[0];
- if($('recoverySummary'))$('recoverySummary').textContent=latest?'Letzter Check-in ('+latest.date+'): '+latest.sleep+' Std. Schlaf · Muskelkater '+latest.soreness+'/10 · Energie '+latest.energy+'/10. Höre auf deinen Körper und passe die Belastung bei Bedarf an.':'Noch keine Erholungsdaten eingetragen.';
- if($('recoveryHistory'))$('recoveryHistory').innerHTML=recoveryLogs.slice(-7).reverse().map(x=>'<div class="item row"><span>'+esc(x.date)+' · '+x.sleep+' Std. Schlaf</span><span>Muskelkater '+x.soreness+'/10 · Energie '+x.energy+'/10</span></div>').join('');
+ if($('recoverySummary'))$('recoverySummary').textContent=latest?'Letzter Check-in ('+latest.date+'): '+mfitNum(latest.sleep)+' Std. Schlaf · Muskelkater '+latest.soreness+'/10 · Energie '+latest.energy+'/10. Höre auf deinen Körper und passe die Belastung bei Bedarf an.':'Noch keine Erholungsdaten eingetragen.';
+ if($('recoveryHistory'))$('recoveryHistory').innerHTML=recoveryLogs.slice(-7).reverse().map(x=>'<div class="item row"><span>'+esc(x.date)+' · '+mfitNum(x.sleep)+' Std. Schlaf</span><span>Muskelkater '+x.soreness+'/10 · Energie '+x.energy+'/10</span></div>').join('');
 }
 
 if($('themeColorPicker'))$('themeColorPicker').addEventListener('input',e=>applyThemeColor(e.target.value));
@@ -125,7 +125,7 @@ document.querySelectorAll('.theme-swatch').forEach(b=>b.addEventListener('click'
 applyThemeColor(storage.get('mfit_theme_color')||defaultThemeColor,false);
 $('diet').addEventListener('change',renderRecipes);$('focus').addEventListener('change',renderRecipes);$('unit').addEventListener('change',recalculateNutrition);
 $('shoppingItems').innerHTML=['Skyr','Eier','Haferflocken','Reis','Linsen','Tofu','Hähnchenbrust','Brokkoli','Beeren','Bananen'].map(x=>`<label><input type="checkbox" value="${x}" style="width:auto;margin-right:8px">${x}</label>`).join('');
-renderPresets();render();renderSteps();renderWeightHistory();loadProfile();startSmartReminders();if($('workoutDate'))$('workoutDate').value=localDate();if(!storage.get('mfit_setup_done')&&!storage.get('mfit_profile'))$('setupOverlay').style.display='block';if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js?v=295',{updateViaCache:'none'}).then(reg=>{reg.update();if(localStorage.getItem('mfit_push_enabled')==='1')reg.pushManager.getSubscription().then(sub=>sub?new Promise(r=>setTimeout(r,3000)).then(()=>syncMfitPushSettings(sub)):null).catch(error=>console.warn('MFit Push-Abo konnte nicht aktualisiert werden:',error));}).catch(error=>console.warn('MFit Service Worker:',error)));
+renderPresets();render();renderSteps();renderWeightHistory();loadProfile();startSmartReminders();if($('workoutDate'))$('workoutDate').value=localDate();if(!storage.get('mfit_setup_done')&&!storage.get('mfit_profile'))$('setupOverlay').style.display='block';if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js?v=296',{updateViaCache:'none'}).then(reg=>{reg.update();if(localStorage.getItem('mfit_push_enabled')==='1')reg.pushManager.getSubscription().then(sub=>sub?new Promise(r=>setTimeout(r,3000)).then(()=>syncMfitPushSettings(sub)):null).catch(error=>console.warn('MFit Push-Abo konnte nicht aktualisiert werden:',error));}).catch(error=>console.warn('MFit Service Worker:',error)));
 
 /* v34 — Wochenplanung, Einkauf, Trainingsgenerator */
 const shopCatalogData=[

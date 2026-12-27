@@ -26,6 +26,8 @@ const sh=()=>{const s=obj('mfit_shift_v264');return s.w===weekStart(todayKey())?
 function proposal(){
  if(window.mfitFlex?.on())return null;
  const t=todayKey(),w=weekStart(t),T=trained(),past=[],rest=[];if(![...T].some(d=>d>=shift(t,-14)&&d<t))return null;
+ /* the goal of the week is reached: nothing is missing */
+ if([...T].filter(d=>d>=w&&d<=t).length>=Math.max(1,Math.min(7,Number(localStorage.getItem('mfit_weekly_training_goal_v192'))||3)))return null;
  const has=k=>{const p=U.planFor(k);return !!(p&&!p.rest&&!p.optional&&p.ex?.length)},at=k=>moved(k)??idx(k);let extra=0;
  for(let k=w;k<t;k=shift(k,1))if(has(k)){if(!T.has(k))past.push(at(k));}else if(T.has(k))extra++;
  past.splice(0,extra);if(!past.length)return null;

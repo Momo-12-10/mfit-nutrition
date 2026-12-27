@@ -18,5 +18,5 @@ await p.evaluate(()=>{mfitFood.log([[{name:'Riegel',unit:'g',kcal:300,fiber:0,fn
 await p.click('.nu [data-fiber]');await p.click('#m2Sheet [data-missing]');assert.equal(await p.locator('.nu').count(),1);await p.evaluate(()=>mfitUI.closeSheet());
 /* only today */
 await p.locator('#m2Diary [data-day],#m2Diary button[aria-label*="Vorheriger"],#m2Diary button[aria-label*="Tag davor"]').first().click().catch(()=>{});await p.context().close();
-for(const L of ['en','es','fr','ru','tr']){p=await phone(L,320,{mfit_profile:P(25)});await p.evaluate(()=>{mfitFood.log([[mfitFoods.list.find(x=>x.name==='Vollkornbrot'),50],[{name:'X',unit:'g',kcal:300,fiber:0,fna:1},50]],'Snack');mfitNutri.open()});const t=await fit(p,'.m2-sheet-body',L);await shot(p,'n-'+L);const bad=t.match(/.*(fehl|hilft|zeigen|Richtwert|Ziel |Du musst|von \d).*/);assert.ok(!bad,L+': '+bad?.[0]);await p.context().close();}
+for(const L of ['en','es','fr','ru','tr']){p=await phone(L,320,{mfit_profile:P(25)});await p.evaluate(()=>{mfitFood.log([[mfitFoods.list.find(x=>x.name==='Vollkornbrot'),50],[{name:'X',unit:'g',kcal:300,fiber:0,fna:1},50]],'Snack');mfitNutri.open()});const t=await fit(p,'#m2Sheet .m2-sheet-body',L);await shot(p,'n-'+L);const bad=t.match(/.*(fehl|hilft|zeigen|Richtwert|Ziel |Du musst|von \d).*/);assert.ok(!bad,L+': '+bad?.[0]);await p.context().close();}
 });
