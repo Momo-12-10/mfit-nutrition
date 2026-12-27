@@ -464,4 +464,14 @@
 6990	La recherche en haut, une liste courte. Touche un exercice pour le voir en 3D.
 6991	Progrès plus clairs
 6992	Cinq onglets au lieu de sept. L’endurance est sous «Performance», la récupération sous «Corps».
-6993	à sec
+6993	Vérifie d’abord que c’est bien ton ami.
+6994	C’est vraiment {} ?
+6995	MFit ne reconnaît pas cette personne. Elle a peut-être réinstallé MFit. Mais ce peut aussi être quelqu’un d’autre.
+6996	Le mieux est de lui demander en personne. D’ici là, vous ne partagez ni plans ni progrès.
+6997	Non, ne plus partager
+6998	Oui, continuer à partager
+6999	Si tu choisis « Non », cette personne est masquée. Tes plans restent. Tu peux changer cela dans les réglages du groupe.
+7000	Vous partagez à nouveau
+7001	Plus rien n’est partagé
+7002	C’est vraiment ton ami ?
+7003	à sec

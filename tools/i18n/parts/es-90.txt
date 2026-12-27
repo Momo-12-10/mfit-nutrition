@@ -464,4 +464,14 @@
 6990	Búsqueda arriba y una lista corta. Toca un ejercicio para verlo en 3D.
 6991	Progreso más claro
 6992	Cinco pestañas en lugar de siete. La resistencia está en «Rendimiento» y la recuperación en «Cuerpo».
-6993	en seco
+6993	Primero comprueba que de verdad sea tu amigo.
+6994	¿De verdad es {}?
+6995	MFit no reconoce a esta persona. Quizá volvió a configurar MFit. Pero también puede ser otra persona.
+6996	Lo mejor es preguntarle en persona. Hasta entonces no compartís planes ni progreso.
+6997	No, dejar de compartir
+6998	Sí, seguir compartiendo
+6999	Si eliges «No», esta persona se oculta. Tus planes se quedan. Puedes cambiarlo en los ajustes del grupo.
+7000	Volvéis a compartir
+7001	Ya no se comparte nada
+7002	¿De verdad es tu amigo?
+7003	en seco

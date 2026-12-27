@@ -6581,5 +6581,16 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.en={
 "Suche ganz oben, kurze Liste. Tipp eine Übung an, dann siehst du sie in 3D.":"Search at the top, a short list. Tap an exercise to see it in 3D.",
 "Fortschritt übersichtlicher":"Clearer progress",
 "Fünf statt sieben Reiter. Ausdauer findest du unter Leistung, Erholung unter Körper.":"Five tabs instead of seven. Endurance is under Performance, recovery under Body.",
+"Prüfe zuerst, ob das wirklich dein Freund ist.":"First check that this is really your friend.",
+"Ist das wirklich {}?":"Is this really {}?",
+"MFit erkennt diese Person nicht wieder. Vielleicht hat sie MFit neu eingerichtet. Es kann aber auch jemand anderes sein.":"MFit doesn’t recognize this person. Maybe they set up MFit again. But it could also be someone else.",
+"Frag am besten kurz persönlich nach. Bis dahin teilt ihr keine Pläne und keinen Fortschritt.":"It’s best to ask them in person. Until then you won’t share any plans or progress.",
+"Nein, nicht mehr teilen":"No, stop sharing",
+"Ja, weiter teilen":"Yes, keep sharing",
+"Bei „Nein“ wird diese Person ausgeblendet. Deine Pläne bleiben. Du kannst das in den Einstellungen der Gruppe ändern.":"If you choose “No”, this person is hidden. Your plans stay. You can change this in the group settings.",
+"Ihr teilt wieder":"You’re sharing again",
+"Es wird nichts mehr geteilt":"Nothing is shared anymore",
+"Bitte kurz prüfen":"Please check",
+"Ist das wirklich dein Freund?":"Is this really your friend?",
 "trocken":"dry"
 };

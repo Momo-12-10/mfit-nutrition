@@ -1,4 +1,5 @@
 -- MFit v259: Freundesgruppe (Bestenliste). Einmal im Supabase SQL Editor ausfuehren.
+-- Danach alle neueren Dateien aus supabase/migrations ausfuehren, sie ersetzen Teile hiervon.
 -- Aendert keine bestehende Tabelle. Mehrfaches Ausfuehren ist unschaedlich.
 create table if not exists public.mfit_circle (
   code text not null,

@@ -6578,5 +6578,16 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.ru={
 "Suche ganz oben, kurze Liste. Tipp eine Übung an, dann siehst du sie in 3D.":"Поиск вверху, короткий список. Нажми на упражнение, чтобы увидеть его в 3D.",
 "Fortschritt übersichtlicher":"Прогресс стал нагляднее",
 "Fünf statt sieben Reiter. Ausdauer findest du unter Leistung, Erholung unter Körper.":"Пять вкладок вместо семи. Выносливость теперь в разделе «Результаты», восстановление в разделе «Тело».",
+"Prüfe zuerst, ob das wirklich dein Freund ist.":"Сначала проверь, что это правда твой друг.",
+"Ist das wirklich {}?":"Это правда {}?",
+"MFit erkennt diese Person nicht wieder. Vielleicht hat sie MFit neu eingerichtet. Es kann aber auch jemand anderes sein.":"MFit не узнаёт этого человека. Возможно, MFit настроили заново. Но это может быть и кто-то другой.",
+"Frag am besten kurz persönlich nach. Bis dahin teilt ihr keine Pläne und keinen Fortschritt.":"Лучше спроси лично. До этого вы не делитесь планами и прогрессом.",
+"Nein, nicht mehr teilen":"Нет, больше не делиться",
+"Ja, weiter teilen":"Да, делиться дальше",
+"Bei „Nein“ wird diese Person ausgeblendet. Deine Pläne bleiben. Du kannst das in den Einstellungen der Gruppe ändern.":"Если выбрать «Нет», этот человек будет скрыт. Твои планы останутся. Это можно изменить в настройках группы.",
+"Ihr teilt wieder":"Вы снова делитесь",
+"Es wird nichts mehr geteilt":"Больше ничего не передаётся",
+"Bitte kurz prüfen":"Проверь, пожалуйста",
+"Ist das wirklich dein Freund?":"Это правда твой друг?",
 "trocken":"сухого"
 };
