@@ -255,7 +255,7 @@
 3455	Kullanım koşullarını kabul ediyorum.
 3456	Gizlilik politikasını okudum.
 3457	Not
-3458	Yasal metinler hâlâ taslaktır, yasal bilgiler ve gizlilik politikası örnek veriler içerir. Uygulama herkese açık kullanılmadan önce bilgiler değiştirilmeli ve metinler bir avukat tarafından kontrol edilmelidir.
+3458	Yasal metinler hâlâ taslaktır ve bir avukat tarafından kontrol edilmemiştir. MFit’i kimin işlettiği ve nasıl iletişim kurabileceğin yasal bilgilerde yazar.
 3459	Onayla ve MFit'i aç
 3460	Kabul etmezsen MFit'i kullanamazsın. İsteğe bağlı bulut depolama için ayrı verilen onay bundan etkilenmez.
 3461	Çevrimdışısın. Bu cihazdaki her şey çalışmaya devam eder. İnternet araması şimdilik sınırlı.

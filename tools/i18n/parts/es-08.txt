@@ -395,7 +395,7 @@
 3455	Acepto las condiciones de uso.
 3456	He leído la política de privacidad.
 3457	Nota
-3458	Los textos legales son todavía borradores, y el aviso legal y la política de privacidad contienen datos de ejemplo. Antes de usar la app públicamente, hay que sustituir los datos y un abogado debe revisar los textos.
+3458	Los textos legales son todavía borradores y ningún abogado los ha revisado. En el aviso legal pone quién gestiona MFit y cómo contactar.
 3459	Confirmar y abrir MFit
 3460	Si no estás de acuerdo, no puedes usar MFit. El consentimiento aparte para el almacenamiento opcional en la nube no se ve afectado.
 3461	No tienes conexión. Todo lo de este dispositivo sigue funcionando. La búsqueda en internet está limitada por ahora.

@@ -135,7 +135,7 @@
 3455	J’accepte les conditions d’utilisation.
 3456	J’ai lu la politique de confidentialité.
 3457	Remarque
-3458	Les textes juridiques sont encore des brouillons, et les mentions légales ainsi que la politique de confidentialité contiennent des données d’exemple. Avant une utilisation publique de l’appli, les informations doivent être remplacées et les textes vérifiés par un avocat.
+3458	Les textes juridiques sont encore des brouillons et n’ont pas été vérifiés par un avocat. Les mentions légales indiquent qui gère MFit et comment prendre contact.
 3459	Confirmer et ouvrir MFit
 3460	Sans ton accord, tu ne peux pas utiliser MFit. Le consentement séparé pour le stockage cloud facultatif n’est pas concerné.
 3461	Tu es hors ligne. Tout ce qui est sur cet appareil marche encore. La recherche en ligne est limitée pour le moment.
