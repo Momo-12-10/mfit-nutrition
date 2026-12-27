@@ -6981,3 +6981,11 @@
 6982	See your average of the last 7 days: what you cover well and what still helps you.
 6983	Change your weight later	Gewicht nachträglich ändern
 6984	Typo or a missed day? Under Progress, Body you can change every entry.
+6985	Add to weekly plan	Zum Wochenplan hinzufügen
+6986	The exercise is now in your weekly plan.
+6987	More exercises	Mehr Übungen
+6988	Choose muscle group	Muskelgruppe auswählen
+6989	Find exercises faster	Übungen schneller finden
+6990	Search at the top, a short list. Tap an exercise to see it in 3D.
+6991	Clearer progress	Fortschritt übersichtlicher
+6992	Five tabs instead of seven. Endurance is under Performance, recovery under Body.

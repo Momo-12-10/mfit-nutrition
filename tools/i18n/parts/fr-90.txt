@@ -456,3 +456,11 @@
 6982	Vois ta moyenne des 7 derniers jours : ce que tu couvres bien et ce qui peut encore t’aider.
 6983	Modifier ton poids après coup
 6984	Une faute de frappe ou un jour oublié ? Dans Progrès, Corps, tu peux modifier chaque entrée.
+6985	Ajouter au plan de la semaine
+6986	L’exercice est maintenant dans ton plan de la semaine.
+6987	Plus d’exercices
+6988	Choisir un groupe musculaire
+6989	Trouve tes exercices plus vite
+6990	La recherche en haut, une liste courte. Touche un exercice pour le voir en 3D.
+6991	Progrès plus clairs
+6992	Cinq onglets au lieu de sept. L’endurance est sous «Performance», la récupération sous «Corps».

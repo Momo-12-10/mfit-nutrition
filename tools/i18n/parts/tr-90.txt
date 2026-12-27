@@ -456,3 +456,11 @@
 6982	Son 7 günün ortalamasını gör: neyi iyi karşılıyorsun, sana daha ne yardımcı olur.
 6983	Kiloyu sonradan değiştir
 6984	Yanlış mı yazdın, bir günü mü unuttun? Gelişim, Vücut altında her kaydı değiştirebilirsin.
+6985	Haftalık plana ekle
+6986	Egzersiz artık haftalık planında.
+6987	Daha fazla egzersiz
+6988	Kas grubu seç
+6989	Egzersizleri daha hızlı bul
+6990	Arama en üstte, liste kısa. Bir egzersize dokun ve onu 3D olarak gör.
+6991	Gelişim daha düzenli
+6992	Yedi yerine beş sekme. Dayanıklılık «Performans» altında, toparlanma «Vücut» altında.

@@ -6568,5 +6568,14 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.ru={
 "Bitte das Datum prüfen.":"Проверь дату.",
 "Sieh im Schnitt der letzten 7 Tage, was du gut abdeckst und was dir noch hilft.":"Среднее за последние 7 дней: чего тебе хватает и что ещё поможет.",
 "Gewicht nachträglich ändern":"Исправить вес позже",
-"Vertippt oder einen Tag vergessen? Unter Fortschritt, Körper änderst du jeden Eintrag.":"Опечатка или пропущенный день? В разделе «Прогресс», «Тело» можно изменить любую запись."
+"Vertippt oder einen Tag vergessen? Unter Fortschritt, Körper änderst du jeden Eintrag.":"Опечатка или пропущенный день? В разделе «Прогресс», «Тело» можно изменить любую запись.",
+"Leistung":"Результаты",
+"Zum Wochenplan hinzufügen":"Добавить в план на неделю",
+"Die Übung steht jetzt in deinem Wochenplan.":"Упражнение теперь в твоём плане на неделю.",
+"Mehr Übungen":"Больше упражнений",
+"Muskelgruppe auswählen":"Выбрать группу мышц",
+"Übungen schneller finden":"Упражнения находятся быстрее",
+"Suche ganz oben, kurze Liste. Tipp eine Übung an, dann siehst du sie in 3D.":"Поиск вверху, короткий список. Нажми на упражнение, чтобы увидеть его в 3D.",
+"Fortschritt übersichtlicher":"Прогресс стал нагляднее",
+"Fünf statt sieben Reiter. Ausdauer findest du unter Leistung, Erholung unter Körper.":"Пять вкладок вместо семи. Выносливость теперь в разделе «Результаты», восстановление в разделе «Тело»."
 };

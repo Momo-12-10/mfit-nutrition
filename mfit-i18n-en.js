@@ -6571,5 +6571,14 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.en={
 "Bitte das Datum prüfen.":"Please check the date.",
 "Sieh im Schnitt der letzten 7 Tage, was du gut abdeckst und was dir noch hilft.":"See your average of the last 7 days: what you cover well and what still helps you.",
 "Gewicht nachträglich ändern":"Change your weight later",
-"Vertippt oder einen Tag vergessen? Unter Fortschritt, Körper änderst du jeden Eintrag.":"Typo or a missed day? Under Progress, Body you can change every entry."
+"Vertippt oder einen Tag vergessen? Unter Fortschritt, Körper änderst du jeden Eintrag.":"Typo or a missed day? Under Progress, Body you can change every entry.",
+"Leistung":"Performance",
+"Zum Wochenplan hinzufügen":"Add to weekly plan",
+"Die Übung steht jetzt in deinem Wochenplan.":"The exercise is now in your weekly plan.",
+"Mehr Übungen":"More exercises",
+"Muskelgruppe auswählen":"Choose muscle group",
+"Übungen schneller finden":"Find exercises faster",
+"Suche ganz oben, kurze Liste. Tipp eine Übung an, dann siehst du sie in 3D.":"Search at the top, a short list. Tap an exercise to see it in 3D.",
+"Fortschritt übersichtlicher":"Clearer progress",
+"Fünf statt sieben Reiter. Ausdauer findest du unter Leistung, Erholung unter Körper.":"Five tabs instead of seven. Endurance is under Performance, recovery under Body."
 };

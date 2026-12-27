@@ -456,3 +456,11 @@
 6982	Mira tu media de los últimos 7 días: lo que cubres bien y lo que aún te ayuda.
 6983	Cambiar el peso después
 6984	¿Un error o un día olvidado? En Progreso, Cuerpo puedes cambiar cada registro.
+6985	Añadir al plan semanal
+6986	El ejercicio ya está en tu plan semanal.
+6987	Más ejercicios
+6988	Elegir grupo muscular
+6989	Encuentra ejercicios más rápido
+6990	Búsqueda arriba y una lista corta. Toca un ejercicio para verlo en 3D.
+6991	Progreso más claro
+6992	Cinco pestañas en lugar de siete. La resistencia está en «Rendimiento» y la recuperación en «Cuerpo».
