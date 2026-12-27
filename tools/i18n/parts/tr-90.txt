@@ -464,3 +464,4 @@
 6990	Arama en üstte, liste kısa. Bir egzersize dokun ve onu 3D olarak gör.
 6991	Gelişim daha düzenli
 6992	Yedi yerine beş sekme. Dayanıklılık «Performans» altında, toparlanma «Vücut» altında.
+6993	kuru

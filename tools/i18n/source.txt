@@ -6989,3 +6989,4 @@
 6990	Search at the top, a short list. Tap an exercise to see it in 3D.
 6991	Clearer progress	Fortschritt übersichtlicher
 6992	Five tabs instead of seven. Endurance is under Performance, recovery under Body.
+6993	dry	trocken

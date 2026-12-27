@@ -464,3 +464,4 @@
 6990	Búsqueda arriba y una lista corta. Toca un ejercicio para verlo en 3D.
 6991	Progreso más claro
 6992	Cinco pestañas en lugar de siete. La resistencia está en «Rendimiento» y la recuperación en «Cuerpo».
+6993	en seco

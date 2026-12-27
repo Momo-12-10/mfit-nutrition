@@ -6580,5 +6580,6 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.en={
 "Übungen schneller finden":"Find exercises faster",
 "Suche ganz oben, kurze Liste. Tipp eine Übung an, dann siehst du sie in 3D.":"Search at the top, a short list. Tap an exercise to see it in 3D.",
 "Fortschritt übersichtlicher":"Clearer progress",
-"Fünf statt sieben Reiter. Ausdauer findest du unter Leistung, Erholung unter Körper.":"Five tabs instead of seven. Endurance is under Performance, recovery under Body."
+"Fünf statt sieben Reiter. Ausdauer findest du unter Leistung, Erholung unter Körper.":"Five tabs instead of seven. Endurance is under Performance, recovery under Body.",
+"trocken":"dry"
 };

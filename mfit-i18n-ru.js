@@ -6577,5 +6577,6 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.ru={
 "Übungen schneller finden":"Упражнения находятся быстрее",
 "Suche ganz oben, kurze Liste. Tipp eine Übung an, dann siehst du sie in 3D.":"Поиск вверху, короткий список. Нажми на упражнение, чтобы увидеть его в 3D.",
 "Fortschritt übersichtlicher":"Прогресс стал нагляднее",
-"Fünf statt sieben Reiter. Ausdauer findest du unter Leistung, Erholung unter Körper.":"Пять вкладок вместо семи. Выносливость теперь в разделе «Результаты», восстановление в разделе «Тело»."
+"Fünf statt sieben Reiter. Ausdauer findest du unter Leistung, Erholung unter Körper.":"Пять вкладок вместо семи. Выносливость теперь в разделе «Результаты», восстановление в разделе «Тело».",
+"trocken":"сухого"
 };

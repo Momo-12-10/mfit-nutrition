@@ -464,3 +464,4 @@
 6990	La recherche en haut, une liste courte. Touche un exercice pour le voir en 3D.
 6991	Progrès plus clairs
 6992	Cinq onglets au lieu de sept. L’endurance est sous «Performance», la récupération sous «Corps».
+6993	à sec

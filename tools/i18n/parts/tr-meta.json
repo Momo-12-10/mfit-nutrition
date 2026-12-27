@@ -256,6 +256,10 @@
   "Mission": {
    "one": "görev",
    "other": "görev"
+  },
+  "Dose": {
+   "one": "kutu",
+   "other": "kutu"
   }
  }
 }
