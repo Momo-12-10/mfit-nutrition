@@ -89,7 +89,7 @@ function renderRecoveryTrend(){
  const rows=recoveries().slice().sort((a,b)=>String(b.date||'').localeCompare(String(a.date||''))).slice(0,7);
  if(!rows.length){el.innerHTML='<p class="muted">Noch keine Recovery-Check-ins gespeichert.</p>';return;}
  const avg=k=>rows.reduce((n,x)=>n+(Number(x[k])||0),0)/rows.length;
- el.innerHTML='<div class="mfit-recovery-kpis"><div><small>Ø Schlaf</small><b>'+avg('sleep').toFixed(1)+' h</b></div><div><small>Ø Energie</small><b>'+avg('energy').toFixed(1)+'/10</b></div><div><small>Ø Muskelkater</small><b>'+avg('soreness').toFixed(1)+'/10</b></div></div>'+rows.slice(0,4).map(x=>'<div class="mfit-recovery-row"><span>'+esc(x.date||'')+'</span><span>'+Number(x.sleep||0)+' h Schlaf</span><span>Energie '+Number(x.energy||0)+'/10</span></div>').join('');
+ el.innerHTML='<div class="mfit-recovery-kpis"><div><small>Ø Schlaf</small><b>'+mfitNum(avg('sleep'),1)+' h</b></div><div><small>Ø Energie</small><b>'+mfitNum(avg('energy'),1)+'/10</b></div><div><small>Ø Muskelkater</small><b>'+mfitNum(avg('soreness'),1)+'/10</b></div></div>'+rows.slice(0,4).map(x=>'<div class="mfit-recovery-row"><span>'+esc(x.date||'')+'</span><span>'+mfitNum(x.sleep)+' h Schlaf</span><span>Energie '+Number(x.energy||0)+'/10</span></div>').join('');
 }
 function renderBodyTrend(){
  const el=$('mfitBodyTrendChart');if(!el)return;
@@ -97,8 +97,8 @@ function renderBodyTrend(){
  if(!rows.length){el.innerHTML='<p class="muted">Noch keine Gewichtseinträge. Du kannst dein Gewicht im Profil dokumentieren.</p>';if($('mfitBodyTrendHint'))$('mfitBodyTrendHint').textContent='';return;}
  const vals=rows.map(x=>Number(x.weight)),min=Math.min(...vals),max=Math.max(...vals),range=Math.max(.5,max-min);
  const points=vals.map((v,i)=>{const x=8+(i/Math.max(1,vals.length-1))*284,y=84-((v-min)/range)*64;return x.toFixed(1)+','+y.toFixed(1)}).join(' ');
- el.innerHTML='<svg viewBox="0 0 300 100" role="img" aria-label="Gewichtsverlauf mit '+rows.length+' Messungen"><polyline points="'+points+'" fill="none" stroke="#79e2a0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>'+vals.map((v,i)=>{const x=8+(i/Math.max(1,vals.length-1))*284,y=84-((v-min)/range)*64;return '<circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="3.5" fill="#b5f3c7"/>'}).join('')+'</svg><div class="mfit-weight-endpoints"><span>'+esc(rows[0].date)+' · '+vals[0].toFixed(1)+' kg</span><b>'+vals[vals.length-1].toFixed(1)+' kg</b></div>';
- const delta=vals[vals.length-1]-vals[0];if($('mfitBodyTrendHint'))$('mfitBodyTrendHint').textContent=rows.length>1?'Veränderung über die angezeigten Messungen: '+(delta>0?'+':'')+delta.toFixed(1)+' kg.':'Bisher eine Messung gespeichert.';
+ el.innerHTML='<svg viewBox="0 0 300 100" role="img" aria-label="Gewichtsverlauf mit '+rows.length+' Messungen"><polyline points="'+points+'" fill="none" stroke="#79e2a0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>'+vals.map((v,i)=>{const x=8+(i/Math.max(1,vals.length-1))*284,y=84-((v-min)/range)*64;return '<circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="3.5" fill="#b5f3c7"/>'}).join('')+'</svg><div class="mfit-weight-endpoints"><span>'+esc(rows[0].date)+' · '+mfitNum(vals[0])+' kg</span><b>'+mfitNum(vals[vals.length-1])+' kg</b></div>';
+ const delta=vals[vals.length-1]-vals[0];if($('mfitBodyTrendHint'))$('mfitBodyTrendHint').textContent=rows.length>1?'Veränderung über die angezeigten Messungen: '+(delta>0?'+':'')+mfitNum(delta)+' kg.':'Bisher eine Messung gespeichert.';
 }
 
 function refresh(){renderNutritionRings();renderTrainingCommand();renderMealSplit();renderRecoveryTrend();renderBodyTrend();renderDataCare();}

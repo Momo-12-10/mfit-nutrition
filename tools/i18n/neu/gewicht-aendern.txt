@@ -1,0 +1,6 @@
+Gewicht ändern|Edit weight|Изменить вес|Cambiar peso|Modifier le poids|Kiloyu değiştir
+Alle Gewichte|All weights|Все записи веса|Todos los pesos|Tous les poids|Tüm kilolar
+Tippe auf einen Eintrag, um ihn zu ändern oder zu löschen.|Tap an entry to change or delete it.|Нажми на запись, чтобы изменить или удалить её.|Toca una entrada para cambiarla o borrarla.|Touche une entrée pour la modifier ou la supprimer.|Değiştirmek veya silmek için bir kayda dokun.
+Gewicht gelöscht|Weight deleted|Вес удалён|Peso borrado|Poids supprimé|Kilo silindi
+Gewicht gelöscht. Dein Tagesziel passt sich an.|Weight deleted. Your daily goal adjusts.|Вес удалён. Твоя дневная цель изменится.|Peso borrado. Tu objetivo diario se adapta.|Poids supprimé. Ton objectif quotidien s’adapte.|Kilo silindi. Günlük hedefin buna göre değişti.
+Bitte das Datum prüfen.|Please check the date.|Проверь дату.|Revisa la fecha.|Vérifie la date.|Lütfen tarihi kontrol et.
