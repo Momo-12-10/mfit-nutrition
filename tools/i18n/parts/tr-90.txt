@@ -367,3 +367,92 @@
 6893	Bir kez gir; fikirler, tarifler ve planlar onu içermesin.
 6894	Hedefler uyum sağlıyor
 6895	Yeni kilonla MFit günlük hedeflerini yeniden hesaplar. Kendi hedeflerin kalır.
+6896	Çoğunlukla güneşten gelir
+6897	İyotlu tuz hariç
+6898	Kayıtlarında bundan biraz az var.
+6899	≥ {} mg
+6900	≥ {} µg
+6901	≥ {} g
+6902	Vitaminler ve mineraller
+6903	Son 7 günün ortalaması
+6904	Günlük ortalama
+6905	7 günden {} gün sayıldı
+6906	Henüz sayılan gün yok
+6907	En az 3 gün yediklerini kaydet. O zaman neyi artırabileceğini görürsün.
+6908	Bunlardan daha fazla olabilir
+6909	İyi görünüyor. Çeşitli besleniyorsun.
+6910	Vitaminler
+6911	Mineraller
+6912	A vitamini
+6913	K vitamini
+6914	B1 vitamini
+6915	B2 vitamini
+6916	Niasin
+6917	Folat
+6918	Referans değere ulaşıldı
+6919	Biraz altında
+6920	Biraz az
+6921	Bazı değerler eksik
+6922	Çok az değer var
+6923	Referans {} mg
+6924	Referans {} µg
+6925	Profiline yaşını ve cinsiyetini gir. MFit o zaman referans değerleri de gösterir.
+6926	MFit 15 yaşın altında referans değer göstermez. Çeşitli ve düzenli beslen, bu çoğu zaman yeterlidir.
+6927	Hamilelikte ve emzirme döneminde başka değerler geçerlidir. Bu yüzden MFit referans değer göstermez. Doktoruna veya ebene danış.
+6928	Bu, kayıtlarına dayanan bir tahmindir, tıbbi bir değerlendirme değildir. Gerçekten eksiğin olup olmadığını yalnızca kan testi gösterir.
+6929	Normal
+6930	Çok spor
+6931	Referans değerler aynı kalır. Bazı değerlerde spor için ipuçları görürsün. Çok terlediğin uzun bir antrenmandan sonra biraz tuzlu normal bir öğün ve yeterli su iyi gelir.
+6932	Hamile veya emziriyor
+6933	Yalnızca bu telefonda kalır
+6934	Kalorilerinin en az yarısını kaydettiğin günler sayılır.
+6935	Markalı ürünlerde vitaminler neredeyse hiç yazmaz. Bunlar “belirtilmemiş” olarak görünür. ≥ varsa gerçek miktarın muhtemelen daha yüksektir.
+6936	Besin değerleri: Bundeslebensmittelschlüssel 4.0, Max Rubner-Institut 2025, CC BY 4.0, uyarlanmıştır. Referans değerler: DGE/ÖGE 2025.
+6937	Ortalamada referans değere ulaşıyorsun.
+6938	Ortalamada referans değerin biraz altındasın.
+6939	Kayıtlarında bundan biraz az var. Bu yiyecekler yardımcı olur.
+6940	Bazı yiyeceklerde değer eksik. Bu yüzden MFit kesin bir şey söyleyemez.
+6941	Çok fazla yiyecekte değer eksik. Bu yüzden MFit burada değer göstermiyor.
+6942	‹ Tüm değerler
+6943	Menopozdan sonra 14 mg, adet görmüyorsan 11 mg.
+6944	Başlıca kaynakların
+6945	Besin değerleri yüklenemedi. Bağlantını kontrol et.
+6946	Gözler, cilt ve bağışıklık için.
+6947	Biraz yağ veya tereyağıyla havuç ve ıspanaktan daha iyi emilir.
+6948	Kemikler ve kaslar için.
+6949	Vücudun onu çoğunlukla cildine güneş geldiğinde kendisi üretir. Yalnızca yemekle referans değere neredeyse kimse ulaşamaz. Bu değer hiç güneş olmayan dönemler içindir.
+6950	Hücrelerini korur.
+6951	Kan pıhtılaşması ve kemikler için.
+6952	Kan sulandırıcı mı kullanıyorsun? O zaman beslenmeni yalnızca doktoruna danışarak değiştir.
+6953	Vücudunun yemekten enerji üretmesine yardımcı olur.
+6954	Sinirler ve proteinin kullanımı için.
+6955	Kan yapımı ve yeni hücreler için.
+6956	Uzun pişirmede bir kısmı kaybolur.
+6957	Kan ve sinirler için.
+6958	Neredeyse yalnızca hayvansal gıdalarda bulunur. Vegan besleniyorsan bunu doktorunla konuş.
+6959	Bağışıklık için. Bitkilerdeki demirin emilmesine de yardımcı olur.
+6960	Pişirirken bir kısmı kaybolur. Sigara içenlerin ihtiyacı daha yüksektir.
+6961	Kemikler ve dişler için.
+6962	Bazı maden suları çok kalsiyum içerir. Etikete bak.
+6963	Kaslar ve sinirler için.
+6964	Vücuduna oksijen taşır.
+6965	C vitaminli meyve veya sebze, bitkilerdeki demir için yardımcı olur.
+6966	Bağışıklık ve yara iyileşmesi için.
+6967	İhtiyaç beslenmene bağlıdır: Çok tam tahıl ve baklagil yersen vücut daha az çinko emer.
+6968	Kaslar, kalp ve tansiyon için.
+6969	Böbrek hastalığında başka değerler geçerlidir. O zaman doktoruna danış.
+6970	Tiroid için.
+6971	MFit iyotlu tuzu sayamaz. Bu yüzden gerçek miktarın çoğu zaman daha yüksektir.
+6972	Özellikle çok dayanıklılık antrenmanı yapıyorsan, diyetteysen veya tek yönlü besleniyorsan dikkat et.
+6973	Özellikle diyetteysen veya tek yönlü besleniyorsan dikkat et.
+6974	Çok kapalı alanda antrenman yapıyorsan cildine az güneş gelir.
+6975	Çok enerji harcayanın buna da daha çok ihtiyacı olur. Daha büyük porsiyonlarla bu genelde kendiliğinden gelir.
+6976	Kiloyu değiştir
+6977	Tüm kilolar
+6978	Değiştirmek veya silmek için bir kayda dokun.
+6979	Kilo silindi
+6980	Kilo silindi. Günlük hedefin buna göre değişti.
+6981	Lütfen tarihi kontrol et.
+6982	Son 7 günün ortalamasını gör: neyi iyi karşılıyorsun, sana daha ne yardımcı olur.
+6983	Kiloyu sonradan değiştir
+6984	Yanlış mı yazdın, bir günü mü unuttun? Gelişim, Vücut altında her kaydı değiştirebilirsin.
