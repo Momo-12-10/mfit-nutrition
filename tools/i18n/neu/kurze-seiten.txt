@@ -1,0 +1,5 @@
+Leistung|Performance|Результаты|Rendimiento|Performance|Performans
+Zum Wochenplan hinzufügen|Add to weekly plan|Добавить в план на неделю|Añadir al plan semanal|Ajouter au plan de la semaine|Haftalık plana ekle
+Die Übung steht jetzt in deinem Wochenplan.|The exercise is now in your weekly plan.|Упражнение теперь в твоём плане на неделю.|El ejercicio ya está en tu plan semanal.|L’exercice est maintenant dans ton plan de la semaine.|Egzersiz artık haftalık planında.
+Mehr Übungen|More exercises|Больше упражнений|Más ejercicios|Plus d’exercices|Daha fazla egzersiz
+Muskelgruppe auswählen|Choose muscle group|Выбрать группу мышц|Elegir grupo muscular|Choisir un groupe musculaire|Kas grubu seç

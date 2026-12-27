@@ -790,3 +790,15 @@ i>svg.sy{display:block;margin:auto}.v7-i svg.sy,.tn-h svg.sy{color:#fff}.ac-r.re
 button.m2-block>span>svg.sy,.bs-ice svg.sy{font-size:20px;color:inherit;margin-right:4px}.fx-d span svg.sy{color:var(--muted)}
 .bs-list button>i>svg.sy,.nw-l button>i>svg.sy{width:25px;height:25px;color:var(--accent-text);stroke:currentColor;stroke-width:1.8}.m2-meal .fx-e svg.sy{width:24px;height:24px}
 .m2-sheet .p-link .p-em svg.sy,main button.ln-badge i svg.sy{width:22px;height:22px;stroke:currentColor;stroke-width:1.8;color:var(--accent-text)}
+
+/* short pages: exercise rows, one line of filters, texts that open on a tap */
+main button.ex-row{display:flex;align-items:center;justify-content:flex-start;gap:12px;width:100%;min-height:66px;margin:0;padding:8px 0;border-radius:0;background:transparent;color:var(--text);text-align:left;box-shadow:none}
+.ex-row>span{flex:1;min-width:0}.ex-row b,.ex-row small{display:block;overflow-wrap:anywhere}.ex-row b{font-size:16px;line-height:1.25}.ex-row small{margin-top:2px;font-size:14px;font-weight:500;color:var(--muted)}.ex-row>svg{flex:none;width:20px;height:20px;fill:none;stroke:var(--muted);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#mfitExerciseCatalog{display:block;margin-top:8px}#mfitExerciseCatalog>.ex-row+.ex-row,.mfit-cal-line{border-top:1px solid var(--line)}
+#mfitExerciseLibrary .exercise-library-search{margin:0 0 12px}#mfitExerciseLibrary .anatomy-browser{margin:0;padding:0;background:transparent}
+.anatomy-filter-groups,.anatomy-filter-subgroups{flex-wrap:nowrap;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 -18px;padding:0 18px;overscroll-behavior-x:contain;touch-action:pan-x}.anatomy-filter-groups::-webkit-scrollbar,.anatomy-filter-subgroups::-webkit-scrollbar{display:none}
+.anatomy-filter-subgroups{margin-top:8px;border:0}.anatomy-filter-chip,.anatomy-sub-chip{flex:none;white-space:nowrap}
+main .mfit-cal-line{display:flex;align-items:center;gap:10px;padding:0}.mfit-cal-line .mfit-cal-done{flex:none;height:44px;min-height:44px;margin:0}
+.ex-map,.ex-more{border-top:1px solid var(--line)}.ex-map{margin-top:12px;border-bottom:1px solid var(--line)}.ex-map summary,.ex-more summary{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:52px;font-weight:700;font-size:16px;cursor:pointer;list-style:none}.ex-map summary::-webkit-details-marker,.ex-more summary::-webkit-details-marker{display:none}.ex-map summary::after,.ex-more summary::after{content:"";flex:none;width:9px;height:9px;margin:-4px 5px 0 0;border:solid var(--muted);border-width:0 2px 2px 0;transform:rotate(45deg)}.ex-map[open] summary::after,.ex-more[open] summary::after{margin-top:4px;transform:rotate(225deg)}
+.ex-more>div{padding-bottom:14px}.mfit194-twin{margin:4px 0 10px}.mfit194-twin[hidden]{display:none}
+.ex-map,.ex-more:not(.mfit-cal-prep){border-radius:0}#mfitExerciseLibrary .exercise-library-search{margin-top:12px}.custom-exercise-details>summary{list-style:none}.custom-exercise-details>summary::-webkit-details-marker{display:none}

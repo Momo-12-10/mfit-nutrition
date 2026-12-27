@@ -282,8 +282,10 @@ W.mfitStartCheck={ready:ready};
  <div class="workout-science-note"><b>Trainingshinweis</b><p>Ein 7-Tage-Plan bedeutet nicht sieben harte Trainingstage. Er enthält bewusst Ruhetage. Steigere Belastung schrittweise und trainiere technisch sauber. Bei Maximalkraft keine 1-Wiederholungs-Maximaltests auf eigene Faust; Reaktivkraftübungen nur mit sicherer Landetechnik und passender Anleitung.</p></div>
 </div>
 <div class="card workout-library-card" id="mfitExerciseLibrary">
- <div class="row"><div><span class="workout-kicker">EXERCISE LIBRARY</span><h2>Übungen entdecken</h2><p class="muted">Übung auswählen, Muskelgruppen ansehen oder eigene Übungen speichern.</p></div><span class="workout-hero-icon"></span></div><div class="mfit-body-overview mfit-body-overview-library" aria-label="Anatomische Muskelübersicht vorne und hinten"></div>
- <div class="anatomy-browser"><div class="anatomy-browser-heading"><span class="workout-kicker">MUSKELGRUPPE AUSWÄHLEN</span><p>Erst Körperregion, dann einzelne Muskeln und Muskelanteile ansehen.</p></div><div id="mfitAnatomyGroups" class="anatomy-filter-groups"></div><div id="mfitAnatomySubgroups" class="anatomy-filter-subgroups"></div></div><div class="exercise-library-search"><label for="mfitExerciseSearch">Übung suchen</label><input id="mfitExerciseSearch" type="search" placeholder="z. B. Kniebeuge" oninput="mfitRenderExerciseLibrary()"></div>
+ <div class="row"><div><span class="workout-kicker">EXERCISE LIBRARY</span><h2>Übungen entdecken</h2><p class="muted">Übung auswählen, Muskelgruppen ansehen oder eigene Übungen speichern.</p></div><span class="workout-hero-icon"></span></div>
+ <div class="exercise-library-search"><input id="mfitExerciseSearch" type="search" placeholder="Übung oder Muskel suchen" aria-label="Übung suchen" autocomplete="off" oninput="mfitRenderExerciseLibrary()"></div>
+ <div class="anatomy-browser"><div id="mfitAnatomyGroups" class="anatomy-filter-groups" role="group" aria-label="Muskelgruppe auswählen"></div><div id="mfitAnatomySubgroups" class="anatomy-filter-subgroups" role="group" aria-label="Muskel auswählen"></div>
+ <details class="ex-map"><summary>Muskelkarte</summary><div class="mfit-body-overview mfit-body-overview-library" aria-label="Anatomische Muskelübersicht vorne und hinten"></div></details></div>
  <div id="mfitExerciseCatalog" class="mfit-exercise-catalog"></div>
  <details class="custom-exercise-details"><summary>＋ Eigene Übung erstellen</summary>
   <div class="custom-exercise-form">

@@ -6892,3 +6892,7 @@
 6893	Enter it once, and ideas, recipes and plans leave it out.
 6894	Goals that adapt	Ziele passen sich an
 6895	With a new weight, MFit recalculates your daily goals. Your own goals stay.
+6896	Add to weekly plan	Zum Wochenplan hinzufügen
+6897	The exercise is now in your weekly plan.
+6898	More exercises	Mehr Übungen
+6899	Choose muscle group	Muskelgruppe auswählen

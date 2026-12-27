@@ -367,3 +367,7 @@
 6893	Bir kez gir; fikirler, tarifler ve planlar onu içermesin.
 6894	Hedefler uyum sağlıyor
 6895	Yeni kilonla MFit günlük hedeflerini yeniden hesaplar. Kendi hedeflerin kalır.
+6896	Haftalık plana ekle
+6897	Egzersiz artık haftalık planında.
+6898	Daha fazla egzersiz
+6899	Kas grubu seç

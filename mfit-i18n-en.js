@@ -6480,5 +6480,10 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.en={
 "Fehlen dir heute Ballaststoffe? MFit schlägt passendes Essen vor.":"Short on fiber today? MFit suggests food that fits.",
 "Einmal eintragen, und Ideen, Rezepte und Pläne lassen es weg.":"Enter it once, and ideas, recipes and plans leave it out.",
 "Ziele passen sich an":"Goals that adapt",
-"Mit neuem Gewicht rechnet MFit deine Tagesziele neu aus. Eigene Ziele bleiben.":"With a new weight, MFit recalculates your daily goals. Your own goals stay."
+"Mit neuem Gewicht rechnet MFit deine Tagesziele neu aus. Eigene Ziele bleiben.":"With a new weight, MFit recalculates your daily goals. Your own goals stay.",
+"Leistung":"Performance",
+"Zum Wochenplan hinzufügen":"Add to weekly plan",
+"Die Übung steht jetzt in deinem Wochenplan.":"The exercise is now in your weekly plan.",
+"Mehr Übungen":"More exercises",
+"Muskelgruppe auswählen":"Choose muscle group"
 };

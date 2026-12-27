@@ -6477,5 +6477,10 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.ru={
 "Fehlen dir heute Ballaststoffe? MFit schlägt passendes Essen vor.":"Сегодня не хватает клетчатки? MFit предложит подходящую еду.",
 "Einmal eintragen, und Ideen, Rezepte und Pläne lassen es weg.":"Укажи один раз, и идеи, рецепты и планы обойдутся без этого.",
 "Ziele passen sich an":"Цели подстраиваются",
-"Mit neuem Gewicht rechnet MFit deine Tagesziele neu aus. Eigene Ziele bleiben.":"При новом весе MFit пересчитает дневные цели. Твои собственные цели останутся."
+"Mit neuem Gewicht rechnet MFit deine Tagesziele neu aus. Eigene Ziele bleiben.":"При новом весе MFit пересчитает дневные цели. Твои собственные цели останутся.",
+"Leistung":"Результаты",
+"Zum Wochenplan hinzufügen":"Добавить в план на неделю",
+"Die Übung steht jetzt in deinem Wochenplan.":"Упражнение теперь в твоём плане на неделю.",
+"Mehr Übungen":"Больше упражнений",
+"Muskelgruppe auswählen":"Выбрать группу мышц"
 };

@@ -367,3 +367,7 @@
 6893	Indícalo una vez y las ideas, recetas y planes lo dejarán fuera.
 6894	Objetivos que se adaptan
 6895	Con un peso nuevo, MFit recalcula tus objetivos diarios. Los tuyos se mantienen.
+6896	Añadir al plan semanal
+6897	El ejercicio ya está en tu plan semanal.
+6898	Más ejercicios
+6899	Elegir grupo muscular
