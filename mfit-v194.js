@@ -23,14 +23,15 @@ const subpages={
   {id:'exercises',label:'Übungen',legacy:'fitness',target:'mfitExerciseLibrary'},
   {id:'tools',label:'Werkzeuge',legacy:'fitness',target:'mfitIntervalTimer'}
  ],
+ /* tab: the name in the row on top; under: this page shares the tab of another one, a switch on the page changes between them */
  progress:[
+  {id:'reports',label:'Berichte',legacy:'home',target:'mfitProgressDashboard'},
   {id:'friends',label:'Freunde',legacy:'home'},
-  {id:'strength',label:'Kraft',legacy:'fitness',target:'workoutHistoryCard'},
-  {id:'endurance',label:'Ausdauer',legacy:'fitness',target:'workoutHistoryCard'},
+  {id:'strength',label:'Kraft',tab:'Leistung',legacy:'fitness',target:'workoutHistoryCard'},
+  {id:'endurance',label:'Ausdauer',under:'strength',legacy:'fitness',target:'workoutHistoryCard'},
   {id:'body',label:'Körper',legacy:'profile',target:'weightHistory'},
-  {id:'recovery',label:'Erholung',legacy:'fitness',target:'recoverySleep'},
-  {id:'goals',label:'Ziele',legacy:'profile',target:'profileGoals'},
-  {id:'reports',label:'Berichte',legacy:'home',target:'mfitProgressDashboard'}
+  {id:'recovery',label:'Erholung',under:'body',legacy:'fitness',target:'recoverySleep'},
+  {id:'goals',label:'Ziele',legacy:'profile',target:'profileGoals'}
  ],
  profile:[
   {id:'details',label:'Angaben',legacy:'profile',target:'profileGoals'},
@@ -42,6 +43,7 @@ let activeMain='today',activeSub={nutrition:'diary',training:'workout',progress:
 const nav=document.createElement('nav');nav.className='mfit194-nav';nav.setAttribute('aria-label','Hauptnavigation');
 nav.innerHTML=navItems.map(x=>'<button type="button" data-main="'+x.id+'" aria-label="'+x.label+'">'+x.icon+'<span>'+x.label+'</span></button>').join('');
 const sub=document.createElement('nav');sub.className='mfit194-subnav';sub.setAttribute('aria-label','Bereichsnavigation');
+const twin=document.createElement('div');twin.className='m2-segctl mfit194-twin';twin.setAttribute('role','group');twin.setAttribute('aria-label','Bereich auswählen');twin.hidden=true;
 function detailWrap(targetId,id,title){
  const target=document.getElementById(targetId);if(!target)return null;
  let wrap=document.getElementById(id);if(!wrap){wrap=document.createElement('section');wrap.id=id;wrap.className='mfit194-detail-list';const h=document.createElement('h2');h.textContent=title;wrap.appendChild(h);target.appendChild(wrap);}
@@ -68,10 +70,12 @@ function relocateHomeDetails(){
  }
 }
 function renderSub(){
- const items=subpages[activeMain]||[];sub.replaceChildren();
+ const items=subpages[activeMain]||[],now=items.find(x=>x.id===activeSub[activeMain]),top=now?.under||now?.id;sub.replaceChildren();
+ const pair=items.filter(x=>top&&(x.id===top||x.under===top));twin.replaceChildren();twin.hidden=pair.length<2;
+ if(pair.length>1)pair.forEach(item=>{const b=document.createElement('button');b.type='button';b.textContent=item.label;b.dataset.twin=item.id;b.setAttribute('aria-pressed',String(item===now));b.addEventListener('click',()=>navigate(activeMain,item.id));twin.appendChild(b);});
  if(!items.length){sub.hidden=true;return;}
  sub.hidden=false;
- items.forEach(item=>{const b=document.createElement('button');b.type='button';b.textContent=item.label;b.dataset.sub=item.id;b.classList.toggle('active',activeSub[activeMain]===item.id);b.setAttribute('aria-current',activeSub[activeMain]===item.id?'page':'false');b.addEventListener('click',()=>navigate(activeMain,item.id));sub.appendChild(b)});
+ items.filter(item=>!item.under).forEach(item=>{const b=document.createElement('button');b.type='button';b.textContent=item.tab||item.label;b.dataset.sub=item.id;b.classList.toggle('active',top===item.id);b.setAttribute('aria-current',top===item.id?'page':'false');b.addEventListener('click',()=>navigate(activeMain,item.id));sub.appendChild(b)});
 }
 function setActive(main){activeMain=main;nav.querySelectorAll('button').forEach(b=>{const on=b.dataset.main===main;b.classList.toggle('active',on);b.setAttribute('aria-current',on?'page':'false')});renderSub();}
 function navigate(main,subId){
@@ -88,7 +92,7 @@ const oldNav=document.querySelector('nav.mfit-nav');
 if(oldNav){oldNav.replaceWith(nav);}else document.body.appendChild(nav);
 const header=document.querySelector('.mfit-app-header,header.brand-header');
 const firstSection=document.getElementById('home');
-if(firstSection?.parentNode)firstSection.parentNode.insertBefore(sub,firstSection);
+if(firstSection?.parentNode){firstSection.parentNode.insertBefore(sub,firstSection);sub.after(twin);}
 window.showTab=function(t){
  const map={home:'today',track:'nutrition',recipes:'nutrition',shop:'nutrition',fitness:'training',profile:'profile',settings:'profile'};
  const main=map[t]||activeMain;

@@ -18,7 +18,7 @@ function fold(){
  lists();
 }
 /* ---------- long lists ---------- */
-const LI=[['recipeList',4,'Mehr Rezepte'],['shopCatalog',8,'Mehr Produkte'],['mfitBadgeGrid',12,'Alle Abzeichen']];
+const LI=[['recipeList',4,'Mehr Rezepte'],['shopCatalog',8,'Mehr Produkte'],['mfitExerciseCatalog',10,'Mehr Übungen'],['mfitBadgeGrid',12,'Alle Abzeichen']];
 function lists(){LI.forEach(([id,n,label])=>{let e=$(id);if(!e)return;if(e.children[0]?.matches('.recipe-grid'))e=e.children[0];const c=[...e.children].filter(x=>!x.matches('.td-m')),on=always()||open.has(id);let b=e.nextElementSibling?.matches('.td-m')?e.nextElementSibling:null;if(c.length<=n+1){b?.remove();c.forEach(x=>x.classList.remove('td-off'));return;}c.forEach((x,i)=>x.classList.toggle('td-off',!on&&i>=n));if(on)return b?.remove();if(!b){b=document.createElement('button');b.type='button';b.className='secondary m2-block td-m';b.dataset.fold=id;b.textContent=label;e.after(b);}});}
 /* ---------- training: one topic at a time ---------- */
 const TT={v:['Vorlagen',['Meine Vorlagen','Fertige Vorlagen','Passend für heute']],d:['Dehnen',['Aufwärmen und Dehnen']],z:['Zirkel',['Zirkel und Intervalle']],f:['Fußball',['Fußball']],s:['Skills',['Skills']],m:['Spiele',['Mehr zum Ausprobieren','Mini-Spiele']],l:['Verlauf',['Letzte Einheiten']]};let tab='v';

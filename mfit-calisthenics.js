@@ -100,15 +100,14 @@
     const exerciseHtml = day.exercises.map((ex, index) => {
       const id = day.id + ':' + index;
       const done = state.done.indexOf(id) !== -1;
-      const track = day.rest ? '' : '<div class="mfit-cal-actions"><button type="button" data-track="' + esc(ex[0]) + '" data-muscle="' + esc(ex[3]) + '" data-dose="' + esc(ex[1]) + '">Im Workout tracken</button></div>';
-      const photo = window.mfitFigure(ex[0], ex[3]);
-      return '<div class="mfit-cal-exercise"><div class="mfit-cal-exercise-top"><button type="button" class="mfit-cal-done" data-done="' + esc(id) + '" aria-pressed="' + String(done) + '" aria-label="' + (done ? 'Erledigt' : 'Als erledigt markieren') + '">' + (done ? '✓' : '○') + '</button><div class="mfit-cal-exercise-copy"><b>' + esc(ex[0]) + '</b><small class="mfit-cal-dose">' + esc(ex[1]) + '</small></div></div><p class="mfit-cal-cue">' + esc(ex[2]) + '</p>' + photo + track + '</div>';
+      return '<div class="mfit-cal-exercise mfit-cal-line"><button type="button" class="mfit-cal-done" data-done="' + esc(id) + '" aria-pressed="' + String(done) + '" aria-label="' + (done ? 'Erledigt' : 'Als erledigt markieren') + '">' + (done ? '✓' : '○') + '</button><button type="button" class="ex-row" data-calex="' + index + '">' + window.mfitThumb(ex[0]) + '<span><b>' + esc(ex[0]) + '</b><small>' + esc(ex[1]) + '</small></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9.500 6 6 6-6 6"/></svg></button></div>';
     }).join('');
     return '<div class="mfit-cal-day-title"><div><h3>' + esc(day.title) + '</h3><div class="mfit-cal-muted">' + esc(day.focus) + '</div></div><span class="mfit-cal-muted">' + (day.rest ? 'Pause' : doneCount + '/' + total + ' erledigt') + '</span></div>' +
-      (day.id === 'wed' ? '<div class="mfit-cal-prep"><b>Mittwoch · Beine + Core | ca. 40–55 Minuten</b><strong>Aufwärmen · 5–7 Minuten:</strong> lockeres Gehen oder Radfahren, danach 10 lockere Kniebeugen, 8 Hüftbeugen ohne Gewicht und 10 Wadenhebungen. <br><strong>Pausen:</strong> 90–120 Sekunden bei den Beinübungen, 45–60 Sekunden bei Core. Erst die Beinübungen, danach Bird Dog, Side Plank und Dead Bug. Arbeite kontrolliert und beende jeden Satz mit etwa 2 sauberen Wiederholungen Reserve. Bei Schmerzen abbrechen.</div>' : '') +
+      (day.id === 'wed' ? '<details class="mfit-cal-prep ex-more"><summary>Mittwoch · Beine + Core | ca. 40–55 Minuten</summary><div><strong>Aufwärmen · 5–7 Minuten:</strong> lockeres Gehen oder Radfahren, danach 10 lockere Kniebeugen, 8 Hüftbeugen ohne Gewicht und 10 Wadenhebungen. <br><strong>Pausen:</strong> 90–120 Sekunden bei den Beinübungen, 45–60 Sekunden bei Core. Erst die Beinübungen, danach Bird Dog, Side Plank und Dead Bug. Arbeite kontrolliert und beende jeden Satz mit etwa 2 sauberen Wiederholungen Reserve. Bei Schmerzen abbrechen.</div></details>' : '') +
       (day.rest ? '<div class="mfit-cal-empty">Heute ist Regeneration eingeplant. Du musst nichts nachholen.</div>' : exerciseHtml) +
       '<button type="button" class="mfit-cal-reset" data-reset="' + esc(day.id) + '">Diesen Tag zurücksetzen</button>';
   }
+  const openMore = {};
   function render() {
     const root = document.getElementById('mfitCalisthenicsPlan');
     if (!root) return;
@@ -117,31 +116,32 @@
     const doneCount = day.exercises.filter((ex, index) => state.done.indexOf(day.id + ':' + index) !== -1).length;
     const weekDone = state.done.length;
     const weekTotal = days.reduce((sum, item) => sum + (item.rest ? 0 : item.exercises.length), 0);
-    const gripHtml = '<div class="mfit-cal-core"><h3>Griffkraft & Handstärke</h3><p class="mfit-cal-muted">Ziel: länger sicher greifen und hängen können. Trainiere kontrolliert, nicht bis zum völligen Griffversagen.</p><div class="mfit-cal-level"><b>1 · Unterstützter Active Hang</b><small>2 × 10–15 Sekunden · Dienstag</small><p>Wenn du noch nicht lange hängen kannst, stelle die Füße leicht auf eine Box und nimm so viel Unterstützung wie nötig. Steigere die Haltezeit langsam um 2–5 Sekunden, sobald beide Sätze sauber sind.</p></div><div class="mfit-cal-level"><b>2 · Farmer Hold / Carry</b><small>2 × 20–30 Sekunden · Dienstag</small><p>Leichte Kurzhanteln, aufrechter Stand, Handgelenke gerade und Schultern ruhig. Gewicht so wählen, dass du sicher absetzen kannst.</p></div><div class="mfit-cal-level"><b>3 · Finger Extensions</b><small>2 × 15 · Freitag</small><p>Finger mit einem leichten Gummiband öffnen. Das trainiert die Gegenspieler der Greifmuskulatur.</p></div><p class="mfit-cal-muted">Zwischen Griffkraft-Sätzen 60–90 Sekunden pausieren. Bei Schulter-, Ellbogen- oder Handgelenkschmerz abbrechen. Keine langen oder einarmigen Hängeversuche erzwingen.</p></div>';
+    const gripHtml = '<details class="mfit-cal-core ex-more"' + (openMore.grip ? ' open' : '') + ' data-calopen="grip"><summary>Griffkraft & Handstärke</summary><div><p class="mfit-cal-muted">Ziel: länger sicher greifen und hängen können. Trainiere kontrolliert, nicht bis zum völligen Griffversagen.</p><div class="mfit-cal-level"><b>1 · Unterstützter Active Hang</b><small>2 × 10–15 Sekunden · Dienstag</small><p>Wenn du noch nicht lange hängen kannst, stelle die Füße leicht auf eine Box und nimm so viel Unterstützung wie nötig. Steigere die Haltezeit langsam um 2–5 Sekunden, sobald beide Sätze sauber sind.</p></div><div class="mfit-cal-level"><b>2 · Farmer Hold / Carry</b><small>2 × 20–30 Sekunden · Dienstag</small><p>Leichte Kurzhanteln, aufrechter Stand, Handgelenke gerade und Schultern ruhig. Gewicht so wählen, dass du sicher absetzen kannst.</p></div><div class="mfit-cal-level"><b>3 · Finger Extensions</b><small>2 × 15 · Freitag</small><p>Finger mit einem leichten Gummiband öffnen. Das trainiert die Gegenspieler der Greifmuskulatur.</p></div><p class="mfit-cal-muted">Zwischen Griffkraft-Sätzen 60–90 Sekunden pausieren. Bei Schulter-, Ellbogen- oder Handgelenkschmerz abbrechen. Keine langen oder einarmigen Hängeversuche erzwingen.</p></div></details>';
+    root.querySelectorAll('[data-calopen]').forEach(d => { openMore[d.dataset.calopen] = d.open; });
     root.innerHTML = '<div class="mfit-cal-head"><div><span class="mfit-cal-kicker">DEIN PERSÖNLICHER TRAININGSPLAN</span><h2>Calisthenics & Core</h2><p class="mfit-cal-muted">Technik, Körperspannung und Kraft Schritt für Schritt aufbauen.</p></div><span aria-hidden="true" style="font-size:25px"></span></div>' +
       '<div class="mfit-cal-stats"><div class="mfit-cal-stat"><b>5 Tage</b><small>Haupttraining</small></div><div class="mfit-cal-stat"><b>3 Tage</b><small>Core-Fokus</small></div><div class="mfit-cal-stat"><b>2 Tage</b><small>Handstandtechnik</small></div></div>' +
       '<div class="mfit-cal-muted">Wochenfortschritt: ' + weekDone + ' von ' + weekTotal + ' Übungen markiert</div><div class="mfit-cal-progress"><span style="width:' + Math.min(100, weekDone / Math.max(1, weekTotal) * 100) + '%"></span></div>' +
       '<div class="mfit-cal-days" role="group" aria-label="Trainingstag auswählen">' + days.map(item => '<button type="button" class="mfit-cal-day" data-day="' + item.id + '" aria-pressed="' + String(item.id === day.id) + '">' + item.label + '</button>').join('') + '</div>' +
       dayHtml(day) + gripHtml +
-      '<div class="mfit-cal-core"><h3>Core-Progression · deine aktuelle Stufe</h3><p class="mfit-cal-muted">Du startest auf Stufe 1. Steigere erst, wenn du die Bewegung kontrolliert und ohne Ausweichen ausführen kannst.</p><label class="mfit-cal-muted" for="mfitCalCoreLevel">Aktuelle Stufe</label><select id="mfitCalCoreLevel" class="mfit-cal-select">' + levels.map((level, index) => '<option value="' + (index + 1) + '"' + (state.level === index + 1 ? ' selected' : '') + '>' + esc(level[0]) + '</option>').join('') + '</select>' +
+      '<details class="mfit-cal-core ex-more"' + (openMore.core ? ' open' : '') + ' data-calopen="core"><summary>Core-Progression · deine aktuelle Stufe</summary><div><p class="mfit-cal-muted">Du startest auf Stufe 1. Steigere erst, wenn du die Bewegung kontrolliert und ohne Ausweichen ausführen kannst.</p><label class="mfit-cal-muted" for="mfitCalCoreLevel">Aktuelle Stufe</label><select id="mfitCalCoreLevel" class="mfit-cal-select">' + levels.map((level, index) => '<option value="' + (index + 1) + '"' + (state.level === index + 1 ? ' selected' : '') + '>' + esc(level[0]) + '</option>').join('') + '</select>' +
       levels.map((level, index) => '<div class="mfit-cal-level"><b>' + esc(level[0]) + '</b><small>' + esc(level[1]) + '</small><p>' + esc(level[2]) + '</p></div>').join('') +
-      '</div><div class="mfit-cal-note"><b>Wichtige Technikregel:</b> Beim Hollow Hold sofort die Bewegung verkleinern oder den Satz beenden, sobald der untere Rücken vom Boden abhebt. Nicht die Luft anhalten. Handstand nur mit sicherem Abstieg und ohne Schulter-, Nacken- oder Handgelenkschmerz. Keine Dips, solange die Schulterposition dabei instabil wird.</div>';
+      '</div></details><div class="mfit-cal-note"><b>Wichtige Technikregel:</b> Beim Hollow Hold sofort die Bewegung verkleinern oder den Satz beenden, sobald der untere Rücken vom Boden abhebt. Nicht die Luft anhalten. Handstand nur mit sicherem Abstieg und ohne Schulter-, Nacken- oder Handgelenkschmerz. Keine Dips, solange die Schulterposition dabei instabil wird.</div>';
     root.querySelector('#mfitCalCoreLevel').addEventListener('change', function (event) { state.level = Number(event.target.value) || 1; saveState(); });
   }
-  function trackExercise(button) {
+  function trackExercise(ex) {
     const exercise = document.getElementById('workoutExercise');
     const muscle = document.getElementById('workoutMuscle');
     const sets = document.getElementById('workoutSets');
     const reps = document.getElementById('workoutReps');
     const tracker = document.getElementById('workoutTrackerCard');
     if (!exercise || !tracker) return;
-    exercise.value = button.getAttribute('data-track') || '';
+    exercise.value = ex[0] || '';
     if (muscle) {
-      const wanted = button.getAttribute('data-muscle') || 'Ganzkörper';
+      const wanted = ex[3] || 'Ganzkörper';
       const option = Array.from(muscle.options).find(item => item.value === wanted || item.textContent.trim() === wanted);
       if (option) muscle.value = option.value;
     }
-    const dose = button.getAttribute('data-dose') || '';
+    const dose = ex[1] || '';
     const match = dose.match(/^(\d+)\s*[×x]/i);
     if (sets && match) sets.value = match[1];
     if (reps) {
@@ -175,8 +175,8 @@
       }
       const resetButton = event.target.closest('[data-reset]');
       if (resetButton) { const prefix = resetButton.getAttribute('data-reset') + ':'; state.done = state.done.filter(id => id.indexOf(prefix) !== 0); saveState(); render(); return; }
-      const trackButton = event.target.closest('[data-track]');
-      if (trackButton) { trackExercise(trackButton); return; }
+      const row = event.target.closest('[data-calex]');
+      if (row) { const ex = (days.find(item => item.id === state.day) || days[0]).exercises[Number(row.dataset.calex)]; if (ex) window.mfitOpen3D(ex[0], ex[3], [['Im Workout tracken', () => trackExercise(ex)]]); return; }
     });
     render();
   }
