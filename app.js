@@ -463,7 +463,7 @@ async function clearMfitLocalData(){
    const key=localStorage.key(i);
    if(key&&prefixes.some(prefix=>key.startsWith(prefix)))keys.push(key);
   }
-  await window.mfitCircle?.leave();
+  await window.mfitCircle?.leave(true);
   keys.forEach(key=>localStorage.removeItem(key));window.mfitPhotos?.clear();
   location.reload();
  }catch(e){
