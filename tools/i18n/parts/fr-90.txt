@@ -522,3 +522,43 @@
 7048	Garde le dos contre le dossier, écarte les genoux calmement et reviens lentement. Sans élan.
 7049	Tiens-toi et écarte la jambe extérieure tendue sur le côté. Reste droit, sans pencher de l’autre côté. Travaille les deux côtés.
 7050	Allonge-toi sur le côté, jambe du dessous pliée. Lève la jambe du dessus seulement tant que la hanche ne bascule pas en arrière. Travaille les deux côtés.
+7051	Mollets à la presse
+7052	Squat à la Smith machine
+7053	Split squat
+7054	Leg curl allongé
+7055	Leg curl avec ballon
+7056	Machine à crunch
+7057	Rotation à la poulie
+7058	Rowing prise large
+7059	Tractions supination
+7060	Traction assistée
+7061	Développé couché haltères
+7062	Écarté couché haltères
+7063	Pec deck
+7064	Élévations frontales
+7065	Curl barre EZ
+7066	Curl au pupitre
+7067	Développé couché prise serrée
+7068	Smith machine
+7069	Ballon de gym
+7070	Barre EZ
+7071	Barre EZ / haltère
+7072	Barre de traction + élastique / machine
+7073	Avant des pieds sur le bas du plateau, genoux presque tendus. Pousse seulement avec les pieds et reviens lentement. Laisse la sécurité enclenchée.
+7074	Place les pieds un peu devant la barre et gaine le buste. Descends en contrôlant, les genoux suivent les orteils. Règle d’abord les sécurités.
+7075	Mets-toi en position de fente et reste sur place. Descends le genou arrière tout droit et remonte avec le pied avant. Travaille les deux côtés.
+7076	Garde les hanches sur le banc, le coussin juste au-dessus des talons. Ramène les talons vers les fessiers et redescends lentement.
+7077	Sur le dos, talons sur le ballon, lève le bassin. Ramène le ballon avec les talons puis éloigne-le lentement. Le bassin reste en haut.
+7078	À genoux devant la poulie, corde près de la tête. Enroule le buste avec les abdos, hanches immobiles. Ne tire pas avec les bras.
+7079	Règle le siège. Enroule les côtes vers le bassin, tiens un instant et reviens lentement. Ne prends pas d’élan avec les bras.
+7080	Place-toi de côté par rapport à la poulie, poignée devant toi, bras tendus. Tourne le buste calmement vers l’autre côté. Travaille les deux côtés.
+7081	Prends la barre large et tire-la vers le bas de la poitrine, coudes vers l’extérieur. Serre les omoplates, buste immobile.
+7082	Paumes vers toi, mains à largeur d’épaules. Tire-toi depuis la suspension jusqu’à passer le menton au-dessus de la barre et redescends lentement.
+7083	Passe un élastique sur la barre et mets-y un genou ou les deux, ou utilise la machine. Monte calmement et redescends lentement. Avec le temps, prends moins d’aide.
+7084	Serre les omoplates, pieds bien au sol. Descends les haltères à côté de la poitrine et rapproche-les au-dessus sans les cogner.
+7085	Prends un poids léger et garde les coudes un peu pliés. Ouvre les bras en un grand arc, seulement tant que l’épaule est à l’aise, puis referme.
+7086	Dos contre le dossier, poignées à hauteur de poitrine. Rapproche les bras en arc devant la poitrine, tiens un instant et rouvre lentement.
+7087	Lève les bras presque tendus devant toi jusqu’à hauteur d’épaule et redescends lentement. Ne creuse pas le dos et ne prends pas d’élan.
+7088	Prends la barre aux prises inclinées, coudes près du corps. Plie sans balancer le buste et redescends lentement.
+7089	Pose les bras entièrement sur le pupitre. Monte la charge et redescends lentement, sans tendre complètement les bras en bas.
+7090	Prends la barre à largeur d’épaules, pas plus serré. Descends vers le bas de la poitrine, coudes près du corps, et pousse. Avec une charge lourde, utilise des sécurités ou un partenaire.

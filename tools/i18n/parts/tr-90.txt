@@ -522,3 +522,43 @@
 7048	Sırtın dayanakta kalsın, dizlerini sakince dışa it ve yavaşça geri getir. Hız alma.
 7049	Tutun ve dıştaki bacağını düz şekilde yana aç. Gövden dik kalsın, diğer tarafa eğilme. İki tarafı da çalıştır.
 7050	Yan yat, alttaki bacağını bük. Üstteki bacağını yalnızca kalçan geriye dönmeyecek kadar kaldır. İki tarafı da çalıştır.
+7051	Leg press makinesinde baldır
+7052	Smith makinesinde squat
+7053	Split squat
+7054	Yatarak leg curl
+7055	Pilates topuyla leg curl
+7056	Crunch makinesi
+7057	Kabloda gövde döndürme
+7058	Geniş tutuş row
+7059	Ters tutuş barfiks
+7060	Destekli barfiks
+7061	Dambıl bench press
+7062	Dambıl fly
+7063	Pec deck
+7064	Öne kaldırma
+7065	Z bar curl
+7066	Preacher curl
+7067	Dar tutuş bench press
+7068	Smith makinesi
+7069	Pilates topu
+7070	Z bar
+7071	Z bar / dambıl
+7072	Barfiks barı + bant / makine
+7073	Ayak uçların plakanın alt kenarında, dizler neredeyse düz. Yalnızca ayaklarınla it ve yavaşça geri gel. Emniyet kilidi kapalı kalsın.
+7074	Ayaklarını barın biraz önüne koy, gövdeni sık. Kontrollü çömel, dizler ayak uçlarını takip etsin. Önce emniyet durdurucularını ayarla.
+7075	Bir ayağın önde dur ve yerinde kal. Arka dizini dümdüz indir ve ön ayağınla yüksel. İki tarafı da çalıştır.
+7076	Kalçan sehpada kalsın, ped topukların hemen üstünde. Topuklarını kalçana doğru çek ve yavaşça indir.
+7077	Sırtüstü yat, topuklar topta, kalçanı kaldır. Topu topuklarınla kendine çek ve yavaşça geri yuvarla. Kalçan yukarıda kalsın.
+7078	Kablonun önünde diz çök, ipi başının yanında tut. Gövdeni karnınla kıvır, kalçan sabit kalsın. Kollarınla çekme.
+7079	Koltuğu ayarla. Göğüs kafesini leğen kemiğine doğru kıvır, kısa tut ve yavaşça dön. Kollarından hız alma.
+7080	Kabloya yan dur, tutacağı düz kollarla önünde tut. Gövdeni sakince diğer tarafa döndür. İki tarafı da çalıştır.
+7081	Barı geniş tut ve alt göğsüne çek, dirsekler dışa baksın. Kürek kemiklerini birleştir, gövden sabit kalsın.
+7082	Avuçlar sana baksın, eller omuz genişliğinde. Asılı durumdan çenen barı geçene kadar çek ve yavaşça in.
+7083	Barın üzerinden bant geçir ve bir ya da iki dizini içine koy ya da makineyi kullan. Sakince çek ve yavaşça in. Zamanla daha az destek seç.
+7084	Kürek kemiklerini birleştir, ayaklar yere sağlam bassın. Dambılları göğsünün yanına indir ve çarpıştırmadan yukarıda birleştir.
+7085	Hafif ağırlık al, dirseklerini hafif bükülü tut. Kollarını geniş bir yayla, omzunun rahat olduğu kadar aç ve yeniden kapat.
+7086	Sırtın dayanakta, tutacaklar göğüs hizasında. Kollarını yay çizerek göğsünün önünde birleştir, kısa tut ve yavaşça aç.
+7087	Kollarını neredeyse düz şekilde öne, omuz hizasına kaldır ve yavaşça indir. Belini çukurlaştırma, hız alma.
+7088	Barı eğimli yerlerinden tut, dirsekler gövdene yakın. Gövdeni sallamadan bük ve yavaşça indir.
+7089	Üst kollarını tamamen pede yasla. Ağırlığı kaldır ve yavaşça indir, aşağıda kollarını tam kilitleme.
+7090	Barı omuz genişliğinde tut, daha dar değil. Dirsekler gövdene yakın, alt göğsüne indir ve it. Ağır kiloda emniyet barı ya da bir partner kullan.

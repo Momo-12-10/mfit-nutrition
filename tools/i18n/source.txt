@@ -7047,3 +7047,43 @@
 7048	Keep your back on the pad, press your knees outwards calmly and return slowly. Do not use momentum.
 7049	Hold on and move the outer leg straight out to the side. Stay upright and do not lean to the other side. Train both sides.
 7050	Lie on your side with the lower leg bent. Lift the upper leg only as high as your hip does not roll back. Train both sides.
+7051	Calf press on the leg press
+7052	Smith machine squat	Kniebeuge an der Multipresse
+7053	Split squat	Split Squat
+7054	Lying leg curl	Beinbeuger liegend
+7055	Stability ball leg curl	Beinbeugen mit Gymnastikball
+7056	Crunch machine	Crunch-Maschine
+7057	Cable rotation	Rotation am Kabel
+7058	Wide-grip row	Breites Rudern
+7059	Chin-ups
+7060	Assisted pull-up	Klimmzug mit Unterstützung
+7061	Dumbbell bench press	Bankdrücken mit Kurzhanteln
+7062	Dumbbell fly	Fliegende mit Kurzhanteln
+7063	Pec deck	Butterfly
+7064	Front raise	Frontheben
+7065	EZ-bar curl	Curls mit SZ-Stange
+7066	Preacher curl	Preacher Curls
+7067	Close-grip bench press	Enges Bankdrücken
+7068	Smith machine	Multipresse
+7069	Stability ball	Gymnastikball
+7070	EZ bar	SZ-Stange
+7071	EZ bar / dumbbell	SZ-Stange / Kurzhantel
+7072	Pull-up bar + band / machine
+7073	Balls of your feet on the lower edge of the plate, knees almost straight. Push only with your feet and come back slowly. Keep the safety catch locked.
+7074	Place your feet slightly in front of the bar and brace your core. Lower under control, knees follow your toes. Set the safety stops first.
+7075	Take a split stance and stay there. Lower the back knee straight down and push up through the front foot. Train both sides.
+7076	Keep your hips on the bench, pad just above your heels. Pull your heels towards your glutes and lower slowly.
+7077	Lie on your back, heels on the ball, lift your hips. Roll the ball in with your heels and slowly roll it back. Your hips stay up.
+7078	Kneel in front of the cable and hold the rope beside your head. Curl your upper body with your abs, hips stay still. Do not pull with your arms.
+7079	Adjust the seat. Curl your ribs towards your pelvis, hold briefly and return slowly. Do not swing with your arms.
+7080	Stand side-on to the cable and hold the handle in front of you with straight arms. Turn your trunk calmly to the other side. Train both sides.
+7081	Take a wide grip and pull the bar to your lower chest, elbows pointing out. Squeeze your shoulder blades together and keep your upper body still.
+7082	Palms facing you, hands about shoulder width. Pull up from the hang until your chin is over the bar and lower slowly.
+7083	Loop a band over the bar and put one or both knees in it, or use the machine. Pull up calmly and lower slowly. Choose less help over time.
+7084	Pull your shoulder blades together, feet firmly on the floor. Lower the dumbbells beside your chest and bring them together above it without banging them.
+7085	Use a light weight and keep your elbows slightly bent. Open your arms in a wide arc, only as deep as your shoulders feel comfortable, and close them again.
+7086	Back on the pad, handles at chest height. Bring your arms together in an arc in front of your chest, hold briefly and open slowly.
+7087	Lift your almost straight arms forward to shoulder height and lower slowly. Do not arch your back or use momentum.
+7088	Hold the bar at the angled grips, elbows close to your body. Curl without swinging your upper body and lower slowly.
+7089	Rest your upper arms fully on the pad. Bring the weight up and lower it slowly, without locking your arms at the bottom.
+7090	Grip the bar about shoulder width, no closer. Lower it to your lower chest with elbows close to your body and press up. With heavy weight, use safety bars or a partner.

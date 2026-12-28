@@ -522,3 +522,43 @@
 7048	Mantén la espalda en el respaldo, abre las rodillas con calma y vuelve despacio. Sin impulso.
 7049	Agárrate y lleva la pierna exterior estirada hacia el lado. Mantén el tronco recto, sin inclinarte al otro lado. Entrena ambos lados.
 7050	Túmbate de lado con la pierna de abajo doblada. Sube la de arriba solo hasta donde la cadera no gire hacia atrás. Entrena ambos lados.
+7051	Gemelos en prensa
+7052	Sentadilla en máquina Smith
+7053	Sentadilla dividida
+7054	Curl femoral tumbado
+7055	Curl femoral con pelota
+7056	Máquina de abdominales
+7057	Rotación en polea
+7058	Remo con agarre ancho
+7059	Dominadas supinas
+7060	Dominada asistida
+7061	Press de banca con mancuernas
+7062	Aperturas con mancuernas
+7063	Pec deck
+7064	Elevación frontal
+7065	Curl con barra Z
+7066	Curl en banco Scott
+7067	Press de banca agarre cerrado
+7068	Máquina Smith
+7069	Pelota de gimnasia
+7070	Barra Z
+7071	Barra Z / mancuerna
+7072	Barra de dominadas + banda / máquina
+7073	Punta de los pies en el borde inferior de la placa, rodillas casi estiradas. Empuja solo con los pies y vuelve despacio. Deja puesto el seguro.
+7074	Pon los pies un poco por delante de la barra y aprieta el tronco. Baja con control, las rodillas siguen a los pies. Ajusta antes los topes.
+7075	Colócate en posición de zancada y no muevas los pies. Baja la rodilla de atrás en línea recta y sube con el pie de delante. Entrena ambos lados.
+7076	Mantén la cadera en el banco y el rodillo justo por encima de los talones. Lleva los talones hacia los glúteos y baja despacio.
+7077	Boca arriba, talones sobre la pelota, sube la cadera. Acerca la pelota con los talones y aléjala despacio. La cadera se queda arriba.
+7078	Arrodíllate ante la polea con la cuerda junto a la cabeza. Enrolla el tronco con el abdomen, la cadera quieta. No tires con los brazos.
+7079	Ajusta el asiento. Enrolla las costillas hacia la pelvis, aguanta un momento y vuelve despacio. No te impulses con los brazos.
+7080	Colócate de lado a la polea con el agarre delante y los brazos estirados. Gira el tronco con calma al otro lado. Entrena ambos lados.
+7081	Agarra la barra ancha y llévala a la parte baja del pecho, codos hacia fuera. Junta las escápulas y mantén el tronco quieto.
+7082	Palmas hacia ti, manos a la anchura de los hombros. Sube desde colgado hasta pasar la barbilla de la barra y baja despacio.
+7083	Pasa una banda por la barra y apoya una o las dos rodillas, o usa la máquina. Sube con calma y baja despacio. Con el tiempo, elige menos ayuda.
+7084	Junta las escápulas, pies firmes en el suelo. Baja las mancuernas a los lados del pecho y júntalas arriba sin que choquen.
+7085	Usa poco peso y deja los codos algo doblados. Abre los brazos en un arco amplio, solo hasta donde el hombro esté cómodo, y ciérralos.
+7086	Espalda en el respaldo, agarres a la altura del pecho. Junta los brazos en arco delante del pecho, aguanta un momento y abre despacio.
+7087	Sube los brazos casi estirados hacia delante hasta la altura del hombro y baja despacio. No arquees la espalda ni tomes impulso.
+7088	Coge la barra por los agarres inclinados, codos junto al cuerpo. Dobla sin balancear el tronco y baja despacio.
+7089	Apoya los brazos por completo en el cojín. Sube el peso y bájalo despacio, sin estirar del todo abajo.
+7090	Agarra la barra a la anchura de los hombros, no más cerrado. Baja a la parte baja del pecho con los codos pegados y empuja. Con mucho peso, usa seguros o un compañero.

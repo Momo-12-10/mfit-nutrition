@@ -2,9 +2,28 @@
 const assert=require('assert'),fs=require('fs'),path=require('path'),root=path.join(__dirname,'..');
 /* name, figure, muscle group of the log, filters that must show it */
 const LIST=[
-['Wadenheben sitzend','calfSit','Waden',['lower.calves']],['Fußspitzen heben','toeRaise','Beine',['lower.shin']],['Seitliche Ausfallschritte','sideLunge','Beine',['lower.adductors']],['Sumo-Kniebeuge','sumoSquat','Beine',['lower.adductors','lower.quadriceps','lower.glutes']],['Adduktoren-Maschine','adductorMach','Beine',['lower.adductors']],['Bein heranführen','legIn','Beine',['lower.adductors']],['Abduktoren-Maschine','abductorMach','Gesäß',['lower.abductors']],['Bein abspreizen','legOut','Gesäß',['lower.abductors']],['Beinheben in Seitenlage','sideLeg','Gesäß',['lower.abductors']]
+['Wadenheben sitzend','calfSit','Waden',['lower.calves']],['Fußspitzen heben','toeRaise','Beine',['lower.shin']],['Seitliche Ausfallschritte','sideLunge','Beine',['lower.adductors']],['Sumo-Kniebeuge','sumoSquat','Beine',['lower.adductors','lower.quadriceps','lower.glutes']],['Adduktoren-Maschine','adductorMach','Beine',['lower.adductors']],['Bein heranführen','legIn','Beine',['lower.adductors']],['Abduktoren-Maschine','abductorMach','Gesäß',['lower.abductors']],['Bein abspreizen','legOut','Gesäß',['lower.abductors']],['Beinheben in Seitenlage','sideLeg','Gesäß',['lower.abductors']],
+/* part B: variants */
+['Wadenheben an der Beinpresse','calfPress','Waden',['lower.calves']],
+['Kniebeuge an der Multipresse','smithSquat','Beine',['lower.quadriceps','lower.glutes']],
+['Split Squat','splitSquat','Beine',['lower.quadriceps','lower.glutes']],
+['Beinbeuger liegend','lyingCurl','Beine',['lower.hamstrings']],
+['Beinbeugen mit Gymnastikball','ballCurl','Beine',['lower.hamstrings']],
+['Crunch am Kabel','cableCrunch','Bauch',['core.abs']],
+['Crunch-Maschine','crunchMach','Bauch',['core.abs']],
+['Rotation am Kabel','cableTwist','Bauch',['core.obliques']],
+['Breites Rudern','wideRow','Rücken',['back.lats','back.rhomboids']],
+['Chin-ups','chinUp','Rücken',['back.lats','arms.biceps']],
+['Klimmzug mit Unterstützung','bandPull','Rücken',['back.lats','arms.biceps']],
+['Bankdrücken mit Kurzhanteln','dbBench','Brust',['chest.chestMid','arms.triceps']],
+['Fliegende mit Kurzhanteln','dbFly','Brust',['chest.chestMid']],
+['Butterfly','pecDeck','Brust',['chest.chestMid']],
+['Frontheben','frontRaise','Schultern',['shoulders.frontDelts']],
+['Curls mit SZ-Stange','barCurl','Bizeps',['arms.biceps']],
+['Preacher Curls','preacher','Bizeps',['arms.biceps']],
+['Enges Bankdrücken','closeBench','Trizeps',['arms.triceps','chest.chestMid']]
 ];
-const HURT={knie:['Sumo-Kniebeuge'],fuss:['Wadenheben sitzend','Fußspitzen heben'],huefte:['Bein abspreizen','Adduktoren-Maschine']};
+const HURT={knie:['Sumo-Kniebeuge'],fuss:['Wadenheben sitzend','Fußspitzen heben'],huefte:['Bein abspreizen','Adduktoren-Maschine'],schulter:['Fliegende mit Kurzhanteln','Frontheben','Chin-ups'],ellbogen:['Preacher Curls','Enges Bankdrücken']};
 const GROUPS=['Brust','Rücken','Schultern','hintere Schulter','unterer Rücken','Bizeps','Trizeps','Unterarme','Beine','Gesäß','Bauch','Waden','Ganzkörper'];
 require('./lib/phone.js')('exercise list',async({phone,P})=>{
  const p=await phone('de',390,{mfit_profile:P(25)});
@@ -15,7 +34,7 @@ require('./lib/phone.js')('exercise list',async({phone,P})=>{
  await p.evaluate(()=>mfit194Navigate('training','exercises'));await p.waitForSelector('#mfitAnatomySubgroups button');
  const show=async f=>{const [g,s]=f.split('.');await p.evaluate(g=>document.querySelector('#mfitAnatomyGroups [onclick*="\''+g+'\'"]').click(),g);await p.waitForSelector('#mfitAnatomySubgroups [onclick*="\''+s+'\'"]',{state:'attached'});await p.evaluate(s=>document.querySelector('#mfitAnatomySubgroups [onclick*="\''+s+'\'"]').click(),s);await p.waitForFunction(s=>document.querySelector('#mfitAnatomySubgroups .active')?.getAttribute('onclick').includes("'"+s+"'"),s);return p.evaluate(()=>[...document.querySelectorAll('#mfitExerciseCatalog .ex-row b')].map(x=>x.textContent));};
  const need={};LIST.forEach(x=>x[3].forEach(f=>(need[f]=need[f]||[]).push(x[0])));for(const f in need){const l=await show(f);need[f].forEach(n=>assert.ok(l.includes(n),f+' shows '+n+': '+l));}
- assert.ok(!(await show('lower.shin')).some(n=>/Knie|Bein/.test(n)),'shin shows shin only');
+ assert.ok(!(await show('lower.quadriceps')).includes('Wadenheben an der Beinpresse'));assert.ok(!(await show('lower.shin')).some(n=>/Knie|Bein/.test(n)),'shin shows shin only');
  /* one exercise opens, the drawing names the muscle */
  await show('lower.abductors');await p.evaluate(()=>[...document.querySelectorAll('#mfitExerciseCatalog .ex-row')].find(x=>/Seitenlage/.test(x.textContent)).click());await p.waitForSelector('#m2Sheet .m3-note');assert.match(await p.locator('#m2Sheet .m3-note').innerText(),/Hüfte nicht nach hinten kippt/);await p.evaluate(()=>mfitUI.closeSheet());
  /* starting it logs a known group */
