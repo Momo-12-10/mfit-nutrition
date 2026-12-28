@@ -6684,5 +6684,21 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.en={
 "Tiefe Stange / Ringe":"Low bar / rings",
 "Knie gut polstern und die Füße sicher fixieren. Körper gerade halten, langsam nach vorne ablassen und mit den Händen abfangen. Mit wenigen Wiederholungen anfangen, das gibt leicht Muskelkater.":"Pad your knees well and anchor your feet securely. Keep your body straight, lower forwards slowly and catch yourself with your hands. Start with few reps, this easily makes you sore.",
 "Unter eine Stange auf Hüfthöhe hängen, Körper gerade wie ein Brett. Brust zur Stange ziehen, Schulterblätter zusammenziehen und langsam ablassen. Je aufrechter du stehst, desto leichter ist es.":"Hang under a bar at hip height, body straight like a board. Pull your chest to the bar, squeeze your shoulder blades and lower slowly. The more upright you stand, the easier it is.",
-"Hüfte hoch, Arme und Rücken in einer Linie. Kopf langsam vor den Händen absenken und wieder hochdrücken. Bei Schulterschmerzen auslassen.":"Hips high, arms and back in one line. Slowly lower your head in front of your hands and push back up. Skip it if your shoulder hurts."
+"Hüfte hoch, Arme und Rücken in einer Linie. Kopf langsam vor den Händen absenken und wieder hochdrücken. Bei Schulterschmerzen auslassen.":"Hips high, arms and back in one line. Slowly lower your head in front of your hands and push back up. Skip it if your shoulder hurts.",
+"Nimm dein gewohntes Gewicht und hör früher auf, solange noch ein paar Wiederholungen gehen.":"Use your usual weight and stop earlier, while you could still do a few more reps.",
+"Läuft gerade. Am Montag geht es normal weiter.":"Running now. Back to normal on Monday.",
+"Startet am Montag und dauert eine Woche.":"Starts on Monday and lasts one week.",
+"Eine Woche lang etwas weniger, damit sich dein Körper erholt.":"A little less for one week, so your body can recover.",
+"Gleiche Übungen, aber weniger Sätze. MFit kürzt sie für dich.":"Same exercises, fewer sets. MFit cuts them for you.",
+"Eine ganze Woche Pause brauchst du dafür nicht.":"You do not need a full week off for this.",
+"Leichte Woche beenden":"End easy week",
+"Heute starten, bis Sonntag":"Start today, until Sunday",
+"Am Montag starten, eine ganze Woche":"Start on Monday, a whole week",
+"Doch nicht am Montag":"Not on Monday after all",
+"Viele machen das alle 4 bis 6 Wochen oder wenn sie sich länger müde fühlen. Hast du Schmerzen, lass sie ärztlich anschauen.":"Many people do this every 4 to 6 weeks or when they have felt tired for a while. If you have pain, have a doctor look at it.",
+"Läuft bis Sonntag":"Runs until Sunday",
+"Startet am Montag":"Starts on Monday",
+"Weniger Sätze, wenn du Erholung brauchst":"Fewer sets when you need to recover",
+"Gemerkt. Am Montag kürzt MFit deine Sätze.":"Noted. MFit will cut your sets from Monday.",
+"Die leichte Woche ist abgesagt":"The easy week is cancelled"
 };

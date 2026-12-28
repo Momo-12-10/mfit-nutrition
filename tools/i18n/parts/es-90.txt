@@ -566,3 +566,19 @@
 7092	Protege bien las rodillas y sujeta los pies con seguridad. Mantén el cuerpo recto, baja despacio hacia delante y frena con las manos. Empieza con pocas repeticiones, da agujetas con facilidad.
 7093	Cuélgate bajo una barra a la altura de la cadera, con el cuerpo recto como una tabla. Lleva el pecho a la barra, junta las escápulas y baja despacio. Cuanto más de pie estés, más fácil es.
 7094	Cadera alta, brazos y espalda en línea. Baja la cabeza despacio por delante de las manos y vuelve a empujar. Sáltatelo si te duele el hombro.
+7095	Usa tu peso habitual y para antes, cuando aún podrías hacer algunas repeticiones más.
+7096	En marcha. El lunes sigues como siempre.
+7097	Empieza el lunes y dura una semana.
+7098	Una semana con algo menos para que tu cuerpo se recupere.
+7099	Los mismos ejercicios, pero menos series. MFit las reduce por ti.
+7100	No necesitas parar una semana entera.
+7101	Terminar la semana suave
+7102	Empezar hoy, hasta el domingo
+7103	Empezar el lunes, una semana entera
+7104	Mejor no el lunes
+7105	Mucha gente lo hace cada 4 a 6 semanas o cuando lleva tiempo cansada. Si tienes dolor, consúltalo con un médico.
+7106	Hasta el domingo
+7107	Empieza el lunes
+7108	Menos series cuando necesitas recuperarte
+7109	Anotado. El lunes MFit reducirá tus series.
+7110	La semana suave está cancelada

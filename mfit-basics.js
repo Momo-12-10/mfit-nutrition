@@ -53,11 +53,25 @@ function need(){
  const last=[1,2,3,4,5].map(i=>shift(w,-7*i)),v=last.map(sets),avg=v.reduce((a,x)=>a+x,0)/5;if(v.every(x=>x>0)&&last.every(x=>days(x)>=Math.min(3,weekGoal()))&&avg>=12&&v.every(x=>x>=avg*.7))return 'Du hast 5 Wochen am Stück voll trainiert. In einer ruhigeren Woche holt dein Körper auf.';
  const r=recoveryLogs.filter(x=>x.date>=shift(todayKey(),-6)).map(x=>U.readiness(x.date)?.score).filter(Number.isFinite);if(r.length>=3&&r.reduce((a,x)=>a+x,0)/r.length<50&&days(shift(w,-7))>=2)return 'Deine Check-ins sind seit Tagen niedrig. Mach es dir diese Woche etwas leichter.';return '';
 }
+const HOW='Nimm dein gewohntes Gewicht und hör früher auf, solange noch ein paar Wiederholungen gehen.';
+/* w may be next Monday: then the lighter week is planned and starts by itself */
+const nextMon=()=>shift(weekStart(todayKey()),7),lightNext=()=>lt().w===nextMon();
 function lightCard(){
- if(lightOn())return '<section class="m2-block-card lw-card on"><i aria-hidden="true">'+mfitSym('🌿')+'</i><span><b>Leichte Woche</b><small>Weniger Sätze, gleiche Übungen. Am Montag geht es normal weiter.</small></span><button type="button" class="m2-link" data-bs="lightoff">Beenden</button></section>';
+ if(lightOn())return '<section class="m2-block-card lw-card on"><i aria-hidden="true">'+mfitSym('🌿')+'</i><span><b>Leichte Woche</b><small>Weniger Sätze, gleiche Übungen. Am Montag geht es normal weiter.</small><small>'+HOW+'</small></span><button type="button" class="m2-link" data-bs="lightoff">Beenden</button></section>';
  const n=need();return n?'<section class="m2-block-card lw-card"><i aria-hidden="true">'+mfitSym('🌿')+'</i><span><b>Zeit für eine leichte Woche?</b><small>'+n+'</small></span><div><button type="button" data-bs="light">Ja, gern</button><button type="button" class="secondary" data-bs="lightno">Nicht jetzt</button></div></section>':'';
 }
 const lighten=ex=>lightOn()||window.mfitKeep?.backOn()?ex.map(e=>({...e,sets:Math.max(1,Math.round((Number(e.sets)||3)*.6))})):ex;
+
+/* start it whenever you like: rest of this week or the whole next one */
+function lightSheet(){
+ const on=lightOn(),next=lightNext(),sun=todayKey()===shift(weekStart(todayKey()),6);
+ const b=sheet('Leichte Woche','<div class="ln-h"><i aria-hidden="true">'+mfitSym('🌿')+'</i><p>'+(on?'Läuft gerade. Am Montag geht es normal weiter.':next?'Startet am Montag und dauert eine Woche.':'Eine Woche lang etwas weniger, damit sich dein Körper erholt.')+'</p></div><ul class="ln-x"><li>Gleiche Übungen, aber weniger Sätze. MFit kürzt sie für dich.</li><li>'+HOW+'</li><li>Eine ganze Woche Pause brauchst du dafür nicht.</li></ul>'
+ +(on?'<button type="button" class="secondary m2-block" data-bs="lightoff">Leichte Woche beenden</button>':(sun?'':'<button type="button" class="m2-block" data-bs="light">Heute starten, bis Sonntag</button>')+(next?'<button type="button" class="secondary m2-block" data-bs="lightdrop">Doch nicht am Montag</button>':'<button type="button" class="'+(sun?'':'secondary ')+'m2-block" data-bs="lightnext">Am Montag starten, eine ganze Woche</button>'))
+ +'<p class="m2-fine">Viele machen das alle 4 bis 6 Wochen oder wenn sie sich länger müde fühlen. Hast du Schmerzen, lass sie ärztlich anschauen.</p>');return b;
+}
+/* row on the plan page */
+let lrow=null;
+function paintLight(){const h=$('mfitFlex')||$('m2PlanSwitch');if(!h)return;if(!lrow){lrow=document.createElement('button');lrow.type='button';lrow.id='mfitLightRow';lrow.className='m2-block-card v7-row';lrow.dataset.bs='lightsheet';}if(h.nextElementSibling!==lrow)h.after(lrow);const t='<i class="v7-i" aria-hidden="true">'+mfitSym('🌿')+'</i><span><b>Leichte Woche</b><small>'+(lightOn()?'Läuft bis Sonntag':lightNext()?'Startet am Montag':'Weniger Sätze, wenn du Erholung brauchst')+'</small></span>'+ico('right');if(lrow._h!==t){lrow._h=t;lrow.innerHTML=t;}}
 
 /* ---------- cycle diary: own notes, no forecast for contraception ---------- */
 const SIGN=['Leicht','Mittel','Stark','Krämpfe','Müde','Kopfweh','Gereizt','Viel Energie'],DAY=/^\d{4}-\d{2}-\d{2}$/;
@@ -80,14 +94,15 @@ function cycle(){
 
 /* ---------- entries in the settings and in the search ---------- */
 function simpleSheet(){const b=sheet('Einfache Startseite','<p>Die Startseite zeigt dann nur deinen Tag, Essen, Training und Wasser. Alles andere bleibt da, du tippst einfach auf „Mehr anzeigen“.</p><label class="ci-c"><input type="checkbox" id="bsS"'+(simple()?' checked':'')+'><span>Einfache Startseite</span></label>');b.querySelector('#bsS').onchange=e=>{setSimple(e.target.checked);toast(e.target.checked?'Einfache Startseite an':'Du siehst wieder alles');};}
-const RUN={wide(){wide=!wide;U.refresh();},light(){const w=weekStart(todayKey());write('mfit_light_v263',{...lt(),w});U.refresh();toast('Gute Idee. MFit kürzt deine Sätze diese Woche.');},lightoff(){const s=lt();delete s.w;write('mfit_light_v263',{...s,no:weekStart(todayKey())});U.refresh();},lightno(){write('mfit_light_v263',{...lt(),no:weekStart(todayKey())});U.refresh();},cycle,ice:()=>ice(),news:()=>news(),report,simple:simpleSheet,start:()=>window.mfitWelcome.start(true),tour:()=>window.mfitWelcome.tour()};
+const lightDone=()=>{if($('m2Sheet')?.querySelector('[data-bs^=light]'))closeSheet();U.refresh();paintLight();};
+const RUN={wide(){wide=!wide;U.refresh();},light(){const w=weekStart(todayKey());if(!write('mfit_light_v263',{...lt(),w}))return;lightDone();toast('Gute Idee. MFit kürzt deine Sätze diese Woche.');},lightoff(){const s=lt();delete s.w;write('mfit_light_v263',{...s,no:weekStart(todayKey())});lightDone();},lightsheet:()=>lightSheet(),lightnext(){if(!write('mfit_light_v263',{...lt(),w:nextMon()}))return;lightDone();toast('Gemerkt. Am Montag kürzt MFit deine Sätze.');},lightdrop(){const s=lt();delete s.w;write('mfit_light_v263',s);lightDone();toast('Die leichte Woche ist abgesagt');},lightno(){write('mfit_light_v263',{...lt(),no:weekStart(todayKey())});U.refresh();},cycle,ice:()=>ice(),news:()=>news(),report,simple:simpleSheet,start:()=>window.mfitWelcome.start(true),tour:()=>window.mfitWelcome.tour()};
 const LIST=[['news','🎉','Was ist neu'],['simple','🧘','Einfache Startseite'],['ice','🚑','Notfall-Karte'],['cycle','🌙','Zyklus-Tagebuch'],['tour','🧭','Kurze Tour durch die App'],['start','🎬','Ersten Start noch einmal ansehen'],['report','💬','Problem melden']];
 document.addEventListener('click',e=>{const b=e.target.closest('[data-bs]');if(b)RUN[b.dataset.bs]?.();});
 const root=$('settings');if(root&&!$('mfitHandy')){const d=document.createElement('section');d.id='mfitHandy';d.className='m2-block-card bs-list';d.innerHTML='<h2>Hilfe und Praktisches</h2>'+LIST.map(x=>'<button type="button" data-bs="'+x[0]+'"><i aria-hidden="true">'+mfitSym(x[1])+'</i><b>'+x[2]+'</b>'+ico('right')+'</button>').join('');root.append(d);}
-if(window.mfitSearch?.commands)window.mfitSearch.commands.push(['Was ist neu','update version neuigkeiten',()=>news(),'Hilfe'],['Problem melden','fehler bug kaputt geht nicht feedback',report,'Hilfe'],['Kurze Tour durch die App','hilfe anleitung erklärung wo ist',RUN.tour,'Hilfe'],['Einfache Startseite','weniger übersichtlich aufräumen modus',simpleSheet,'Einstellungen'],['Notfall-Karte','unfall allergie rettung 144 112 arzt kontakt',()=>ice(),'Hilfe'],['Zyklus-Tagebuch','periode regel tage menstruation',cycle,'Körper']);
-window.mfitBasics={short,more,simple,setSimple,news,report,ice,lightCard,lightOn,lighten,cycleCard,cycle,info,need,startLight:()=>RUN.light()};
+if(window.mfitSearch?.commands)window.mfitSearch.commands.push(['Was ist neu','update version neuigkeiten',()=>news(),'Hilfe'],['Problem melden','fehler bug kaputt geht nicht feedback',report,'Hilfe'],['Kurze Tour durch die App','hilfe anleitung erklärung wo ist',RUN.tour,'Hilfe'],['Einfache Startseite','weniger übersichtlich aufräumen modus',simpleSheet,'Einstellungen'],['Notfall-Karte','unfall allergie rettung 144 112 arzt kontakt',()=>ice(),'Hilfe'],['Zyklus-Tagebuch','periode regel tage menstruation',cycle,'Körper'],['Leichte Woche','deload entlastung erholung weniger sätze müde pause regeneration',()=>lightSheet(),'Training']);
+window.mfitBasics={short,more,simple,setSimple,news,report,ice,lightCard,lightOn,lighten,cycleCard,cycle,info,need,startLight:()=>RUN.light(),lightSheet,paintLight};
 /* after an update: once, and only when nothing else is open */
 /* an update loads the page twice, so the note stays until it was really shown */
 const old=Number(localStorage.getItem('mfit_news_from_v263'))||0;let used=false;if(old){document.addEventListener('pointerdown',()=>{used=true;},{once:true,capture:true});setTimeout(()=>{if($('m2Sheet')||document.querySelector('.m2-session.on,#mfitWelcome,#mfitTour'))return;localStorage.removeItem('mfit_news_from_v263');/* never jump in front of somebody who is already tapping */if(used)toast('MFit ist jetzt auf Version '+V,{label:'Was ist neu',run:()=>news(old)});else news(old);},2300);}
-U.refresh();
+U.refresh();paintLight();
 })();

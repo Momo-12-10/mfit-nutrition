@@ -566,3 +566,19 @@
 7092	Dizlerinin altını iyi destekle ve ayaklarını sağlam sabitle. Vücudun düz kalsın, yavaşça öne in ve ellerinle karşıla. Az tekrarla başla, kas ağrısı kolay olur.
 7093	Kalça hizasındaki bir barın altına asıl, vücudun tahta gibi düz olsun. Göğsünü bara çek, kürek kemiklerini birleştir ve yavaşça in. Ne kadar dik durursan o kadar kolay olur.
 7094	Kalça yukarıda, kollar ve sırt tek çizgide. Başını yavaşça ellerinin önüne indir ve yeniden it. Omzun ağrıyorsa atla.
+7095	Her zamanki ağırlığını kullan ve birkaç tekrar daha yapabilecekken bırak.
+7096	Şu an sürüyor. Pazartesi normal devam.
+7097	Pazartesi başlar ve bir hafta sürer.
+7098	Vücudun toparlansın diye bir hafta boyunca biraz daha az.
+7099	Aynı egzersizler, daha az set. MFit senin için azaltır.
+7100	Bunun için bütün hafta ara vermen gerekmez.
+7101	Hafif haftayı bitir
+7102	Bugün başla, pazara kadar
+7103	Pazartesi başla, tam bir hafta
+7104	Pazartesi başlamasın
+7105	Birçok kişi bunu 4 ila 6 haftada bir ya da uzun süre yorgun hissettiğinde yapar. Ağrın varsa bir doktora göster.
+7106	Pazara kadar sürer
+7107	Pazartesi başlar
+7108	Toparlanman gerektiğinde daha az set
+7109	Kaydedildi. Pazartesi MFit setlerini azaltacak.
+7110	Hafif hafta iptal edildi

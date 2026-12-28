@@ -566,3 +566,19 @@
 7092	Protège bien les genoux et bloque les pieds solidement. Garde le corps droit, descends lentement vers l’avant et rattrape-toi avec les mains. Commence avec peu de répétitions, les courbatures viennent vite.
 7093	Suspends-toi sous une barre à hauteur de hanches, corps droit comme une planche. Tire la poitrine vers la barre, serre les omoplates et redescends lentement. Plus tu es debout, plus c’est facile.
 7094	Hanches hautes, bras et dos alignés. Descends lentement la tête devant les mains et repousse. À éviter si l’épaule fait mal.
+7095	Prends ta charge habituelle et arrête-toi plus tôt, quand il te reste encore quelques répétitions.
+7096	En cours. Lundi, tu reprends normalement.
+7097	Commence lundi et dure une semaine.
+7098	Un peu moins pendant une semaine, pour que ton corps récupère.
+7099	Mêmes exercices, mais moins de séries. MFit les réduit pour toi.
+7100	Tu n’as pas besoin d’arrêter une semaine entière.
+7101	Terminer la semaine légère
+7102	Commencer aujourd’hui, jusqu’à dimanche
+7103	Commencer lundi, une semaine entière
+7104	Finalement pas lundi
+7105	Beaucoup le font toutes les 4 à 6 semaines ou quand la fatigue dure. Si tu as mal, consulte un médecin.
+7106	Jusqu’à dimanche
+7107	Commence lundi
+7108	Moins de séries quand tu dois récupérer
+7109	C’est noté. Lundi, MFit réduira tes séries.
+7110	La semaine légère est annulée

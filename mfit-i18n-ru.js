@@ -6681,5 +6681,21 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.ru={
 "Tiefe Stange / Ringe":"Низкая перекладина / кольца",
 "Knie gut polstern und die Füße sicher fixieren. Körper gerade halten, langsam nach vorne ablassen und mit den Händen abfangen. Mit wenigen Wiederholungen anfangen, das gibt leicht Muskelkater.":"Подложи под колени мягкое и надёжно закрепи стопы. Держи тело прямо, медленно опускайся вперёд и лови себя руками. Начни с малого числа повторений: мышцы легко заболят.",
 "Unter eine Stange auf Hüfthöhe hängen, Körper gerade wie ein Brett. Brust zur Stange ziehen, Schulterblätter zusammenziehen und langsam ablassen. Je aufrechter du stehst, desto leichter ist es.":"Повисни под перекладиной на уровне бёдер, тело прямое, как доска. Тяни грудь к перекладине, сведи лопатки и медленно опустись. Чем вертикальнее ты стоишь, тем легче.",
-"Hüfte hoch, Arme und Rücken in einer Linie. Kopf langsam vor den Händen absenken und wieder hochdrücken. Bei Schulterschmerzen auslassen.":"Таз высоко, руки и спина в одну линию. Медленно опусти голову перед ладонями и выжми себя вверх. Если болит плечо, пропусти."
+"Hüfte hoch, Arme und Rücken in einer Linie. Kopf langsam vor den Händen absenken und wieder hochdrücken. Bei Schulterschmerzen auslassen.":"Таз высоко, руки и спина в одну линию. Медленно опусти голову перед ладонями и выжми себя вверх. Если болит плечо, пропусти.",
+"Nimm dein gewohntes Gewicht und hör früher auf, solange noch ein paar Wiederholungen gehen.":"Бери привычный вес и заканчивай раньше, пока можешь сделать ещё несколько повторений.",
+"Läuft gerade. Am Montag geht es normal weiter.":"Идёт сейчас. С понедельника всё как обычно.",
+"Startet am Montag und dauert eine Woche.":"Начнётся в понедельник и продлится неделю.",
+"Eine Woche lang etwas weniger, damit sich dein Körper erholt.":"Неделя с меньшей нагрузкой, чтобы тело восстановилось.",
+"Gleiche Übungen, aber weniger Sätze. MFit kürzt sie für dich.":"Те же упражнения, но меньше подходов. MFit сократит их за тебя.",
+"Eine ganze Woche Pause brauchst du dafür nicht.":"Полностью отдыхать целую неделю для этого не нужно.",
+"Leichte Woche beenden":"Закончить лёгкую неделю",
+"Heute starten, bis Sonntag":"Начать сегодня, до воскресенья",
+"Am Montag starten, eine ganze Woche":"Начать в понедельник, на целую неделю",
+"Doch nicht am Montag":"Всё же не в понедельник",
+"Viele machen das alle 4 bis 6 Wochen oder wenn sie sich länger müde fühlen. Hast du Schmerzen, lass sie ärztlich anschauen.":"Многие делают так каждые 4–6 недель или когда давно чувствуют усталость. Если что-то болит, покажись врачу.",
+"Läuft bis Sonntag":"Идёт до воскресенья",
+"Startet am Montag":"Начнётся в понедельник",
+"Weniger Sätze, wenn du Erholung brauchst":"Меньше подходов, когда нужен отдых",
+"Gemerkt. Am Montag kürzt MFit deine Sätze.":"Запомнил. С понедельника MFit сократит твои подходы.",
+"Die leichte Woche ist abgesagt":"Лёгкая неделя отменена"
 };

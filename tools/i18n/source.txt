@@ -7091,3 +7091,19 @@
 7092	Pad your knees well and anchor your feet securely. Keep your body straight, lower forwards slowly and catch yourself with your hands. Start with few reps, this easily makes you sore.
 7093	Hang under a bar at hip height, body straight like a board. Pull your chest to the bar, squeeze your shoulder blades and lower slowly. The more upright you stand, the easier it is.
 7094	Hips high, arms and back in one line. Slowly lower your head in front of your hands and push back up. Skip it if your shoulder hurts.
+7095	Use your usual weight and stop earlier, while you could still do a few more reps.
+7096	Running now. Back to normal on Monday.
+7097	Starts on Monday and lasts one week.
+7098	A little less for one week, so your body can recover.
+7099	Same exercises, fewer sets. MFit cuts them for you.
+7100	You do not need a full week off for this.
+7101	End easy week	Leichte Woche beenden
+7102	Start today, until Sunday	Heute starten, bis Sonntag
+7103	Start on Monday, a whole week
+7104	Not on Monday after all	Doch nicht am Montag
+7105	Many people do this every 4 to 6 weeks or when they have felt tired for a while. If you have pain, have a doctor look at it.
+7106	Runs until Sunday	Läuft bis Sonntag
+7107	Starts on Monday	Startet am Montag
+7108	Fewer sets when you need to recover
+7109	Noted. MFit will cut your sets from Monday.
+7110	The easy week is cancelled
