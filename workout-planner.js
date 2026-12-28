@@ -136,6 +136,7 @@ const exerciseCatalog=[
 {name:'Brustpresse',muscle:'Brust',secondary:['Trizeps','Schultern'],id:'chest-press',equipment:'Maschine',note:'Sitz und Griffe einstellen, Schulterblätter stabil halten und gleichmäßig drücken.'},
 {name:'Liegestütze',muscle:'Brust',secondary:['Trizeps','Schultern','Rumpf'],id:'push-up',equipment:'Körpergewicht',note:'Körper bildet eine Linie. Hände ungefähr unter den Schultern, Brust kontrolliert absenken und den Boden wegdrücken.'},
 {name:'Kabel-Flys',muscle:'Brust',secondary:['Schultern'],id:'cable-fly',equipment:'Kabelzug',note:'Ellbogen leicht gebeugt lassen und Arme in einem Bogen vor dem Körper zusammenführen.'},
+{name:'Dips',muscle:'Brust',secondary:['Trizeps','Schultern'],id:'dips',equipment:'Körpergewicht',note:'Schultern tief halten, leicht nach vorne lehnen und nur so tief gehen, wie es in der Schulter angenehm ist.'},
 {name:'Latzug zur Brust',muscle:'Rücken',secondary:['Bizeps'],id:'lat-pulldown',equipment:'Kabelzug',note:'Brust aufrichten und Stange kontrolliert vor dem Körper Richtung obere Brust ziehen.'},
 {name:'Klimmzüge',muscle:'Rücken',secondary:['Bizeps','Unterarme'],id:'pull-up',equipment:'Klimmzugstange',note:'Aus kontrolliertem Hang hochziehen, ohne zu schwingen. Bei Bedarf mit Unterstützung arbeiten.'},
 {name:'Brustgestütztes Rudern',muscle:'Rücken',secondary:['Bizeps','hintere Schulter'],id:'chest-supported-row',equipment:'Maschine / Kurzhanteln',note:'Brust am Polster lassen, Ellbogen nach hinten führen und Schulterblätter kontrolliert bewegen.'},
@@ -180,15 +181,15 @@ const muscleExerciseTerms={
  chestUpper:['schrägbank','incline'],
  chestMid:['bankdrücken','brustpresse','liegestütz','push-up','kabel-flys','brust'],
  chestLower:['dips','decline'],
- lats:['latzug','klimmzug','rudern','row'],
+ lats:['latzug','klimmzug','klimmzüg','rudern','row'],
  traps:['farmer','shrug','rudern','row'],
  lowerback:['kreuzheben','deadlift','back extension','rumänisches'],
  rhomboids:['rudern','row','reverse fly'],
  frontDelts:['schulterdrücken','front raise','bankdrücken','schrägbank'],
  sideDelts:['seitheben','lateral raise','schulterdrücken'],
  rearDelts:['reverse fly','face pull','rudern','row'],
- biceps:['bizeps','curl','klimmzug','latzug','rudern'],
- triceps:['trizeps','bankdrücken','liegestütz','push-up','schulterdrücken','brustpresse'],
+ biceps:['bizeps','curl','klimmzug','klimmzüg','latzug','rudern'],
+ triceps:['trizeps','dips','bankdrücken','liegestütz','push-up','schulterdrücken','brustpresse'],
  forearms:['farmer','curl','kreuzheben','deadlift','handgelenk'],
  abs:['plank','crunch','hanging knee','sit-up','bauch'],
  obliques:['russian twist','rotation','seitstütz','woodchop']
@@ -251,7 +252,7 @@ function anatomyMuscleSvg(primary,secondary,atlasMode=false){
  const key=latin.map(([id,de,la])=>'<div class="anatomy-key-item '+(main.has(id)?'is-primary':support.has(id)?'is-support':'')+'"><span class="anatomy-key-dot"></span><span><b>'+de+'</b><small>'+la+'</small></span></div>').join('');
  return '<div class="mfit-anatomy-graphic"><div class="mfit-anatomy-legend"><span><i class="mfit-dot-primary"></i>Hauptmuskel</span><span><i class="mfit-dot-support"></i>Unterstützend</span></div><svg class="anatomy-body-svg mfit-muscle-atlas" viewBox="0 0 500 380" role="img" aria-label="Anatomische Muskelübersicht, Vorder- und Rückansicht"><text x="140" y="16" text-anchor="middle" class="mfit-anatomy-viewlabel">VORDERANSICHT</text><text x="360" y="16" text-anchor="middle" class="mfit-anatomy-viewlabel">RÜCKANSICHT</text>'+body(0)+body(220)+'<path d="M250 27V345" stroke="#c5c5c5" stroke-dasharray="3 6" opacity=".7"/></svg><div class="anatomy-muscle-key">'+key+'</div></div>';
 }
-function renderNaturalBodyOverviews(){document.querySelectorAll('.mfit-body-overview').forEach(host=>{const g=selectedAnatomyGroup;if(host.dataset.group===g)return;host.dataset.group=g;host.innerHTML='<img class="m3-atlas" src="'+mfitImg()+'ex/atlas-'+g+'.webp?v=302" alt="Vorder- und Rückansicht, ausgewählte Muskeln farbig" width="640" height="560">';});}function exerciseIllustrationSvg(name){
+function renderNaturalBodyOverviews(){document.querySelectorAll('.mfit-body-overview').forEach(host=>{const g=selectedAnatomyGroup;if(host.dataset.group===g)return;host.dataset.group=g;host.innerHTML='<img class="m3-atlas" src="'+mfitImg()+'ex/atlas-'+g+'.webp?v=303" alt="Vorder- und Rückansicht, ausgewählte Muskeln farbig" width="640" height="560">';});}function exerciseIllustrationSvg(name){
  const n=String(name).toLowerCase();
  const tests=[
   [/kniebeuge|squat|step.?up|ausfallschritt|split squat|lunge/,'squat'],
