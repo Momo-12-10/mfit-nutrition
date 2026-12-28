@@ -7031,3 +7031,142 @@
 7033	You got your first badge.	Du hast dein erstes Abzeichen bekommen.
 7034	Figure showing the tired muscles
 7035	Figure showing the trained muscles
+7036	Seated calf raise	Wadenheben sitzend
+7037	Toe raises	Fußspitzen heben
+7038	Side lunges	Seitliche Ausfallschritte
+7039	Sumo squat	Sumo-Kniebeuge
+7040	Hip adduction machine	Adduktoren-Maschine
+7041	Standing leg adduction	Bein heranführen
+7042	Hip abduction machine	Abduktoren-Maschine
+7043	Standing leg abduction	Bein abspreizen
+7044	Side-lying leg raise	Beinheben in Seitenlage
+7045	Adductors	Adduktoren
+7046	Abductors	Abduktoren
+7047	Shin	Schienbein
+7048	Side of the hip	Seitliche Hüfte
+7049	Gluteus medius and minimus
+7050	Tibialis anterior	Musculus tibialis anterior
+7051	Band / cable / kettlebell	Band / Kabelzug / Kettlebell
+7052	Cable / band	Kabelzug / Band
+7053	Rest the weight on your knees, balls of your feet on a step. Lower your heels deep and push all the way up. It mainly trains the deep calf muscle and adds to standing calf raises.
+7054	Keep your heels on the floor, slowly pull your toes towards your shins and slowly lower them again. Start with light resistance.
+7055	Step wide to the side, push your hips back and bend the knee. The other leg stays straight, both feet flat on the floor. Train both sides.
+7056	Feet much wider than your shoulders, toes turned out. Let your knees follow your toes and only go as deep as your heels stay down.
+7057	Set the width so your inner thighs do not pull uncomfortably. Press your legs together calmly and open them slowly again.
+7058	Stand side-on to the cable or band and hold on. Bring the straight leg across in front of the standing leg and keep your upper body still. Train both sides.
+7059	Keep your back on the pad, press your knees outwards calmly and return slowly. Do not use momentum.
+7060	Hold on and move the outer leg straight out to the side. Stay upright and do not lean to the other side. Train both sides.
+7061	Lie on your side with the lower leg bent. Lift the upper leg only as high as your hip does not roll back. Train both sides.
+7062	Calf press on the leg press
+7063	Smith machine squat	Kniebeuge an der Multipresse
+7064	Split squat	Split Squat
+7065	Lying leg curl	Beinbeuger liegend
+7066	Stability ball leg curl	Beinbeugen mit Gymnastikball
+7067	Crunch machine	Crunch-Maschine
+7068	Cable rotation	Rotation am Kabel
+7069	Wide-grip row	Breites Rudern
+7070	Chin-ups
+7071	Assisted pull-up	Klimmzug mit Unterstützung
+7072	Dumbbell bench press	Bankdrücken mit Kurzhanteln
+7073	Dumbbell fly	Fliegende mit Kurzhanteln
+7074	Pec deck	Butterfly
+7075	Front raise	Frontheben
+7076	EZ-bar curl	Curls mit SZ-Stange
+7077	Preacher curl	Preacher Curls
+7078	Close-grip bench press	Enges Bankdrücken
+7079	Smith machine	Multipresse
+7080	Stability ball	Gymnastikball
+7081	EZ bar	SZ-Stange
+7082	EZ bar / dumbbell	SZ-Stange / Kurzhantel
+7083	Pull-up bar + band / machine
+7084	Balls of your feet on the lower edge of the plate, knees almost straight. Push only with your feet and come back slowly. Keep the safety catch locked.
+7085	Place your feet slightly in front of the bar and brace your core. Lower under control, knees follow your toes. Set the safety stops first.
+7086	Take a split stance and stay there. Lower the back knee straight down and push up through the front foot. Train both sides.
+7087	Keep your hips on the bench, pad just above your heels. Pull your heels towards your glutes and lower slowly.
+7088	Lie on your back, heels on the ball, lift your hips. Roll the ball in with your heels and slowly roll it back. Your hips stay up.
+7089	Kneel in front of the cable and hold the rope beside your head. Curl your upper body with your abs, hips stay still. Do not pull with your arms.
+7090	Adjust the seat. Curl your ribs towards your pelvis, hold briefly and return slowly. Do not swing with your arms.
+7091	Stand side-on to the cable and hold the handle in front of you with straight arms. Turn your trunk calmly to the other side. Train both sides.
+7092	Take a wide grip and pull the bar to your lower chest, elbows pointing out. Squeeze your shoulder blades together and keep your upper body still.
+7093	Palms facing you, hands about shoulder width. Pull up from the hang until your chin is over the bar and lower slowly.
+7094	Loop a band over the bar and put one or both knees in it, or use the machine. Pull up calmly and lower slowly. Choose less help over time.
+7095	Pull your shoulder blades together, feet firmly on the floor. Lower the dumbbells beside your chest and bring them together above it without banging them.
+7096	Use a light weight and keep your elbows slightly bent. Open your arms in a wide arc, only as deep as your shoulders feel comfortable, and close them again.
+7097	Back on the pad, handles at chest height. Bring your arms together in an arc in front of your chest, hold briefly and open slowly.
+7098	Lift your almost straight arms forward to shoulder height and lower slowly. Do not arch your back or use momentum.
+7099	Hold the bar at the angled grips, elbows close to your body. Curl without swinging your upper body and lower slowly.
+7100	Rest your upper arms fully on the pad. Bring the weight up and lower it slowly, without locking your arms at the bottom.
+7101	Grip the bar about shoulder width, no closer. Lower it to your lower chest with elbows close to your body and press up. With heavy weight, use safety bars or a partner.
+7102	Low bar / rings	Tiefe Stange / Ringe
+7103	Pad your knees well and anchor your feet securely. Keep your body straight, lower forwards slowly and catch yourself with your hands. Start with few reps, this easily makes you sore.
+7104	Hang under a bar at hip height, body straight like a board. Pull your chest to the bar, squeeze your shoulder blades and lower slowly. The more upright you stand, the easier it is.
+7105	Hips high, arms and back in one line. Slowly lower your head in front of your hands and push back up. Skip it if your shoulder hurts.
+7106	Use your usual weight and stop earlier, while you could still do a few more reps.
+7107	Running now. Back to normal on Monday.
+7108	Starts on Monday and lasts one week.
+7109	A little less for one week, so your body can recover.
+7110	Same exercises, fewer sets. MFit cuts them for you.
+7111	You do not need a full week off for this.
+7112	End easy week	Leichte Woche beenden
+7113	Start today, until Sunday	Heute starten, bis Sonntag
+7114	Start on Monday, a whole week
+7115	Not on Monday after all	Doch nicht am Montag
+7116	Many people do this every 4 to 6 weeks or when they have felt tired for a while. If you have pain, have a doctor look at it.
+7117	Runs until Sunday	Läuft bis Sonntag
+7118	Starts on Monday	Startet am Montag
+7119	Fewer sets when you need to recover
+7120	Noted. MFit will cut your sets from Monday.
+7121	The easy week is cancelled
+7122	Heart rate zones	Puls-Bereiche
+7123	How hard is your training?
+7124	Work out heart rate zones	Puls-Bereiche ausrechnen
+7125	See at which heart rate your training is easy, medium or hard.
+7126	Resting heart rate	Ruhepuls
+7127	Measure it lying down in the morning: count for 30 seconds, times 2.
+7128	I know my maximum heart rate
+7129	Your own maximum heart rate
+7130	Only enter it if a doctor or a proper test measured it. Please do not try to find it yourself.
+7131	This calculator is not for everyone
+7132	Beta blockers and some other medicines lower your heart rate, so the numbers will be wrong. With heart problems, during pregnancy or if you have symptoms, ask your doctor first.
+7133	How it is worked out	So wird gerechnet
+7134	Maximum heart rate: 208 minus 0.7 times your age. The resting heart rate is taken off. MFit takes the share for the zone from what is left and adds the resting heart rate again (Karvonen formula).
+7135	None of this is saved.	Nichts davon wird gespeichert.
+7136	Enter your age and resting heart rate.
+7137	Please enter an age between 14 and 100.
+7138	Please enter a resting heart rate between 30 and 130.
+7139	Please enter a maximum heart rate between 120 and 230.
+7140	Resting and maximum heart rate do not fit together. Please check.
+7141	Unusual resting heart rate
+7142	Measure again at rest. If it stays above 100 or below 40, ask your doctor.
+7143	Your zones	Deine Bereiche
+7144	Beats per minute, roughly	Schläge pro Minute, ungefähr
+7145	Easy	Locker
+7146	Hard	Anstrengend
+7147	Almost maximal	Fast maximal
+7148	You can chat quite normally.
+7149	You can talk, but not sing.
+7150	Whole sentences no longer work.
+7151	Talking is no longer possible. Only for a very short time.
+7152	Your maximum heart rate	Dein Maximalpuls
+7153	Estimated maximum heart rate
+7154	You are still growing, so the numbers are especially rough. Go by how well you can talk instead.
+7155	The numbers are often off by 10 beats. If it feels different, trust how you feel.
+7156	If you get chest pain, dizziness or severe shortness of breath, stop at once and get help.
+7157	Lift, hold, lower	Heben, halten, senken
+7158	When you lift, the muscle gets shorter. When you lower, it keeps working while it gets longer. So do not drop the weight, bring it back slowly.
+7159	How muscles grow	So wachsen Muskeln
+7160	About 10 sets per muscle and week is a good guide. Spread them over at least two days.
+7161	How you get stronger	So wirst du stärker
+7162	Heavy weight, about 80% of your maximum, 2 to 3 sets per exercise and long rests. Only start this once your technique is solid.
+7163	Do I have to go to the limit?
+7164	No. Stop while one or two clean reps are still possible.
+7165	When to add weight?	Wann mehr Gewicht?
+7166	Only when your current weight feels safe in every set.
+7167	What comes first?	Was kommt zuerst?
+7168	Whatever needs focus, so technique and balance. If strength matters to you, train it before endurance.
+7169	Biceps and triceps	Bizeps und Trizeps
+7170	The biceps bends the arm, the triceps straightens it. While one rests, the other can work.
+7171	Two calf muscles	Zwei Wadenmuskeln
+7172	The upper one crosses the knee and the ankle, the deep one only the ankle. That is why calf raises feel different sitting than standing.
+7173	They turn your trunk and bend it to the side. The transverse muscle underneath holds like a belt.
+7174	Which muscle does the opposite?

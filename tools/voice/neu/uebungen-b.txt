@@ -1,0 +1,18 @@
+Wadenheben an der Beinpresse|Calf press on the leg press|Подъём носков в жиме ногами
+Kniebeuge an der Multipresse|Smith machine squat|Присед в тренажёре Смита
+Split Squat|Split squat|Сплит-присед
+Beinbeuger liegend|Lying leg curl|Сгибания ног лёжа
+Beinbeugen mit Gymnastikball|Stability ball leg curl|Сгибания ног на фитболе
+Crunch am Kabel|Cable crunch|Скручивания на блоке
+Crunch-Maschine|Crunch machine|Скручивания в тренажёре
+Rotation am Kabel|Cable rotation|Повороты корпуса на блоке
+Breites Rudern|Wide-grip row|Тяга широким хватом
+Chin-ups|Chin-ups|Подтягивания обратным хватом
+Klimmzug mit Unterstützung|Assisted pull-up|Подтягивания с поддержкой
+Bankdrücken mit Kurzhanteln|Dumbbell bench press|Жим гантелей лёжа
+Fliegende mit Kurzhanteln|Dumbbell fly|Разведение гантелей лёжа
+Butterfly|Pec deck|Сведение рук в тренажёре
+Frontheben|Front raise|Подъём гантелей перед собой
+Curls mit SZ-Stange|E Z bar curl|Сгибания с изогнутым грифом
+Preacher Curls|Preacher curl|Сгибания на скамье Скотта
+Enges Bankdrücken|Close-grip bench press|Жим узким хватом

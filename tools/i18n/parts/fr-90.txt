@@ -507,3 +507,142 @@
 7033	Tu as reçu ton premier badge.
 7034	Figure avec les muscles fatigués
 7035	Figure avec les muscles entraînés
+7036	Mollets assis
+7037	Relevés de pointes de pieds
+7038	Fentes latérales
+7039	Squat sumo
+7040	Machine à adducteurs
+7041	Adduction de la jambe debout
+7042	Machine à abducteurs
+7043	Abduction de la jambe debout
+7044	Lever de jambe allongé sur le côté
+7045	Adducteurs
+7046	Abducteurs
+7047	Tibia
+7048	Côté de la hanche
+7049	Moyen et petit fessier
+7050	Tibial antérieur
+7051	Élastique / poulie / kettlebell
+7052	Poulie / élastique
+7053	Pose la charge sur les genoux, l’avant des pieds sur une marche. Descends bien les talons et monte jusqu’en haut. Travaille surtout le muscle profond du mollet et complète les mollets debout.
+7054	Les talons restent au sol. Ramène lentement les pointes vers les tibias, puis redescends lentement. Commence avec peu de résistance.
+7055	Fais un grand pas de côté, pousse les hanches en arrière et plie le genou. L’autre jambe reste tendue, les deux pieds bien à plat. Travaille les deux côtés.
+7056	Pieds bien plus écartés que les épaules, pointes vers l’extérieur. Les genoux suivent les orteils. Descends seulement tant que les talons restent au sol.
+7057	Règle l’ouverture pour que l’intérieur des cuisses ne tire pas désagréablement. Serre les jambes calmement et rouvre lentement.
+7058	Place-toi de côté par rapport à la poulie ou à l’élastique et tiens-toi. Passe la jambe tendue devant la jambe d’appui, buste immobile. Travaille les deux côtés.
+7059	Garde le dos contre le dossier, écarte les genoux calmement et reviens lentement. Sans élan.
+7060	Tiens-toi et écarte la jambe extérieure tendue sur le côté. Reste droit, sans pencher de l’autre côté. Travaille les deux côtés.
+7061	Allonge-toi sur le côté, jambe du dessous pliée. Lève la jambe du dessus seulement tant que la hanche ne bascule pas en arrière. Travaille les deux côtés.
+7062	Mollets à la presse
+7063	Squat à la Smith machine
+7064	Split squat
+7065	Leg curl allongé
+7066	Leg curl avec ballon
+7067	Machine à crunch
+7068	Rotation à la poulie
+7069	Rowing prise large
+7070	Tractions supination
+7071	Traction assistée
+7072	Développé couché haltères
+7073	Écarté couché haltères
+7074	Pec deck
+7075	Élévations frontales
+7076	Curl barre EZ
+7077	Curl au pupitre
+7078	Développé couché prise serrée
+7079	Smith machine
+7080	Ballon de gym
+7081	Barre EZ
+7082	Barre EZ / haltère
+7083	Barre de traction + élastique / machine
+7084	Avant des pieds sur le bas du plateau, genoux presque tendus. Pousse seulement avec les pieds et reviens lentement. Laisse la sécurité enclenchée.
+7085	Place les pieds un peu devant la barre et gaine le buste. Descends en contrôlant, les genoux suivent les orteils. Règle d’abord les sécurités.
+7086	Mets-toi en position de fente et reste sur place. Descends le genou arrière tout droit et remonte avec le pied avant. Travaille les deux côtés.
+7087	Garde les hanches sur le banc, le coussin juste au-dessus des talons. Ramène les talons vers les fessiers et redescends lentement.
+7088	Sur le dos, talons sur le ballon, lève le bassin. Ramène le ballon avec les talons puis éloigne-le lentement. Le bassin reste en haut.
+7089	À genoux devant la poulie, corde près de la tête. Enroule le buste avec les abdos, hanches immobiles. Ne tire pas avec les bras.
+7090	Règle le siège. Enroule les côtes vers le bassin, tiens un instant et reviens lentement. Ne prends pas d’élan avec les bras.
+7091	Place-toi de côté par rapport à la poulie, poignée devant toi, bras tendus. Tourne le buste calmement vers l’autre côté. Travaille les deux côtés.
+7092	Prends la barre large et tire-la vers le bas de la poitrine, coudes vers l’extérieur. Serre les omoplates, buste immobile.
+7093	Paumes vers toi, mains à largeur d’épaules. Tire-toi depuis la suspension jusqu’à passer le menton au-dessus de la barre et redescends lentement.
+7094	Passe un élastique sur la barre et mets-y un genou ou les deux, ou utilise la machine. Monte calmement et redescends lentement. Avec le temps, prends moins d’aide.
+7095	Serre les omoplates, pieds bien au sol. Descends les haltères à côté de la poitrine et rapproche-les au-dessus sans les cogner.
+7096	Prends un poids léger et garde les coudes un peu pliés. Ouvre les bras en un grand arc, seulement tant que l’épaule est à l’aise, puis referme.
+7097	Dos contre le dossier, poignées à hauteur de poitrine. Rapproche les bras en arc devant la poitrine, tiens un instant et rouvre lentement.
+7098	Lève les bras presque tendus devant toi jusqu’à hauteur d’épaule et redescends lentement. Ne creuse pas le dos et ne prends pas d’élan.
+7099	Prends la barre aux prises inclinées, coudes près du corps. Plie sans balancer le buste et redescends lentement.
+7100	Pose les bras entièrement sur le pupitre. Monte la charge et redescends lentement, sans tendre complètement les bras en bas.
+7101	Prends la barre à largeur d’épaules, pas plus serré. Descends vers le bas de la poitrine, coudes près du corps, et pousse. Avec une charge lourde, utilise des sécurités ou un partenaire.
+7102	Barre basse / anneaux
+7103	Protège bien les genoux et bloque les pieds solidement. Garde le corps droit, descends lentement vers l’avant et rattrape-toi avec les mains. Commence avec peu de répétitions, les courbatures viennent vite.
+7104	Suspends-toi sous une barre à hauteur de hanches, corps droit comme une planche. Tire la poitrine vers la barre, serre les omoplates et redescends lentement. Plus tu es debout, plus c’est facile.
+7105	Hanches hautes, bras et dos alignés. Descends lentement la tête devant les mains et repousse. À éviter si l’épaule fait mal.
+7106	Prends ta charge habituelle et arrête-toi plus tôt, quand il te reste encore quelques répétitions.
+7107	En cours. Lundi, tu reprends normalement.
+7108	Commence lundi et dure une semaine.
+7109	Un peu moins pendant une semaine, pour que ton corps récupère.
+7110	Mêmes exercices, mais moins de séries. MFit les réduit pour toi.
+7111	Tu n’as pas besoin d’arrêter une semaine entière.
+7112	Terminer la semaine légère
+7113	Commencer aujourd’hui, jusqu’à dimanche
+7114	Commencer lundi, une semaine entière
+7115	Finalement pas lundi
+7116	Beaucoup le font toutes les 4 à 6 semaines ou quand la fatigue dure. Si tu as mal, consulte un médecin.
+7117	Jusqu’à dimanche
+7118	Commence lundi
+7119	Moins de séries quand tu dois récupérer
+7120	C’est noté. Lundi, MFit réduira tes séries.
+7121	La semaine légère est annulée
+7122	Zones de pouls
+7123	Quelle est l’intensité de ton entraînement ?
+7124	Calculer les zones de pouls
+7125	Vois à quel pouls ton entraînement est facile, moyen ou intense.
+7126	Pouls au repos
+7127	Pour le mesurer : le matin, allongé, compte 30 secondes et multiplie par 2.
+7128	Je connais mon pouls maximal
+7129	Ton pouls maximal
+7130	À indiquer seulement s’il a été mesuré par un médecin ou lors d’un test. N’essaie pas de le trouver toi-même.
+7131	Ce calcul ne convient pas à tout le monde
+7132	Les bêtabloquants et certains autres médicaments font baisser le pouls, les chiffres sont alors faux. En cas de problème cardiaque, de grossesse ou de symptômes, demande d’abord à ton médecin.
+7133	Comment c’est calculé
+7134	Pouls maximal : 208 moins 0,7 fois l’âge. On enlève le pouls au repos. MFit prend la part de la zone sur ce reste et rajoute le pouls au repos (formule de Karvonen).
+7135	Rien de tout cela n’est enregistré.
+7136	Indique ton âge et ton pouls au repos.
+7137	Indique un âge entre 14 et 100.
+7138	Indique un pouls au repos entre 30 et 130.
+7139	Indique un pouls maximal entre 120 et 230.
+7140	Le pouls au repos et le pouls maximal ne vont pas ensemble. Vérifie-les.
+7141	Pouls au repos inhabituel
+7142	Mesure encore une fois au repos. S’il reste au-dessus de 100 ou sous 40, demande à ton médecin.
+7143	Tes zones
+7144	Battements par minute, environ
+7145	Facile
+7146	Intense
+7147	Presque maximal
+7148	Tu peux discuter normalement.
+7149	Tu peux parler, mais pas chanter.
+7150	Tu ne peux plus dire de phrases entières.
+7151	Parler n’est plus possible. Seulement très brièvement.
+7152	Ton pouls maximal
+7153	Pouls maximal estimé
+7154	Tu grandis encore, les chiffres sont donc très approximatifs. Fie-toi plutôt à ta facilité à parler.
+7155	Les chiffres se trompent souvent de 10 battements. Si tu ressens autre chose, fie-toi à tes sensations.
+7156	En cas de douleur à la poitrine, de vertige ou de fort essoufflement, arrête-toi tout de suite et demande de l’aide.
+7157	Monter, tenir, descendre
+7158	En montant, le muscle se raccourcit. En descendant, il continue de travailler tout en s’allongeant. Ne laisse donc pas tomber la charge, ramène-la lentement.
+7159	Comment les muscles grossissent
+7160	Environ 10 séries par muscle et par semaine sont un bon repère. Répartis-les sur au moins deux jours.
+7161	Comment devenir plus fort
+7162	Charge lourde, environ 80 % de ton maximum, 2 à 3 séries par exercice et de longs repos. Commence seulement quand la technique est maîtrisée.
+7163	Dois-je aller jusqu’à la limite ?
+7164	Non. Arrête-toi quand une ou deux répétitions propres sont encore possibles.
+7165	Quand ajouter du poids ?
+7166	Seulement quand la charge actuelle te semble sûre dans toutes les séries.
+7167	Par quoi commencer ?
+7168	Ce qui demande de la concentration : technique et équilibre. Si la force compte pour toi, travaille-la avant l’endurance.
+7169	Biceps et triceps
+7170	Le biceps plie le bras, le triceps le tend. Pendant que l’un se repose, l’autre peut travailler.
+7171	Deux muscles du mollet
+7172	Celui du dessus passe par le genou et la cheville, le profond seulement par la cheville. C’est pourquoi les mollets assis et debout ne donnent pas la même sensation.
+7173	Ils tournent le buste et l’inclinent sur le côté. Le muscle transverse, dessous, maintient comme une ceinture.
+7174	Quel muscle fait le mouvement inverse ?

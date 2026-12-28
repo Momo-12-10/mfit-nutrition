@@ -65,7 +65,8 @@ function readiness(k){
 }
 
 /* ---------- plans ---------- */
-const mapMuscle=m=>({'Beinrückseite':'Beine','Quadrizeps':'Beine','Rumpf':'Bauch'}[m]||m||'Ganzkörper');
+/* muscle groups of the log; the finer names of the exercise list belong to one of them */
+const mapMuscle=m=>({'Beinrückseite':'Beine','Quadrizeps':'Beine','Adduktoren':'Beine','Schienbein':'Beine','Abduktoren':'Gesäß','Rumpf':'Bauch'}[m]||m||'Ganzkörper');
 function parseDose(name,dose,muscle,hint){
  const m=String(dose).match(/^(\d+)\s*[×x]\s*([\d–-]+)/),sek=/Sek/.test(dose),min=!m&&/Min/.test(dose);
  const reps=m?m[2]:(String(dose).match(/[\d–-]+/)||['1'])[0];
@@ -227,7 +228,7 @@ function stepsSheet(){
 }
 const SPORTS=['Laufen','Radfahren','Fußball','Schwimmen','Gehen','Rudern','Anderes'];
 function enduranceSheet(){
- const b=sheet('Ausdauer eintragen','<label for="m2Sport">Sportart</label><select id="m2Sport">'+SPORTS.map(s=>'<option>'+s+'</option>').join('')+'</select><div class="grid m2-keep2"><div><label for="m2Min">Dauer (Min.)</label><input id="m2Min" type="number" inputmode="numeric" min="1" max="1440"></div><div><label for="m2Km">Distanz (km)</label><input id="m2Km" type="number" inputmode="decimal" min="0" step="0.1" placeholder="optional"></div></div><label for="m2EDate">Datum</label><input id="m2EDate" type="date" max="'+todayKey()+'" value="'+todayKey()+'"><button type="button" class="m2-block" data-save>Speichern</button>');
+ const b=sheet('Ausdauer eintragen','<label for="m2Sport">Sportart</label><select id="m2Sport">'+SPORTS.map(s=>'<option>'+s+'</option>').join('')+'</select><div class="grid m2-keep2"><div><label for="m2Min">Dauer (Min.)</label><input id="m2Min" type="number" inputmode="numeric" min="1" max="1440"></div><div><label for="m2Km">Distanz (km)</label><input id="m2Km" type="number" inputmode="decimal" min="0" step="0.1" placeholder="optional"></div></div><label for="m2EDate">Datum</label><input id="m2EDate" type="date" max="'+todayKey()+'" value="'+todayKey()+'"><button type="button" class="m2-block" data-save>Speichern</button><button type="button" class="m2-link" data-pulse>Puls-Bereiche ausrechnen</button>');
  b.querySelector('[data-save]').onclick=()=>{const min=Number($('m2Min').value),km=Number($('m2Km').value)||0,date=$('m2EDate').value;if(!(min>=1&&min<=1440)||!date||date>todayKey())return toast('Bitte Dauer und Datum prüfen.');const l=enduranceLogs();l.push({id:Date.now(),date,sport:$('m2Sport').value,min,km});if(write('mfit_endurance_v210',l)){closeSheet();refresh();toast('Einheit gespeichert');}};
 }
 function quickSheet(){
@@ -261,7 +262,7 @@ function setupPlan(){
  sw.innerHTML='<h1 class="m2-pagetitle">Plan</h1><div class="m2-segctl" role="group" aria-label="Aktiver Plan"><button type="button" data-plan="vier" aria-pressed="'+(a==='vier')+'">4-Tage-Plan</button><button type="button" data-plan="cali" aria-pressed="'+(a==='cali')+'">Calisthenics</button><button type="button" data-plan="own" aria-pressed="'+(a==='own')+'">Eigener</button></div>'+(a==='start'?window.mfitTidy.planCard():'');
  if(cal)cal.hidden=a!=='cali';
  let v4=$('m2Plan4');if(!v4){v4=document.createElement('div');v4.id='m2Plan4';sw.after(v4);}v4.hidden=a!=='vier';if(a==='vier')window.mfitPlan4?.render(v4);else v4.innerHTML='';
- window.mfitFlex?.paint();page.querySelectorAll('.mfit197-section').forEach(s=>s.classList.toggle('m2-off',a!=='own'&&!/Kalender/.test(s.querySelector('h3')?.textContent||'')));
+ window.mfitFlex?.paint();window.mfitBasics?.paintLight?.();window.mfitKnow?.plan(page);page.querySelectorAll('.mfit197-section').forEach(s=>s.classList.toggle('m2-off',a!=='own'&&!/Kalender/.test(s.querySelector('h3')?.textContent||'')));
 }
 
 /* ---------- progress ---------- */
@@ -294,7 +295,7 @@ function renderProgress(){
  el=mount('mfit197-progress-endurance','m2Endurance');
  if(el){
   const l=enduranceLogs().slice().sort((a,b)=>b.date.localeCompare(a.date)),ws=weekStart(todayKey()),w=l.filter(x=>x.date>=ws);
-  el.innerHTML='<h1 class="m2-pagetitle">Ausdauer</h1><section class="m2-block-card"><div class="m2-sum"><span><b>'+num(total(w,'min'))+'</b><small>Min. diese Woche</small></span><span><b>'+num(total(w,'km'),1)+'</b><small>km diese Woche</small></span><span><b>'+w.length+'</b><small>'+(w.length===1?'Einheit':'Einheiten')+'</small></span></div></section><button type="button" class="m2-block" data-act="endurance">'+ico('plus')+'Einheit eintragen</button>'
+  el.innerHTML='<h1 class="m2-pagetitle">Ausdauer</h1><section class="m2-block-card"><div class="m2-sum"><span><b>'+num(total(w,'min'))+'</b><small>Min. diese Woche</small></span><span><b>'+num(total(w,'km'),1)+'</b><small>km diese Woche</small></span><span><b>'+w.length+'</b><small>'+(w.length===1?'Einheit':'Einheiten')+'</small></span></div></section><button type="button" class="m2-block" data-act="endurance">'+ico('plus')+'Einheit eintragen</button>'+(window.mfitPulse?.row()||'')
   +(l.length?'<section class="m2-block-card">'+l.slice(0,endShown).map(x=>'<div class="m2-entry"><span><b>'+esc(x.sport)+'</b><small>'+parse(x.date).toLocaleDateString('de-AT',{weekday:'short',day:'numeric',month:'short',...(x.date.slice(0,4)===todayKey().slice(0,4)?{}:{year:'numeric'})})+(x.km?' · '+num(x.km,1)+' km'+(['Laufen','Gehen'].includes(x.sport)?' · '+Math.floor(x.min/x.km)+':'+String(Math.floor(x.min/x.km*60%60)).padStart(2,'0')+' /km':''):'')+'</small></span><em>'+num(x.min)+' Min.</em><button type="button" class="m2-icon ghost" data-delend="'+esc(x.id)+'" aria-label="Einheit löschen">'+ico('trash')+'</button></div>').join('')+(l.length>endShown?'<button type="button" class="secondary m2-block" data-emore>Mehr anzeigen</button>':'')+'</section>':'<p class="m2-empty">Trag Läufe, Radtouren oder Fußballtraining ein. Sie zählen auch für dein Wochenziel.</p>');
  }
 }
@@ -304,6 +305,7 @@ const OPEN_FIRST={'mfit197-progress-strength':0,'mfit197-progress-endurance':0,'
 function accordions(){
  const titles={'mfit197-progress-body':'Körper','mfit197-progress-recovery':'Erholung','mfit197-progress-friends':'Freunde','mfit197-progress-goals':'Ziele','mfit197-progress-reports':'Berichte','mfit197-training-exercises':'Übungen','mfit197-training-tools':'Werkzeuge'};
  Object.entries(titles).forEach(([p,t])=>{const n=$(p);if(n&&!n.querySelector(':scope > .m2-pagetitle')){const h=document.createElement('h1');h.className='m2-pagetitle';h.textContent=t;n.prepend(h);}});
+ {const t=$('mfit197-training-tools');if(t&&window.mfitPulse&&!t.querySelector('[data-pulse]'))t.insertAdjacentHTML('beforeend',window.mfitPulse.row());}
  document.querySelectorAll('.mfit197-page').forEach(page=>page.querySelectorAll(':scope > .mfit197-section').forEach((s,i)=>{
   if(s.dataset.m2)return;const h=s.querySelector(':scope > h3');if(!h)return;s.dataset.m2='1';
   const body=document.createElement('div');body.className='m2-secbody';while(h.nextSibling)body.appendChild(h.nextSibling);s.appendChild(body);

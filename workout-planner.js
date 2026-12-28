@@ -108,6 +108,8 @@ function render(data){
 const exerciseCatalog=[
 {name:'Kniebeuge (Körpergewicht)',muscle:'Quadrizeps',secondary:['Gesäß','Rumpf'],id:'bodyweight-squat',equipment:'Körpergewicht',note:'Füße etwa schulterbreit, Fußspitzen leicht nach außen. Hüfte und Knie kontrolliert beugen, Knie folgen der Richtung der Zehen. Fersen bleiben am Boden; nur so tief gehen, wie du stabil bleibst.'},
 {name:'Goblet Squat',muscle:'Quadrizeps',secondary:['Gesäß','Rumpf'],id:'goblet-squat',equipment:'Kurzhantel',note:'Kurzhantel nah vor der Brust halten. Rumpf stabilisieren, kontrolliert absenken und über den ganzen Fuß wieder aufstehen.'},
+{name:'Kniebeuge an der Multipresse',muscle:'Quadrizeps',secondary:['Gesäß','Rumpf'],id:'smith-squat',equipment:'Multipresse',note:'Füße etwas vor die Stange stellen, Rumpf anspannen. Kontrolliert beugen, Knie folgen den Zehen. Vorher die Sicherung passend einstellen.'},
+{name:'Split Squat',muscle:'Quadrizeps',secondary:['Gesäß','Rumpf'],id:'split-squat',equipment:'Körpergewicht / Kurzhanteln',note:'Schrittstellung einnehmen und stehen bleiben. Hinteres Knie gerade nach unten senken und über den vorderen Fuß hochdrücken. Beide Seiten trainieren.'},
 {name:'Kniebeuge mit Langhantel',muscle:'Quadrizeps',secondary:['Gesäß','Rumpf','oberer Rücken'],id:'barbell-squat',equipment:'Langhantel',note:'Stange sicher ablegen, Rumpf anspannen und mit kontrollierter Tiefe beugen. Erst mit leichtem Gewicht und guter Anleitung lernen.'},
 {name:'Front Squat',muscle:'Quadrizeps',secondary:['Gesäß','Rumpf','oberer Rücken'],id:'front-squat',equipment:'Langhantel',note:'Stange vorne auf den Schultern ablegen und mit gekreuzten Armen sichern. Ellbogen oben halten und aufrecht kontrolliert beugen.'},
 {name:'Box Squat',muscle:'Quadrizeps',secondary:['Gesäß','Rumpf'],id:'box-squat',equipment:'Körpergewicht / Langhantel',note:'Kontrolliert zu einer passenden Box zurücksetzen, kurz kontrollieren und ohne Schwung aufstehen.'},
@@ -117,33 +119,61 @@ const exerciseCatalog=[
 {name:'Beinpresse',muscle:'Quadrizeps',secondary:['Gesäß','Beinrückseite'],id:'leg-press',equipment:'Maschine',note:'Rücken am Polster lassen, Knie kontrolliert beugen und nicht ruckartig durchdrücken.'},
 {name:'Beinstrecker',muscle:'Quadrizeps',secondary:[],id:'leg-extension',equipment:'Maschine',note:'Polster passend einstellen und das Knie kontrolliert strecken und beugen.'},
 {name:'Beinbeuger sitzend',muscle:'Beinrückseite',secondary:[],id:'seated-leg-curl',equipment:'Maschine',note:'Hüfte am Sitz halten und das Polster kontrolliert nach unten ziehen.'},
+{name:'Beinbeuger liegend',muscle:'Beinrückseite',secondary:[],id:'lying-leg-curl',equipment:'Maschine',note:'Hüfte auf der Bank lassen, Polster knapp über den Fersen. Fersen Richtung Gesäß ziehen und langsam wieder senken.'},
+{name:'Beinbeugen mit Gymnastikball',muscle:'Beinrückseite',secondary:['Gesäß','Rumpf'],id:'ball-leg-curl',equipment:'Gymnastikball',note:'Rückenlage, Fersen auf den Ball, Becken anheben. Ball mit den Fersen heranrollen und langsam zurückrollen. Das Becken bleibt oben.'},
+{name:'Nordic Hamstring Curls',muscle:'Beinrückseite',secondary:['Gesäß','Rumpf'],id:'nordic-curl',equipment:'Körpergewicht',reps:4,note:'Knie gut polstern und die Füße sicher fixieren. Körper gerade halten, langsam nach vorne ablassen und mit den Händen abfangen. Mit wenigen Wiederholungen anfangen, das gibt leicht Muskelkater.'},
 {name:'Rumänisches Kreuzheben',muscle:'Beinrückseite',secondary:['Gesäß','Rumpf','unterer Rücken'],id:'romanian-deadlift',equipment:'Langhantel / Kurzhanteln',note:'Knie leicht beugen, Hüfte nach hinten schieben und Gewicht eng am Körper führen. Rücken neutral halten.'},
 {name:'Kreuzheben',muscle:'Gesäß',secondary:['Beinrückseite','Rumpf','unterer Rücken'],id:'deadlift',equipment:'Langhantel',note:'Gewicht nah am Körper, Rücken neutral und Rumpf fest. Vom Boden kontrolliert aufrichten; Technik zuerst mit leichtem Gewicht lernen.'},
 {name:'Hip Thrust',muscle:'Gesäß',secondary:['Beinrückseite','Rumpf'],id:'hip-thrusts',equipment:'Langhantel / Maschine',note:'Schulterblätter auf der Bank, Kinn leicht zur Brust und Hüfte kontrolliert strecken, ohne den unteren Rücken zu überstrecken.'},
 {name:'Glute Bridge',muscle:'Gesäß',secondary:['Beinrückseite','Rumpf'],id:'glute-bridge',equipment:'Körpergewicht',note:'Rückenlage, Füße aufstellen und Becken anheben, bis Hüfte und Oberkörper eine Linie bilden.'},
 {name:'Wadenheben stehend',muscle:'Waden',secondary:[],id:'standing-calf-raise',equipment:'Maschine / Körpergewicht',note:'Über den Fußballen anheben, oben kurz halten und die Fersen kontrolliert absenken.'},
+{name:'Wadenheben sitzend',muscle:'Waden',secondary:[],id:'seated-calf-raise',equipment:'Kurzhanteln / Maschine',note:'Gewicht auf die Knie legen, Fußballen auf eine Stufe. Fersen tief senken und ganz hochdrücken. Trainiert vor allem den tiefen Wadenmuskel und ergänzt das Wadenheben im Stehen.'},
+{name:'Wadenheben an der Beinpresse',muscle:'Waden',secondary:[],id:'calf-press',equipment:'Maschine',note:'Fußballen unten auf die Platte stellen, Knie fast gestreckt lassen. Platte nur mit den Füßen wegdrücken und langsam zurückkommen. Die Sicherung bleibt eingerastet.'},
+{name:'Fußspitzen heben',muscle:'Schienbein',secondary:[],id:'toe-raise',equipment:'Band / Kabelzug / Kettlebell',note:'Fersen bleiben am Boden, die Fußspitzen langsam Richtung Schienbein ziehen und langsam wieder senken. Mit wenig Widerstand anfangen.'},
+{name:'Seitliche Ausfallschritte',muscle:'Adduktoren',secondary:['Quadrizeps','Gesäß'],id:'side-lunge',equipment:'Körpergewicht / Kurzhanteln',note:'Weit zur Seite steigen, Hüfte nach hinten schieben und das Knie beugen. Das andere Bein bleibt gestreckt, beide Füße ganz am Boden. Beide Seiten trainieren.'},
+{name:'Sumo-Kniebeuge',muscle:'Quadrizeps',secondary:['Adduktoren','Gesäß','Rumpf'],id:'sumo-squat',equipment:'Körpergewicht / Kurzhanteln',note:'Füße deutlich weiter als schulterbreit, Fußspitzen nach außen. Knie in Richtung der Zehen führen und nur so tief gehen, wie die Fersen am Boden bleiben.'},
+{name:'Adduktoren-Maschine',muscle:'Adduktoren',secondary:[],id:'hip-adduction-machine',equipment:'Maschine',note:'Weite so einstellen, dass es an der Innenseite nicht unangenehm zieht. Beine ruhig zusammendrücken und langsam wieder öffnen.'},
+{name:'Bein heranführen',muscle:'Adduktoren',secondary:[],id:'standing-adduction',equipment:'Kabelzug / Band',note:'Seitlich zum Kabel oder Band stehen und dich festhalten. Das Bein gestreckt vor dem Standbein vorbeiführen, Oberkörper ruhig halten. Beide Seiten trainieren.'},
+{name:'Abduktoren-Maschine',muscle:'Abduktoren',secondary:['Gesäß'],id:'hip-abduction-machine',equipment:'Maschine',note:'Rücken am Polster lassen, Knie ruhig nach außen drücken und langsam zurückführen. Nicht mit Schwung arbeiten.'},
+{name:'Bein abspreizen',muscle:'Abduktoren',secondary:['Gesäß'],id:'standing-abduction',equipment:'Kabelzug / Band',note:'Festhalten und das äußere Bein gestreckt zur Seite führen. Oberkörper aufrecht lassen und nicht zur anderen Seite kippen. Beide Seiten trainieren.'},
+{name:'Beinheben in Seitenlage',muscle:'Abduktoren',secondary:['Gesäß'],id:'side-lying-leg-raise',equipment:'Körpergewicht',note:'Auf der Seite liegen, unteres Bein anwinkeln. Das obere Bein nur so hoch heben, dass die Hüfte nicht nach hinten kippt. Beide Seiten trainieren.'},
 {name:'Bankdrücken',muscle:'Brust',secondary:['Trizeps','Schultern'],id:'bench-press',equipment:'Langhantel',note:'Schulterblätter stabil, Füße fest am Boden. Gewicht kontrolliert zur Brust führen und ohne Abprallen hochdrücken.'},
+{name:'Bankdrücken mit Kurzhanteln',muscle:'Brust',secondary:['Trizeps','Schultern'],id:'dumbbell-bench-press',equipment:'Kurzhanteln',note:'Schulterblätter zusammenziehen, Füße fest am Boden. Hanteln neben der Brust senken und über der Brust zusammenführen, ohne sie aneinanderzuschlagen.'},
 {name:'Schrägbankdrücken',muscle:'Brust',secondary:['Trizeps','Schultern'],id:'incline-bench-press',equipment:'Kurzhanteln',note:'Bank leicht schräg einstellen, Hanteln kontrolliert absenken und über der Brust hochdrücken.'},
 {name:'Brustpresse',muscle:'Brust',secondary:['Trizeps','Schultern'],id:'chest-press',equipment:'Maschine',note:'Sitz und Griffe einstellen, Schulterblätter stabil halten und gleichmäßig drücken.'},
 {name:'Liegestütze',muscle:'Brust',secondary:['Trizeps','Schultern','Rumpf'],id:'push-up',equipment:'Körpergewicht',note:'Körper bildet eine Linie. Hände ungefähr unter den Schultern, Brust kontrolliert absenken und den Boden wegdrücken.'},
 {name:'Kabel-Flys',muscle:'Brust',secondary:['Schultern'],id:'cable-fly',equipment:'Kabelzug',note:'Ellbogen leicht gebeugt lassen und Arme in einem Bogen vor dem Körper zusammenführen.'},
+{name:'Fliegende mit Kurzhanteln',muscle:'Brust',secondary:['Schultern'],id:'dumbbell-fly',equipment:'Kurzhanteln',note:'Leichtes Gewicht nehmen, Ellbogen leicht gebeugt lassen. Arme im weiten Bogen öffnen, nur so tief, wie es in der Schulter angenehm ist, und wieder schließen.'},
+{name:'Butterfly',muscle:'Brust',secondary:['Schultern'],id:'pec-deck',equipment:'Maschine',note:'Rücken am Polster, Griffe auf Brusthöhe. Arme im Bogen vor der Brust zusammenführen, kurz halten und langsam öffnen.'},
 {name:'Dips',muscle:'Brust',secondary:['Trizeps','Schultern'],id:'dips',equipment:'Körpergewicht',note:'Schultern tief halten, leicht nach vorne lehnen und nur so tief gehen, wie es in der Schulter angenehm ist.'},
 {name:'Latzug zur Brust',muscle:'Rücken',secondary:['Bizeps'],id:'lat-pulldown',equipment:'Kabelzug',note:'Brust aufrichten und Stange kontrolliert vor dem Körper Richtung obere Brust ziehen.'},
 {name:'Klimmzüge',muscle:'Rücken',secondary:['Bizeps','Unterarme'],id:'pull-up',equipment:'Klimmzugstange',note:'Aus kontrolliertem Hang hochziehen, ohne zu schwingen. Bei Bedarf mit Unterstützung arbeiten.'},
+{name:'Chin-ups',muscle:'Rücken',secondary:['Bizeps','Unterarme'],id:'chin-up',equipment:'Klimmzugstange',note:'Handflächen zeigen zu dir, Hände etwa schulterbreit. Aus dem Hang hochziehen, bis das Kinn über der Stange ist, und langsam ablassen.'},
+{name:'Klimmzug mit Unterstützung',muscle:'Rücken',secondary:['Bizeps','Unterarme'],id:'assisted-pull-up',equipment:'Klimmzugstange + Band / Maschine',note:'Band über die Stange legen und ein Knie oder beide hineinstellen, oder die Maschine nutzen. Ruhig hochziehen und langsam ablassen. Mit der Zeit weniger Hilfe wählen.'},
+{name:'Australian Rows',muscle:'Rücken',secondary:['Bizeps','hintere Schulter'],id:'australian-row',equipment:'Tiefe Stange / Ringe',reps:8,note:'Unter eine Stange auf Hüfthöhe hängen, Körper gerade wie ein Brett. Brust zur Stange ziehen, Schulterblätter zusammenziehen und langsam ablassen. Je aufrechter du stehst, desto leichter ist es.'},
 {name:'Brustgestütztes Rudern',muscle:'Rücken',secondary:['Bizeps','hintere Schulter'],id:'chest-supported-row',equipment:'Maschine / Kurzhanteln',note:'Brust am Polster lassen, Ellbogen nach hinten führen und Schulterblätter kontrolliert bewegen.'},
 {name:'Sitzendes Kabelrudern',muscle:'Rücken',secondary:['Bizeps','hintere Schulter'],id:'seated-cable-row',equipment:'Kabelzug',note:'Aufrecht sitzen, Griff zum Bauch ziehen und den Oberkörper nicht nach hinten reißen.'},
+{name:'Breites Rudern',muscle:'Rücken',secondary:['hintere Schulter','Bizeps'],id:'wide-row',equipment:'Kabelzug',note:'Stange breit greifen und zur unteren Brust ziehen, Ellbogen zeigen nach außen. Schulterblätter zusammenziehen, Oberkörper ruhig halten.'},
 {name:'Einarmiges Kurzhantelrudern',muscle:'Rücken',secondary:['Bizeps','hintere Schulter'],id:'one-arm-row',equipment:'Kurzhantel',note:'Mit einer Hand abstützen, Rücken stabil halten und Hantel kontrolliert zur Hüfte ziehen.'},
 {name:'Schulterdrücken',muscle:'Schultern',secondary:['Trizeps'],id:'shoulder-press',equipment:'Kurzhanteln / Maschine',note:'Rumpf stabilisieren und Hanteln kontrolliert über Kopf drücken, ohne ins Hohlkreuz auszuweichen.'},
+{name:'Pike Push-ups',muscle:'Schultern',secondary:['Trizeps','Rumpf'],id:'pike-push-up',equipment:'Körpergewicht',reps:6,note:'Hüfte hoch, Arme und Rücken in einer Linie. Kopf langsam vor den Händen absenken und wieder hochdrücken. Bei Schulterschmerzen auslassen.'},
 {name:'Seitheben',muscle:'Schultern',secondary:['oberer Rücken'],id:'lateral-raise',equipment:'Kurzhanteln',note:'Arme leicht gebeugt seitlich bis etwa Schulterhöhe anheben, ohne Schwung.'},
+{name:'Frontheben',muscle:'Schultern',secondary:['Brust'],id:'front-raise',equipment:'Kurzhanteln',note:'Arme fast gestreckt nach vorne bis Schulterhöhe heben und langsam senken. Nicht ins Hohlkreuz gehen und keinen Schwung holen.'},
 {name:'Reverse Fly',muscle:'hintere Schulter',secondary:['Rücken'],id:'reverse-fly',equipment:'Kurzhanteln / Maschine',note:'Oberkörper stabil nach vorne neigen und Arme kontrolliert seitlich öffnen.'},
 {name:'Bizepscurls',muscle:'Bizeps',secondary:['Unterarme'],id:'biceps-curl',equipment:'Kurzhanteln',note:'Ellbogen nah am Körper halten und Hanteln ohne Schwung beugen und senken.'},
 {name:'Hammer Curls',muscle:'Bizeps',secondary:['Unterarme'],id:'hammer-curl',equipment:'Kurzhanteln',note:'Hanteln neutral halten, Ellbogen ruhig lassen und kontrolliert beugen.'},
+{name:'Curls mit SZ-Stange',muscle:'Bizeps',secondary:['Unterarme'],id:'ez-curl',equipment:'SZ-Stange',note:'Stange an den schrägen Griffen fassen, Ellbogen nah am Körper. Beugen, ohne den Oberkörper zu schwingen, und langsam senken.'},
+{name:'Preacher Curls',muscle:'Bizeps',secondary:['Unterarme'],id:'preacher-curl',equipment:'SZ-Stange / Kurzhantel',note:'Oberarme ganz auf das Polster legen. Gewicht hochführen und langsam senken, den Arm unten nicht ganz durchstrecken.'},
 {name:'Trizepsdrücken am Kabel',muscle:'Trizeps',secondary:[],id:'triceps-pushdown',equipment:'Kabelzug',note:'Ellbogen am Körper halten und Unterarme kontrolliert nach unten strecken.'},
+{name:'Enges Bankdrücken',muscle:'Trizeps',secondary:['Brust','Schultern'],id:'close-grip-bench-press',equipment:'Langhantel',note:'Stange etwa schulterbreit greifen, nicht enger. Ellbogen nah am Körper zur unteren Brust senken und hochdrücken. Bei schwerem Gewicht mit Sicherung oder Partner.'},
 {name:'Überkopf-Trizepsstrecken',muscle:'Trizeps',secondary:[],id:'overhead-triceps-extension',equipment:'Kurzhantel / Kabelzug',note:'Oberarme ruhig neben dem Kopf halten und Ellbogen kontrolliert beugen und strecken.'},
 {name:'Plank',muscle:'Bauch',secondary:['Schultern','Gesäß'],id:'plank',equipment:'Körpergewicht',note:'Unterarme am Boden, Körper in einer Linie und Bauch sowie Gesäß anspannen. Nicht ins Hohlkreuz sinken.'},
 {name:'Crunches',muscle:'Bauch',secondary:[],id:'crunch',equipment:'Körpergewicht',note:'Bauch anspannen und Schulterblätter leicht vom Boden lösen. Nicht am Nacken ziehen.'},
+{name:'Crunch am Kabel',muscle:'Bauch',secondary:[],id:'cable-crunch',equipment:'Kabelzug',note:'Vor dem Kabel knien, Seil neben dem Kopf halten. Den Oberkörper mit dem Bauch einrollen, die Hüfte bleibt ruhig. Nicht mit den Armen ziehen.'},
+{name:'Crunch-Maschine',muscle:'Bauch',secondary:[],id:'crunch-machine',equipment:'Maschine',note:'Sitz passend einstellen. Brustkorb Richtung Becken einrollen, kurz halten und langsam zurück. Der Schwung kommt nicht aus den Armen.'},
 {name:'Hanging Knee Raises',muscle:'Bauch',secondary:['Hüftbeuger','Unterarme'],id:'hanging-knee-raise',equipment:'Klimmzugstange',note:'Becken kontrolliert einrollen und Knie anheben, ohne stark zu schwingen.'},
 {name:'Russian Twists',muscle:'Bauch',secondary:['schräge Bauchmuskeln'],id:'russian-twist',equipment:'Körpergewicht / Medizinball',note:'Aufrecht und stabil sitzen, Oberkörper kontrolliert rotieren und nicht aus dem unteren Rücken reißen.'},
+{name:'Rotation am Kabel',muscle:'Bauch',secondary:['schräge Bauchmuskeln','Schultern'],id:'cable-rotation',equipment:'Kabelzug',note:'Seitlich zum Kabel stehen, Griff mit gestreckten Armen vor dem Körper halten. Den Rumpf ruhig zur anderen Seite drehen. Beide Seiten trainieren.'},
 {name:'Back Extensions',muscle:'unterer Rücken',secondary:['Gesäß','Beinrückseite'],id:'back-extension',equipment:'Rückenstrecker',note:'Hüfte stabil am Polster, Oberkörper kontrolliert bewegen und nicht überstrecken.'},
 {name:'Farmer’s Walk',muscle:'Unterarme',secondary:['Rumpf','Schultern','Trapez'],id:'farmers-walk',equipment:'Kurzhanteln',note:'Gewichte seitlich tragen, aufrecht gehen und Rumpf stabil halten.'},
 {name:'Countermovement Jump',muscle:'Quadrizeps',secondary:['Gesäß','Waden'],id:'countermovement-jump',equipment:'Körpergewicht',note:'Nur mit sicherer Sprung- und Landetechnik. Explosiv abspringen und leise, stabil landen.'},
@@ -154,7 +184,7 @@ function muscleKey(s){return ({'Brust':'chest','Rücken':'back','Schultern':'sho
 function secondaryForExercise(name){const n=String(name).toLowerCase();const item=exerciseCatalog.find(x=>x.name.toLowerCase()===n)||readCustomExercises().find(x=>x.name.toLowerCase()===n);if(item?.secondary)return item.secondary;if(/kniebeuge|squat|ausfallschritt|lunge|beinpresse|step.?up/.test(n))return ['Gesäß','Beinrückseite','Rumpf'];if(/kreuzheben|deadlift|rumänisch|hip hinge|beinbeuger/.test(n))return ['Gesäß','Rumpf','unterer Rücken'];if(/brust|bankdrück|liegestütz|push.?up|fly/.test(n))return ['Trizeps','Schultern'];if(/latzug|klimmzug|rudern|row/.test(n))return ['Bizeps','hintere Schulter'];if(/schulterdrück|seitheben/.test(n))return ['Trizeps','oberer Rücken'];if(/bizeps|curl/.test(n))return ['Unterarme'];if(/trizeps/.test(n))return ['Schultern'];if(/plank|rumpf/.test(n))return ['Schultern','Gesäß'];if(/waden/.test(n))return ['Fußgelenk'];return [];}
 function exerciseImageId(name){const n=String(name).toLowerCase();if(/goblet/.test(n))return 'goblet-squat';if(/kniebeuge|squat/.test(n))return 'bodyweight-squat';if(/kreuzheben|deadlift|hinge/.test(n))return 'deadlift';if(/bankdrücken|brustpresse|bench/.test(n))return 'bench-press';if(/liegestütz|push.?up/.test(n))return 'push-up';if(/latzug|klimmzug|pulldown/.test(n))return 'lat-pulldown';if(/rudern|row/.test(n))return 'chest-supported-dumbbell-row';if(/bizeps|curl/.test(n))return 'biceps-curl';if(/schulterdrücken|shoulder press/.test(n))return 'dumbbell-shoulder-press';if(/beinpresse|leg press/.test(n))return 'leg-press';if(/hip thrust|glute bridge/.test(n))return 'hip-thrusts';if(/plank/.test(n))return 'plank';return '';}
 const anatomyGroups=[
- {id:'lower',label:'Unterkörper',subs:[['quadriceps','Vorderer Oberschenkel','Quadriceps femoris'],['hamstrings','Beinbeuger','Ischiocrurale Muskulatur'],['glutes','Gesäß','Musculus gluteus maximus'],['adductors','Innenschenkel','Adduktorengruppe'],['calves','Waden','Triceps surae']]},
+ {id:'lower',label:'Unterkörper',subs:[['quadriceps','Vorderer Oberschenkel','Quadriceps femoris'],['hamstrings','Beinbeuger','Ischiocrurale Muskulatur'],['glutes','Gesäß','Musculus gluteus maximus'],['adductors','Innenschenkel','Adduktorengruppe'],['abductors','Abduktoren','Musculus gluteus medius et minimus'],['calves','Waden','Triceps surae'],['shin','Schienbein','Musculus tibialis anterior']]},
  {id:'chest',label:'Brust',subs:[['chestUpper','Obere Brust','Musculus pectoralis major – Pars clavicularis'],['chestMid','Mittlere Brust','Musculus pectoralis major – Pars sternocostalis'],['chestLower','Untere Brust','Musculus pectoralis major – Pars abdominalis']]},
  {id:'back',label:'Rücken',subs:[['lats','Breiter Rücken','Musculus latissimus dorsi'],['traps','Trapezmuskel','Musculus trapezius'],['lowerback','Unterer Rücken','Musculus erector spinae'],['rhomboids','Rautenmuskeln','Musculi rhomboidei']]},
  {id:'shoulders',label:'Schultern',subs:[['frontDelts','Vordere Schulter','Musculus deltoideus – Pars clavicularis'],['sideDelts','Seitliche Schulter','Musculus deltoideus – Pars acromialis'],['rearDelts','Hintere Schulter','Musculus deltoideus – Pars spinalis']]},
@@ -163,18 +193,20 @@ const anatomyGroups=[
 ];
 const muscleExerciseTerms={
  quadriceps:['kniebeuge','squat','beinpresse','beinstrecker','ausfallschritt','lunge','step-up','bulgarian','goblet','front squat','countermovement','standweitsprung'],
- hamstrings:['beinbeuger','leg curl','rumänisches kreuzheben','kreuzheben','deadlift','back extension','hip hinge'],
+ hamstrings:['nordic','beinbeuger','beinbeugen','leg curl','rumänisches kreuzheben','kreuzheben','deadlift','back extension','hip hinge'],
  glutes:['hip thrust','glute bridge','kniebeuge','squat','ausfallschritt','lunge','step-up','kreuzheben','deadlift','bulgarian'],
  adductors:['kniebeuge','squat','adduktor'],
+ abductors:['abduktor'],
+ shin:['schienbein'],
  calves:['waden','pogo','sprung','jump'],
  chestUpper:['schrägbank','incline'],
  chestMid:['bankdrücken','brustpresse','liegestütz','push-up','kabel-flys','brust'],
  chestLower:['dips','decline'],
- lats:['latzug','klimmzug','klimmzüg','rudern','row'],
+ lats:['chin-up','latzug','klimmzug','klimmzüg','rudern','row'],
  traps:['farmer','shrug','rudern','row'],
  lowerback:['kreuzheben','deadlift','back extension','rumänisches'],
  rhomboids:['rudern','row','reverse fly'],
- frontDelts:['schulterdrücken','front raise','bankdrücken','schrägbank'],
+ frontDelts:['pike','frontheben','schulterdrücken','front raise','bankdrücken','schrägbank'],
  sideDelts:['seitheben','lateral raise','schulterdrücken'],
  rearDelts:['reverse fly','face pull','rudern','row'],
  biceps:['bizeps','curl','klimmzug','klimmzüg','latzug','rudern'],
@@ -309,7 +341,7 @@ const anatomyMuscleTargets={
  biceps:['arms','biceps'],triceps:['arms','triceps'],forearms:['arms','forearms'],
  abs:['core','abs'],obliques:['core','obliques'],lowerback:['back','lowerback'],
  lats:['back','lats'],traps:['back','traps'],rhomboids:['back','rhomboids'],
- quadriceps:['lower','quadriceps'],hamstrings:['lower','hamstrings'],adductors:['lower','adductors'],
+ quadriceps:['lower','quadriceps'],hamstrings:['lower','hamstrings'],adductors:['lower','adductors'],abductors:['lower','abductors'],shin:['lower','shin'],
  glutes:['lower','glutes'],calves:['lower','calves']
 };
 window.mfitSelectMuscleFromAtlas=function(id){
@@ -321,7 +353,8 @@ window.mfitSelectMuscleFromAtlas=function(id){
 };
 document.addEventListener('click',event=>{const path=event.target.closest?.('.mfit-muscle-hit');if(path)window.mfitSelectMuscleFromAtlas(path.dataset.muscleKey);});
 document.addEventListener('keydown',event=>{if((event.key==='Enter'||event.key===' ')&&event.target.matches?.('.mfit-muscle-hit')){event.preventDefault();window.mfitSelectMuscleFromAtlas(event.target.dataset.muscleKey);}});
-function exerciseMatchesSub(e,sub){if(sub==='all')return true;const terms=muscleExerciseTerms[sub]||[];const n=(e.name+' '+e.muscle+' '+(e.secondary||[]).join(' ')).toLowerCase();return terms.some(t=>n.includes(t.toLowerCase()))||e.muscle.toLowerCase().includes(sub.toLowerCase());}
+/* calf raises on the leg press are no exercise for the thigh */
+function exerciseMatchesSub(e,sub){if(sub==='all')return true;if(sub==='quadriceps'&&e.muscle==='Waden')return false;const terms=muscleExerciseTerms[sub]||[];const n=(e.name+' '+e.muscle+' '+(e.secondary||[]).join(' ')).toLowerCase();return terms.some(t=>n.includes(t.toLowerCase()))||e.muscle.toLowerCase().includes(sub.toLowerCase());}
 function renderAnatomyFilters(){renderNaturalBodyOverviews();
  const groupHost=$('mfitAnatomyGroups'),subHost=$('mfitAnatomySubgroups');if(!groupHost||!subHost)return;
  const at=[groupHost.scrollLeft,subHost.scrollLeft];
@@ -335,7 +368,7 @@ window.mfitSelectAnatomySub=function(id){selectedAnatomySub=id;renderAnatomyFilt
 window.mfitRenderExerciseLibrary=function(){
  const host=$('mfitExerciseCatalog');if(!host)return;
  const q=($('mfitExerciseSearch')?.value||'').trim().toLowerCase(),group=anatomyGroups.find(g=>g.id===selectedAnatomyGroup)||anatomyGroups[0],all=allLibraryExercises();
- const groupNames={lower:['Beine','Quadrizeps','Beinrückseite','Gesäß','Waden'],chest:['Brust'],back:['Rücken','unterer Rücken','oberer Rücken'],shoulders:['Schultern','hintere Schulter'],arms:['Bizeps','Trizeps','Unterarme'],core:['Bauch','Rumpf','unterer Rücken']};
+ const groupNames={lower:['Beine','Quadrizeps','Beinrückseite','Gesäß','Waden','Adduktoren','Abduktoren','Schienbein'],chest:['Brust'],back:['Rücken','unterer Rücken','oberer Rücken'],shoulders:['Schultern','hintere Schulter'],arms:['Bizeps','Trizeps','Unterarme'],core:['Bauch','Rumpf','unterer Rücken']};
  let list=all.filter(e=>{
   const txt=(window.mfitBoth||String)(e.name+' · '+e.muscle+' · '+(e.secondary||[]).join(', ')+' · '+e.equipment).toLowerCase();
   if(q&&!txt.includes(q))return false;
@@ -350,7 +383,7 @@ window.mfitRenderExerciseLibrary=function(){
  window.mfitTidy?.lists();
 };
 
-function loadExerciseToTracker(name,muscle,sets,reps){const set=(id,v)=>{const el=$(id);if(el)el.value=v;};set('workoutExercise',name);set('workoutMuscle',muscle==='Beinrückseite'||muscle==='Quadrizeps'?'Beine':muscle==='Rumpf'?'Bauch':muscle);set('workoutSets',sets||3);set('workoutReps',reps||10);set('workoutWeight',0);const status=$('workoutStatus');if(status)status.textContent='Übung übernommen: '+name+'. Gewicht passend zu deiner Technik eintragen.';$('workoutTrackerCard')?.scrollIntoView({behavior:'smooth',block:'start'});}
+function loadExerciseToTracker(name,muscle,sets,reps){const set=(id,v)=>{const el=$(id);if(el)el.value=v;};set('workoutExercise',name);set('workoutMuscle',window.mfitUI.mapMuscle(muscle));set('workoutSets',sets||3);set('workoutReps',reps||10);set('workoutWeight',0);const status=$('workoutStatus');if(status)status.textContent='Übung übernommen: '+name+'. Gewicht passend zu deiner Technik eintragen.';$('workoutTrackerCard')?.scrollIntoView({behavior:'smooth',block:'start'});}
 window.mfitLoadCatalogExercise=function(i){const e=allLibraryExercises()[i];if(e)loadExerciseToTracker(e.name,e.muscle,e.sets||3,e.reps||10);};
 /* one exercise: 3D, how it is done, and what to do with it */
 window.mfitCatalogExercise=function(i){const e=allLibraryExercises()[i];if(e)window.mfitOpen3D(e.name,e.muscle,[['Im Workout tracken',()=>window.mfitLoadCatalogExercise(i)],['Zum Wochenplan hinzufügen',()=>window.mfitAddCatalogToPlan(i)]]);};
@@ -366,7 +399,7 @@ window.generateWorkoutPlan=window.mfitBuildTrainingPlan;
 window.mfitLoadPlanExercise=function(dayIndex,exerciseIndex){
  const d=window.mfitCurrentTrainingPlan?.plan?.[dayIndex],e=d?.exercises?.[exerciseIndex];if(!e)return;
  const set=(id,v)=>{const el=$(id);if(el)el.value=v;};
- set('workoutExercise',e.name);set('workoutMuscle',e.muscle==='Beinrückseite'||e.muscle==='Quadrizeps'?'Beine':e.muscle==='Rumpf'?'Bauch':e.muscle);
+ set('workoutExercise',e.name);set('workoutMuscle',window.mfitUI.mapMuscle(e.muscle));
  set('workoutSets',e.sets);set('workoutReps',parseInt(e.reps,10)||10);set('workoutWeight',0);
  const status=$('workoutStatus');if(status)status.textContent='Übernommen: '+e.name+' · '+e.sets+' Sätze × '+e.reps+' Wiederholungen. Gewicht passend zur sauberen Technik wählen.';
  $('workoutExercise')?.scrollIntoView({behavior:'smooth',block:'center'});

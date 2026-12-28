@@ -507,3 +507,142 @@
 7033	Has conseguido tu primera insignia.
 7034	Figura con los músculos cansados
 7035	Figura con los músculos entrenados
+7036	Elevación de gemelos sentado
+7037	Elevación de puntas de los pies
+7038	Zancadas laterales
+7039	Sentadilla sumo
+7040	Máquina de aductores
+7041	Aducción de pierna de pie
+7042	Máquina de abductores
+7043	Abducción de pierna de pie
+7044	Elevación de pierna tumbado de lado
+7045	Aductores
+7046	Abductores
+7047	Espinilla
+7048	Lateral de la cadera
+7049	Glúteo medio y menor
+7050	Tibial anterior
+7051	Banda / polea / kettlebell
+7052	Polea / banda
+7053	Apoya el peso en las rodillas y la punta de los pies en un escalón. Baja bien los talones y sube del todo. Trabaja sobre todo el músculo profundo de la pantorrilla y complementa la elevación de pie.
+7054	Los talones se quedan en el suelo. Lleva despacio las puntas hacia la espinilla y bájalas despacio. Empieza con poca resistencia.
+7055	Da un paso amplio al lado, lleva la cadera atrás y dobla la rodilla. La otra pierna queda estirada, los dos pies enteros en el suelo. Entrena ambos lados.
+7056	Pies bastante más abiertos que los hombros y puntas hacia fuera. Las rodillas siguen a los pies. Baja solo hasta donde los talones sigan en el suelo.
+7057	Ajusta la apertura para que el interior del muslo no tire de forma molesta. Junta las piernas con calma y ábrelas despacio.
+7058	Colócate de lado a la polea o la banda y agárrate. Cruza la pierna estirada por delante de la de apoyo sin mover el tronco. Entrena ambos lados.
+7059	Mantén la espalda en el respaldo, abre las rodillas con calma y vuelve despacio. Sin impulso.
+7060	Agárrate y lleva la pierna exterior estirada hacia el lado. Mantén el tronco recto, sin inclinarte al otro lado. Entrena ambos lados.
+7061	Túmbate de lado con la pierna de abajo doblada. Sube la de arriba solo hasta donde la cadera no gire hacia atrás. Entrena ambos lados.
+7062	Gemelos en prensa
+7063	Sentadilla en máquina Smith
+7064	Sentadilla dividida
+7065	Curl femoral tumbado
+7066	Curl femoral con pelota
+7067	Máquina de abdominales
+7068	Rotación en polea
+7069	Remo con agarre ancho
+7070	Dominadas supinas
+7071	Dominada asistida
+7072	Press de banca con mancuernas
+7073	Aperturas con mancuernas
+7074	Pec deck
+7075	Elevación frontal
+7076	Curl con barra Z
+7077	Curl en banco Scott
+7078	Press de banca agarre cerrado
+7079	Máquina Smith
+7080	Pelota de gimnasia
+7081	Barra Z
+7082	Barra Z / mancuerna
+7083	Barra de dominadas + banda / máquina
+7084	Punta de los pies en el borde inferior de la placa, rodillas casi estiradas. Empuja solo con los pies y vuelve despacio. Deja puesto el seguro.
+7085	Pon los pies un poco por delante de la barra y aprieta el tronco. Baja con control, las rodillas siguen a los pies. Ajusta antes los topes.
+7086	Colócate en posición de zancada y no muevas los pies. Baja la rodilla de atrás en línea recta y sube con el pie de delante. Entrena ambos lados.
+7087	Mantén la cadera en el banco y el rodillo justo por encima de los talones. Lleva los talones hacia los glúteos y baja despacio.
+7088	Boca arriba, talones sobre la pelota, sube la cadera. Acerca la pelota con los talones y aléjala despacio. La cadera se queda arriba.
+7089	Arrodíllate ante la polea con la cuerda junto a la cabeza. Enrolla el tronco con el abdomen, la cadera quieta. No tires con los brazos.
+7090	Ajusta el asiento. Enrolla las costillas hacia la pelvis, aguanta un momento y vuelve despacio. No te impulses con los brazos.
+7091	Colócate de lado a la polea con el agarre delante y los brazos estirados. Gira el tronco con calma al otro lado. Entrena ambos lados.
+7092	Agarra la barra ancha y llévala a la parte baja del pecho, codos hacia fuera. Junta las escápulas y mantén el tronco quieto.
+7093	Palmas hacia ti, manos a la anchura de los hombros. Sube desde colgado hasta pasar la barbilla de la barra y baja despacio.
+7094	Pasa una banda por la barra y apoya una o las dos rodillas, o usa la máquina. Sube con calma y baja despacio. Con el tiempo, elige menos ayuda.
+7095	Junta las escápulas, pies firmes en el suelo. Baja las mancuernas a los lados del pecho y júntalas arriba sin que choquen.
+7096	Usa poco peso y deja los codos algo doblados. Abre los brazos en un arco amplio, solo hasta donde el hombro esté cómodo, y ciérralos.
+7097	Espalda en el respaldo, agarres a la altura del pecho. Junta los brazos en arco delante del pecho, aguanta un momento y abre despacio.
+7098	Sube los brazos casi estirados hacia delante hasta la altura del hombro y baja despacio. No arquees la espalda ni tomes impulso.
+7099	Coge la barra por los agarres inclinados, codos junto al cuerpo. Dobla sin balancear el tronco y baja despacio.
+7100	Apoya los brazos por completo en el cojín. Sube el peso y bájalo despacio, sin estirar del todo abajo.
+7101	Agarra la barra a la anchura de los hombros, no más cerrado. Baja a la parte baja del pecho con los codos pegados y empuja. Con mucho peso, usa seguros o un compañero.
+7102	Barra baja / anillas
+7103	Protege bien las rodillas y sujeta los pies con seguridad. Mantén el cuerpo recto, baja despacio hacia delante y frena con las manos. Empieza con pocas repeticiones, da agujetas con facilidad.
+7104	Cuélgate bajo una barra a la altura de la cadera, con el cuerpo recto como una tabla. Lleva el pecho a la barra, junta las escápulas y baja despacio. Cuanto más de pie estés, más fácil es.
+7105	Cadera alta, brazos y espalda en línea. Baja la cabeza despacio por delante de las manos y vuelve a empujar. Sáltatelo si te duele el hombro.
+7106	Usa tu peso habitual y para antes, cuando aún podrías hacer algunas repeticiones más.
+7107	En marcha. El lunes sigues como siempre.
+7108	Empieza el lunes y dura una semana.
+7109	Una semana con algo menos para que tu cuerpo se recupere.
+7110	Los mismos ejercicios, pero menos series. MFit las reduce por ti.
+7111	No necesitas parar una semana entera.
+7112	Terminar la semana suave
+7113	Empezar hoy, hasta el domingo
+7114	Empezar el lunes, una semana entera
+7115	Mejor no el lunes
+7116	Mucha gente lo hace cada 4 a 6 semanas o cuando lleva tiempo cansada. Si tienes dolor, consúltalo con un médico.
+7117	Hasta el domingo
+7118	Empieza el lunes
+7119	Menos series cuando necesitas recuperarte
+7120	Anotado. El lunes MFit reducirá tus series.
+7121	La semana suave está cancelada
+7122	Zonas de pulso
+7123	¿Qué intensidad tiene tu entreno?
+7124	Calcular zonas de pulso
+7125	Mira con qué pulso entrenas suave, medio o intenso.
+7126	Pulso en reposo
+7127	Para medirlo: por la mañana, tumbado, cuenta 30 segundos y multiplica por 2.
+7128	Conozco mi pulso máximo
+7129	Tu pulso máximo
+7130	Ponlo solo si lo midió un médico o una prueba. No intentes averiguarlo por tu cuenta.
+7131	Esta calculadora no sirve para todos
+7132	Los betabloqueantes y algunos otros medicamentos bajan el pulso y entonces los números no valen. Si tienes problemas de corazón, estás embarazada o tienes molestias, pregunta antes a tu médico.
+7133	Así se calcula
+7134	Pulso máximo: 208 menos 0,7 por la edad. Se le resta el pulso en reposo. De lo que queda, MFit toma la parte de la zona y vuelve a sumar el pulso en reposo (fórmula de Karvonen).
+7135	Nada de esto se guarda.
+7136	Pon tu edad y tu pulso en reposo.
+7137	Pon una edad entre 14 y 100.
+7138	Pon un pulso en reposo entre 30 y 130.
+7139	Pon un pulso máximo entre 120 y 230.
+7140	El pulso en reposo y el máximo no encajan. Revísalos.
+7141	Pulso en reposo llamativo
+7142	Mídelo otra vez en reposo. Si sigue por encima de 100 o por debajo de 40, pregunta a tu médico.
+7143	Tus zonas
+7144	Latidos por minuto, aprox.
+7145	Suave
+7146	Intenso
+7147	Casi máximo
+7148	Puedes conversar con normalidad.
+7149	Puedes hablar, pero no cantar.
+7150	Ya no te salen frases enteras.
+7151	Ya no puedes hablar. Solo por muy poco tiempo.
+7152	Tu pulso máximo
+7153	Pulso máximo estimado
+7154	Aún estás creciendo, así que los números son muy aproximados. Guíate mejor por lo bien que puedes hablar.
+7155	Los números suelen fallar en unos 10 latidos. Si lo notas distinto, cuenta lo que sientes.
+7156	Si notas dolor en el pecho, mareo o mucha falta de aire, para de inmediato y pide ayuda.
+7157	Subir, aguantar, bajar
+7158	Al subir, el músculo se acorta. Al bajar sigue trabajando mientras se alarga. Así que no dejes caer el peso, llévalo de vuelta despacio.
+7159	Así crecen los músculos
+7160	Unas 10 series por músculo y semana son una buena guía. Repártelas en al menos dos días.
+7161	Así ganas fuerza
+7162	Peso alto, cerca del 80 % de tu máximo, 2 a 3 series por ejercicio y descansos largos. Empieza así solo cuando domines la técnica.
+7163	¿Tengo que llegar al límite?
+7164	No. Para cuando aún te salgan una o dos repeticiones limpias.
+7165	¿Cuándo más peso?
+7166	Solo cuando el peso actual se sienta seguro en todas las series.
+7167	¿Qué va primero?
+7168	Lo que pide concentración: técnica y equilibrio. Si te importa la fuerza, entrénala antes que la resistencia.
+7169	Bíceps y tríceps
+7170	El bíceps dobla el brazo y el tríceps lo estira. Mientras uno descansa, el otro puede trabajar.
+7171	Dos músculos de la pantorrilla
+7172	El superior cruza la rodilla y el tobillo, el profundo solo el tobillo. Por eso la elevación de gemelos se siente distinta sentado que de pie.
+7173	Giran el tronco y lo inclinan hacia el lado. El músculo transverso de debajo sujeta como un cinturón.
+7174	¿Qué músculo hace lo contrario?

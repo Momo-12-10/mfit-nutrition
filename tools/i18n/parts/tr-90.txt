@@ -507,3 +507,142 @@
 7033	İlk rozetini aldın.
 7034	Yorgun kasları gösteren figür
 7035	Çalışılan kasları gösteren figür
+7036	Oturarak baldır kaldırma
+7037	Ayak ucu kaldırma
+7038	Yana lunge
+7039	Sumo squat
+7040	Adduktor makinesi
+7041	Ayakta bacak içe çekme
+7042	Abduktor makinesi
+7043	Ayakta bacak yana açma
+7044	Yan yatarak bacak kaldırma
+7045	Adduktorlar
+7046	Abduktorlar
+7047	Kaval kemiği
+7048	Kalçanın yanı
+7049	Gluteus medius ve minimus
+7050	Tibialis anterior
+7051	Bant / kablo / kettlebell
+7052	Kablo / bant
+7053	Ağırlığı dizlerine koy, ayak uçlarını bir basamağa yerleştir. Topuklarını iyice indir ve tamamen yüksel. En çok derin baldır kasını çalıştırır ve ayakta baldır kaldırmayı tamamlar.
+7054	Topukların yerde kalsın. Ayak uçlarını yavaşça kaval kemiğine doğru çek ve yavaşça indir. Az dirençle başla.
+7055	Yana geniş bir adım at, kalçanı geriye it ve dizini bük. Diğer bacak düz kalır, iki ayak da tamamen yerde. İki tarafı da çalıştır.
+7056	Ayaklar omuzdan belirgin şekilde geniş, uçlar dışa dönük. Dizler ayak uçlarını takip etsin. Topukların yerde kaldığı kadar in.
+7057	Açıklığı, iç bacağın rahatsız edici şekilde gerilmeyeceği kadar ayarla. Bacaklarını sakince birleştir ve yavaşça aç.
+7058	Kabloya ya da banda yan dur ve tutun. Düz bacağını destek bacağının önünden geçir, gövden sabit kalsın. İki tarafı da çalıştır.
+7059	Sırtın dayanakta kalsın, dizlerini sakince dışa it ve yavaşça geri getir. Hız alma.
+7060	Tutun ve dıştaki bacağını düz şekilde yana aç. Gövden dik kalsın, diğer tarafa eğilme. İki tarafı da çalıştır.
+7061	Yan yat, alttaki bacağını bük. Üstteki bacağını yalnızca kalçan geriye dönmeyecek kadar kaldır. İki tarafı da çalıştır.
+7062	Leg press makinesinde baldır
+7063	Smith makinesinde squat
+7064	Split squat
+7065	Yatarak leg curl
+7066	Pilates topuyla leg curl
+7067	Crunch makinesi
+7068	Kabloda gövde döndürme
+7069	Geniş tutuş row
+7070	Ters tutuş barfiks
+7071	Destekli barfiks
+7072	Dambıl bench press
+7073	Dambıl fly
+7074	Pec deck
+7075	Öne kaldırma
+7076	Z bar curl
+7077	Preacher curl
+7078	Dar tutuş bench press
+7079	Smith makinesi
+7080	Pilates topu
+7081	Z bar
+7082	Z bar / dambıl
+7083	Barfiks barı + bant / makine
+7084	Ayak uçların plakanın alt kenarında, dizler neredeyse düz. Yalnızca ayaklarınla it ve yavaşça geri gel. Emniyet kilidi kapalı kalsın.
+7085	Ayaklarını barın biraz önüne koy, gövdeni sık. Kontrollü çömel, dizler ayak uçlarını takip etsin. Önce emniyet durdurucularını ayarla.
+7086	Bir ayağın önde dur ve yerinde kal. Arka dizini dümdüz indir ve ön ayağınla yüksel. İki tarafı da çalıştır.
+7087	Kalçan sehpada kalsın, ped topukların hemen üstünde. Topuklarını kalçana doğru çek ve yavaşça indir.
+7088	Sırtüstü yat, topuklar topta, kalçanı kaldır. Topu topuklarınla kendine çek ve yavaşça geri yuvarla. Kalçan yukarıda kalsın.
+7089	Kablonun önünde diz çök, ipi başının yanında tut. Gövdeni karnınla kıvır, kalçan sabit kalsın. Kollarınla çekme.
+7090	Koltuğu ayarla. Göğüs kafesini leğen kemiğine doğru kıvır, kısa tut ve yavaşça dön. Kollarından hız alma.
+7091	Kabloya yan dur, tutacağı düz kollarla önünde tut. Gövdeni sakince diğer tarafa döndür. İki tarafı da çalıştır.
+7092	Barı geniş tut ve alt göğsüne çek, dirsekler dışa baksın. Kürek kemiklerini birleştir, gövden sabit kalsın.
+7093	Avuçlar sana baksın, eller omuz genişliğinde. Asılı durumdan çenen barı geçene kadar çek ve yavaşça in.
+7094	Barın üzerinden bant geçir ve bir ya da iki dizini içine koy ya da makineyi kullan. Sakince çek ve yavaşça in. Zamanla daha az destek seç.
+7095	Kürek kemiklerini birleştir, ayaklar yere sağlam bassın. Dambılları göğsünün yanına indir ve çarpıştırmadan yukarıda birleştir.
+7096	Hafif ağırlık al, dirseklerini hafif bükülü tut. Kollarını geniş bir yayla, omzunun rahat olduğu kadar aç ve yeniden kapat.
+7097	Sırtın dayanakta, tutacaklar göğüs hizasında. Kollarını yay çizerek göğsünün önünde birleştir, kısa tut ve yavaşça aç.
+7098	Kollarını neredeyse düz şekilde öne, omuz hizasına kaldır ve yavaşça indir. Belini çukurlaştırma, hız alma.
+7099	Barı eğimli yerlerinden tut, dirsekler gövdene yakın. Gövdeni sallamadan bük ve yavaşça indir.
+7100	Üst kollarını tamamen pede yasla. Ağırlığı kaldır ve yavaşça indir, aşağıda kollarını tam kilitleme.
+7101	Barı omuz genişliğinde tut, daha dar değil. Dirsekler gövdene yakın, alt göğsüne indir ve it. Ağır kiloda emniyet barı ya da bir partner kullan.
+7102	Alçak bar / halka
+7103	Dizlerinin altını iyi destekle ve ayaklarını sağlam sabitle. Vücudun düz kalsın, yavaşça öne in ve ellerinle karşıla. Az tekrarla başla, kas ağrısı kolay olur.
+7104	Kalça hizasındaki bir barın altına asıl, vücudun tahta gibi düz olsun. Göğsünü bara çek, kürek kemiklerini birleştir ve yavaşça in. Ne kadar dik durursan o kadar kolay olur.
+7105	Kalça yukarıda, kollar ve sırt tek çizgide. Başını yavaşça ellerinin önüne indir ve yeniden it. Omzun ağrıyorsa atla.
+7106	Her zamanki ağırlığını kullan ve birkaç tekrar daha yapabilecekken bırak.
+7107	Şu an sürüyor. Pazartesi normal devam.
+7108	Pazartesi başlar ve bir hafta sürer.
+7109	Vücudun toparlansın diye bir hafta boyunca biraz daha az.
+7110	Aynı egzersizler, daha az set. MFit senin için azaltır.
+7111	Bunun için bütün hafta ara vermen gerekmez.
+7112	Hafif haftayı bitir
+7113	Bugün başla, pazara kadar
+7114	Pazartesi başla, tam bir hafta
+7115	Pazartesi başlamasın
+7116	Birçok kişi bunu 4 ila 6 haftada bir ya da uzun süre yorgun hissettiğinde yapar. Ağrın varsa bir doktora göster.
+7117	Pazara kadar sürer
+7118	Pazartesi başlar
+7119	Toparlanman gerektiğinde daha az set
+7120	Kaydedildi. Pazartesi MFit setlerini azaltacak.
+7121	Hafif hafta iptal edildi
+7122	Nabız bölgeleri
+7123	Antrenmanın ne kadar yorucu?
+7124	Nabız bölgelerini hesapla
+7125	Hangi nabızda hafif, orta ya da yorucu antrenman yaptığını gör.
+7126	Dinlenme nabzı
+7127	Ölçmek için: sabah yatarken 30 saniye say, 2 ile çarp.
+7128	Maksimum nabzımı biliyorum
+7129	Kendi maksimum nabzın
+7130	Yalnızca bir doktor ya da test ölçtüyse yaz. Lütfen kendin denemeye kalkma.
+7131	Bu hesaplayıcı herkese uygun değil
+7132	Beta blokerler ve bazı başka ilaçlar nabzı düşürür, o zaman sayılar yanlış olur. Kalp sorunun varsa, hamileysen ya da şikâyetin varsa önce doktoruna sor.
+7133	Nasıl hesaplanıyor
+7134	Maksimum nabız: 208 eksi 0,7 çarpı yaş. Bundan dinlenme nabzı çıkarılır. MFit kalandan bölgenin payını alır ve dinlenme nabzını yeniden ekler (Karvonen formülü).
+7135	Bunların hiçbiri kaydedilmez.
+7136	Yaşını ve dinlenme nabzını yaz.
+7137	Lütfen 14 ile 100 arasında bir yaş yaz.
+7138	Lütfen 30 ile 130 arasında bir dinlenme nabzı yaz.
+7139	Lütfen 120 ile 230 arasında bir maksimum nabız yaz.
+7140	Dinlenme ve maksimum nabız birbirine uymuyor. Lütfen kontrol et.
+7141	Sıra dışı dinlenme nabzı
+7142	Dinlenirken bir kez daha ölç. 100’ün üstünde ya da 40’ın altında kalıyorsa doktoruna sor.
+7143	Bölgelerin
+7144	Dakikada atım, yaklaşık
+7145	Hafif
+7146	Yorucu
+7147	Neredeyse maksimum
+7148	Rahatça sohbet edebilirsin.
+7149	Konuşabilirsin ama şarkı söyleyemezsin.
+7150	Artık tam cümle kuramazsın.
+7151	Artık konuşamazsın. Yalnızca çok kısa süre.
+7152	Maksimum nabzın
+7153	Tahmini maksimum nabız
+7154	Hâlâ büyüyorsun, bu yüzden sayılar özellikle yaklaşık. Ne kadar rahat konuşabildiğine göre karar ver.
+7155	Sayılar sıklıkla 10 atım şaşar. Farklı hissediyorsan hissettiğin geçerlidir.
+7156	Göğüs ağrısı, baş dönmesi ya da şiddetli nefes darlığı olursa hemen dur ve yardım iste.
+7157	Kaldır, tut, indir
+7158	Kaldırırken kas kısalır. İndirirken uzarken çalışmaya devam eder. Bu yüzden ağırlığı bırakma, yavaşça geri getir.
+7159	Kaslar nasıl büyür
+7160	Kas başına haftada yaklaşık 10 set iyi bir ölçüdür. Bunları en az iki güne yay.
+7161	Nasıl güçlenirsin
+7162	Ağır kilo, maksimumunun yaklaşık %80’i, egzersiz başına 2 ila 3 set ve uzun dinlenme. Buna ancak tekniğin oturunca başla.
+7163	Sınıra kadar gitmem gerekir mi?
+7164	Hayır. Bir iki temiz tekrar daha yapabilecekken bırak.
+7165	Ne zaman daha çok ağırlık?
+7166	Ancak şimdiki ağırlık bütün setlerde güvenli hissettirdiğinde.
+7167	Önce ne gelir?
+7168	Dikkat isteyenler, yani teknik ve denge. Kuvvet senin için önemliyse onu dayanıklılıktan önce çalış.
+7169	Biseps ve triseps
+7170	Biseps kolu büker, triseps düzeltir. Biri dinlenirken diğeri çalışabilir.
+7171	İki baldır kası
+7172	Üstteki diz ve ayak bileğinden geçer, derindeki yalnızca ayak bileğinden. Bu yüzden baldır kaldırma otururken ayaktakinden farklı hissettirir.
+7173	Gövdeyi döndürür ve yana eğer. Altlarındaki enine karın kası bir kemer gibi tutar.
+7174	Hangi kas tersini yapar?
