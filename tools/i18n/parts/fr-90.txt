@@ -496,3 +496,38 @@
 7022	Valeurs moyennes : Bundeslebensmittelschlüssel 4.0, Max Rubner-Institut 2025, CC BY 4.0, adapté.
 7023	env. {} g
 7024	Note ton repas ou scanne un produit. Tu verras combien de sel il contenait et d’où il vient.
+7025	Zones de pouls
+7026	Quelle est l’intensité de ton entraînement ?
+7027	Calculer les zones de pouls
+7028	Vois à quel pouls ton entraînement est facile, moyen ou intense.
+7029	Pouls au repos
+7030	Pour le mesurer : le matin, allongé, compte 30 secondes et multiplie par 2.
+7031	Je connais mon pouls maximal
+7032	Ton pouls maximal
+7033	À indiquer seulement s’il a été mesuré par un médecin ou lors d’un test. N’essaie pas de le trouver toi-même.
+7034	Ce calcul ne convient pas à tout le monde
+7035	Les bêtabloquants et certains autres médicaments font baisser le pouls, les chiffres sont alors faux. En cas de problème cardiaque, de grossesse ou de symptômes, demande d’abord à ton médecin.
+7036	Comment c’est calculé
+7037	Pouls maximal : 208 moins 0,7 fois l’âge. On enlève le pouls au repos. MFit prend la part de la zone sur ce reste et rajoute le pouls au repos (formule de Karvonen).
+7038	Rien de tout cela n’est enregistré.
+7039	Indique ton âge et ton pouls au repos.
+7040	Indique un âge entre 14 et 100.
+7041	Indique un pouls au repos entre 30 et 130.
+7042	Indique un pouls maximal entre 120 et 230.
+7043	Le pouls au repos et le pouls maximal ne vont pas ensemble. Vérifie-les.
+7044	Pouls au repos inhabituel
+7045	Mesure encore une fois au repos. S’il reste au-dessus de 100 ou sous 40, demande à ton médecin.
+7046	Tes zones
+7047	Battements par minute, environ
+7048	Facile
+7049	Intense
+7050	Presque maximal
+7051	Tu peux discuter normalement.
+7052	Tu peux parler, mais pas chanter.
+7053	Tu ne peux plus dire de phrases entières.
+7054	Parler n’est plus possible. Seulement très brièvement.
+7055	Ton pouls maximal
+7056	Pouls maximal estimé
+7057	Tu grandis encore, les chiffres sont donc très approximatifs. Fie-toi plutôt à ta facilité à parler.
+7058	Les chiffres se trompent souvent de 10 battements. Si tu ressens autre chose, fie-toi à tes sensations.
+7059	En cas de douleur à la poitrine, de vertige ou de fort essoufflement, arrête-toi tout de suite et demande de l’aide.

@@ -496,3 +496,38 @@
 7022	Valores medios: Bundeslebensmittelschlüssel 4.0, Max Rubner-Institut 2025, CC BY 4.0, adaptado.
 7023	aprox. {} g
 7024	Registra tu comida o escanea un producto. Así verás cuánta sal tenía y de dónde viene.
+7025	Zonas de pulso
+7026	¿Qué intensidad tiene tu entreno?
+7027	Calcular zonas de pulso
+7028	Mira con qué pulso entrenas suave, medio o intenso.
+7029	Pulso en reposo
+7030	Para medirlo: por la mañana, tumbado, cuenta 30 segundos y multiplica por 2.
+7031	Conozco mi pulso máximo
+7032	Tu pulso máximo
+7033	Ponlo solo si lo midió un médico o una prueba. No intentes averiguarlo por tu cuenta.
+7034	Esta calculadora no sirve para todos
+7035	Los betabloqueantes y algunos otros medicamentos bajan el pulso y entonces los números no valen. Si tienes problemas de corazón, estás embarazada o tienes molestias, pregunta antes a tu médico.
+7036	Así se calcula
+7037	Pulso máximo: 208 menos 0,7 por la edad. Se le resta el pulso en reposo. De lo que queda, MFit toma la parte de la zona y vuelve a sumar el pulso en reposo (fórmula de Karvonen).
+7038	Nada de esto se guarda.
+7039	Pon tu edad y tu pulso en reposo.
+7040	Pon una edad entre 14 y 100.
+7041	Pon un pulso en reposo entre 30 y 130.
+7042	Pon un pulso máximo entre 120 y 230.
+7043	El pulso en reposo y el máximo no encajan. Revísalos.
+7044	Pulso en reposo llamativo
+7045	Mídelo otra vez en reposo. Si sigue por encima de 100 o por debajo de 40, pregunta a tu médico.
+7046	Tus zonas
+7047	Latidos por minuto, aprox.
+7048	Suave
+7049	Intenso
+7050	Casi máximo
+7051	Puedes conversar con normalidad.
+7052	Puedes hablar, pero no cantar.
+7053	Ya no te salen frases enteras.
+7054	Ya no puedes hablar. Solo por muy poco tiempo.
+7055	Tu pulso máximo
+7056	Pulso máximo estimado
+7057	Aún estás creciendo, así que los números son muy aproximados. Guíate mejor por lo bien que puedes hablar.
+7058	Los números suelen fallar en unos 10 latidos. Si lo notas distinto, cuenta lo que sientes.
+7059	Si notas dolor en el pecho, mareo o mucha falta de aire, para de inmediato y pide ayuda.

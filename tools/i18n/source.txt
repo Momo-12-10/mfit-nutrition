@@ -7021,3 +7021,38 @@
 7022	Averages: Bundeslebensmittelschlüssel 4.0, Max Rubner-Institut 2025, CC BY 4.0, adapted.
 7023	approx. {} g	ca. {} g
 7024	Log your food or scan a product. Then you will see how much salt was in it and where it comes from.
+7025	Heart rate zones	Puls-Bereiche
+7026	How hard is your training?
+7027	Work out heart rate zones	Puls-Bereiche ausrechnen
+7028	See at which heart rate your training is easy, medium or hard.
+7029	Resting heart rate	Ruhepuls
+7030	Measure it lying down in the morning: count for 30 seconds, times 2.
+7031	I know my maximum heart rate
+7032	Your own maximum heart rate
+7033	Only enter it if a doctor or a proper test measured it. Please do not try to find it yourself.
+7034	This calculator is not for everyone
+7035	Beta blockers and some other medicines lower your heart rate, so the numbers will be wrong. With heart problems, during pregnancy or if you have symptoms, ask your doctor first.
+7036	How it is worked out	So wird gerechnet
+7037	Maximum heart rate: 208 minus 0.7 times your age. The resting heart rate is taken off. MFit takes the share for the zone from what is left and adds the resting heart rate again (Karvonen formula).
+7038	None of this is saved.	Nichts davon wird gespeichert.
+7039	Enter your age and resting heart rate.
+7040	Please enter an age between 14 and 100.
+7041	Please enter a resting heart rate between 30 and 130.
+7042	Please enter a maximum heart rate between 120 and 230.
+7043	Resting and maximum heart rate do not fit together. Please check.
+7044	Unusual resting heart rate
+7045	Measure again at rest. If it stays above 100 or below 40, ask your doctor.
+7046	Your zones	Deine Bereiche
+7047	Beats per minute, roughly	Schläge pro Minute, ungefähr
+7048	Easy	Locker
+7049	Hard	Anstrengend
+7050	Almost maximal	Fast maximal
+7051	You can chat quite normally.
+7052	You can talk, but not sing.
+7053	Whole sentences no longer work.
+7054	Talking is no longer possible. Only for a very short time.
+7055	Your maximum heart rate	Dein Maximalpuls
+7056	Estimated maximum heart rate
+7057	You are still growing, so the numbers are especially rough. Go by how well you can talk instead.
+7058	The numbers are often off by 10 beats. If it feels different, trust how you feel.
+7059	If you get chest pain, dizziness or severe shortness of breath, stop at once and get help.

@@ -496,3 +496,38 @@
 7022	Ortalama değerler: Bundeslebensmittelschlüssel 4.0, Max Rubner-Institut 2025, CC BY 4.0, uyarlanmıştır.
 7023	yakl. {} g
 7024	Yemeğini kaydet veya bir ürün tara. O zaman ne kadar tuz olduğunu ve nereden geldiğini görürsün.
+7025	Nabız bölgeleri
+7026	Antrenmanın ne kadar yorucu?
+7027	Nabız bölgelerini hesapla
+7028	Hangi nabızda hafif, orta ya da yorucu antrenman yaptığını gör.
+7029	Dinlenme nabzı
+7030	Ölçmek için: sabah yatarken 30 saniye say, 2 ile çarp.
+7031	Maksimum nabzımı biliyorum
+7032	Kendi maksimum nabzın
+7033	Yalnızca bir doktor ya da test ölçtüyse yaz. Lütfen kendin denemeye kalkma.
+7034	Bu hesaplayıcı herkese uygun değil
+7035	Beta blokerler ve bazı başka ilaçlar nabzı düşürür, o zaman sayılar yanlış olur. Kalp sorunun varsa, hamileysen ya da şikâyetin varsa önce doktoruna sor.
+7036	Nasıl hesaplanıyor
+7037	Maksimum nabız: 208 eksi 0,7 çarpı yaş. Bundan dinlenme nabzı çıkarılır. MFit kalandan bölgenin payını alır ve dinlenme nabzını yeniden ekler (Karvonen formülü).
+7038	Bunların hiçbiri kaydedilmez.
+7039	Yaşını ve dinlenme nabzını yaz.
+7040	Lütfen 14 ile 100 arasında bir yaş yaz.
+7041	Lütfen 30 ile 130 arasında bir dinlenme nabzı yaz.
+7042	Lütfen 120 ile 230 arasında bir maksimum nabız yaz.
+7043	Dinlenme ve maksimum nabız birbirine uymuyor. Lütfen kontrol et.
+7044	Sıra dışı dinlenme nabzı
+7045	Dinlenirken bir kez daha ölç. 100’ün üstünde ya da 40’ın altında kalıyorsa doktoruna sor.
+7046	Bölgelerin
+7047	Dakikada atım, yaklaşık
+7048	Hafif
+7049	Yorucu
+7050	Neredeyse maksimum
+7051	Rahatça sohbet edebilirsin.
+7052	Konuşabilirsin ama şarkı söyleyemezsin.
+7053	Artık tam cümle kuramazsın.
+7054	Artık konuşamazsın. Yalnızca çok kısa süre.
+7055	Maksimum nabzın
+7056	Tahmini maksimum nabız
+7057	Hâlâ büyüyorsun, bu yüzden sayılar özellikle yaklaşık. Ne kadar rahat konuşabildiğine göre karar ver.
+7058	Sayılar sıklıkla 10 atım şaşar. Farklı hissediyorsan hissettiğin geçerlidir.
+7059	Göğüs ağrısı, baş dönmesi ya da şiddetli nefes darlığı olursa hemen dur ve yardım iste.
