@@ -21,7 +21,9 @@ const LIST=[
 ['Frontheben','frontRaise','Schultern',['shoulders.frontDelts']],
 ['Curls mit SZ-Stange','barCurl','Bizeps',['arms.biceps']],
 ['Preacher Curls','preacher','Bizeps',['arms.biceps']],
-['Enges Bankdrücken','closeBench','Trizeps',['arms.triceps','chest.chestMid']]
+['Enges Bankdrücken','closeBench','Trizeps',['arms.triceps','chest.chestMid']],
+/* part C: already in the plans, now in the list as well */
+['Dips','dips','Brust',['chest.chestLower','arms.triceps']],['Nordic Hamstring Curls','nordic','Beine',['lower.hamstrings']],['Australian Rows','ausRow','Rücken',['back.lats','back.rhomboids']],['Pike Push-ups','pikePush','Schultern',['shoulders.frontDelts']]
 ];
 const HURT={knie:['Sumo-Kniebeuge'],fuss:['Wadenheben sitzend','Fußspitzen heben'],huefte:['Bein abspreizen','Adduktoren-Maschine'],schulter:['Fliegende mit Kurzhanteln','Frontheben','Chin-ups'],ellbogen:['Preacher Curls','Enges Bankdrücken']};
 const GROUPS=['Brust','Rücken','Schultern','hintere Schulter','unterer Rücken','Bizeps','Trizeps','Unterarme','Beine','Gesäß','Bauch','Waden','Ganzkörper'];
@@ -39,6 +41,9 @@ require('./lib/phone.js')('exercise list',async({phone,P})=>{
  await show('lower.abductors');await p.evaluate(()=>[...document.querySelectorAll('#mfitExerciseCatalog .ex-row')].find(x=>/Seitenlage/.test(x.textContent)).click());await p.waitForSelector('#m2Sheet .m3-note');assert.match(await p.locator('#m2Sheet .m3-note').innerText(),/Hüfte nicht nach hinten kippt/);await p.evaluate(()=>mfitUI.closeSheet());
  /* starting it logs a known group */
  await p.evaluate(()=>mfitSession.start('T',[{name:'Abduktoren-Maschine',muscle:'Abduktoren',sets:2,reps:'12'}]));assert.equal(await p.evaluate(()=>JSON.parse(localStorage.mfit_session_v210).ex[0].muscle),'Gesäß');
+ /* hard ones start with few repetitions, from the picker and from the 3D page */
+ assert.deepEqual(await p.evaluate(()=>['Nordic Hamstring Curls','Australian Rows','Pike Push-ups','Bankdrücken'].map(n=>{const l=mfitSession.library().filter(x=>x.name===n);return [l.length,l[0].reps||'']})),[[1,'4'],[1,'8'],[1,'6'],[1,'']]);
+ await p.evaluate(()=>{localStorage.removeItem('mfit_session_v210');mfitOpen3D('Nordic Hamstring Curls','Beinrückseite')});await p.waitForSelector('#m2Sheet [data-add]');await p.evaluate(()=>document.querySelector('#m2Sheet [data-add]').click());await p.waitForFunction(()=>JSON.parse(localStorage.mfit_session_v210||'{}').ex?.some(e=>e.name==='Nordic Hamstring Curls'&&e.target==='4'));
  /* a joint hurts: the exercise is replaced */
  for(const k in HURT){const l=await p.evaluate(([k,l])=>{localStorage.setItem('mfit_care_v246',JSON.stringify({[k]:'2026-01-01'}));return mfitBody.adapt([...l.map(n=>({name:n,muscle:'Beine',sets:3,reps:'10'})),{name:'Crunches',muscle:'Bauch',sets:3,reps:'10'}])?.log.map(x=>x[0])||[]},[k,HURT[k]]);HURT[k].forEach(n=>assert.ok(l.includes(n),k+' leaves out '+n));}
  await p.context().close();

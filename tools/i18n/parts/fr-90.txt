@@ -562,3 +562,7 @@
 7088	Prends la barre aux prises inclinées, coudes près du corps. Plie sans balancer le buste et redescends lentement.
 7089	Pose les bras entièrement sur le pupitre. Monte la charge et redescends lentement, sans tendre complètement les bras en bas.
 7090	Prends la barre à largeur d’épaules, pas plus serré. Descends vers le bas de la poitrine, coudes près du corps, et pousse. Avec une charge lourde, utilise des sécurités ou un partenaire.
+7091	Barre basse / anneaux
+7092	Protège bien les genoux et bloque les pieds solidement. Garde le corps droit, descends lentement vers l’avant et rattrape-toi avec les mains. Commence avec peu de répétitions, les courbatures viennent vite.
+7093	Suspends-toi sous une barre à hauteur de hanches, corps droit comme une planche. Tire la poitrine vers la barre, serre les omoplates et redescends lentement. Plus tu es debout, plus c’est facile.
+7094	Hanches hautes, bras et dos alignés. Descends lentement la tête devant les mains et repousse. À éviter si l’épaule fait mal.

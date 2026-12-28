@@ -138,7 +138,7 @@ function onClick(ev){
 }
 function end(){V?.release();s=null;wake?.release?.();if(!V?.tracking())V?.stop();try{speechSynthesis.cancel()}catch(e){}save();root.classList.remove('on');document.body.classList.remove('m2-lock');run();U.refresh();}
 function library(){
- const lib=(window.mfitAllExercises?.()||[]).map(e=>({name:e.name,muscle:mapMuscle(e.muscle),eq:e.equipment||''})),seen=new Set(lib.map(x=>x.name.toLowerCase()));
+ const lib=(window.mfitAllExercises?.()||[]).map(e=>({name:e.name,muscle:mapMuscle(e.muscle),eq:e.equipment||'',/* hard ones start with fewer reps */...(e.reps&&!e.custom?{reps:String(e.reps)}:{})})),seen=new Set(lib.map(x=>x.name.toLowerCase()));
  [...(window.mfitCalisthenicsDays||[]),...(window.mfitPlan4?.libDays||[])].forEach(d=>!d.rest&&d.exercises.forEach(x=>{const k=x[0].toLowerCase();if(!seen.has(k)&&!/beweglichkeit|lockere/.test(k)){seen.add(k);const p=U.parseDose(x[0],x[1],x[3],x[2]);lib.push({name:x[0],muscle:p.muscle,eq:'Calisthenics',unit:p.unit,reps:p.reps,hint:p.hint});}}));
  workoutLogs.slice().reverse().forEach(x=>{const k=String(x.exercise||'').toLowerCase();if(k&&!seen.has(k)){seen.add(k);lib.unshift({name:x.exercise,muscle:x.muscle||'Ganzkörper',eq:'Schon trainiert',unit:x.unit});}});
  return lib;

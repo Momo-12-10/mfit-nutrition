@@ -562,3 +562,7 @@
 7088	Barı eğimli yerlerinden tut, dirsekler gövdene yakın. Gövdeni sallamadan bük ve yavaşça indir.
 7089	Üst kollarını tamamen pede yasla. Ağırlığı kaldır ve yavaşça indir, aşağıda kollarını tam kilitleme.
 7090	Barı omuz genişliğinde tut, daha dar değil. Dirsekler gövdene yakın, alt göğsüne indir ve it. Ağır kiloda emniyet barı ya da bir partner kullan.
+7091	Alçak bar / halka
+7092	Dizlerinin altını iyi destekle ve ayaklarını sağlam sabitle. Vücudun düz kalsın, yavaşça öne in ve ellerinle karşıla. Az tekrarla başla, kas ağrısı kolay olur.
+7093	Kalça hizasındaki bir barın altına asıl, vücudun tahta gibi düz olsun. Göğsünü bara çek, kürek kemiklerini birleştir ve yavaşça in. Ne kadar dik durursan o kadar kolay olur.
+7094	Kalça yukarıda, kollar ve sırt tek çizgide. Başını yavaşça ellerinin önüne indir ve yeniden it. Omzun ağrıyorsa atla.

@@ -562,3 +562,7 @@
 7088	Coge la barra por los agarres inclinados, codos junto al cuerpo. Dobla sin balancear el tronco y baja despacio.
 7089	Apoya los brazos por completo en el cojín. Sube el peso y bájalo despacio, sin estirar del todo abajo.
 7090	Agarra la barra a la anchura de los hombros, no más cerrado. Baja a la parte baja del pecho con los codos pegados y empuja. Con mucho peso, usa seguros o un compañero.
+7091	Barra baja / anillas
+7092	Protege bien las rodillas y sujeta los pies con seguridad. Mantén el cuerpo recto, baja despacio hacia delante y frena con las manos. Empieza con pocas repeticiones, da agujetas con facilidad.
+7093	Cuélgate bajo una barra a la altura de la cadera, con el cuerpo recto como una tabla. Lleva el pecho a la barra, junta las escápulas y baja despacio. Cuanto más de pie estés, más fácil es.
+7094	Cadera alta, brazos y espalda en línea. Baja la cabeza despacio por delante de las manos y vuelve a empujar. Sáltatelo si te duele el hombro.
