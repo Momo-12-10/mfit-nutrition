@@ -19,7 +19,7 @@ await p.getByRole('button',{name:'Mehr Übungen'}).click();await until(p,()=>[..
 await p.fill('#mfitExerciseSearch','bankdr');await until(p,()=>document.querySelectorAll('#mfitExerciseCatalog .ex-row').length<6);assert.ok((await names(p)).includes('Bankdrücken'));assert.ok(!await p.isVisible('#mfitAnatomyGroups'));
 await p.fill('#mfitExerciseSearch','xyzxyz');await until(p,()=>/Keine passenden/.test(document.getElementById('mfitExerciseCatalog').textContent));await p.fill('#mfitExerciseSearch','');await until(p,()=>document.getElementById('mfitAnatomyGroups').offsetParent);
 await p.locator('.anatomy-filter-chip',{hasText:'Brust'}).click();await until(p,()=>[...document.querySelectorAll('#mfitExerciseCatalog .ex-row b')].some(x=>x.textContent==='Bankdrücken'));
-assert.ok(!await p.isVisible('.ex-map img'));await p.click('.ex-map summary');await until(p,()=>document.querySelector('.ex-map img')?.offsetParent);
+assert.ok(!await p.isVisible('.ex-map canvas'));await p.click('.ex-map summary');await until(p,()=>document.querySelector('.ex-map canvas')?.offsetParent);
 /* one tap: 3D, text and all actions */
 const row=()=>p.locator('#mfitExerciseCatalog .ex-row',{has:p.locator('b',{hasText:/^Bankdrücken$/})}).click();
 await row();await p.waitForSelector('#m2Sheet .m3-stage');assert.deepEqual(await p.locator('#m2Sheet .m2-block').allTextContents(),['Training mit dieser Übung starten','Im Workout tracken','Zum Wochenplan hinzufügen']);

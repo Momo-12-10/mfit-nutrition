@@ -1,0 +1,4 @@
+<!doctype html><canvas id=c></canvas><script type=module>
+import {Viewer,setOutfit} from './m3d.js';const buf=await (await fetch('body.bin')).arrayBuffer();
+setOutfit({accent:'#4a4d50',shoes:'#dcdddc'});const mk=pri=>{const c=document.createElement('canvas');const v=new Viewer(c,buf,{shot:1,dpr:1,theme:{skin:'#c9cac9',primary:'#c90000',shorts:'#2b2c2e'}});v.floor.visible=false;v.size(800,1400);return [c,v]};
+const [c,v]=mk();window.shot=(pri,az)=>{v.load('stand',pri,[]);v.az=az;v.el=4;v.at(0);v.s.background=null;for(const k in v)if(v[k]&&v[k].isCamera){v[k].zoom=.95;v[k].updateProjectionMatrix();}v.draw();return c.toDataURL('image/png')};window.ok=1;</script>

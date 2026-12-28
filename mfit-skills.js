@@ -50,31 +50,24 @@ function open(k){
 window.mfitSkills={card,open,done:k=>lvl(k),total:()=>Object.keys(SKILLS).reduce((a,k)=>a+lvl(k),0),complete:()=>Object.keys(SKILLS).filter(k=>lvl(k)>=SKILLS[k].levels.length).length,note:n=>{for(const s of Object.values(SKILLS))for(const l of s.levels)if(l[0].toLowerCase()===n)return l[6];return null;}};
 
 /* ---------- muscle map ---------- */
-let el=null,v=null,az=20,sig='',seen=false,busy=false;
+let el=null,sig='',seen=false,busy=false;
 const MAIN=[1,2,8,9,3,4,6,11,12,13,14];
-function scores(m,days=7){const from=mfitAddDays(U.todayKey(),-(days-1)),o={};workoutLogs.filter(x=>x.date>=from&&x.date<=U.todayKey()).forEach(x=>{const id=mfit3D.find(x.exercise),mv=id&&m.MOVES[id],p=mv?.pri||m.musclesFor(x.muscle)||[],s=mv?.sec||[],n=Number(x.sets)||1;p.forEach(r=>o[r]=(o[r]||0)+n);s.forEach(r=>o[r]=(o[r]||0)+n*.5);});return o;}
+function scores(days=7){const from=mfitAddDays(U.todayKey(),-(days-1)),o={};workoutLogs.filter(x=>x.date>=from&&x.date<=U.todayKey()).forEach(x=>{const mv=mfit3D.MUS[mfit3D.find(x.exercise)],p=mv?.[0]||mfit3D.BYM[x.muscle]||[],s=mv?.[1]||[],n=Number(x.sets)||1;p.forEach(r=>o[r]=(o[r]||0)+n);s.forEach(r=>o[r]=(o[r]||0)+n*.5);});return o;}
 function map(){
  const page=$('mfit197-progress-strength'),after=$('m2Strength');if(!page||!after)return;
- if(!el){el=document.createElement('section');el.id='m2Map';el.className='m2-block-card';el.innerHTML='<div class="m2-rowhead"><h2>Muskeln der letzten 7 Tage</h2></div><div class="k-map"><canvas aria-label="3D-Figur mit den trainierten Muskeln. Zum Drehen wischen."></canvas><div class="k-turn"><button type="button" class="secondary" data-az="20">Vorne</button><button type="button" class="secondary" data-az="200">Hinten</button></div></div><div class="k-scale"><span>wenig</span><i></i><span>viel</span></div><div class="k-bars"></div>';
-  after.after(el);const c=el.querySelector('canvas');let d=null;
-  c.addEventListener('pointerdown',e=>{d=[e.clientX,az];c.setPointerCapture(e.pointerId);});c.addEventListener('pointermove',e=>{if(d){az=d[1]-(e.clientX-d[0])*.6;draw();}});['pointerup','pointercancel'].forEach(k=>c.addEventListener(k,()=>d=null));
-  el.querySelectorAll('[data-az]').forEach(x=>x.onclick=()=>{az=Number(x.dataset.az);draw();});
-  new IntersectionObserver(r=>{seen=r.some(x=>x.isIntersecting);if(seen)paint();}).observe(el);
-  new ResizeObserver(()=>{if(v){const b=el.querySelector('.k-map');if(b.clientWidth){v.size(b.clientWidth,b.clientHeight);draw();}}}).observe(el);
+ if(!el){el=document.createElement('section');el.id='m2Map';el.className='m2-block-card';el.innerHTML='<div class="m2-rowhead"><h2>Muskeln der letzten 7 Tage</h2></div>'+mfitMusBox('Figur mit den trainierten Muskeln')+'<div class="k-scale"><span>wenig</span><i></i><span>viel</span></div><div class="k-bars"></div>';
+  after.after(el);new IntersectionObserver(r=>{seen=r.some(x=>x.isIntersecting);if(seen)paint();}).observe(el);
  }else if(seen)paint();
 }
-function draw(){if(!v)return;v.az=az;v.el=5;v.draw();}
-let shown=null;
 async function paint(){
- const s=workoutLogs.length+'|'+(workoutLogs.at(-1)?.id||'')+'|'+U.todayKey()+'|'+window.mfitWoman();if(busy||s===sig)return;busy=true;
+ const s=workoutLogs.length+'|'+(workoutLogs.at(-1)?.id||'')+'|'+U.todayKey();if(busy||s===sig)return;busy=true;
  try{
-  const {m,buf}=await mfit3D.load(),sc=scores(m),b=el.querySelector('.k-map'),heat={};Object.keys(sc).forEach(r=>heat[r]=Math.min(1,sc[r]/12));
+  const sc=scores(),heat={};Object.keys(sc).forEach(r=>heat[r]=Math.min(1,sc[r]/12));
   const list=MAIN.map(r=>[mfit3D.NAMES[r],sc[r]||0]).sort((a,b)=>b[1]-a[1]),none=list.filter(x=>x[1]<2).map(x=>x[0]);
   el.querySelector('.k-bars').innerHTML=list.some(x=>x[1])?list.filter(x=>x[1]).slice(0,6).map(x=>'<div><span>'+x[0]+'</span><i style="--w:'+Math.min(100,x[1]/Math.max(12,list[0][1])*100)+'%"></i><b>'+num(x[1],1)+'</b></div>').join('')+'<p class="m2-fine">Gewertete Sätze. Muskeln, die nur mithelfen, zählen halb.</p>'+(none.length&&none.length<MAIN.length?'<p>Kaum trainiert: '+none.slice(0,4).join(', ')+'.</p>':''):'<p class="m2-empty">Nach deinem nächsten Training siehst du hier, welche Muskeln dran waren.</p>';
-  if(!v){v=new m.Viewer(el.querySelector('canvas'),buf);v.size(b.clientWidth,b.clientHeight);}else if(shown!==buf)v.body(buf);shown=buf;
-  v.load('stand',[],[]);v.fig.heat(heat);v.at(0);draw();sig=s;
- }catch(e){el.querySelector('.k-map').hidden=true;}finally{busy=false;}
+  await mfitMusFill(el,heat);sig=s;
+ }finally{busy=false;}
 }
-window.mfitMuscleMap={render:map,scores:async d=>{const {m}=await mfit3D.load();return scores(m,d);}};
+window.mfitMuscleMap={render:map,scores:async d=>scores(d)};
 document.addEventListener('click',e=>{const b=e.target.closest('[data-skill]');if(b)open(b.dataset.skill);});
 })();

@@ -6610,5 +6610,16 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.ru={
 "Bei Produkten zählt die Angabe von der Packung, bei normalen Lebensmitteln ein Durchschnittswert. Salz beim Kochen und Nachsalzen fehlt. Deine echte Menge ist deshalb meist höher.":"Для продуктов в упаковке берётся значение с неё, для обычной еды — среднее. Соль при готовке и досаливании не учтена. Поэтому на самом деле обычно больше.",
 "Durchschnittswerte: Bundeslebensmittelschlüssel 4.0, Max Rubner-Institut 2025, CC BY 4.0, bearbeitet.":"Средние значения: Bundeslebensmittelschlüssel 4.0, Max Rubner-Institut 2025, CC BY 4.0, с изменениями.",
 "ca. {} g":"ок. {} г",
-"Trag dein Essen ein oder scanne ein Produkt. Dann siehst du, wie viel Salz drin war und woher es kommt.":"Запиши еду или отсканируй продукт. Тогда увидишь, сколько в ней было соли и откуда она."
+"Trag dein Essen ein oder scanne ein Produkt. Dann siehst du, wie viel Salz drin war und woher es kommt.":"Запиши еду или отсканируй продукт. Тогда увидишь, сколько в ней было соли и откуда она.",
+"Für diese Übung gibt es noch kein Bild.":"Для этого упражнения пока нет картинки.",
+"Bild wählen":"Выбрать картинку",
+"Anfang":"Начало",
+"Ende":"Конец",
+"Übung ansehen":"Показать упражнение",
+"Neue Übungsfiguren":"Новые фигуры в упражнениях",
+"Alle Übungen sehen jetzt aus wie im Studio. Dazu siehst du auf der Figur, welche Muskeln arbeiten. „Meine Figur“ gibt es nicht mehr, die Münzen für Outfits hast du zurück.":"Все упражнения теперь выглядят как в студии. На фигуре видно, какие мышцы работают. «Моей фигуры» больше нет, монеты за наряды вернулись к тебе.",
+"Trainiere und hol dir Hintergründe und Sachen für deinen Begleiter.":"Тренируйся и получай фоны и вещи для своего спутника.",
+"Du hast dein erstes Abzeichen bekommen.":"Ты получил свой первый значок.",
+"Figur mit den müden Muskeln":"Фигура с уставшими мышцами",
+"Figur mit den trainierten Muskeln":"Фигура с тренированными мышцами"
 };

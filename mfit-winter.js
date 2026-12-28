@@ -6,7 +6,7 @@ const KEY='mfit_winter_v254',root=document.documentElement;
 const cfg=()=>{let v='';try{v=localStorage.getItem(KEY)}catch(e){}return v==='off'?v:'auto';};
 function season(d=new Date()){const c=cfg(),m=d.getMonth(),n=d.getDate();if(c==='off')return '';if(m===11||(m===0&&n<=6))return 'xmas';if(m<2)return 'frost';return '';}
 const calm=()=>matchMedia('(prefers-reduced-motion:reduce)').matches||document.body?.classList.contains('mfit-reduced-motion');
-function apply(){const s=season();if(s)root.dataset.winter=s;else delete root.dataset.winter;if(document.body){decorate();snow();}window.mfitLookChanged?.();}
+function apply(){const s=season();if(s)root.dataset.winter=s;else delete root.dataset.winter;if(document.body){decorate();snow();}}
 if(season())root.dataset.winter=season();
 
 const HAT='<svg class="w-hat" viewBox="0 0 48 40" aria-hidden="true"><path d="M7 30C9 13 20 3 31 5c7 1 11 7 11 14-4-4-7-4-9-2 2 4 3 8 4 13z" fill="#d3223a"/><path d="M31 5c7 1 11 7 11 14-4-4-7-4-9-2-1-5-3-9-6-11z" fill="#a81529"/><rect x="3" y="27" width="38" height="10" rx="5" fill="#fff"/><circle cx="42" cy="21" r="5" fill="#fff"/></svg>';
