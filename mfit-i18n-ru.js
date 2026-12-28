@@ -6588,5 +6588,6 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.ru={
 "Ihr teilt wieder":"Вы снова делитесь",
 "Es wird nichts mehr geteilt":"Больше ничего не передаётся",
 "Bitte kurz prüfen":"Проверь, пожалуйста",
-"Ist das wirklich dein Freund?":"Это правда твой друг?"
+"Ist das wirklich dein Freund?":"Это правда твой друг?",
+"trocken":"сухого"
 };

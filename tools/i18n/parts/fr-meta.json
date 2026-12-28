@@ -283,6 +283,11 @@
    "one": "mission",
    "many": "missions",
    "other": "missions"
+  },
+  "Dose": {
+   "one": "boîte",
+   "many": "boîtes",
+   "other": "boîtes"
   }
  }
 }

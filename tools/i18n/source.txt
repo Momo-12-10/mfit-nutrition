@@ -6999,3 +6999,4 @@
 7000	You’re sharing again	Ihr teilt wieder
 7001	Nothing is shared anymore	Es wird nichts mehr geteilt
 7002	Is this really your friend?
+7003	dry	trocken

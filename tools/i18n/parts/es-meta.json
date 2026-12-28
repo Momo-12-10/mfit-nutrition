@@ -248,6 +248,10 @@
   "Mission": {
    "one": "misión",
    "other": "misiones"
+  },
+  "Dose": {
+   "one": "lata",
+   "other": "latas"
   }
  }
 }

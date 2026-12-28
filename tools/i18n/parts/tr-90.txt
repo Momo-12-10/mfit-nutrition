@@ -474,3 +474,4 @@
 7000	Yeniden paylaşıyorsunuz
 7001	Artık hiçbir şey paylaşılmıyor
 7002	Bu gerçekten arkadaşın mı?
+7003	kuru

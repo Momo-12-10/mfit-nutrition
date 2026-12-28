@@ -474,3 +474,4 @@
 7000	Volvéis a compartir
 7001	Ya no se comparte nada
 7002	¿De verdad es tu amigo?
+7003	en seco

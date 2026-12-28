@@ -1,0 +1,24 @@
+/* shopping list from "Meine Woche erstellen": equal units are added up, nothing gets lost */
+const {chromium}=require('playwright');const http=require('http'),fs=require('fs'),path=require('path');const root=path.resolve(__dirname,'..'),mime={'.html':'text/html','.js':'text/javascript','.css':'text/css','.svg':'image/svg+xml','.woff2':'font/woff2','.webp':'image/webp'};
+const srv=http.createServer((q,r)=>{let p=new URL(q.url,'http://x').pathname;if(p==='/')p='/index.html';fs.readFile(root+p,(e,b)=>{if(e){r.writeHead(404);return r.end()}r.writeHead(200,{'Content-Type':mime[path.extname(p)]||'application/octet-stream'});r.end(b)})});const ok=(c,m)=>{console.log(c?'ok':'FAIL',m);if(!c)process.exitCode=1};
+(async()=>{await new Promise(r=>srv.listen(0,r));const b=await chromium.launch(process.env.CHROME_PATH?{executablePath:process.env.CHROME_PATH}:{}),er=[];
+const open=async lang=>{const c=await b.newContext({viewport:{width:320,height:740},isMobile:true,hasTouch:true,serviceWorkers:'block'}),p=await c.newPage();p.on('pageerror',e=>er.push(e.message));await c.route('https://**/*',r=>r.abort());
+ await p.addInitScript(l=>{localStorage.setItem('mfit_language',l);localStorage.setItem('mfit_install_hint_v220','1');localStorage.setItem('mfit_fold_v268','open');localStorage.setItem('mfit_setup_done','1');localStorage.setItem('mfit_legal_acceptance_v1',JSON.stringify({version:'1.0',terms:true,privacyAcknowledged:true}))},lang);
+ await p.goto('http://127.0.0.1:'+srv.address().port+'/');await p.waitForFunction(()=>window.mfitRecipes&&window.mfit194Navigate&&document.getElementById('shoppingItems')?.children.length);await p.waitForTimeout(1500);await p.evaluate(()=>mfit194Navigate('nutrition','shopping'));await p.waitForFunction(()=>document.getElementById('addWeekShopBtn').offsetParent);return p;};
+const qty=(p,n)=>p.evaluate(n=>shopItems.find(x=>x.name===n&&!x.done)?.qty,n);
+const p=await open('de');
+await p.locator('.meal-generate-btn').first().tap();await p.waitForFunction(()=>!document.getElementById('addWeekShopBtn').disabled);await p.locator('#addWeekShopBtn').tap();await p.waitForFunction(()=>shopItems.length>10);
+/* the same sum, counted a second way straight from the week */
+const res=await p.evaluate(()=>{const N=t=>{const m=t.match(/^(\d+\/\d+|\d+(?:,\d+)?)\s*(\S+)/);if(!m)return [t,1];const [a,c]=m[1].split('/');return [m[2].replace('Dosen','Dose'),c?a/c:Number(a.replace(',','.'))];},add=(o,t)=>{const [u,n]=N(t);o[u]=(o[u]||0)+n;},want={};
+ mealWeekData.forEach(d=>d.meals.forEach(m=>m.ingredients.forEach(([n,q])=>add(want[n]??={},q))));
+ const bad=[],twice=[];for(const n in want){const got={},q=shopItems.find(x=>x.name===n)?.qty||'',parts=q.split(' + ');parts.forEach(t=>add(got,t));if(new Set(parts.map(t=>N(t)[0])).size!==parts.length)twice.push(n+': '+q);for(const u in want[n])if(/\d/.test(q)&&Math.abs((got[u]||0)-want[n][u])>.02)bad.push(n+': '+q);}
+ return {n:Object.keys(want).length,items:shopItems.length,bad,twice,saved:JSON.stringify(shopItems)===localStorage.getItem('mfit_shop_items')};});
+ok(res.n>10&&res.items===res.n,'every ingredient of the week is listed '+res.n);ok(!res.twice.length,'each unit only once '+res.twice[0]);ok(!res.bad.length,'sums are right '+res.bad[0]);ok(res.saved,'saved');
+ok(await p.evaluate(()=>{const m=document.querySelector('main');return m.scrollWidth<=m.clientWidth}),'fits on 320 px');
+await p.evaluate(()=>{shopItems.splice(0);const a=(n,...q)=>q.forEach(x=>addShopItem(n,x));a('Gurken','80 g + 1/2 Stück + 50 g','1/2 Stück','1 kg');a('Linsen','80 g trocken','100 g trocken');a('Reis','70 g trocken','65 g');a('Mais','1/2 Dose + 1 Dose','1/2 Dose');a('Kräuter','nach Geschmack + nach Geschmack','2 EL');a('Milch','1 l');a('Brot','2 Scheiben + 2 Scheiben');});
+for(const [n,q] of [['Gurken','1130 g + 1 Stück'],['Linsen','180 g trocken'],['Reis','135 g'],['Mais','2 Dosen'],['Kräuter','nach Geschmack + 2 EL'],['Milch','1 l'],['Brot','4 Scheiben']]){const g=await qty(p,n);ok(g===q,n+' '+g);}
+await p.context().close();
+/* added amounts are shown in every language */
+for(const l of ['en','ru','es','fr','tr']){const q=await open(l);await q.evaluate(()=>{shopItems.splice(0);addShopItem('Linsen','80 g trocken + 100 g trocken');addShopItem('Kidneybohnen','100 g + 1 Dose + 120 g + 1 Dose');addShopItem('Gurken','80 g + 1/2 Stück + 1/2 Stück');addShopItem('Vollkornbrot','2 Scheiben + 2 Scheiben');});
+ const good=await q.waitForFunction(()=>{const t=document.getElementById('shoppingItems').innerText;return t.includes('180')&&t.includes('220')&&!/trocken|Dose|Stück|Scheiben|Conservas|Conserves|Konserve|Консервы|Tins/.test(t)},null,{timeout:8000}).then(()=>true,()=>false);ok(good,l+' '+(await q.locator('#shoppingItems').innerText()).replace(/\n/g,' | '));await q.context().close();}
+ok(!er.length,'no errors '+er[0]);await b.close();srv.close()})().catch(e=>{console.error('X',e.message.slice(0,600));process.exit(1)});

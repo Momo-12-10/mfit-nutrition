@@ -6591,5 +6591,6 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.en={
 "Ihr teilt wieder":"You’re sharing again",
 "Es wird nichts mehr geteilt":"Nothing is shared anymore",
 "Bitte kurz prüfen":"Please check",
-"Ist das wirklich dein Freund?":"Is this really your friend?"
+"Ist das wirklich dein Freund?":"Is this really your friend?",
+"trocken":"dry"
 };

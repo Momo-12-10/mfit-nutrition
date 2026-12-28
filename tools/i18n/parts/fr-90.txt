@@ -474,3 +474,4 @@
 7000	Vous partagez à nouveau
 7001	Plus rien n’est partagé
 7002	C’est vraiment ton ami ?
+7003	à sec
