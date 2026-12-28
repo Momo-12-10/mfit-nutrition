@@ -6761,5 +6761,7 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.ru={
 "Zwei Wadenmuskeln":"Две мышцы голени",
 "Der obere läuft über Knie und Fuß, der tiefe nur über den Fuß. Darum fühlt sich Wadenheben im Sitzen anders an als im Stehen.":"Верхняя проходит через колено и стопу, глубокая только через стопу. Поэтому подъём на носки сидя ощущается иначе, чем стоя.",
 "Sie drehen den Rumpf und neigen ihn zur Seite. Der quere Bauchmuskel darunter hält wie ein Gürtel.":"Они поворачивают корпус и наклоняют его в сторону. Поперечная мышца под ними держит как пояс.",
-"Welcher Muskel ist der Gegenspieler?":"Какая мышца работает наоборот?"
+"Welcher Muskel ist der Gegenspieler?":"Какая мышца работает наоборот?",
+"30 neue Übungen":"30 новых упражнений",
+"Von Chin-ups bis Adduktoren-Maschine. Neu sind auch die Leichte Woche zum Selbststarten und deine Puls-Bereiche.":"От подтягиваний обратным хватом до тренажёра для приводящих мышц. Ещё можно самому начать лёгкую неделю и узнать свои зоны пульса."
 };

@@ -646,3 +646,5 @@
 7172	Üstteki diz ve ayak bileğinden geçer, derindeki yalnızca ayak bileğinden. Bu yüzden baldır kaldırma otururken ayaktakinden farklı hissettirir.
 7173	Gövdeyi döndürür ve yana eğer. Altlarındaki enine karın kası bir kemer gibi tutar.
 7174	Hangi kas tersini yapar?
+7175	30 yeni egzersiz
+7176	Chin-up'tan addüktör makinesine kadar. Artık hafif haftayı kendin başlatabilir ve nabız bölgelerini görebilirsin.

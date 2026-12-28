@@ -7336,6 +7336,8 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.tr={
 "Der obere läuft über Knie und Fuß, der tiefe nur über den Fuß. Darum fühlt sich Wadenheben im Sitzen anders an als im Stehen.":"Üstteki diz ve ayak bileğinden geçer, derindeki yalnızca ayak bileğinden. Bu yüzden baldır kaldırma otururken ayaktakinden farklı hissettirir.",
 "Sie drehen den Rumpf und neigen ihn zur Seite. Der quere Bauchmuskel darunter hält wie ein Gürtel.":"Gövdeyi döndürür ve yana eğer. Altlarındaki enine karın kası bir kemer gibi tutar.",
 "Welcher Muskel ist der Gegenspieler?":"Hangi kas tersini yapar?",
+"30 neue Übungen":"30 yeni egzersiz",
+"Von Chin-ups bis Adduktoren-Maschine. Neu sind auch die Leichte Woche zum Selbststarten und deine Puls-Bereiche.":"Chin-up'tan addüktör makinesine kadar. Artık hafif haftayı kendin başlatabilir ve nabız bölgelerini görebilirsin.",
 "Heute auf einen Blick":"Bir bakışta bugün",
 "Dein heutiges Training":"Bugünkü antrenmanın",
 "Starte deine Einheit direkt von hier.":"Antrenmanını doğrudan buradan başlat.",

@@ -7336,6 +7336,8 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.es={
 "Der obere läuft über Knie und Fuß, der tiefe nur über den Fuß. Darum fühlt sich Wadenheben im Sitzen anders an als im Stehen.":"El superior cruza la rodilla y el tobillo, el profundo solo el tobillo. Por eso la elevación de gemelos se siente distinta sentado que de pie.",
 "Sie drehen den Rumpf und neigen ihn zur Seite. Der quere Bauchmuskel darunter hält wie ein Gürtel.":"Giran el tronco y lo inclinan hacia el lado. El músculo transverso de debajo sujeta como un cinturón.",
 "Welcher Muskel ist der Gegenspieler?":"¿Qué músculo hace lo contrario?",
+"30 neue Übungen":"30 ejercicios nuevos",
+"Von Chin-ups bis Adduktoren-Maschine. Neu sind auch die Leichte Woche zum Selbststarten und deine Puls-Bereiche.":"Desde dominadas supinas hasta la máquina de aductores. Ahora también puedes empezar tú una semana ligera y ver tus zonas de pulso.",
 "Heute auf einen Blick":"Hoy de un vistazo",
 "Dein heutiges Training":"Tu entreno de hoy",
 "Starte deine Einheit direkt von hier.":"Empieza tu sesión directamente desde aquí.",
