@@ -560,7 +560,6 @@
 561	Tick off	Abhaken
 562	Last time: 	Zuletzt: 
 563	Move slowly and under control. Stop if it hurts.
-564	See it in 3D	In 3D ansehen
 565	My progress	Mein Fortschritt
 566	Best: 	Bestwert: 
 567	 (estimated max)	 (geschätztes Maximum)
@@ -7021,3 +7020,8 @@
 7022	Averages: Bundeslebensmittelschlüssel 4.0, Max Rubner-Institut 2025, CC BY 4.0, adapted.
 7023	approx. {} g	ca. {} g
 7024	Log your food or scan a product. Then you will see how much salt was in it and where it comes from.
+7025	See the exercise	Übung ansehen
+7026	There's no picture for this exercise yet.
+7027	Choose picture	Bild wählen
+7028	Start position	Anfang
+7029	End position	Ende

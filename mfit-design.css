@@ -212,27 +212,24 @@ main .mfit-health-consent{border:0!important;background:var(--surface2);border-r
 .mfit-achievement.is-earned>span svg{stroke:var(--accent-text)}
 
 /* 3D exercise figures */
-main button.m3-fig,.m2-session button.m3-fig,.m3-fig{position:relative;display:block;width:100%;min-height:0;padding:0;margin:10px 0 0;border-radius:16px;overflow:hidden;background:#d5dce0;aspect-ratio:4/3}
-main .mfit-exercise-card button.m3-fig,main .workout-exercise-item button.m3-fig{background:#d5dce0}
+main button.m3-fig,.m2-session button.m3-fig,.m3-fig{position:relative;display:block;width:100%;min-height:0;padding:0;margin:10px 0 0;border-radius:16px;overflow:hidden;background:#0b0c0f;aspect-ratio:4/3}
+main .mfit-exercise-card button.m3-fig,main .workout-exercise-item button.m3-fig{background:#0b0c0f}
 .m3-fig img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 .m3-fig .b{animation:m3fade 2.800s ease-in-out infinite}
 @keyframes m3fade{0%,38%{opacity:0}50%,88%{opacity:1}100%{opacity:0}}
-.m3-fig span{position:absolute;right:8px;bottom:8px;padding:3px 9px;border-radius:9px;background:#14181a;color:#fff;font:700 13px/1.4 var(--body)}
 main button.m3-fig.xs,.m2-session button.m3-fig.sm{flex:none;margin:0;border-radius:11px}
 main button.m3-fig.xs{width:58px}.m2-session button.m3-fig.sm{width:76px}
-.m3-fig.xs span,.m3-fig.sm span,.m3-fig.xs .b,.m3-fig.sm .b{display:none}
+.m3-fig.xs .b,.m3-fig.sm .b{display:none}
 .m2-exlist li{align-items:center}.m2-exlist li>span{flex:1}
 .m2-ex-head>div{flex:1;min-width:0}.m2-ex-head{align-items:center}
-.m3-thumb{width:64px;height:48px;flex:none;object-fit:cover;border-radius:10px;background:#d5dce0}
+.m3-thumb{width:64px;height:52px;padding:4px;box-sizing:border-box;flex:none;object-fit:contain;border-radius:10px;background:#0b0c0f}
 .m2-sheet .m2-picklist button{display:flex;align-items:center;gap:12px;padding:9px 2px}
 .m3-atlas{display:block;width:100%;max-width:460px;height:auto;margin:0 auto;border-radius:16px}
 .mfit-body-overview{background:transparent;padding:0;margin:12px 0}
-.m3-stage{position:relative;aspect-ratio:1/1;max-height:46dvh;width:100%;border-radius:20px;overflow:hidden;background:linear-gradient(#e6ebee,#cfd7db)}
-.m3-stage>img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;transition:opacity .2s}
-.m3-stage.on>img{opacity:0}
-.m3-stage canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}
+.m3-stage{position:relative;aspect-ratio:4/3;max-height:46dvh;width:100%;border-radius:20px;overflow:hidden;background:#0b0c0f}
+.m3-stage>img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.m3-stage>.b{opacity:0;transition:opacity .45s ease}.m3-stage.end>.b{opacity:1}.m3-stage.no>img{opacity:.35}
 .m2-sheet .m3-stage .m3-play{position:absolute;right:10px;bottom:10px;background:#14181a;color:#fff}
-.m3-hint{position:absolute;left:14px;bottom:20px;color:#3a4347;font-size:15px;font-weight:600;pointer-events:none}
 .m3-legend{display:flex;gap:20px;margin:14px 0 18px}.m3-legend div{display:flex;gap:9px;flex:1;font-weight:600;line-height:1.35}.m3-legend small{display:block;font-weight:500;font-size:15px}
 .m3-legend i{flex:none;width:12px;height:12px;margin-top:4px;border-radius:50%;background:#ff5a3c}.m3-legend .s{background:#ffb45c}
 .m3-note{line-height:1.55;color:var(--muted);margin-top:4px}
@@ -668,7 +665,7 @@ html[data-mfit-theme=light] input{color-scheme:light}
 .z-row{display:flex;gap:10px;overflow-x:auto;margin:0 -16px var(--gap);padding:0 16px;scroll-snap-type:x proximity;scrollbar-width:none;touch-action:pan-x pan-y}.z-row::-webkit-scrollbar{display:none}
 main .z-row button{flex:none;width:150px;height:auto;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:3px;padding:12px;text-align:left;background:var(--surface);color:var(--text);border-radius:var(--r);scroll-snap-align:center}
 .z-row img{width:100%;height:104px;object-fit:contain;object-position:center bottom;margin-bottom:8px}.z-row b{font:700 20px/1.05 var(--display)}.z-row small{font-size:15px;line-height:1.3;color:var(--muted)}
-.z-fig{position:relative;width:min(86vw,340px);flex:0 1 280px;min-height:0}.z-fig img{width:100%;height:100%;object-fit:contain;margin:0}.z-fig canvas{position:absolute;inset:0;width:100%;height:100%}.z-fig.on img{visibility:hidden}
+.z-fig{position:relative;width:min(86vw,340px);flex:0 1 280px;min-height:0}.z-fig img{width:100%;height:100%;object-fit:contain;margin:0}.z-fig{border-radius:20px;overflow:hidden;background:#0b0c0f;aspect-ratio:4/3;height:auto}.z-fig .b{position:absolute;inset:0;opacity:0;transition:opacity .45s ease}.z-fig.end .b{opacity:1}
 .z-tip{max-width:32ch;line-height:1.4}
 @media(max-height:620px){.z-fig{display:none}}
 /* v239 own recipe pictures */

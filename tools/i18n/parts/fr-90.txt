@@ -496,3 +496,8 @@
 7022	Valeurs moyennes : Bundeslebensmittelschlüssel 4.0, Max Rubner-Institut 2025, CC BY 4.0, adapté.
 7023	env. {} g
 7024	Note ton repas ou scanne un produit. Tu verras combien de sel il contenait et d’où il vient.
+7025	Voir l'exercice
+7026	Il n'y a pas encore d'image pour cet exercice.
+7027	Choisir l'image
+7028	Position de départ
+7029	Position finale

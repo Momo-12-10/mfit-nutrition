@@ -496,3 +496,8 @@
 7022	Valores medios: Bundeslebensmittelschlüssel 4.0, Max Rubner-Institut 2025, CC BY 4.0, adaptado.
 7023	aprox. {} g
 7024	Registra tu comida o escanea un producto. Así verás cuánta sal tenía y de dónde viene.
+7025	Ver el ejercicio
+7026	Todavía no hay imagen para este ejercicio.
+7027	Elegir imagen
+7028	Posición inicial
+7029	Posición final

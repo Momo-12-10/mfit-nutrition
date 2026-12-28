@@ -496,3 +496,8 @@
 7022	Ortalama değerler: Bundeslebensmittelschlüssel 4.0, Max Rubner-Institut 2025, CC BY 4.0, uyarlanmıştır.
 7023	yakl. {} g
 7024	Yemeğini kaydet veya bir ürün tara. O zaman ne kadar tuz olduğunu ve nereden geldiğini görürsün.
+7025	Egzersizi gör
+7026	Bu egzersiz için henüz resim yok.
+7027	Resim seç
+7028	Başlangıç
+7029	Bitiş

@@ -91,13 +91,11 @@ function setup(t,cfg){
 }
 /* ---------- running: everything follows from the clock, so a locked phone keeps the right time ---------- */
 let st=null,el=null,iv=null,lastKey='',lastSec=-1,wake=null,halfDone='';
-/* live 3D figure, falls back to the still picture */
-let vw=null,cv=null,raf=0,want=null,t0=0;
-function figure(e){want=e;const box=el.querySelector('.z-fig');if(!box||!window.mfit3D)return;
- mfit3D.load().then(({m,buf})=>{if(!st||want!==e||!box.isConnected)return;const id=e.fig||mfit3D.find(e.name)||'stand';try{if(!vw){cv=document.createElement('canvas');vw=new m.Viewer(cv,buf);vw.floor.visible=false;}}catch(x){return;}
-  box.appendChild(cv);vw.load(id,[],[]);vw.fig.paint(m.MOVES[id].pri||[],[],{shorts:'#1a1e21'});vw.size(box.clientWidth,box.clientHeight);box.classList.add('on');t0=performance.now();cancelAnimationFrame(raf);let last=0;const slow=/dehnen|hocke|kindhaltung|schmetterling|kobra/i.test(e.name)?5.2:0,hold=/plank|hold/i.test(e.name);
-  const f=n=>{if(!st||!cv.isConnected)return;raf=requestAnimationFrame(f);if(n-last<32||document.hidden||st.paused&&last)return;last=n;vw.move((n-t0)/1000,slow,{hold});vw.draw();};raf=requestAnimationFrame(f);}).catch(()=>{});}
-function stopFigure(){cancelAnimationFrame(raf);vw?.dispose();vw=cv=want=null;}
+/* start and end of the exercise take turns, held exercises stand still */
+let want=null,fi=0;
+function figure(e){want=e;const box=el.querySelector('.z-fig');clearInterval(fi);if(!box||!window.mfit3D)return;const id=e.fig||mfit3D.find(e.name)||'stand';if(!mfit3D.moves(id)||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+ const g=document.createElement('img');g.className='b';g.alt='';g.src=mfit3D.src(id,1);g.onload=()=>{if(want!==e||!box.isConnected)return;box.append(g);fi=setInterval(()=>{if(!box.isConnected)return clearInterval(fi);if(!document.hidden&&!st?.paused)box.classList.toggle('end');},1400);};}
+function stopFigure(){clearInterval(fi);want=null;}
 function phase(at){
  const t=at??((st.paused||Date.now())-st.at)/1000;if(t<0)return {p:'ready',left:-t,i:0,r:0,key:'ready'};if(t>=total(st))return {p:'end',left:0,i:0,r:st.n,key:'end'};
  if(st.t==='lauf'){let a=0;for(let i=0;i<st.ex.length;i++){const d=st.ex[i].sec;if(t<a+d)return {p:st.ex[i].fast?'work':'rest',left:a+d-t,i,r:0,k:i,key:'l'+i};a+=d;}}
@@ -109,7 +107,7 @@ function phase(at){
 function run(s){st=s;write(KEY,st);lastKey='';el=document.createElement('div');el.className='z-run';el.setAttribute('role','dialog');el.setAttribute('aria-modal','true');el.setAttribute('aria-label',st.title);document.body.appendChild(el);document.body.classList.add('m2-lock');el.addEventListener('click',click);awake();clearInterval(iv);iv=setInterval(tick,200);if(!track())sound();tick();}
 async function awake(){try{if(st&&!wake&&navigator.wakeLock){wake=await navigator.wakeLock.request('screen');wake.addEventListener('release',()=>wake=null);}}catch(e){}}
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&st)awake();});
-const img=e=>'<img src="'+mfitImg()+'hero/'+(e.fig||window.mfit3D?.find(e.name)||'stand')+'.webp?v=303" alt="" onerror="this.remove()">';
+const img=e=>'<img src="'+mfit3D.src(e.fig||mfit3D.find(e.name)||'stand',0)+'" alt="" onerror="this.remove()">';
 function draw(f){
  const G=st.t==='guide',RN=st.t==='lauf',e=st.ex[f.i],nx=st.ex[(f.i+1)%st.ex.length],am=st.t==='amrap',last=G||RN?f.i===st.ex.length-1:st.t==='zirkel'&&f.k>=st.ex.length*st.n-1,show=f.p==='rest'&&!RN?nx:e,sub=f.p==='ready'?'Mach dich bereit':RN?(e.k?'Runde '+e.k+' von '+st.rn:e.name):G?'Übung '+(f.i+1)+' von '+st.ex.length:am?'Runde '+(st.rounds+1):st.t==='zirkel'?'Runde '+(f.r+1)+' von '+st.n:'Minute '+(f.r+1)+' von '+st.n;
  el.dataset.p=f.p;

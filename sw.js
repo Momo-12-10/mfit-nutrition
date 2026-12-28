@@ -96,8 +96,8 @@ self.addEventListener('activate',event=>{
  caches.open(CACHE).then(async cache=>{for(const f of EXTRA){try{if(!await cache.match(f))await cache.add(f)}catch(e){}}});
 });
 const VERSION='303';
-/* the woman was chosen: her pictures and model for offline use as well */
-self.addEventListener('message',event=>{if(event.data?.type==='mfit-woman')event.waitUntil(caches.open(CACHE).then(async c=>{for(const f of ['./models/mfit-body-w.bin',...[...FILES,...EXTRA].filter(f=>/^\.\/img\/(ex|hero)\//.test(f)).map(f=>f.replace('./img/','./img/w/'))])try{if(!await c.match(f))await c.add(f)}catch(e){}}));});
+/* the woman was chosen: her model for offline use as well */
+self.addEventListener('message',event=>{if(event.data?.type==='mfit-woman')event.waitUntil(caches.open(CACHE).then(async c=>{for(const f of ['./models/mfit-body-w.bin'])try{if(!await c.match(f))await c.add(f)}catch(e){}}));});
 /* after a repaired start: put missing files back for offline use */
 self.addEventListener('message',event=>{if(event.data?.type==='mfit-fill')event.waitUntil(caches.open(CACHE).then(async c=>{for(const f of FILES)try{if(!await c.match(f))await c.add(new Request(f,{cache:'reload'}))}catch(e){}}));});
 /* a request that hangs or fails is sent once more */
