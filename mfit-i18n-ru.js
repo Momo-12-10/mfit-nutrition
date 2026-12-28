@@ -6610,5 +6610,21 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.ru={
 "Bei Produkten zählt die Angabe von der Packung, bei normalen Lebensmitteln ein Durchschnittswert. Salz beim Kochen und Nachsalzen fehlt. Deine echte Menge ist deshalb meist höher.":"Для продуктов в упаковке берётся значение с неё, для обычной еды — среднее. Соль при готовке и досаливании не учтена. Поэтому на самом деле обычно больше.",
 "Durchschnittswerte: Bundeslebensmittelschlüssel 4.0, Max Rubner-Institut 2025, CC BY 4.0, bearbeitet.":"Средние значения: Bundeslebensmittelschlüssel 4.0, Max Rubner-Institut 2025, CC BY 4.0, с изменениями.",
 "ca. {} g":"ок. {} г",
-"Trag dein Essen ein oder scanne ein Produkt. Dann siehst du, wie viel Salz drin war und woher es kommt.":"Запиши еду или отсканируй продукт. Тогда увидишь, сколько в ней было соли и откуда она."
+"Trag dein Essen ein oder scanne ein Produkt. Dann siehst du, wie viel Salz drin war und woher es kommt.":"Запиши еду или отсканируй продукт. Тогда увидишь, сколько в ней было соли и откуда она.",
+"Nimm dein gewohntes Gewicht und hör früher auf, solange noch ein paar Wiederholungen gehen.":"Бери привычный вес и заканчивай раньше, пока можешь сделать ещё несколько повторений.",
+"Läuft gerade. Am Montag geht es normal weiter.":"Идёт сейчас. С понедельника всё как обычно.",
+"Startet am Montag und dauert eine Woche.":"Начнётся в понедельник и продлится неделю.",
+"Eine Woche lang etwas weniger, damit sich dein Körper erholt.":"Неделя с меньшей нагрузкой, чтобы тело восстановилось.",
+"Gleiche Übungen, aber weniger Sätze. MFit kürzt sie für dich.":"Те же упражнения, но меньше подходов. MFit сократит их за тебя.",
+"Eine ganze Woche Pause brauchst du dafür nicht.":"Полностью отдыхать целую неделю для этого не нужно.",
+"Leichte Woche beenden":"Закончить лёгкую неделю",
+"Heute starten, bis Sonntag":"Начать сегодня, до воскресенья",
+"Am Montag starten, eine ganze Woche":"Начать в понедельник, на целую неделю",
+"Doch nicht am Montag":"Всё же не в понедельник",
+"Viele machen das alle 4 bis 6 Wochen oder wenn sie sich länger müde fühlen. Hast du Schmerzen, lass sie ärztlich anschauen.":"Многие делают так каждые 4–6 недель или когда давно чувствуют усталость. Если что-то болит, покажись врачу.",
+"Läuft bis Sonntag":"Идёт до воскресенья",
+"Startet am Montag":"Начнётся в понедельник",
+"Weniger Sätze, wenn du Erholung brauchst":"Меньше подходов, когда нужен отдых",
+"Gemerkt. Am Montag kürzt MFit deine Sätze.":"Запомнил. С понедельника MFit сократит твои подходы.",
+"Die leichte Woche ist abgesagt":"Лёгкая неделя отменена"
 };

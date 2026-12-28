@@ -496,3 +496,19 @@
 7022	Valores medios: Bundeslebensmittelschlüssel 4.0, Max Rubner-Institut 2025, CC BY 4.0, adaptado.
 7023	aprox. {} g
 7024	Registra tu comida o escanea un producto. Así verás cuánta sal tenía y de dónde viene.
+7025	Usa tu peso habitual y para antes, cuando aún podrías hacer algunas repeticiones más.
+7026	En marcha. El lunes sigues como siempre.
+7027	Empieza el lunes y dura una semana.
+7028	Una semana con algo menos para que tu cuerpo se recupere.
+7029	Los mismos ejercicios, pero menos series. MFit las reduce por ti.
+7030	No necesitas parar una semana entera.
+7031	Terminar la semana suave
+7032	Empezar hoy, hasta el domingo
+7033	Empezar el lunes, una semana entera
+7034	Mejor no el lunes
+7035	Mucha gente lo hace cada 4 a 6 semanas o cuando lleva tiempo cansada. Si tienes dolor, consúltalo con un médico.
+7036	Hasta el domingo
+7037	Empieza el lunes
+7038	Menos series cuando necesitas recuperarte
+7039	Anotado. El lunes MFit reducirá tus series.
+7040	La semana suave está cancelada

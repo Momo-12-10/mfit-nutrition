@@ -261,7 +261,7 @@ function setupPlan(){
  sw.innerHTML='<h1 class="m2-pagetitle">Plan</h1><div class="m2-segctl" role="group" aria-label="Aktiver Plan"><button type="button" data-plan="vier" aria-pressed="'+(a==='vier')+'">4-Tage-Plan</button><button type="button" data-plan="cali" aria-pressed="'+(a==='cali')+'">Calisthenics</button><button type="button" data-plan="own" aria-pressed="'+(a==='own')+'">Eigener</button></div>'+(a==='start'?window.mfitTidy.planCard():'');
  if(cal)cal.hidden=a!=='cali';
  let v4=$('m2Plan4');if(!v4){v4=document.createElement('div');v4.id='m2Plan4';sw.after(v4);}v4.hidden=a!=='vier';if(a==='vier')window.mfitPlan4?.render(v4);else v4.innerHTML='';
- window.mfitFlex?.paint();page.querySelectorAll('.mfit197-section').forEach(s=>s.classList.toggle('m2-off',a!=='own'&&!/Kalender/.test(s.querySelector('h3')?.textContent||'')));
+ window.mfitFlex?.paint();window.mfitBasics?.paintLight?.();page.querySelectorAll('.mfit197-section').forEach(s=>s.classList.toggle('m2-off',a!=='own'&&!/Kalender/.test(s.querySelector('h3')?.textContent||'')));
 }
 
 /* ---------- progress ---------- */

@@ -7021,3 +7021,19 @@
 7022	Averages: Bundeslebensmittelschlüssel 4.0, Max Rubner-Institut 2025, CC BY 4.0, adapted.
 7023	approx. {} g	ca. {} g
 7024	Log your food or scan a product. Then you will see how much salt was in it and where it comes from.
+7025	Use your usual weight and stop earlier, while you could still do a few more reps.
+7026	Running now. Back to normal on Monday.
+7027	Starts on Monday and lasts one week.
+7028	A little less for one week, so your body can recover.
+7029	Same exercises, fewer sets. MFit cuts them for you.
+7030	You do not need a full week off for this.
+7031	End easy week	Leichte Woche beenden
+7032	Start today, until Sunday	Heute starten, bis Sonntag
+7033	Start on Monday, a whole week
+7034	Not on Monday after all	Doch nicht am Montag
+7035	Many people do this every 4 to 6 weeks or when they have felt tired for a while. If you have pain, have a doctor look at it.
+7036	Runs until Sunday	Läuft bis Sonntag
+7037	Starts on Monday	Startet am Montag
+7038	Fewer sets when you need to recover
+7039	Noted. MFit will cut your sets from Monday.
+7040	The easy week is cancelled

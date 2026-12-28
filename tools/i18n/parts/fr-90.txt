@@ -496,3 +496,19 @@
 7022	Valeurs moyennes : Bundeslebensmittelschlüssel 4.0, Max Rubner-Institut 2025, CC BY 4.0, adapté.
 7023	env. {} g
 7024	Note ton repas ou scanne un produit. Tu verras combien de sel il contenait et d’où il vient.
+7025	Prends ta charge habituelle et arrête-toi plus tôt, quand il te reste encore quelques répétitions.
+7026	En cours. Lundi, tu reprends normalement.
+7027	Commence lundi et dure une semaine.
+7028	Un peu moins pendant une semaine, pour que ton corps récupère.
+7029	Mêmes exercices, mais moins de séries. MFit les réduit pour toi.
+7030	Tu n’as pas besoin d’arrêter une semaine entière.
+7031	Terminer la semaine légère
+7032	Commencer aujourd’hui, jusqu’à dimanche
+7033	Commencer lundi, une semaine entière
+7034	Finalement pas lundi
+7035	Beaucoup le font toutes les 4 à 6 semaines ou quand la fatigue dure. Si tu as mal, consulte un médecin.
+7036	Jusqu’à dimanche
+7037	Commence lundi
+7038	Moins de séries quand tu dois récupérer
+7039	C’est noté. Lundi, MFit réduira tes séries.
+7040	La semaine légère est annulée

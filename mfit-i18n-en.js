@@ -6613,5 +6613,21 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.en={
 "Bei Produkten zählt die Angabe von der Packung, bei normalen Lebensmitteln ein Durchschnittswert. Salz beim Kochen und Nachsalzen fehlt. Deine echte Menge ist deshalb meist höher.":"Products count with the value on the pack, ordinary foods with an average. Salt added in cooking or at the table is missing. So your real amount is usually higher.",
 "Durchschnittswerte: Bundeslebensmittelschlüssel 4.0, Max Rubner-Institut 2025, CC BY 4.0, bearbeitet.":"Averages: Bundeslebensmittelschlüssel 4.0, Max Rubner-Institut 2025, CC BY 4.0, adapted.",
 "ca. {} g":"approx. {} g",
-"Trag dein Essen ein oder scanne ein Produkt. Dann siehst du, wie viel Salz drin war und woher es kommt.":"Log your food or scan a product. Then you will see how much salt was in it and where it comes from."
+"Trag dein Essen ein oder scanne ein Produkt. Dann siehst du, wie viel Salz drin war und woher es kommt.":"Log your food or scan a product. Then you will see how much salt was in it and where it comes from.",
+"Nimm dein gewohntes Gewicht und hör früher auf, solange noch ein paar Wiederholungen gehen.":"Use your usual weight and stop earlier, while you could still do a few more reps.",
+"Läuft gerade. Am Montag geht es normal weiter.":"Running now. Back to normal on Monday.",
+"Startet am Montag und dauert eine Woche.":"Starts on Monday and lasts one week.",
+"Eine Woche lang etwas weniger, damit sich dein Körper erholt.":"A little less for one week, so your body can recover.",
+"Gleiche Übungen, aber weniger Sätze. MFit kürzt sie für dich.":"Same exercises, fewer sets. MFit cuts them for you.",
+"Eine ganze Woche Pause brauchst du dafür nicht.":"You do not need a full week off for this.",
+"Leichte Woche beenden":"End easy week",
+"Heute starten, bis Sonntag":"Start today, until Sunday",
+"Am Montag starten, eine ganze Woche":"Start on Monday, a whole week",
+"Doch nicht am Montag":"Not on Monday after all",
+"Viele machen das alle 4 bis 6 Wochen oder wenn sie sich länger müde fühlen. Hast du Schmerzen, lass sie ärztlich anschauen.":"Many people do this every 4 to 6 weeks or when they have felt tired for a while. If you have pain, have a doctor look at it.",
+"Läuft bis Sonntag":"Runs until Sunday",
+"Startet am Montag":"Starts on Monday",
+"Weniger Sätze, wenn du Erholung brauchst":"Fewer sets when you need to recover",
+"Gemerkt. Am Montag kürzt MFit deine Sätze.":"Noted. MFit will cut your sets from Monday.",
+"Die leichte Woche ist abgesagt":"The easy week is cancelled"
 };

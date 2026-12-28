@@ -496,3 +496,19 @@
 7022	Ortalama değerler: Bundeslebensmittelschlüssel 4.0, Max Rubner-Institut 2025, CC BY 4.0, uyarlanmıştır.
 7023	yakl. {} g
 7024	Yemeğini kaydet veya bir ürün tara. O zaman ne kadar tuz olduğunu ve nereden geldiğini görürsün.
+7025	Her zamanki ağırlığını kullan ve birkaç tekrar daha yapabilecekken bırak.
+7026	Şu an sürüyor. Pazartesi normal devam.
+7027	Pazartesi başlar ve bir hafta sürer.
+7028	Vücudun toparlansın diye bir hafta boyunca biraz daha az.
+7029	Aynı egzersizler, daha az set. MFit senin için azaltır.
+7030	Bunun için bütün hafta ara vermen gerekmez.
+7031	Hafif haftayı bitir
+7032	Bugün başla, pazara kadar
+7033	Pazartesi başla, tam bir hafta
+7034	Pazartesi başlamasın
+7035	Birçok kişi bunu 4 ila 6 haftada bir ya da uzun süre yorgun hissettiğinde yapar. Ağrın varsa bir doktora göster.
+7036	Pazara kadar sürer
+7037	Pazartesi başlar
+7038	Toparlanman gerektiğinde daha az set
+7039	Kaydedildi. Pazartesi MFit setlerini azaltacak.
+7040	Hafif hafta iptal edildi
