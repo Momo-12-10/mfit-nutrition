@@ -57,7 +57,7 @@ function lightCard(){
  if(lightOn())return '<section class="m2-block-card lw-card on"><i aria-hidden="true">'+mfitSym('🌿')+'</i><span><b>Leichte Woche</b><small>Weniger Sätze, gleiche Übungen. Am Montag geht es normal weiter.</small></span><button type="button" class="m2-link" data-bs="lightoff">Beenden</button></section>';
  const n=need();return n?'<section class="m2-block-card lw-card"><i aria-hidden="true">'+mfitSym('🌿')+'</i><span><b>Zeit für eine leichte Woche?</b><small>'+n+'</small></span><div><button type="button" data-bs="light">Ja, gern</button><button type="button" class="secondary" data-bs="lightno">Nicht jetzt</button></div></section>':'';
 }
-const lighten=ex=>lightOn()||window.mfitKeep?.backOn()?ex.map(e=>({...e,sets:Math.max(1,Math.ceil((Number(e.sets)||3)*.6))})):ex;
+const lighten=ex=>lightOn()||window.mfitKeep?.backOn()?ex.map(e=>({...e,sets:Math.max(1,Math.round((Number(e.sets)||3)*.6))})):ex;
 
 /* ---------- cycle diary: own notes, no forecast for contraception ---------- */
 const SIGN=['Leicht','Mittel','Stark','Krämpfe','Müde','Kopfweh','Gereizt','Viel Energie'],DAY=/^\d{4}-\d{2}-\d{2}$/;
