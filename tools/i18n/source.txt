@@ -7000,3 +7000,15 @@
 7001	Nothing is shared anymore	Es wird nichts mehr geteilt
 7002	Is this really your friend?
 7003	dry	trocken
+7004	Salt	Salz
+7005	Salt (g)	Salz (g)
+7006	Today, and where it comes from
+7007	Salt today	Salz heute
+7008	6 g at most is recommended
+7009	Today was more than recommended. A single day does no harm, what matters is how you usually eat.
+7010	Scan a product or enter the value from the pack. Then you will see here how much salt was in it.
+7011	Where it comes from	Daher kommt es
+7012	MFit only knows the value of products that state it. Salt added while cooking or at the table is missing. So your real amount is usually higher.
+7013	There is often a lot of salt in bread, sausage, cheese and ready meals.
+7014	Guiding value of the German Nutrition Society (DGE). If you have high blood pressure or a heart or kidney disease, ask your doctor.
+7015	If the pack gives no value for fibre or salt, leave the field empty.

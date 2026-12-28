@@ -475,3 +475,15 @@
 7001	Plus rien n’est partagé
 7002	C’est vraiment ton ami ?
 7003	à sec
+7004	Sel
+7005	Sel (g)
+7006	Aujourd’hui et d’où il vient
+7007	Sel aujourd’hui
+7008	6 g maximum recommandés
+7009	Aujourd’hui, c’était plus que recommandé. Un seul jour n’est pas grave, ce qui compte, c’est comment tu manges d’habitude.
+7010	Scanne un produit ou note la valeur du paquet. Tu verras alors ici combien de sel il contenait.
+7011	D’où il vient
+7012	MFit ne connaît la valeur que des produits qui l’indiquent. Le sel ajouté à la cuisson ou à table manque. Ta quantité réelle est donc souvent plus élevée.
+7013	Le pain, la charcuterie, le fromage et les plats préparés contiennent souvent beaucoup de sel.
+7014	Valeur indicative de la Société allemande de nutrition (DGE). Si tu as de la tension ou une maladie du cœur ou des reins, demande à ton médecin.
+7015	Si le paquet n’indique pas les fibres ou le sel, laisse le champ vide.
