@@ -14,6 +14,9 @@ function rpc(fn,o){
  if(fn==='mfit_box_get')return [...B.values()].filter(x=>x.c===o.p_code&&x.to===o.p_member).map(({from,kind,body})=>({from,kind,body}));
  const b=[k,o.p_to,o.p_kind].join();if(o.p_body===null)B.delete(b);else{if(!M.has(o.p_code+o.p_to))throw Error('mfit_gone');B.set(b,{c:o.p_code,from:o.p_member,to:o.p_to,kind:o.p_kind,body:o.p_body});}return true;
 }
+/* open a letter from Ben to Anna with somebody's private key: the text, or null */
+const SU=globalThis.crypto.subtle,un=x=>Buffer.from(x,'base64url');
+async function opens(body,own,theirs){const A={name:'ECDH',namedCurve:'P-256'},p=body.split('.'),k=await SU.importKey('jwk',own.k,A,false,['deriveBits']),t=await SU.importKey('raw',un(theirs),A,false,[]),h=await SU.importKey('raw',await SU.deriveBits({name:'ECDH',public:t},k,256),'HKDF',false,['deriveKey']),key=await SU.deriveKey({name:'HKDF',hash:'SHA-256',salt:new Uint8Array(16),info:new TextEncoder().encode('mfit-trainer-1|benbenbe|annaanna')},h,{name:'AES-GCM',length:256},false,['decrypt']);try{return new TextDecoder().decode(await SU.decrypt({name:'AES-GCM',iv:un(p[1])},key,un(p[2])));}catch(e){return null}}
 /* an old server without the lock: the friend's phone has to notice it alone */
 const free=k=>PG?sql('delete from public.mfit_circle_gone'):GONE.clear();
 (async()=>{await new Promise(r=>srv.listen(0,r));const b=await chromium.launch({executablePath:process.env.CHROME_PATH||undefined}),errors=[],url='http://127.0.0.1:'+srv.address().port+'/',C='ABCDEFGHJKLMNPQR',sec=c=>c.repeat(40);
@@ -39,7 +42,11 @@ await sync(N);await friends(N);assert.equal(await N.locator('[data-tn=who]').cou
 /* switching to another group and back keeps the seat as well */
 await A.evaluate(()=>mfitCircle.receive('#g=ZZZZYYYYXXXXWWWW'));await A.click('#m2Sheet [data-ok]');await A.waitForFunction(()=>JSON.parse(localStorage.mfit_circle_v259).code[0]==='Z'&&mfitCircle.state()==='live');await A.evaluate(c=>mfitCircle.receive('#g='+c),C);await A.click('#m2Sheet [data-ok]');await A.waitForFunction(c=>{const s=JSON.parse(localStorage.mfit_circle_v259);return s.code===c&&s.ok},C);assert.equal((await store(A,'mfit_circle_v259')).secret,sec('a'));
 /* a stranger already sits in her seat (freed before the lock existed): Ben's phone sends nothing and asks */
-await A.evaluate(()=>mfitCircle.leave());free();assert.equal(await sync(X),'live');put.length=0;await train(N,2);await sync(N);await sync(N);assert.equal(put.length,0,'nothing goes to the stranger');
+await A.evaluate(()=>mfitCircle.leave());free();assert.equal(await sync(X),'live');
+/* until Ben's phone has asked the server it cannot know. A letter sent in that moment is locked for the real Anna, the stranger cannot open it */
+put.length=0;await train(N,2);await N.evaluate(()=>mfitTrainer.share());assert.ok(put.length>=1);const pubN=await N.evaluate(()=>mfitTrainer.key());for(const o of put){assert.ok(await opens(o.p_body,await store(A,'mfit_trainer_key_v270'),pubN),'the real friend could');assert.equal(await opens(o.p_body,await store(X,'mfit_trainer_key_v270'),pubN),null,'the stranger cannot');}
+/* from then on nothing leaves the phone, not even locked */
+await sync(N);await N.waitForFunction(()=>{const f=JSON.parse(localStorage.mfit_circle_v259).fr.annaanna,k=JSON.parse(localStorage.mfit_trainer_v270).key.annaanna;return f&&k&&f.e!==k});put.length=0;await train(N,22);await N.evaluate(()=>mfitTrainer.share());await sync(N);assert.equal(put.length,0,'nothing goes to the stranger');
 /* and a plan of the stranger does not arrive */
 await sync(X);await X.evaluate(async P=>{mfitTrainer.build('benbenbe',P);const q=s=>document.querySelector('#m2Sheet '+s);q('[data-next]').click();q('[data-send]').click();await new Promise(r=>setTimeout(r,2000));},{...PLAN,n:'Falscher Plan'});assert.equal(put.length,1);await sync(N);assert.equal((await store(N,'mfit_trainer_v270')).in.annaanna.p.n,'Testplan');put.length=0;
 await friends(N);await N.waitForSelector('[data-tn=who]');if(SHOT)await N.screenshot({path:SHOT+'/s-karte.png'});await N.click('[data-tn=who]');assert.match(await N.textContent('#m2Sheet'),/Ist das wirklich Anna\?/);if(SHOT)await N.screenshot({path:SHOT+'/s-frage.png'});
