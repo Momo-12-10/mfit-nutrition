@@ -1,4 +1,4 @@
--- MFit, NOT APPLIED YET. Only after the owner said yes and after the app version that keeps old group secrets is online.
+-- MFit: applied on 2026-12-28 by the owner in the Supabase SQL editor (checked afterwards).
 -- A seat in a friends group that became free (left, or 60 days without opening) can only be taken again with its old secret.
 -- Kept for 12 months: group code, member number, hash of the secret. No name, no trainings.
 create table if not exists public.mfit_circle_gone (
