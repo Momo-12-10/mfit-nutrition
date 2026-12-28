@@ -7016,3 +7016,7 @@
 7017	Scan a product to see how much salt you had today and where it comes from.
 7018	Shopping list adds up	Einkaufsliste zählt zusammen
 7019	The same ingredients from your weekly plan now show one total.
+7020	Log your food or scan a product. Then you will see here how much salt was in it.
+7021	Products count with the value on the pack, ordinary foods with an average. Salt added in cooking or at the table is missing. So your real amount is usually higher.
+7022	Averages: Bundeslebensmittelschlüssel 4.0, Max Rubner-Institut 2025, CC BY 4.0, adapted.
+7023	approx. {} g	ca. {} g

@@ -491,3 +491,7 @@
 7017	Bir ürün tara, bugün ne kadar tuz olduğunu ve nereden geldiğini gör.
 7018	Alışveriş listesi topluyor
 7019	Haftalık planındaki aynı malzemeler artık tek toplamla görünüyor.
+7020	Yediğini kaydet veya bir ürünü tara. O zaman burada ne kadar tuz içerdiğini görürsün.
+7021	Paketli ürünlerde ambalajdaki değer, normal yiyeceklerde ortalama değer sayılır. Pişirirken ve sofrada eklenen tuz eksiktir. Bu yüzden gerçek miktarın genelde daha yüksektir.
+7022	Ortalama değerler: Bundeslebensmittelschlüssel 4.0, Max Rubner-Institut 2025, CC BY 4.0, uyarlanmıştır.
+7023	yakl. {} g

@@ -6605,5 +6605,9 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.ru={
 "Salz im Blick":"Соль под контролем",
 "Scanne ein Produkt, dann siehst du, wie viel Salz heute drin war und woher es kommt.":"Отсканируй продукт и увидишь, сколько соли было сегодня и откуда она.",
 "Einkaufsliste zählt zusammen":"Список покупок считает сам",
-"Gleiche Zutaten aus deinem Wochenplan stehen jetzt mit einer Summe da.":"Одинаковые продукты из недельного плана теперь указаны одной суммой."
+"Gleiche Zutaten aus deinem Wochenplan stehen jetzt mit einer Summe da.":"Одинаковые продукты из недельного плана теперь указаны одной суммой.",
+"Trag dein Essen ein oder scanne ein Produkt. Dann siehst du hier, wie viel Salz drin war.":"Запиши еду или отсканируй продукт. Тогда ты увидишь здесь, сколько в ней было соли.",
+"Bei Produkten zählt die Angabe von der Packung, bei normalen Lebensmitteln ein Durchschnittswert. Salz beim Kochen und Nachsalzen fehlt. Deine echte Menge ist deshalb meist höher.":"Для продуктов в упаковке берётся значение с неё, для обычной еды — среднее. Соль при готовке и досаливании не учтена. Поэтому на самом деле обычно больше.",
+"Durchschnittswerte: Bundeslebensmittelschlüssel 4.0, Max Rubner-Institut 2025, CC BY 4.0, bearbeitet.":"Средние значения: Bundeslebensmittelschlüssel 4.0, Max Rubner-Institut 2025, CC BY 4.0, с изменениями.",
+"ca. {} g":"ок. {} г"
 };

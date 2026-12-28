@@ -1,4 +1,4 @@
-// salt: kept from scan and own products, 0 is a value, missing is "keine Angabe" and never 0, amount changes scale it, all languages, 320 px
+// salt: kept from scan and own products, average for plain foods, 0 is a value, missing is "keine Angabe" and never 0, amount changes scale it, all languages, 320 px
 const assert=require('assert');const J=(r,x)=>r.fulfill({status:200,headers:{'access-control-allow-origin':'*'},contentType:'application/json',body:JSON.stringify(x)});
 const net=r=>{const u=r.request().url(),n={'energy-kcal_100g':250,proteins_100g:9,carbohydrates_100g:45,fat_100g:3,sugars_100g:3,fiber_100g:4};if(!u.includes('openfoodfacts'))return r.abort();
  if(u.includes('4006381333931'))return J(r,{status:1,product:{product_name_de:'Testbrot',brands:'A',nutriments:{...n,salt_100g:1.2}}});
@@ -9,7 +9,7 @@ require('./lib/phone.js')('salt',async({phone,P,fit,shot})=>{
 let p=await phone('de',390,{mfit_profile:P(25)},net);const last=()=>p.evaluate(()=>data.at(-1)),text=()=>p.innerText('#m2Sheet');
 const scan=async(c,a)=>{await p.evaluate(c=>{mfitUI.closeSheet();mfitScan.look(c,'Snack')},c);await p.waitForSelector('#fAmount');await p.fill('#fAmount',String(a));};
 /* nothing yet */
-await p.evaluate(()=>mfitSalt.open());assert.match(await text(),/keine Angabe[\s\S]*höchstens 6 g[\s\S]*Scanne ein Produkt/);
+await p.evaluate(()=>mfitSalt.open());assert.match(await text(),/keine Angabe[\s\S]*höchstens 6 g[\s\S]*Trag dein Essen ein oder scanne/);
 await scan('4006381333931',150);assert.match(await p.innerText('.f-nutri'),/1,8 g\s*Salz/);await shot(p,'salt-amount');await fit(p,'#m2Sheet .f-nutri','amount');await p.click('#m2Sheet [data-ok]');assert.equal((await last()).salt,1.8);
 await scan('5901234123457',50);await p.click('#m2Sheet [data-ok]');assert.equal((await last()).salt,1);/* sodium x 2.5 */
 await scan('4311501490037',100);assert.match(await p.innerText('.f-nutri'),/0 g\s*Salz/);await p.click('#m2Sheet [data-ok]');assert.equal((await last()).salt,0);
@@ -17,7 +17,7 @@ await scan('4000417025005',100);assert.match(await p.innerText('.f-nutri'),/kein
 await p.evaluate(()=>mfitSalt.open());let t=await text();assert.match(t,/≥ 2,8 g/);assert.match(t,/Daher kommt es\s*Testbrot\s*1,8 g\s*Testkäse\s*1 g\s*Keine Angabe\s*Testohne/);assert.ok(!/Testnull/.test(t));await shot(p,'salt');
 /* changing the amount changes the salt; a normal food without a value shows no salt field */
 await p.evaluate(()=>{mfitUI.closeSheet();mfitFood.editAt(data.findIndex(e=>e.name==='Testbrot'))});await p.fill('#fAmount','300');await p.click('#m2Sheet [data-ok]');assert.equal(await p.evaluate(()=>data.find(e=>e.name==='Testbrot').salt),3.6);
-await p.evaluate(()=>mfitFood.show(mfitFoods.list.find(f=>f.name==='Banane')));assert.ok(!/Salz/.test(await p.innerText('.f-nutri')));
+await p.evaluate(()=>mfitVita.load());await p.evaluate(()=>mfitFood.show(mfitFoods.list.find(f=>f.name==='Pistazien')));assert.ok(!/Salz/.test(await p.innerText('.f-nutri')));
 /* above the guiding value, calmly */
 await p.evaluate(()=>{mfitUI.closeSheet();mfitFood.editAt(data.findIndex(e=>e.name==='Testbrot'))});await p.fill('#fAmount','600');await p.click('#m2Sheet [data-ok]');await p.evaluate(()=>mfitSalt.open());assert.match(await text(),/mehr als empfohlen/);
 /* own product: field empty = no value, 0 = no salt; kept after a restart; nonsense is refused */
@@ -26,7 +26,18 @@ await p.reload();await p.waitForFunction(()=>window.mfitSalt&&window.mfitStarted
 await p.evaluate(()=>mfitScan.create(mfitScan.own().find(x=>x.name==='Meine Suppe')));assert.equal(await p.inputValue('#op_salt'),'0,9');await p.fill('#op_salt','');await p.click('#m2Sheet [data-ok]');await p.waitForSelector('#fAmount');assert.equal(await p.evaluate(()=>'salt' in mfitScan.own().find(x=>x.name==='Meine Suppe')),false);
 /* found from "Was fehlt mir?" */
 await p.evaluate(()=>mfitNutri.open());await p.click('[data-salt]');await p.waitForSelector('.sa');await p.context().close();
+/* plain foods: average from the table, shown but not stored, never for brands, other values, recipes or uncertain foods */
+p=await phone('de',390,{mfit_profile:P(25)},net);
+await p.evaluate(()=>mfitFood.show(mfitFoods.list.find(f=>f.name==='Gouda')));await p.waitForFunction(()=>/Salz/.test(document.querySelector('.f-nutri')?.innerText||''));await p.fill('#fAmount','50');assert.match(await p.innerText('.f-nutri'),/1,1 g\s*Salz/);await shot(p,'salt-gouda');await fit(p,'#m2Sheet .f-nutri','gouda');await p.click('#m2Sheet [data-ok]');assert.equal('salt' in await last(),false);
+await p.evaluate(()=>mfitFood.log([[mfitFoods.list.find(f=>f.name==='Semmel'),100]],'Snack'));await p.evaluate(()=>mfitSalt.open());await p.waitForFunction(()=>/ca\. 2,9 g/.test(document.querySelector('.sa')?.innerText||''));t=await text();assert.match(t,/Daher kommt es\s*Semmel\s*1,8 g\s*Gouda\s*1,1 g/);assert.ok(!/keine Angabe|≥/.test(t));assert.match(t,/Max Rubner-Institut 2025, CC BY 4.0/);await shot(p,'salt-avg');
+await p.evaluate(()=>{mfitFood.log([[mfitFoods.list.find(f=>f.name==='Pistazien'),30]],'Snack');mfitSalt.open()});t=await text();assert.match(t,/≥ 2,9 g/);assert.match(t,/Keine Angabe\s*Pistazien/);
+const X=await p.evaluate(()=>{const g=mfitFoods.list.find(f=>f.name==='Gouda'),e=(o={})=>mfitVita.salt({name:'Gouda',unit:'g',amount:100,kcal:g.kcal,...o});return {plain:e(),two:e({amount:200,kcal:g.kcal*2}),brand:e({brand:'X'}),code:e({code:'1'}),own:e({kcal:50}),piece:e({unit:'Stück'}),pack:mfitSalt.result([{name:'Gouda',unit:'g',amount:100,kcal:g.kcal,salt:1}]).sum,recipe:Object.keys(mfitRecipes.data).filter(n=>mfitVita.salt({name:n,unit:'Portion',amount:1,kcal:500})!==null),zero:mfitVita.salt({name:'Apfel',unit:'g',amount:100,kcal:mfitFoods.list.find(f=>f.name==='Apfel').kcal}),
+ none:['Pistazien','Pinienkerne','Passierte Tomaten','Wurstsemmel','Cevapcici','Mineralwasser','Bagel'].filter(n=>{const f=mfitFoods.list.find(f=>f.name===n);return !f||mfitVita.salt({name:n,unit:f.unit,amount:100,kcal:f.kcal})!==null}),
+ all:mfitFoods.list.map(f=>[f.name,mfitVita.salt({name:f.name,unit:f.unit,amount:100,kcal:f.kcal})]).filter(x=>x[1]!==null)}});
+assert.deepEqual([X.plain,X.two,X.brand,X.code,X.own,X.piece,X.pack,X.zero],[2.17,4.34,null,null,null,null,1,0]);assert.deepEqual(X.recipe,[]);assert.deepEqual(X.none,[]);assert.ok(X.all.length>500&&X.all.every(x=>x[1]>=0&&x[1]<16),String(X.all.length));await p.context().close();
+/* file not reachable: pack values still there, no error */
+p=await phone('de',390,{mfit_profile:P(25)},net);await p.route('**/data/naehrstoffe.txt*',r=>r.abort());await p.evaluate(()=>{mfitFood.log([[mfitFoods.list.find(f=>f.name==='Gouda'),100],[{name:'Y',unit:'g',kcal:100,brand:'M',salt:1},100]],'Snack');mfitSalt.open()});t=await text();assert.match(t,/≥ 1 g[\s\S]*Keine Angabe\s*Gouda/);await p.context().close();
 /* under 15: no amount for adults */
 p=await phone('de',390,{mfit_profile:P(13)});await p.evaluate(()=>mfitSalt.open());assert.ok(!/6 g/.test(await text()));await p.context().close();
-for(const l of ['en','ru','es','fr','tr'])for(const w of [320]){p=await phone(l,w,{mfit_profile:P(25),mfit_large_text:'1'},net);await scan('4006381333931',600);await fit(p,'#m2Sheet','amount '+l);await p.click('#m2Sheet [data-ok]');await scan('4000417025005',100);await p.click('#m2Sheet [data-ok]');await p.evaluate(()=>mfitSalt.open());await p.waitForTimeout(400);const s=await fit(p,'#m2Sheet','salt '+l);assert.ok(!/Salz|Heute|Gut zu|Richtwert|Angabe|empfohlen|Daher/.test(s),l+' '+s);await shot(p,'salt-'+l);await p.evaluate(()=>mfitScan.create({}));await p.waitForTimeout(300);assert.ok(!/Salz|Steht/.test(await text()),l);await p.context().close();}
+for(const l of ['en','ru','es','fr','tr'])for(const w of [320]){p=await phone(l,w,{mfit_profile:P(25),mfit_large_text:'1'},net);await scan('4006381333931',600);await fit(p,'#m2Sheet','amount '+l);await p.click('#m2Sheet [data-ok]');await scan('4000417025005',100);await p.click('#m2Sheet [data-ok]');await p.evaluate(()=>{mfitFood.log([[mfitFoods.list.find(f=>f.name==='Gouda'),50]],'Snack');mfitSalt.open()});await p.waitForTimeout(400);assert.equal(await p.evaluate(()=>mfitSalt.result().avg),1);const s=await fit(p,'#m2Sheet','salt '+l);assert.ok(!/Salz|Heute|Gut zu|Richtwert|Angabe|empfohlen|Daher/.test(s),l+' '+s);await shot(p,'salt-'+l);await p.evaluate(()=>{data.splice(0,data.length,...data.filter(e=>e.name==='Gouda'));mfitSalt.open()});await p.waitForTimeout(300);assert.match(await text(),{en:/approx\. 1\.1 g/,ru:/ок\. 1,1 г/,es:/aprox\. 1,1 g/,fr:/env\. 1,1 g/,tr:/yakl\. 1,1 g/}[l]);await p.evaluate(()=>mfitScan.create({}));await p.waitForTimeout(300);assert.ok(!/Salz|Steht/.test(await text()),l);await p.context().close();}
 });
