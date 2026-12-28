@@ -617,3 +617,21 @@
 7143	Tu grandis encore, les chiffres sont donc très approximatifs. Fie-toi plutôt à ta facilité à parler.
 7144	Les chiffres se trompent souvent de 10 battements. Si tu ressens autre chose, fie-toi à tes sensations.
 7145	En cas de douleur à la poitrine, de vertige ou de fort essoufflement, arrête-toi tout de suite et demande de l’aide.
+7146	Monter, tenir, descendre
+7147	En montant, le muscle se raccourcit. En descendant, il continue de travailler tout en s’allongeant. Ne laisse donc pas tomber la charge, ramène-la lentement.
+7148	Comment les muscles grossissent
+7149	Environ 10 séries par muscle et par semaine sont un bon repère. Répartis-les sur au moins deux jours.
+7150	Comment devenir plus fort
+7151	Charge lourde, environ 80 % de ton maximum, 2 à 3 séries par exercice et de longs repos. Commence seulement quand la technique est maîtrisée.
+7152	Dois-je aller jusqu’à la limite ?
+7153	Non. Arrête-toi quand une ou deux répétitions propres sont encore possibles.
+7154	Quand ajouter du poids ?
+7155	Seulement quand la charge actuelle te semble sûre dans toutes les séries.
+7156	Par quoi commencer ?
+7157	Ce qui demande de la concentration : technique et équilibre. Si la force compte pour toi, travaille-la avant l’endurance.
+7158	Biceps et triceps
+7159	Le biceps plie le bras, le triceps le tend. Pendant que l’un se repose, l’autre peut travailler.
+7160	Deux muscles du mollet
+7161	Celui du dessus passe par le genou et la cheville, le profond seulement par la cheville. C’est pourquoi les mollets assis et debout ne donnent pas la même sensation.
+7162	Ils tournent le buste et l’inclinent sur le côté. Le muscle transverse, dessous, maintient comme une ceinture.
+7163	Quel muscle fait le mouvement inverse ?

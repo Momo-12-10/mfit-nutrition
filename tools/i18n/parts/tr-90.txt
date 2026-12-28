@@ -617,3 +617,21 @@
 7143	Hâlâ büyüyorsun, bu yüzden sayılar özellikle yaklaşık. Ne kadar rahat konuşabildiğine göre karar ver.
 7144	Sayılar sıklıkla 10 atım şaşar. Farklı hissediyorsan hissettiğin geçerlidir.
 7145	Göğüs ağrısı, baş dönmesi ya da şiddetli nefes darlığı olursa hemen dur ve yardım iste.
+7146	Kaldır, tut, indir
+7147	Kaldırırken kas kısalır. İndirirken uzarken çalışmaya devam eder. Bu yüzden ağırlığı bırakma, yavaşça geri getir.
+7148	Kaslar nasıl büyür
+7149	Kas başına haftada yaklaşık 10 set iyi bir ölçüdür. Bunları en az iki güne yay.
+7150	Nasıl güçlenirsin
+7151	Ağır kilo, maksimumunun yaklaşık %80’i, egzersiz başına 2 ila 3 set ve uzun dinlenme. Buna ancak tekniğin oturunca başla.
+7152	Sınıra kadar gitmem gerekir mi?
+7153	Hayır. Bir iki temiz tekrar daha yapabilecekken bırak.
+7154	Ne zaman daha çok ağırlık?
+7155	Ancak şimdiki ağırlık bütün setlerde güvenli hissettirdiğinde.
+7156	Önce ne gelir?
+7157	Dikkat isteyenler, yani teknik ve denge. Kuvvet senin için önemliyse onu dayanıklılıktan önce çalış.
+7158	Biseps ve triseps
+7159	Biseps kolu büker, triseps düzeltir. Biri dinlenirken diğeri çalışabilir.
+7160	İki baldır kası
+7161	Üstteki diz ve ayak bileğinden geçer, derindeki yalnızca ayak bileğinden. Bu yüzden baldır kaldırma otururken ayaktakinden farklı hissettirir.
+7162	Gövdeyi döndürür ve yana eğer. Altlarındaki enine karın kası bir kemer gibi tutar.
+7163	Hangi kas tersini yapar?

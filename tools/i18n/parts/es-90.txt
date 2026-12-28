@@ -617,3 +617,21 @@
 7143	Aún estás creciendo, así que los números son muy aproximados. Guíate mejor por lo bien que puedes hablar.
 7144	Los números suelen fallar en unos 10 latidos. Si lo notas distinto, cuenta lo que sientes.
 7145	Si notas dolor en el pecho, mareo o mucha falta de aire, para de inmediato y pide ayuda.
+7146	Subir, aguantar, bajar
+7147	Al subir, el músculo se acorta. Al bajar sigue trabajando mientras se alarga. Así que no dejes caer el peso, llévalo de vuelta despacio.
+7148	Así crecen los músculos
+7149	Unas 10 series por músculo y semana son una buena guía. Repártelas en al menos dos días.
+7150	Así ganas fuerza
+7151	Peso alto, cerca del 80 % de tu máximo, 2 a 3 series por ejercicio y descansos largos. Empieza así solo cuando domines la técnica.
+7152	¿Tengo que llegar al límite?
+7153	No. Para cuando aún te salgan una o dos repeticiones limpias.
+7154	¿Cuándo más peso?
+7155	Solo cuando el peso actual se sienta seguro en todas las series.
+7156	¿Qué va primero?
+7157	Lo que pide concentración: técnica y equilibrio. Si te importa la fuerza, entrénala antes que la resistencia.
+7158	Bíceps y tríceps
+7159	El bíceps dobla el brazo y el tríceps lo estira. Mientras uno descansa, el otro puede trabajar.
+7160	Dos músculos de la pantorrilla
+7161	El superior cruza la rodilla y el tobillo, el profundo solo el tobillo. Por eso la elevación de gemelos se siente distinta sentado que de pie.
+7162	Giran el tronco y lo inclinan hacia el lado. El músculo transverso de debajo sujeta como un cinturón.
+7163	¿Qué músculo hace lo contrario?

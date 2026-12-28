@@ -7142,3 +7142,21 @@
 7143	You are still growing, so the numbers are especially rough. Go by how well you can talk instead.
 7144	The numbers are often off by 10 beats. If it feels different, trust how you feel.
 7145	If you get chest pain, dizziness or severe shortness of breath, stop at once and get help.
+7146	Lift, hold, lower	Heben, halten, senken
+7147	When you lift, the muscle gets shorter. When you lower, it keeps working while it gets longer. So do not drop the weight, bring it back slowly.
+7148	How muscles grow	So wachsen Muskeln
+7149	About 10 sets per muscle and week is a good guide. Spread them over at least two days.
+7150	How you get stronger	So wirst du stärker
+7151	Heavy weight, about 80% of your maximum, 2 to 3 sets per exercise and long rests. Only start this once your technique is solid.
+7152	Do I have to go to the limit?
+7153	No. Stop while one or two clean reps are still possible.
+7154	When to add weight?	Wann mehr Gewicht?
+7155	Only when your current weight feels safe in every set.
+7156	What comes first?	Was kommt zuerst?
+7157	Whatever needs focus, so technique and balance. If strength matters to you, train it before endurance.
+7158	Biceps and triceps	Bizeps und Trizeps
+7159	The biceps bends the arm, the triceps straightens it. While one rests, the other can work.
+7160	Two calf muscles	Zwei Wadenmuskeln
+7161	The upper one crosses the knee and the ankle, the deep one only the ankle. That is why calf raises feel different sitting than standing.
+7162	They turn your trunk and bend it to the side. The transverse muscle underneath holds like a belt.
+7163	Which muscle does the opposite?
