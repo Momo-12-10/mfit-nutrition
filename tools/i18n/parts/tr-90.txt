@@ -475,3 +475,15 @@
 7001	Artık hiçbir şey paylaşılmıyor
 7002	Bu gerçekten arkadaşın mı?
 7003	kuru
+7004	Tuz
+7005	Tuz (g)
+7006	Bugün ve nereden geldiği
+7007	Bugünkü tuz
+7008	en fazla 6 g önerilir
+7009	Bugün önerilenden fazlaydı. Tek bir gün sorun değil, önemli olan genelde nasıl yediğin.
+7010	Bir ürün tara veya paketteki değeri gir. O zaman içinde ne kadar tuz olduğunu burada görürsün.
+7011	Nereden geliyor
+7012	MFit değeri yalnızca belirtilen ürünlerde bilir. Pişirirken ve sofrada eklenen tuz dahil değil. Bu yüzden gerçek miktarın genelde daha yüksektir.
+7013	Ekmek, sosis, peynir ve hazır yemeklerde çoğu zaman çok tuz bulunur.
+7014	Alman Beslenme Derneği’nin (DGE) kılavuz değeri. Yüksek tansiyonun veya kalp ya da böbrek hastalığın varsa doktoruna sor.
+7015	Pakette lif veya tuz değeri yoksa alanı boş bırak.

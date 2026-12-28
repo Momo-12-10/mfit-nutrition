@@ -475,3 +475,15 @@
 7001	Ya no se comparte nada
 7002	¿De verdad es tu amigo?
 7003	en seco
+7004	Sal
+7005	Sal (g)
+7006	Hoy y de dónde viene
+7007	Sal de hoy
+7008	se recomiendan 6 g como máximo
+7009	Hoy ha sido más de lo recomendado. Un solo día no importa, lo que cuenta es cómo comes normalmente.
+7010	Escanea un producto o escribe el valor del paquete. Así verás aquí cuánta sal tenía.
+7011	De dónde viene
+7012	MFit solo conoce el valor de los productos que lo indican. Falta la sal que añades al cocinar o en la mesa. Por eso tu cantidad real suele ser mayor.
+7013	Suele haber mucha sal en el pan, los embutidos, el queso y los platos preparados.
+7014	Valor orientativo de la Sociedad Alemana de Nutrición (DGE). Si tienes la tensión alta o una enfermedad del corazón o de los riñones, pregunta a tu médico.
+7015	Si el paquete no indica la fibra o la sal, deja el campo vacío.

@@ -6592,5 +6592,17 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.en={
 "Es wird nichts mehr geteilt":"Nothing is shared anymore",
 "Bitte kurz prüfen":"Please check",
 "Ist das wirklich dein Freund?":"Is this really your friend?",
-"trocken":"dry"
+"trocken":"dry",
+"Salz":"Salt",
+"Salz (g)":"Salt (g)",
+"Heute und woher es kommt":"Today, and where it comes from",
+"Salz heute":"Salt today",
+"empfohlen sind höchstens 6 g":"6 g at most is recommended",
+"Heute war es mehr als empfohlen. Ein einzelner Tag macht nichts, wichtig ist, wie du meistens isst.":"Today was more than recommended. A single day does no harm, what matters is how you usually eat.",
+"Scanne ein Produkt oder trag den Wert von der Packung ein. Dann siehst du hier, wie viel Salz drin war.":"Scan a product or enter the value from the pack. Then you will see here how much salt was in it.",
+"Daher kommt es":"Where it comes from",
+"MFit kennt den Wert nur von Produkten mit Angabe. Salz beim Kochen und Nachsalzen fehlt. Deine echte Menge ist deshalb meist höher.":"MFit only knows the value of products that state it. Salt added while cooking or at the table is missing. So your real amount is usually higher.",
+"Viel Salz steckt oft in Brot, Wurst, Käse und Fertiggerichten.":"There is often a lot of salt in bread, sausage, cheese and ready meals.",
+"Richtwert der Deutschen Gesellschaft für Ernährung (DGE). Hast du hohen Blutdruck oder eine Herz- oder Nierenkrankheit, frag deine Ärztin oder deinen Arzt.":"Guiding value of the German Nutrition Society (DGE). If you have high blood pressure or a heart or kidney disease, ask your doctor.",
+"Steht kein Wert für Ballaststoffe oder Salz auf der Packung, lass das Feld leer.":"If the pack gives no value for fibre or salt, leave the field empty."
 };
