@@ -496,3 +496,29 @@
 7022	Valeurs moyennes : Bundeslebensmittelschlüssel 4.0, Max Rubner-Institut 2025, CC BY 4.0, adapté.
 7023	env. {} g
 7024	Note ton repas ou scanne un produit. Tu verras combien de sel il contenait et d’où il vient.
+7025	Mollets assis
+7026	Relevés de pointes de pieds
+7027	Fentes latérales
+7028	Squat sumo
+7029	Machine à adducteurs
+7030	Adduction de la jambe debout
+7031	Machine à abducteurs
+7032	Abduction de la jambe debout
+7033	Lever de jambe allongé sur le côté
+7034	Adducteurs
+7035	Abducteurs
+7036	Tibia
+7037	Côté de la hanche
+7038	Moyen et petit fessier
+7039	Tibial antérieur
+7040	Élastique / poulie / kettlebell
+7041	Poulie / élastique
+7042	Pose la charge sur les genoux, l’avant des pieds sur une marche. Descends bien les talons et monte jusqu’en haut. Travaille surtout le muscle profond du mollet et complète les mollets debout.
+7043	Les talons restent au sol. Ramène lentement les pointes vers les tibias, puis redescends lentement. Commence avec peu de résistance.
+7044	Fais un grand pas de côté, pousse les hanches en arrière et plie le genou. L’autre jambe reste tendue, les deux pieds bien à plat. Travaille les deux côtés.
+7045	Pieds bien plus écartés que les épaules, pointes vers l’extérieur. Les genoux suivent les orteils. Descends seulement tant que les talons restent au sol.
+7046	Règle l’ouverture pour que l’intérieur des cuisses ne tire pas désagréablement. Serre les jambes calmement et rouvre lentement.
+7047	Place-toi de côté par rapport à la poulie ou à l’élastique et tiens-toi. Passe la jambe tendue devant la jambe d’appui, buste immobile. Travaille les deux côtés.
+7048	Garde le dos contre le dossier, écarte les genoux calmement et reviens lentement. Sans élan.
+7049	Tiens-toi et écarte la jambe extérieure tendue sur le côté. Reste droit, sans pencher de l’autre côté. Travaille les deux côtés.
+7050	Allonge-toi sur le côté, jambe du dessous pliée. Lève la jambe du dessus seulement tant que la hanche ne bascule pas en arrière. Travaille les deux côtés.

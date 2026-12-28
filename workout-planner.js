@@ -122,6 +122,15 @@ const exerciseCatalog=[
 {name:'Hip Thrust',muscle:'Gesäß',secondary:['Beinrückseite','Rumpf'],id:'hip-thrusts',equipment:'Langhantel / Maschine',note:'Schulterblätter auf der Bank, Kinn leicht zur Brust und Hüfte kontrolliert strecken, ohne den unteren Rücken zu überstrecken.'},
 {name:'Glute Bridge',muscle:'Gesäß',secondary:['Beinrückseite','Rumpf'],id:'glute-bridge',equipment:'Körpergewicht',note:'Rückenlage, Füße aufstellen und Becken anheben, bis Hüfte und Oberkörper eine Linie bilden.'},
 {name:'Wadenheben stehend',muscle:'Waden',secondary:[],id:'standing-calf-raise',equipment:'Maschine / Körpergewicht',note:'Über den Fußballen anheben, oben kurz halten und die Fersen kontrolliert absenken.'},
+{name:'Wadenheben sitzend',muscle:'Waden',secondary:[],id:'seated-calf-raise',equipment:'Kurzhanteln / Maschine',note:'Gewicht auf die Knie legen, Fußballen auf eine Stufe. Fersen tief senken und ganz hochdrücken. Trainiert vor allem den tiefen Wadenmuskel und ergänzt das Wadenheben im Stehen.'},
+{name:'Fußspitzen heben',muscle:'Schienbein',secondary:[],id:'toe-raise',equipment:'Band / Kabelzug / Kettlebell',note:'Fersen bleiben am Boden, die Fußspitzen langsam Richtung Schienbein ziehen und langsam wieder senken. Mit wenig Widerstand anfangen.'},
+{name:'Seitliche Ausfallschritte',muscle:'Adduktoren',secondary:['Quadrizeps','Gesäß'],id:'side-lunge',equipment:'Körpergewicht / Kurzhanteln',note:'Weit zur Seite steigen, Hüfte nach hinten schieben und das Knie beugen. Das andere Bein bleibt gestreckt, beide Füße ganz am Boden. Beide Seiten trainieren.'},
+{name:'Sumo-Kniebeuge',muscle:'Quadrizeps',secondary:['Adduktoren','Gesäß','Rumpf'],id:'sumo-squat',equipment:'Körpergewicht / Kurzhanteln',note:'Füße deutlich weiter als schulterbreit, Fußspitzen nach außen. Knie in Richtung der Zehen führen und nur so tief gehen, wie die Fersen am Boden bleiben.'},
+{name:'Adduktoren-Maschine',muscle:'Adduktoren',secondary:[],id:'hip-adduction-machine',equipment:'Maschine',note:'Weite so einstellen, dass es an der Innenseite nicht unangenehm zieht. Beine ruhig zusammendrücken und langsam wieder öffnen.'},
+{name:'Bein heranführen',muscle:'Adduktoren',secondary:[],id:'standing-adduction',equipment:'Kabelzug / Band',note:'Seitlich zum Kabel oder Band stehen und dich festhalten. Das Bein gestreckt vor dem Standbein vorbeiführen, Oberkörper ruhig halten. Beide Seiten trainieren.'},
+{name:'Abduktoren-Maschine',muscle:'Abduktoren',secondary:['Gesäß'],id:'hip-abduction-machine',equipment:'Maschine',note:'Rücken am Polster lassen, Knie ruhig nach außen drücken und langsam zurückführen. Nicht mit Schwung arbeiten.'},
+{name:'Bein abspreizen',muscle:'Abduktoren',secondary:['Gesäß'],id:'standing-abduction',equipment:'Kabelzug / Band',note:'Festhalten und das äußere Bein gestreckt zur Seite führen. Oberkörper aufrecht lassen und nicht zur anderen Seite kippen. Beide Seiten trainieren.'},
+{name:'Beinheben in Seitenlage',muscle:'Abduktoren',secondary:['Gesäß'],id:'side-lying-leg-raise',equipment:'Körpergewicht',note:'Auf der Seite liegen, unteres Bein anwinkeln. Das obere Bein nur so hoch heben, dass die Hüfte nicht nach hinten kippt. Beide Seiten trainieren.'},
 {name:'Bankdrücken',muscle:'Brust',secondary:['Trizeps','Schultern'],id:'bench-press',equipment:'Langhantel',note:'Schulterblätter stabil, Füße fest am Boden. Gewicht kontrolliert zur Brust führen und ohne Abprallen hochdrücken.'},
 {name:'Schrägbankdrücken',muscle:'Brust',secondary:['Trizeps','Schultern'],id:'incline-bench-press',equipment:'Kurzhanteln',note:'Bank leicht schräg einstellen, Hanteln kontrolliert absenken und über der Brust hochdrücken.'},
 {name:'Brustpresse',muscle:'Brust',secondary:['Trizeps','Schultern'],id:'chest-press',equipment:'Maschine',note:'Sitz und Griffe einstellen, Schulterblätter stabil halten und gleichmäßig drücken.'},
@@ -153,7 +162,7 @@ function muscleKey(s){return ({'Brust':'chest','Rücken':'back','Schultern':'sho
 function secondaryForExercise(name){const n=String(name).toLowerCase();const item=exerciseCatalog.find(x=>x.name.toLowerCase()===n)||readCustomExercises().find(x=>x.name.toLowerCase()===n);if(item?.secondary)return item.secondary;if(/kniebeuge|squat|ausfallschritt|lunge|beinpresse|step.?up/.test(n))return ['Gesäß','Beinrückseite','Rumpf'];if(/kreuzheben|deadlift|rumänisch|hip hinge|beinbeuger/.test(n))return ['Gesäß','Rumpf','unterer Rücken'];if(/brust|bankdrück|liegestütz|push.?up|fly/.test(n))return ['Trizeps','Schultern'];if(/latzug|klimmzug|rudern|row/.test(n))return ['Bizeps','hintere Schulter'];if(/schulterdrück|seitheben/.test(n))return ['Trizeps','oberer Rücken'];if(/bizeps|curl/.test(n))return ['Unterarme'];if(/trizeps/.test(n))return ['Schultern'];if(/plank|rumpf/.test(n))return ['Schultern','Gesäß'];if(/waden/.test(n))return ['Fußgelenk'];return [];}
 function exerciseImageId(name){const n=String(name).toLowerCase();if(/goblet/.test(n))return 'goblet-squat';if(/kniebeuge|squat/.test(n))return 'bodyweight-squat';if(/kreuzheben|deadlift|hinge/.test(n))return 'deadlift';if(/bankdrücken|brustpresse|bench/.test(n))return 'bench-press';if(/liegestütz|push.?up/.test(n))return 'push-up';if(/latzug|klimmzug|pulldown/.test(n))return 'lat-pulldown';if(/rudern|row/.test(n))return 'chest-supported-dumbbell-row';if(/bizeps|curl/.test(n))return 'biceps-curl';if(/schulterdrücken|shoulder press/.test(n))return 'dumbbell-shoulder-press';if(/beinpresse|leg press/.test(n))return 'leg-press';if(/hip thrust|glute bridge/.test(n))return 'hip-thrusts';if(/plank/.test(n))return 'plank';return '';}
 const anatomyGroups=[
- {id:'lower',label:'Unterkörper',subs:[['quadriceps','Vorderer Oberschenkel','Quadriceps femoris'],['hamstrings','Beinbeuger','Ischiocrurale Muskulatur'],['glutes','Gesäß','Musculus gluteus maximus'],['adductors','Innenschenkel','Adduktorengruppe'],['calves','Waden','Triceps surae']]},
+ {id:'lower',label:'Unterkörper',subs:[['quadriceps','Vorderer Oberschenkel','Quadriceps femoris'],['hamstrings','Beinbeuger','Ischiocrurale Muskulatur'],['glutes','Gesäß','Musculus gluteus maximus'],['adductors','Innenschenkel','Adduktorengruppe'],['abductors','Abduktoren','Musculus gluteus medius et minimus'],['calves','Waden','Triceps surae'],['shin','Schienbein','Musculus tibialis anterior']]},
  {id:'chest',label:'Brust',subs:[['chestUpper','Obere Brust','Musculus pectoralis major – Pars clavicularis'],['chestMid','Mittlere Brust','Musculus pectoralis major – Pars sternocostalis'],['chestLower','Untere Brust','Musculus pectoralis major – Pars abdominalis']]},
  {id:'back',label:'Rücken',subs:[['lats','Breiter Rücken','Musculus latissimus dorsi'],['traps','Trapezmuskel','Musculus trapezius'],['lowerback','Unterer Rücken','Musculus erector spinae'],['rhomboids','Rautenmuskeln','Musculi rhomboidei']]},
  {id:'shoulders',label:'Schultern',subs:[['frontDelts','Vordere Schulter','Musculus deltoideus – Pars clavicularis'],['sideDelts','Seitliche Schulter','Musculus deltoideus – Pars acromialis'],['rearDelts','Hintere Schulter','Musculus deltoideus – Pars spinalis']]},
@@ -165,6 +174,8 @@ const muscleExerciseTerms={
  hamstrings:['beinbeuger','leg curl','rumänisches kreuzheben','kreuzheben','deadlift','back extension','hip hinge'],
  glutes:['hip thrust','glute bridge','kniebeuge','squat','ausfallschritt','lunge','step-up','kreuzheben','deadlift','bulgarian'],
  adductors:['kniebeuge','squat','adduktor'],
+ abductors:['abduktor'],
+ shin:['schienbein'],
  calves:['waden','pogo','sprung','jump'],
  chestUpper:['schrägbank','incline'],
  chestMid:['bankdrücken','brustpresse','liegestütz','push-up','kabel-flys','brust'],
@@ -308,7 +319,7 @@ const anatomyMuscleTargets={
  biceps:['arms','biceps'],triceps:['arms','triceps'],forearms:['arms','forearms'],
  abs:['core','abs'],obliques:['core','obliques'],lowerback:['back','lowerback'],
  lats:['back','lats'],traps:['back','traps'],rhomboids:['back','rhomboids'],
- quadriceps:['lower','quadriceps'],hamstrings:['lower','hamstrings'],adductors:['lower','adductors'],
+ quadriceps:['lower','quadriceps'],hamstrings:['lower','hamstrings'],adductors:['lower','adductors'],abductors:['lower','abductors'],shin:['lower','shin'],
  glutes:['lower','glutes'],calves:['lower','calves']
 };
 window.mfitSelectMuscleFromAtlas=function(id){
@@ -334,7 +345,7 @@ window.mfitSelectAnatomySub=function(id){selectedAnatomySub=id;renderAnatomyFilt
 window.mfitRenderExerciseLibrary=function(){
  const host=$('mfitExerciseCatalog');if(!host)return;
  const q=($('mfitExerciseSearch')?.value||'').trim().toLowerCase(),group=anatomyGroups.find(g=>g.id===selectedAnatomyGroup)||anatomyGroups[0],all=allLibraryExercises();
- const groupNames={lower:['Beine','Quadrizeps','Beinrückseite','Gesäß','Waden'],chest:['Brust'],back:['Rücken','unterer Rücken','oberer Rücken'],shoulders:['Schultern','hintere Schulter'],arms:['Bizeps','Trizeps','Unterarme'],core:['Bauch','Rumpf','unterer Rücken']};
+ const groupNames={lower:['Beine','Quadrizeps','Beinrückseite','Gesäß','Waden','Adduktoren','Abduktoren','Schienbein'],chest:['Brust'],back:['Rücken','unterer Rücken','oberer Rücken'],shoulders:['Schultern','hintere Schulter'],arms:['Bizeps','Trizeps','Unterarme'],core:['Bauch','Rumpf','unterer Rücken']};
  let list=all.filter(e=>{
   const txt=(window.mfitBoth||String)(e.name+' · '+e.muscle+' · '+(e.secondary||[]).join(', ')+' · '+e.equipment).toLowerCase();
   if(q&&!txt.includes(q))return false;
@@ -349,7 +360,7 @@ window.mfitRenderExerciseLibrary=function(){
  window.mfitTidy?.lists();
 };
 
-function loadExerciseToTracker(name,muscle,sets,reps){const set=(id,v)=>{const el=$(id);if(el)el.value=v;};set('workoutExercise',name);set('workoutMuscle',muscle==='Beinrückseite'||muscle==='Quadrizeps'?'Beine':muscle==='Rumpf'?'Bauch':muscle);set('workoutSets',sets||3);set('workoutReps',reps||10);set('workoutWeight',0);const status=$('workoutStatus');if(status)status.textContent='Übung übernommen: '+name+'. Gewicht passend zu deiner Technik eintragen.';$('workoutTrackerCard')?.scrollIntoView({behavior:'smooth',block:'start'});}
+function loadExerciseToTracker(name,muscle,sets,reps){const set=(id,v)=>{const el=$(id);if(el)el.value=v;};set('workoutExercise',name);set('workoutMuscle',window.mfitUI.mapMuscle(muscle));set('workoutSets',sets||3);set('workoutReps',reps||10);set('workoutWeight',0);const status=$('workoutStatus');if(status)status.textContent='Übung übernommen: '+name+'. Gewicht passend zu deiner Technik eintragen.';$('workoutTrackerCard')?.scrollIntoView({behavior:'smooth',block:'start'});}
 window.mfitLoadCatalogExercise=function(i){const e=allLibraryExercises()[i];if(e)loadExerciseToTracker(e.name,e.muscle,e.sets||3,e.reps||10);};
 /* one exercise: 3D, how it is done, and what to do with it */
 window.mfitCatalogExercise=function(i){const e=allLibraryExercises()[i];if(e)window.mfitOpen3D(e.name,e.muscle,[['Im Workout tracken',()=>window.mfitLoadCatalogExercise(i)],['Zum Wochenplan hinzufügen',()=>window.mfitAddCatalogToPlan(i)]]);};
@@ -365,7 +376,7 @@ window.generateWorkoutPlan=window.mfitBuildTrainingPlan;
 window.mfitLoadPlanExercise=function(dayIndex,exerciseIndex){
  const d=window.mfitCurrentTrainingPlan?.plan?.[dayIndex],e=d?.exercises?.[exerciseIndex];if(!e)return;
  const set=(id,v)=>{const el=$(id);if(el)el.value=v;};
- set('workoutExercise',e.name);set('workoutMuscle',e.muscle==='Beinrückseite'||e.muscle==='Quadrizeps'?'Beine':e.muscle==='Rumpf'?'Bauch':e.muscle);
+ set('workoutExercise',e.name);set('workoutMuscle',window.mfitUI.mapMuscle(e.muscle));
  set('workoutSets',e.sets);set('workoutReps',parseInt(e.reps,10)||10);set('workoutWeight',0);
  const status=$('workoutStatus');if(status)status.textContent='Übernommen: '+e.name+' · '+e.sets+' Sätze × '+e.reps+' Wiederholungen. Gewicht passend zur sauberen Technik wählen.';
  $('workoutExercise')?.scrollIntoView({behavior:'smooth',block:'center'});

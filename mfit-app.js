@@ -65,7 +65,8 @@ function readiness(k){
 }
 
 /* ---------- plans ---------- */
-const mapMuscle=m=>({'Beinrückseite':'Beine','Quadrizeps':'Beine','Rumpf':'Bauch'}[m]||m||'Ganzkörper');
+/* muscle groups of the log; the finer names of the exercise list belong to one of them */
+const mapMuscle=m=>({'Beinrückseite':'Beine','Quadrizeps':'Beine','Adduktoren':'Beine','Schienbein':'Beine','Abduktoren':'Gesäß','Rumpf':'Bauch'}[m]||m||'Ganzkörper');
 function parseDose(name,dose,muscle,hint){
  const m=String(dose).match(/^(\d+)\s*[×x]\s*([\d–-]+)/),sek=/Sek/.test(dose),min=!m&&/Min/.test(dose);
  const reps=m?m[2]:(String(dose).match(/[\d–-]+/)||['1'])[0];

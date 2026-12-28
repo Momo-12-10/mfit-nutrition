@@ -496,3 +496,29 @@
 7022	Ortalama değerler: Bundeslebensmittelschlüssel 4.0, Max Rubner-Institut 2025, CC BY 4.0, uyarlanmıştır.
 7023	yakl. {} g
 7024	Yemeğini kaydet veya bir ürün tara. O zaman ne kadar tuz olduğunu ve nereden geldiğini görürsün.
+7025	Oturarak baldır kaldırma
+7026	Ayak ucu kaldırma
+7027	Yana lunge
+7028	Sumo squat
+7029	Adduktor makinesi
+7030	Ayakta bacak içe çekme
+7031	Abduktor makinesi
+7032	Ayakta bacak yana açma
+7033	Yan yatarak bacak kaldırma
+7034	Adduktorlar
+7035	Abduktorlar
+7036	Kaval kemiği
+7037	Kalçanın yanı
+7038	Gluteus medius ve minimus
+7039	Tibialis anterior
+7040	Bant / kablo / kettlebell
+7041	Kablo / bant
+7042	Ağırlığı dizlerine koy, ayak uçlarını bir basamağa yerleştir. Topuklarını iyice indir ve tamamen yüksel. En çok derin baldır kasını çalıştırır ve ayakta baldır kaldırmayı tamamlar.
+7043	Topukların yerde kalsın. Ayak uçlarını yavaşça kaval kemiğine doğru çek ve yavaşça indir. Az dirençle başla.
+7044	Yana geniş bir adım at, kalçanı geriye it ve dizini bük. Diğer bacak düz kalır, iki ayak da tamamen yerde. İki tarafı da çalıştır.
+7045	Ayaklar omuzdan belirgin şekilde geniş, uçlar dışa dönük. Dizler ayak uçlarını takip etsin. Topukların yerde kaldığı kadar in.
+7046	Açıklığı, iç bacağın rahatsız edici şekilde gerilmeyeceği kadar ayarla. Bacaklarını sakince birleştir ve yavaşça aç.
+7047	Kabloya ya da banda yan dur ve tutun. Düz bacağını destek bacağının önünden geçir, gövden sabit kalsın. İki tarafı da çalıştır.
+7048	Sırtın dayanakta kalsın, dizlerini sakince dışa it ve yavaşça geri getir. Hız alma.
+7049	Tutun ve dıştaki bacağını düz şekilde yana aç. Gövden dik kalsın, diğer tarafa eğilme. İki tarafı da çalıştır.
+7050	Yan yat, alttaki bacağını bük. Üstteki bacağını yalnızca kalçan geriye dönmeyecek kadar kaldır. İki tarafı da çalıştır.

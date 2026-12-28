@@ -496,3 +496,29 @@
 7022	Valores medios: Bundeslebensmittelschlüssel 4.0, Max Rubner-Institut 2025, CC BY 4.0, adaptado.
 7023	aprox. {} g
 7024	Registra tu comida o escanea un producto. Así verás cuánta sal tenía y de dónde viene.
+7025	Elevación de gemelos sentado
+7026	Elevación de puntas de los pies
+7027	Zancadas laterales
+7028	Sentadilla sumo
+7029	Máquina de aductores
+7030	Aducción de pierna de pie
+7031	Máquina de abductores
+7032	Abducción de pierna de pie
+7033	Elevación de pierna tumbado de lado
+7034	Aductores
+7035	Abductores
+7036	Espinilla
+7037	Lateral de la cadera
+7038	Glúteo medio y menor
+7039	Tibial anterior
+7040	Banda / polea / kettlebell
+7041	Polea / banda
+7042	Apoya el peso en las rodillas y la punta de los pies en un escalón. Baja bien los talones y sube del todo. Trabaja sobre todo el músculo profundo de la pantorrilla y complementa la elevación de pie.
+7043	Los talones se quedan en el suelo. Lleva despacio las puntas hacia la espinilla y bájalas despacio. Empieza con poca resistencia.
+7044	Da un paso amplio al lado, lleva la cadera atrás y dobla la rodilla. La otra pierna queda estirada, los dos pies enteros en el suelo. Entrena ambos lados.
+7045	Pies bastante más abiertos que los hombros y puntas hacia fuera. Las rodillas siguen a los pies. Baja solo hasta donde los talones sigan en el suelo.
+7046	Ajusta la apertura para que el interior del muslo no tire de forma molesta. Junta las piernas con calma y ábrelas despacio.
+7047	Colócate de lado a la polea o la banda y agárrate. Cruza la pierna estirada por delante de la de apoyo sin mover el tronco. Entrena ambos lados.
+7048	Mantén la espalda en el respaldo, abre las rodillas con calma y vuelve despacio. Sin impulso.
+7049	Agárrate y lleva la pierna exterior estirada hacia el lado. Mantén el tronco recto, sin inclinarte al otro lado. Entrena ambos lados.
+7050	Túmbate de lado con la pierna de abajo doblada. Sube la de arriba solo hasta donde la cadera no gire hacia atrás. Entrena ambos lados.

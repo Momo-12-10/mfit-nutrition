@@ -7021,3 +7021,29 @@
 7022	Averages: Bundeslebensmittelschlüssel 4.0, Max Rubner-Institut 2025, CC BY 4.0, adapted.
 7023	approx. {} g	ca. {} g
 7024	Log your food or scan a product. Then you will see how much salt was in it and where it comes from.
+7025	Seated calf raise	Wadenheben sitzend
+7026	Toe raises	Fußspitzen heben
+7027	Side lunges	Seitliche Ausfallschritte
+7028	Sumo squat	Sumo-Kniebeuge
+7029	Hip adduction machine	Adduktoren-Maschine
+7030	Standing leg adduction	Bein heranführen
+7031	Hip abduction machine	Abduktoren-Maschine
+7032	Standing leg abduction	Bein abspreizen
+7033	Side-lying leg raise	Beinheben in Seitenlage
+7034	Adductors	Adduktoren
+7035	Abductors	Abduktoren
+7036	Shin	Schienbein
+7037	Side of the hip	Seitliche Hüfte
+7038	Gluteus medius and minimus
+7039	Tibialis anterior	Musculus tibialis anterior
+7040	Band / cable / kettlebell	Band / Kabelzug / Kettlebell
+7041	Cable / band	Kabelzug / Band
+7042	Rest the weight on your knees, balls of your feet on a step. Lower your heels deep and push all the way up. It mainly trains the deep calf muscle and adds to standing calf raises.
+7043	Keep your heels on the floor, slowly pull your toes towards your shins and slowly lower them again. Start with light resistance.
+7044	Step wide to the side, push your hips back and bend the knee. The other leg stays straight, both feet flat on the floor. Train both sides.
+7045	Feet much wider than your shoulders, toes turned out. Let your knees follow your toes and only go as deep as your heels stay down.
+7046	Set the width so your inner thighs do not pull uncomfortably. Press your legs together calmly and open them slowly again.
+7047	Stand side-on to the cable or band and hold on. Bring the straight leg across in front of the standing leg and keep your upper body still. Train both sides.
+7048	Keep your back on the pad, press your knees outwards calmly and return slowly. Do not use momentum.
+7049	Hold on and move the outer leg straight out to the side. Stay upright and do not lean to the other side. Train both sides.
+7050	Lie on your side with the lower leg bent. Lift the upper leg only as high as your hip does not roll back. Train both sides.
