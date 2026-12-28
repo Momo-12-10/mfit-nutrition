@@ -491,3 +491,7 @@
 7017	Scanne un produit pour voir combien de sel il y avait aujourd’hui et d’où il vient.
 7018	La liste de courses additionne
 7019	Les mêmes ingrédients de ton plan de la semaine sont maintenant regroupés avec un total.
+7020	Note ton repas ou scanne un produit. Tu verras alors ici combien de sel il contenait.
+7021	Pour les produits, c'est la valeur de l'emballage qui compte ; pour les aliments courants, une moyenne. Le sel ajouté à la cuisson ou à table manque. Ta quantité réelle est donc souvent plus élevée.
+7022	Valeurs moyennes : Bundeslebensmittelschlüssel 4.0, Max Rubner-Institut 2025, CC BY 4.0, adapté.
+7023	env. {} g

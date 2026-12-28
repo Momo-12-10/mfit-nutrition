@@ -491,3 +491,7 @@
 7017	Escanea un producto y verás cuánta sal hubo hoy y de dónde viene.
 7018	La lista de la compra suma
 7019	Los mismos ingredientes de tu plan semanal aparecen ahora con un total.
+7020	Registra tu comida o escanea un producto. Así verás aquí cuánta sal tenía.
+7021	En los productos cuenta el dato del envase; en los alimentos normales, un valor medio. Falta la sal que añades al cocinar o en la mesa. Por eso tu cantidad real suele ser mayor.
+7022	Valores medios: Bundeslebensmittelschlüssel 4.0, Max Rubner-Institut 2025, CC BY 4.0, adaptado.
+7023	aprox. {} g

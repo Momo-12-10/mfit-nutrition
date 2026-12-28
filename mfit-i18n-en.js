@@ -6608,5 +6608,9 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.en={
 "Salz im Blick":"Salt at a glance",
 "Scanne ein Produkt, dann siehst du, wie viel Salz heute drin war und woher es kommt.":"Scan a product to see how much salt you had today and where it comes from.",
 "Einkaufsliste zählt zusammen":"Shopping list adds up",
-"Gleiche Zutaten aus deinem Wochenplan stehen jetzt mit einer Summe da.":"The same ingredients from your weekly plan now show one total."
+"Gleiche Zutaten aus deinem Wochenplan stehen jetzt mit einer Summe da.":"The same ingredients from your weekly plan now show one total.",
+"Trag dein Essen ein oder scanne ein Produkt. Dann siehst du hier, wie viel Salz drin war.":"Log your food or scan a product. Then you will see here how much salt was in it.",
+"Bei Produkten zählt die Angabe von der Packung, bei normalen Lebensmitteln ein Durchschnittswert. Salz beim Kochen und Nachsalzen fehlt. Deine echte Menge ist deshalb meist höher.":"Products count with the value on the pack, ordinary foods with an average. Salt added in cooking or at the table is missing. So your real amount is usually higher.",
+"Durchschnittswerte: Bundeslebensmittelschlüssel 4.0, Max Rubner-Institut 2025, CC BY 4.0, bearbeitet.":"Averages: Bundeslebensmittelschlüssel 4.0, Max Rubner-Institut 2025, CC BY 4.0, adapted.",
+"ca. {} g":"approx. {} g"
 };

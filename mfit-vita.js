@@ -41,17 +41,21 @@ function target(n){if(blocked())return null;const w=who(),b=band(w.age),t=(w.sex
  if(n.k==='zn'&&b)return w.sex==='male'?{t,lo:11,hi:16}:{t,lo:7,hi:10};return {t,lo:t,hi:t};}
 
 /* ---------- values ---------- */
-let table=null,busy=null;const V=document.querySelector('meta[name=mfit-version]')?.content||'';
-function load(){return busy||(busy=fetch('./data/naehrstoffe.txt?v='+V).then(r=>{if(!r.ok)throw Error(r.status);return r.text();}).then(t=>{const L=t.split('\n').filter(l=>l&&l[0]!=='#').map(l=>l.split('|')),h=L.shift(),at=N.map(n=>h.indexOf(n.k)),m=new Map();for(const p of L)m.set(p[0],at.map(i=>!p[i]?null:Number(p[i])));if(!m.size||at.includes(-1))throw Error('data');table=m;return m;}).catch(e=>{busy=null;throw e;}));}
+let table=null,salts=null,busy=null;const V=document.querySelector('meta[name=mfit-version]')?.content||'';
+function load(){return busy||(busy=fetch('./data/naehrstoffe.txt?v='+V).then(r=>{if(!r.ok)throw Error(r.status);return r.text();}).then(t=>{const L=t.split('\n').filter(l=>l&&l[0]!=='#').map(l=>l.split('|')),h=L.shift(),at=N.map(n=>h.indexOf(n.k)),sa=h.indexOf('salz'),m=new Map(),s=new Map();for(const p of L){m.set(p[0],at.map(i=>!p[i]?null:Number(p[i])));if(p[sa])s.set(p[0],Number(p[sa]));}if(!m.size||at.includes(-1))throw Error('data');table=m;salts=s;return m;}).catch(e=>{busy=null;throw e;}));}
 const food=n=>F.list.find(f=>f.name===n);
 /* a recipe: sum of its ingredients; without a value as soon as more than a tenth of the energy has none */
 function recipe(name){const r=window.mfitRecipes?.data?.[name];if(!r?.ing?.length)return null;const x=r.ing.map(i=>{const v=table.get(i.f),f=food(i.f);return {v,g:i.g/100,k:(f?.kcal||0)*i.g/100,known:!!f};}),all=x.reduce((s,i)=>s+i.k,0);
  return N.map((n,j)=>{let s=0,miss=0;for(const i of x)if(i.v&&i.v[j]!==null)s+=i.v[j]*i.g;else if(i.known)miss+=i.k;else miss+=all;return all>0&&miss<=all*.1?s:null;});}
-/* the 17 amounts in one diary entry, null = no value. A product with a brand or own numbers is not the food from the table */
+/* how many times 100 g of a table food an entry holds; 0 = it is something else. A product with a brand or own numbers is not the food from the table */
+function times(e){const a=Number(e.amount)||0,f=table?.has(e.name)&&food(e.name);if(!f||e.brand||e.code||!(a>0)||(e.unit||'g')!==f.unit)return 0;
+ const k=(Number(e.kcal)||0)*100/a;return Math.abs(k-f.kcal)>f.kcal*.2+8?0:a/100;}
+/* salt in g for a plain food, null = no value. Recipes have none: nobody knows how much was added while cooking */
+const salt=e=>{const v=salts?.get(e.name),x=v===undefined?0:times(e);return x?v*x:null;};
+/* the 17 amounts in one diary entry, null = no value */
 function amounts(e){const none=N.map(()=>null);if(!table)return none;const a=Number(e.amount)||0;
  if(e.unit==='Portion'){const r=recipe(e.name);return r?r.map(v=>v===null?null:v*a):none;}
- const v=table.get(e.name),f=v&&food(e.name);if(!f||e.brand||e.code||!(a>0)||(e.unit||'g')!==f.unit)return none;
- const k=(Number(e.kcal)||0)*100/a;if(Math.abs(k-f.kcal)>f.kcal*.2+8)return none;return v.map(x=>x===null?null:x*a/100);}
+ const x=times(e);return x?table.get(e.name).map(v=>v===null?null:v*x):none;}
 /* days with at least half of the usual energy; a half-empty diary would look like bad food */
 function days(){const o=[];for(let i=0;i<DAYS;i++){const k=mfitAddDays(todayKey(),-i),l=data.filter(e=>(e.date||todayKey())===k);if(l.length&&l.reduce((s,e)=>s+(Number(e.kcal)||0),0)>=goals.kcal*.5)o.push({k,l});}return o;}
 function result(){const D=days(),E=D.flatMap(d=>d.l).map(e=>({e,v:amounts(e),k:Number(e.kcal)||0})),all=E.reduce((s,x)=>s+x.k,0);
@@ -121,6 +125,6 @@ function open(at){
   else if(d.vf)window.mfitFood.show(rows[d.vf].f);});
 }
 document.addEventListener('click',e=>{if(e.target.closest('[data-vita]'))open();});
-window.mfitVita={open,load,result,amounts,target,suggest,list:N,get table(){return table}};
+window.mfitVita={open,load,result,amounts,salt,target,suggest,list:N,get table(){return table}};
 window.mfitSearch?.commands?.push(['Vitamine und Mineralstoffe','vitamin mineralstoff eisen calcium kalzium magnesium zink jod folat folsaure b12 kalium mikronahrstoffe spurenelemente mangel',()=>open(),'Ernährung']);
 })();
