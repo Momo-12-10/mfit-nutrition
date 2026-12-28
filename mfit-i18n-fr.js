@@ -7185,6 +7185,7 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.fr={
 "Bei Produkten zählt die Angabe von der Packung, bei normalen Lebensmitteln ein Durchschnittswert. Salz beim Kochen und Nachsalzen fehlt. Deine echte Menge ist deshalb meist höher.":"Pour les produits, c'est la valeur de l'emballage qui compte ; pour les aliments courants, une moyenne. Le sel ajouté à la cuisson ou à table manque. Ta quantité réelle est donc souvent plus élevée.",
 "Durchschnittswerte: Bundeslebensmittelschlüssel 4.0, Max Rubner-Institut 2025, CC BY 4.0, bearbeitet.":"Valeurs moyennes : Bundeslebensmittelschlüssel 4.0, Max Rubner-Institut 2025, CC BY 4.0, adapté.",
 "ca. {} g":"env. {} g",
+"Trag dein Essen ein oder scanne ein Produkt. Dann siehst du, wie viel Salz drin war und woher es kommt.":"Note ton repas ou scanne un produit. Tu verras combien de sel il contenait et d’où il vient.",
 "Heute auf einen Blick":"Aujourd’hui en un coup d’œil",
 "Dein heutiges Training":"Ta séance du jour",
 "Starte deine Einheit direkt von hier.":"Commence ta séance directement d’ici.",

@@ -6612,5 +6612,6 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.en={
 "Trag dein Essen ein oder scanne ein Produkt. Dann siehst du hier, wie viel Salz drin war.":"Log your food or scan a product. Then you will see here how much salt was in it.",
 "Bei Produkten zählt die Angabe von der Packung, bei normalen Lebensmitteln ein Durchschnittswert. Salz beim Kochen und Nachsalzen fehlt. Deine echte Menge ist deshalb meist höher.":"Products count with the value on the pack, ordinary foods with an average. Salt added in cooking or at the table is missing. So your real amount is usually higher.",
 "Durchschnittswerte: Bundeslebensmittelschlüssel 4.0, Max Rubner-Institut 2025, CC BY 4.0, bearbeitet.":"Averages: Bundeslebensmittelschlüssel 4.0, Max Rubner-Institut 2025, CC BY 4.0, adapted.",
-"ca. {} g":"approx. {} g"
+"ca. {} g":"approx. {} g",
+"Trag dein Essen ein oder scanne ein Produkt. Dann siehst du, wie viel Salz drin war und woher es kommt.":"Log your food or scan a product. Then you will see how much salt was in it and where it comes from."
 };

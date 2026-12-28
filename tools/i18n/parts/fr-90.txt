@@ -495,3 +495,4 @@
 7021	Pour les produits, c'est la valeur de l'emballage qui compte ; pour les aliments courants, une moyenne. Le sel ajouté à la cuisson ou à table manque. Ta quantité réelle est donc souvent plus élevée.
 7022	Valeurs moyennes : Bundeslebensmittelschlüssel 4.0, Max Rubner-Institut 2025, CC BY 4.0, adapté.
 7023	env. {} g
+7024	Note ton repas ou scanne un produit. Tu verras combien de sel il contenait et d’où il vient.

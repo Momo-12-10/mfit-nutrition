@@ -6609,5 +6609,6 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.ru={
 "Trag dein Essen ein oder scanne ein Produkt. Dann siehst du hier, wie viel Salz drin war.":"Запиши еду или отсканируй продукт. Тогда ты увидишь здесь, сколько в ней было соли.",
 "Bei Produkten zählt die Angabe von der Packung, bei normalen Lebensmitteln ein Durchschnittswert. Salz beim Kochen und Nachsalzen fehlt. Deine echte Menge ist deshalb meist höher.":"Для продуктов в упаковке берётся значение с неё, для обычной еды — среднее. Соль при готовке и досаливании не учтена. Поэтому на самом деле обычно больше.",
 "Durchschnittswerte: Bundeslebensmittelschlüssel 4.0, Max Rubner-Institut 2025, CC BY 4.0, bearbeitet.":"Средние значения: Bundeslebensmittelschlüssel 4.0, Max Rubner-Institut 2025, CC BY 4.0, с изменениями.",
-"ca. {} g":"ок. {} г"
+"ca. {} g":"ок. {} г",
+"Trag dein Essen ein oder scanne ein Produkt. Dann siehst du, wie viel Salz drin war und woher es kommt.":"Запиши еду или отсканируй продукт. Тогда увидишь, сколько в ней было соли и откуда она."
 };

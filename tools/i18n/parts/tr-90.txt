@@ -495,3 +495,4 @@
 7021	Paketli ürünlerde ambalajdaki değer, normal yiyeceklerde ortalama değer sayılır. Pişirirken ve sofrada eklenen tuz eksiktir. Bu yüzden gerçek miktarın genelde daha yüksektir.
 7022	Ortalama değerler: Bundeslebensmittelschlüssel 4.0, Max Rubner-Institut 2025, CC BY 4.0, uyarlanmıştır.
 7023	yakl. {} g
+7024	Yemeğini kaydet veya bir ürün tara. O zaman ne kadar tuz olduğunu ve nereden geldiğini görürsün.

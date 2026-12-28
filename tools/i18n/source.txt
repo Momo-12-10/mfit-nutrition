@@ -7020,3 +7020,4 @@
 7021	Products count with the value on the pack, ordinary foods with an average. Salt added in cooking or at the table is missing. So your real amount is usually higher.
 7022	Averages: Bundeslebensmittelschlüssel 4.0, Max Rubner-Institut 2025, CC BY 4.0, adapted.
 7023	approx. {} g	ca. {} g
+7024	Log your food or scan a product. Then you will see how much salt was in it and where it comes from.

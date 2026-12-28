@@ -495,3 +495,4 @@
 7021	En los productos cuenta el dato del envase; en los alimentos normales, un valor medio. Falta la sal que añades al cocinar o en la mesa. Por eso tu cantidad real suele ser mayor.
 7022	Valores medios: Bundeslebensmittelschlüssel 4.0, Max Rubner-Institut 2025, CC BY 4.0, adaptado.
 7023	aprox. {} g
+7024	Registra tu comida o escanea un producto. Así verás cuánta sal tenía y de dónde viene.

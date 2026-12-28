@@ -7185,6 +7185,7 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.tr={
 "Bei Produkten zählt die Angabe von der Packung, bei normalen Lebensmitteln ein Durchschnittswert. Salz beim Kochen und Nachsalzen fehlt. Deine echte Menge ist deshalb meist höher.":"Paketli ürünlerde ambalajdaki değer, normal yiyeceklerde ortalama değer sayılır. Pişirirken ve sofrada eklenen tuz eksiktir. Bu yüzden gerçek miktarın genelde daha yüksektir.",
 "Durchschnittswerte: Bundeslebensmittelschlüssel 4.0, Max Rubner-Institut 2025, CC BY 4.0, bearbeitet.":"Ortalama değerler: Bundeslebensmittelschlüssel 4.0, Max Rubner-Institut 2025, CC BY 4.0, uyarlanmıştır.",
 "ca. {} g":"yakl. {} g",
+"Trag dein Essen ein oder scanne ein Produkt. Dann siehst du, wie viel Salz drin war und woher es kommt.":"Yemeğini kaydet veya bir ürün tara. O zaman ne kadar tuz olduğunu ve nereden geldiğini görürsün.",
 "Heute auf einen Blick":"Bir bakışta bugün",
 "Dein heutiges Training":"Bugünkü antrenmanın",
 "Starte deine Einheit direkt von hier.":"Antrenmanını doğrudan buradan başlat.",
