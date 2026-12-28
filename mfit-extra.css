@@ -169,3 +169,4 @@ main .recipe-title-row{display:flex!important;width:100%;align-items:flex-start;
 /* six values in the amount panel: two rows of three */
 .f-nutri:has(>:nth-child(6))>span:nth-child(n){grid-column:span 2}.sa .fi-t>div{flex-wrap:wrap}.sa .fi-t .m2-bar>span{background:var(--c-kcal)}
 .sa h3{margin:26px 0 4px}.sa>h3:first-child{margin-top:4px}.sa .fi-t{margin-top:8px}.sa .fi-t+p{margin-top:16px}.sa p+p{margin-top:10px}
+@media(max-width:360px){.fg-g b{font-size:13px;letter-spacing:-.01em}.m2-sheet .f-gr button{padding-inline:8px;gap:6px}.f-gr span{font-size:13px}.ho-r b{font-size:15px;letter-spacing:-.01em}}
