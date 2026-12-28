@@ -6618,5 +6618,11 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.en={
 "Bild wählen":"Choose picture",
 "Anfang":"Start position",
 "Ende":"End position",
-"Übung ansehen":"See the exercise"
+"Übung ansehen":"See the exercise",
+"Neue Übungsfiguren":"New exercise figures",
+"Alle Übungen sehen jetzt aus wie im Studio. Dazu siehst du auf der Figur, welche Muskeln arbeiten. „Meine Figur“ gibt es nicht mehr, die Münzen für Outfits hast du zurück.":"All exercises now look like in a studio. A figure also shows you which muscles are working. \"My figure\" is gone, and you have the coins for outfits back.",
+"Trainiere und hol dir Hintergründe und Sachen für deinen Begleiter.":"Train and get backgrounds and things for your companion.",
+"Du hast dein erstes Abzeichen bekommen.":"You got your first badge.",
+"Figur mit den müden Muskeln":"Figure showing the tired muscles",
+"Figur mit den trainierten Muskeln":"Figure showing the trained muscles"
 };

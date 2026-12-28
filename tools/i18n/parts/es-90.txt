@@ -501,3 +501,9 @@
 7027	Elegir imagen
 7028	Posición inicial
 7029	Posición final
+7030	Nuevas figuras de ejercicios
+7031	Todos los ejercicios se ven ahora como en un estudio. Además, la figura te muestra qué músculos trabajan. «Mi figura» ya no existe y tienes de vuelta las monedas de los conjuntos.
+7032	Entrena y consigue fondos y cosas para tu compañero.
+7033	Has conseguido tu primera insignia.
+7034	Figura con los músculos cansados
+7035	Figura con los músculos entrenados

@@ -501,3 +501,9 @@
 7027	Choisir l'image
 7028	Position de départ
 7029	Position finale
+7030	Nouvelles figures d'exercices
+7031	Tous les exercices ont maintenant un look studio. La figure te montre aussi quels muscles travaillent. « Mon personnage » n'existe plus et tu as récupéré les pièces des tenues.
+7032	Entraîne-toi et obtiens des fonds et des objets pour ton compagnon.
+7033	Tu as reçu ton premier badge.
+7034	Figure avec les muscles fatigués
+7035	Figure avec les muscles entraînés

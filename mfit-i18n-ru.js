@@ -6615,5 +6615,11 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.ru={
 "Bild wählen":"Выбрать картинку",
 "Anfang":"Начало",
 "Ende":"Конец",
-"Übung ansehen":"Показать упражнение"
+"Übung ansehen":"Показать упражнение",
+"Neue Übungsfiguren":"Новые фигуры в упражнениях",
+"Alle Übungen sehen jetzt aus wie im Studio. Dazu siehst du auf der Figur, welche Muskeln arbeiten. „Meine Figur“ gibt es nicht mehr, die Münzen für Outfits hast du zurück.":"Все упражнения теперь выглядят как в студии. На фигуре видно, какие мышцы работают. «Моей фигуры» больше нет, монеты за наряды вернулись к тебе.",
+"Trainiere und hol dir Hintergründe und Sachen für deinen Begleiter.":"Тренируйся и получай фоны и вещи для своего спутника.",
+"Du hast dein erstes Abzeichen bekommen.":"Ты получил свой первый значок.",
+"Figur mit den müden Muskeln":"Фигура с уставшими мышцами",
+"Figur mit den trainierten Muskeln":"Фигура с тренированными мышцами"
 };

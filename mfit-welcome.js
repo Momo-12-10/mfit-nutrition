@@ -45,7 +45,7 @@ async function build(){
  const r=save(),b=root.querySelector('.wl-b');root.querySelector('[data-back]').hidden=true;root.querySelector('.wl-bar span').style.width='100%';
  const L=[a.goal?'Dein Ziel ist eingestellt':'Dein Bereich ist eingestellt',r?'Dein Energiebedarf ist berechnet':'Deine Woche ist geplant','Die Übungen sind bereit','Alles bleibt auf deinem Handy'];
  b.className='wl-b load';b.innerHTML='<h1>MFit stellt sich auf dich ein</h1>'+ringHtml()+'<ul class="wl-c">'+L.map(x=>'<li><i>'+ico('check')+'</i>'+x+'</li>').join('')+'</ul>';
- window.mfit3D?.load?.().catch(()=>{});const li=[...b.querySelectorAll('li')];let n=0;
+ const li=[...b.querySelectorAll('li')];let n=0;
  await ring(b.querySelector('.wl-ring'),100,3600,p=>{while(n<4&&p>=(n+1)*24){li[n].classList.add('on');n++;navigator.vibrate?.(10);}});if(!root)return;
  li.forEach(x=>x.classList.add('on'));b.querySelector('.wl-ring').classList.add('full');window.mfitMotion?.party();await wait(1100);if(root)result(r);
 }
@@ -57,7 +57,7 @@ function result(r){
 async function gift(btn){
  if(btn.disabled)return;btn.disabled=true;if(!calm())await btn.firstChild.animate([0,-14,14,-18,18,-10,10,0].map(d=>({transform:'rotate('+d+'deg) scale('+(1+Math.abs(d)/90)+')'})),{duration:900}).finished;if(!root)return;
  put({gift:1});window.mfitMotion?.burst(btn,null,44);window.mfitMotion?.party();const w=document.createElement('div');w.className='wl-win';
- w.innerHTML='<div class="wl-rays" aria-hidden="true"></div><span class="wl-medal"><i>M</i></span><h2>Willkommen im Team!</h2><p>Du hast dein erstes Abzeichen und das Outfit „Blitz“ für deine Figur bekommen.</p><button type="button" class="wl-go" data-tour>Zeig mir die App</button><button type="button" class="wl-skip" data-app>Ich schaue mich selbst um</button>';
+ w.innerHTML='<div class="wl-rays" aria-hidden="true"></div><span class="wl-medal"><i>M</i></span><h2>Willkommen im Team!</h2><p>Du hast dein erstes Abzeichen bekommen.</p><button type="button" class="wl-go" data-tour>Zeig mir die App</button><button type="button" class="wl-skip" data-app>Ich schaue mich selbst um</button>';
  btn.replaceWith(w);w.scrollIntoView({block:'center',behavior:calm()?'auto':'smooth'});if(!calm())w.animate([{transform:'scale(.3)',opacity:0},{transform:'scale(1.06)',opacity:1},{transform:'none'}],{duration:650,easing:'cubic-bezier(.2,1.3,.4,1)'});
 }
 function finish(t){

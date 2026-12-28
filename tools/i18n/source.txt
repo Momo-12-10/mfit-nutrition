@@ -7025,3 +7025,9 @@
 7027	Choose picture	Bild wählen
 7028	Start position	Anfang
 7029	End position	Ende
+7030	New exercise figures	Neue Übungsfiguren
+7031	All exercises now look like in a studio. A figure also shows you which muscles are working. "My figure" is gone, and you have the coins for outfits back.
+7032	Train and get backgrounds and things for your companion.
+7033	You got your first badge.	Du hast dein erstes Abzeichen bekommen.
+7034	Figure showing the tired muscles
+7035	Figure showing the trained muscles

@@ -108,7 +108,6 @@ main .ci-hero .ci-go{color:#fff}.ci-p em{display:none}.ci-p .me .ci-n b{padding:
 .m2-meal small{white-space:normal;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2}
 main #mfitCloudForm .m2-segctl button{box-shadow:none!important}main #mfitCloudForm .m2-searchrow{align-items:stretch}main #mfitCloudForm .m2-searchrow>*{margin:0!important;height:auto!important;min-height:52px}
 main .m2-empty{padding:6px 0;margin:4px 0 8px}
-main .k-map .k-turn{flex-direction:column;align-items:stretch;gap:8px}
 @media(max-width:350px){main .fb-two.bd-two>button>b{font-size:21px}main .fb-two.bd-two>button{padding-left:13px;padding-right:13px}}
 @media(max-width:350px){main #m2Goals .pl-two>button{gap:8px;padding-left:10px;padding-right:8px}main #m2Goals .pl-two small{font-size:14px}}
 /* ---------- v288: Lean Bulk ---------- */
@@ -167,4 +166,4 @@ main .recipe-title-row{display:flex!important;width:100%;align-items:flex-start;
 /* six values in the amount panel: two rows of three */
 .f-nutri:has(>:nth-child(6))>span:nth-child(n){grid-column:span 2}.sa .fi-t>div{flex-wrap:wrap}.sa .fi-t .m2-bar>span{background:var(--c-kcal)}
 .sa h3{margin:26px 0 4px}.sa>h3:first-child{margin-top:4px}.sa .fi-t{margin-top:8px}.sa .fi-t+p{margin-top:16px}.sa p+p{margin-top:10px}
-@media(max-width:360px){.fg-g b{font-size:13px;letter-spacing:-.01em}.m2-sheet .f-gr button{padding-inline:8px;gap:6px}.f-gr span{font-size:13px}.ho-r b{font-size:15px;letter-spacing:-.01em}}
+@media(max-width:360px){.m2-sheet .f-gr button{padding-inline:8px;gap:6px}.f-gr span{font-size:13px}.ho-r b{font-size:15px;letter-spacing:-.01em}}

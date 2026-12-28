@@ -1,4 +1,4 @@
-/* MFit: exercise pictures. Start and end of every exercise: Open Exercise Illustrations (CC0), see tools/studio/gen.py. The 3D body (CC0 MakeHuman mesh) is only used for the muscle map and "Meine Figur". */
+/* MFit: exercise pictures. Start and end of every exercise: Open Exercise Illustrations (CC0), see tools/studio. Muscle figure: own work based on MakeHuman (CC0). */
 (function(){
 'use strict';
 const RX=[
@@ -17,10 +17,10 @@ const RX=[
 const BYM={'Brust':[1],'Rücken':[8,9],'oberer Rücken':[9],'unterer Rücken':[10],'Schultern':[2],'hintere Schulter':[15],'Bizeps':[3],'Trizeps':[4],'Unterarme':[5],'Bauch':[6],'Rumpf':[6,7],'Beine':[12,13],'Quadrizeps':[12],'Beinrückseite':[13],'Gesäß':[11],'Waden':[14],'Ganzkörper':[1,8,12]};
 const NAMES={1:'Brust',2:'Schultern',3:'Bizeps',4:'Trizeps',5:'Unterarme',6:'Bauch',7:'Seitliche Bauchmuskeln',8:'Breiter Rücken',9:'Oberer Rücken',10:'Unterer Rücken',11:'Gesäß',12:'Vordere Oberschenkel',13:'Hintere Oberschenkel',14:'Waden',15:'Hintere Schulter'};
 const V='?v=303',esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-/* man or woman: the own choice, otherwise what the profile says. Pictures and 3D model follow. Key: mfit_body_v282 m|w */
-let who=['',''],fem=false;const woman=()=>{let a='',b='';try{a=localStorage.getItem('mfit_body_v282')||'';b=localStorage.getItem('mfit_profile')||''}catch(e){}if(a!==who[0]||b!==who[1]){who=[a,b];try{fem=a==='w'||a!=='m'&&JSON.parse(b||'{}')?.sex==='female'}catch(e){fem=false}}return fem;};
-const keep=()=>{if(woman())navigator.serviceWorker?.controller?.postMessage({type:'mfit-woman'});};setTimeout(keep,20000);
-window.mfitWoman=woman;window.mfitKeepFigure=keep;window.mfitImg=()=>'./img/';
+
+
+
+window.mfitImg=()=>'./img/';
 const find=n=>{const s=String(n||'').toLowerCase();for(const [r,id] of RX)if(r.test(s))return id;return null;};
 const src=(id,f)=>''+mfitImg()+'ex/'+id+'-'+f+'.webp'+V;
 /* muscles of every exercise: main|helping */
@@ -31,19 +31,28 @@ const moves=id=>!STILL.has(id)&&!NONE.has(id);
 /* Preview button. Two frames fade into each other so the movement is visible. */
 window.mfitFigure=(name,muscle,cls)=>{const id=find(name)||'stand';return '<button type="button" class="m3-fig'+(cls?' '+cls:'')+'" data-fig="'+esc(name)+'" data-figm="'+esc(muscle||'')+'" aria-label="'+esc(name)+' ansehen"><img src="'+src(id,0)+'" alt="" width="640" height="480" loading="lazy" decoding="async">'+(moves(id)?'<img class="b" src="'+src(id,1)+'" alt="" width="640" height="480" loading="lazy" decoding="async">':'')+'</button>';};
 window.mfitThumb=name=>'<img class="m3-thumb" src="'+mfitImg()+'hero/'+(find(name)||'stand')+'.webp'+V+'" alt="" width="64" height="48" loading="lazy" decoding="async">';
-let lib=null,buf=null;const bufs={};
-const body=()=>{const f=woman()?'mfit-body-w.bin':'mfit-body.bin';return bufs[f]=bufs[f]||fetch('./models/'+f+V).then(r=>{if(!r.ok)throw Error('model');return r.arrayBuffer()}).catch(e=>{delete bufs[f];throw e});};
-const mod=()=>lib||(lib=import('./mfit-3d.js'+V).catch(e=>{lib=null;throw e}));
-const load=()=>Promise.all([mod(),body()]).then(([m,b])=>{buf=b;m.setOutfit?.(window.mfitLook?.()||{});window.mfit3D.ready=true;return m;});
+/* muscle figure, front and back. h: {muscle:0..1 or colour}; numbers go from yellow to red. The picture lies below, the muscles are coloured on it. */
+const pic=n=>new Promise((r,j)=>{const i=new Image();i.onload=()=>r(i);i.onerror=j;i.src='./img/ex/muscle-'+n+'.webp'+V;});let body=null;
+const parts=()=>body??=Promise.all([pic('base'),pic('masks')]).catch(e=>{body=null;throw e;});
+const mixC=k=>{const a=[255,196,77],b=[240,48,28];return 'rgb('+a.map((x,i)=>Math.round(x+(b[i]-x)*k)).join(',')+')';};
+window.mfitMusDraw=async(c,h)=>{const [base,masks]=await parts(),W=c.width=base.naturalWidth,H=c.height=base.naturalHeight,g=c.getContext('2d'),t=document.createElement('canvas'),q=t.getContext('2d'),w=masks.naturalWidth/5,z=masks.naturalHeight/3;t.width=W;t.height=H;
+ g.drawImage(base,0,0);g.imageSmoothingQuality=q.imageSmoothingQuality='high';
+ for(const k in h){const v=h[k],i=k-1;if(!v||!(i>=0&&i<15))continue;q.globalCompositeOperation='copy';q.drawImage(masks,i%5*w,Math.floor(i/5)*z,w,z,0,0,W,H);q.globalCompositeOperation='source-in';q.fillStyle=typeof v==='string'?v:mixC(Math.min(1,v));q.fillRect(0,0,W,H);
+  g.globalCompositeOperation='multiply';g.globalAlpha=1;g.drawImage(t,0,0);g.globalCompositeOperation='source-atop';g.globalAlpha=.5;g.drawImage(t,0,0);}
+ g.globalCompositeOperation='source-over';g.globalAlpha=1;c.dataset.m=Object.keys(h).filter(k=>h[k]).join(' ');};
+const MAINC='#f0301c',HELPC='#ff9d2e';
+window.mfitMusBox=(label)=>'<div class="mb"><canvas width="720" height="1008" role="img" aria-label="'+esc(label)+'"></canvas><span>Vorne</span><span>Hinten</span></div>';
+/* fills the box; without the pictures it disappears */
+window.mfitMusFill=(box,h)=>{const c=box?.querySelector('.mb canvas');return c?mfitMusDraw(c,h).catch(()=>{const m=c.closest('.mb');if(m)m.hidden=true;}):Promise.resolve();};
 function note(name){const k=String(name).toLowerCase(),sk=window.mfitSkills?.note(k)||window.mfitCircuit?.note?.(k)||window.mfitFootball?.note?.(k)||window.mfitPlan4?.note(k);if(sk)return sk;const e=(window.mfitAllExercises?.()||[]).find(x=>x.name.toLowerCase()===k);if(e?.note)return e.note;for(const d of window.mfitCalisthenicsDays||[])for(const x of d.exercises)if(x[0].toLowerCase()===k)return x[2];return 'Bewege dich kontrolliert, halte die Körperposition stabil und vermeide Schwung.';}
-window.mfit3D={note,moves,MUS,load:()=>load().then(m=>({m,buf})),find,NAMES,BYM,src};
+window.mfit3D={note,moves,MUS,find,NAMES,BYM,src};
 /* more: further buttons under the main one, [[text, what it does], …] */
 window.mfitOpen3D=function(name,muscle,more=[]){
  const U=window.mfitUI,own=find(name),id=own||'stand',none=NONE.has(id)||!own,mv=moves(id)&&!none,hold=/plank|hold|hang|handstand|pike$|hoher|stützhalte|l-sit/i.test(name)&&!/schulterheben/i.test(name);
- const b=U.sheet(name,'<div class="m3-stage'+(none?' no':'')+'"><img src="'+src(id,0)+'" alt="'+esc(name)+'" width="640" height="480">'+(mv?'<img class="b" src="'+src(id,1)+'" alt="" width="640" height="480"><button type="button" class="m2-icon m3-play" aria-label="Pause" aria-pressed="true"></button>':'')+'</div>'+(mv?'<div class="f-chips m3-view" role="group" aria-label="Bild wählen"><button type="button" data-pos="0">Anfang</button><button type="button" data-pos="1">Ende</button></div>':none?'<p class="m2-fine">Für diese Übung gibt es noch kein Bild.</p>':'')+'<div class="m3-legend"></div><h3>So geht es</h3><p class="m3-note">'+esc(note(name))+'</p><button type="button" class="m2-block" data-add>'+(window.mfitSession?.active()?'Zum laufenden Training hinzufügen':'Training mit dieser Übung starten')+'</button>'+more.map((x,i)=>'<button type="button" class="secondary m2-block" data-also="'+i+'">'+x[0]+'</button>').join(''),{tall:true});
+ const b=U.sheet(name,'<div class="m3-stage'+(none?' no':'')+'"><img src="'+src(id,0)+'" alt="'+esc(name)+'" width="640" height="480">'+(mv?'<img class="b" src="'+src(id,1)+'" alt="" width="640" height="480"><button type="button" class="m2-icon m3-play" aria-label="Pause" aria-pressed="true"></button>':'')+'</div>'+(mv?'<div class="f-chips m3-view" role="group" aria-label="Bild wählen"><button type="button" data-pos="0">Anfang</button><button type="button" data-pos="1">Ende</button></div>':none?'<p class="m2-fine">Für diese Übung gibt es noch kein Bild.</p>':'')+'<div class="m3-legend"></div>'+mfitMusBox('Vorder- und Rückansicht, ausgewählte Muskeln farbig')+'<h3>So geht es</h3><p class="m3-note">'+esc(note(name))+'</p><button type="button" class="m2-block" data-add>'+(window.mfitSession?.active()?'Zum laufenden Training hinzufügen':'Training mit dieser Übung starten')+'</button>'+more.map((x,i)=>'<button type="button" class="secondary m2-block" data-also="'+i+'">'+x[0]+'</button>').join(''),{tall:true});
  b.querySelectorAll('[data-also]').forEach(q=>q.onclick=()=>{U.closeSheet();more[+q.dataset.also][1]();});
  b.querySelector('[data-add]').onclick=()=>{U.closeSheet();const today=(new Date().getDay()+6)%7,ds=window.mfitCalisthenicsDays||[],hit=[ds[today],...ds].flatMap(d=>d?d.exercises:[]).find(x=>x[0]===name);window.mfitSession.add(hit?U.parseDose(hit[0],hit[1],hit[3],hit[2]):{name,muscle:U.mapMuscle(muscle||'Ganzkörper'),sets:3,reps:hold?'20':'10',unit:hold?'Sek.':'Wdh.'});};
- const legend=(p,s)=>{b.querySelector('.m3-legend').innerHTML=[[p,'Hauptmuskeln','p'],[s,'Unterstützend','s']].filter(x=>x[0].length).map(([l,t,c])=>'<div><i class="'+c+'"></i><span><small>'+t+'</small>'+l.map(i=>NAMES[i]).join(', ')+'</span></div>').join('');};
+ const legend=(p,s)=>{b.querySelector('.m3-legend').innerHTML=[[p,'Hauptmuskeln','p'],[s,'Unterstützend','s']].filter(x=>x[0].length).map(([l,t,c])=>'<div><i class="'+c+'"></i><span><small>'+t+'</small>'+l.map(i=>NAMES[i]).join(', ')+'</span></div>').join('');const h={};s.forEach(i=>h[i]=HELPC);p.forEach(i=>h[i]=MAINC);mfitMusFill(b,h);};
  if(own)legend(...MUS[id]);else legend(BYM[muscle]||[],[]);
  if(!mv)return;
  /* start and end take turns; a tap on the picture or on a name stops there */

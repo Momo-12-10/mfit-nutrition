@@ -501,3 +501,9 @@
 7027	Resim seç
 7028	Başlangıç
 7029	Bitiş
+7030	Yeni egzersiz figürleri
+7031	Tüm egzersizler artık stüdyodaki gibi görünüyor. Figürde hangi kasların çalıştığını da görürsün. "Figürüm" artık yok, kıyafetlere harcadığın jetonlar sana geri verildi.
+7032	Antrenman yap, arka planlar ve yol arkadaşın için eşyalar kazan.
+7033	İlk rozetini aldın.
+7034	Yorgun kasları gösteren figür
+7035	Çalışılan kasları gösteren figür
