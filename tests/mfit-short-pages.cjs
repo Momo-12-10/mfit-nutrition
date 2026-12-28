@@ -13,7 +13,7 @@ try{
 let p=await open();
 /* exercises: search on the first screen, ten rows, the rest behind one button */
 await go(p,'training','exercises');await until(p,()=>[...document.querySelectorAll('#mfitExerciseCatalog .ex-row')].filter(x=>x.offsetParent).length===10);
-assert.ok((await p.locator('#mfitExerciseSearch').boundingBox()).y<400,'search is on the first screen');assert.ok((await p.locator('.ex-row').first().boundingBox()).y<700,'the first exercise too');assert.ok(await screens(p)<2.2,'exercises '+await screens(p));await wide(p,'exercises');
+assert.ok((await p.locator('#mfitExerciseSearch').boundingBox()).y<400,'search is on the first screen');assert.ok((await p.locator('#mfitExerciseCatalog .ex-row').first().boundingBox()).y<700,'the first exercise too');assert.ok(await screens(p)<2.2,'exercises '+await screens(p));await wide(p,'exercises');
 await p.getByRole('button',{name:'Mehr Übungen'}).click();await until(p,()=>[...document.querySelectorAll('#mfitExerciseCatalog .ex-row')].filter(x=>x.offsetParent).length>10);
 /* a search finds exercises of every muscle group, not only of the chosen one */
 await p.fill('#mfitExerciseSearch','bankdr');await until(p,()=>document.querySelectorAll('#mfitExerciseCatalog .ex-row').length<6);assert.ok((await names(p)).includes('Bankdrücken'));assert.ok(!await p.isVisible('#mfitAnatomyGroups'));
@@ -37,7 +37,7 @@ for(const [s,tab,twin] of [['strength','Leistung','Kraft'],['endurance','Leistun
 await p.click('.mfit194-twin [data-twin=body]');await until(p,()=>document.getElementById('mfit197-progress-body').offsetParent);
 await go(p,'progress','goals');await until(p,()=>document.querySelector('.mfit194-twin').hidden);await go(p,'today','');assert.ok(!await p.isVisible('.mfit194-twin'));await p.context().close();
 /* narrow phone with large text, and other languages */
-p=await open('de',320,{mfit_large_text:'1'});await go(p,'training','exercises');await p.waitForSelector('.ex-row');await wide(p,'320 exercises');await go(p,'training','plan');await p.click('[data-plan=cali]');await p.waitForTimeout(300);await wide(p,'320 plan');await go(p,'progress','recovery');await p.waitForTimeout(300);await wide(p,'320 progress');await p.context().close();
+p=await open('de',320,{mfit_large_text:'1'});await go(p,'training','exercises');await p.waitForSelector('#mfitExerciseCatalog .ex-row');await wide(p,'320 exercises');await go(p,'training','plan');await p.click('[data-plan=cali]');await p.waitForTimeout(300);await wide(p,'320 plan');await go(p,'progress','recovery');await p.waitForTimeout(300);await wide(p,'320 progress');await p.context().close();
 for(const l of ['en','ru','es','fr','tr']){p=await open(l);await go(p,'progress','endurance');await until(p,()=>!/Leistung|Ausdauer|Kraft|Berichte/.test(document.querySelector('.mfit194-subnav').textContent+document.querySelector('.mfit194-twin').textContent));await go(p,'training','exercises');await until(p,()=>!/Mehr Übungen|Muskelkarte|Alle Unter/.test(document.getElementById('mfit197-training-exercises').innerText));await p.context().close();}
 assert.deepEqual(errors,[]);console.log('short pages ok');
 }finally{await b.close();srv.close();}})().catch(e=>{console.error(e);process.exit(1)});
