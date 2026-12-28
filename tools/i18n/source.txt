@@ -7021,3 +7021,21 @@
 7022	Averages: Bundeslebensmittelschlüssel 4.0, Max Rubner-Institut 2025, CC BY 4.0, adapted.
 7023	approx. {} g	ca. {} g
 7024	Log your food or scan a product. Then you will see how much salt was in it and where it comes from.
+7025	Lift, hold, lower	Heben, halten, senken
+7026	When you lift, the muscle gets shorter. When you lower, it keeps working while it gets longer. So do not drop the weight, bring it back slowly.
+7027	How muscles grow	So wachsen Muskeln
+7028	About 10 sets per muscle and week is a good guide. Spread them over at least two days.
+7029	How you get stronger	So wirst du stärker
+7030	Heavy weight, about 80% of your maximum, 2 to 3 sets per exercise and long rests. Only start this once your technique is solid.
+7031	Do I have to go to the limit?
+7032	No. Stop while one or two clean reps are still possible.
+7033	When to add weight?	Wann mehr Gewicht?
+7034	Only when your current weight feels safe in every set.
+7035	What comes first?	Was kommt zuerst?
+7036	Whatever needs focus, so technique and balance. If strength matters to you, train it before endurance.
+7037	Biceps and triceps	Bizeps und Trizeps
+7038	The biceps bends the arm, the triceps straightens it. While one rests, the other can work.
+7039	Two calf muscles	Zwei Wadenmuskeln
+7040	The upper one crosses the knee and the ankle, the deep one only the ankle. That is why calf raises feel different sitting than standing.
+7041	They turn your trunk and bend it to the side. The transverse muscle underneath holds like a belt.
+7042	Which muscle does the opposite?

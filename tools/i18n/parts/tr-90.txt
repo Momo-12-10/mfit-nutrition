@@ -496,3 +496,21 @@
 7022	Ortalama değerler: Bundeslebensmittelschlüssel 4.0, Max Rubner-Institut 2025, CC BY 4.0, uyarlanmıştır.
 7023	yakl. {} g
 7024	Yemeğini kaydet veya bir ürün tara. O zaman ne kadar tuz olduğunu ve nereden geldiğini görürsün.
+7025	Kaldır, tut, indir
+7026	Kaldırırken kas kısalır. İndirirken uzarken çalışmaya devam eder. Bu yüzden ağırlığı bırakma, yavaşça geri getir.
+7027	Kaslar nasıl büyür
+7028	Kas başına haftada yaklaşık 10 set iyi bir ölçüdür. Bunları en az iki güne yay.
+7029	Nasıl güçlenirsin
+7030	Ağır kilo, maksimumunun yaklaşık %80’i, egzersiz başına 2 ila 3 set ve uzun dinlenme. Buna ancak tekniğin oturunca başla.
+7031	Sınıra kadar gitmem gerekir mi?
+7032	Hayır. Bir iki temiz tekrar daha yapabilecekken bırak.
+7033	Ne zaman daha çok ağırlık?
+7034	Ancak şimdiki ağırlık bütün setlerde güvenli hissettirdiğinde.
+7035	Önce ne gelir?
+7036	Dikkat isteyenler, yani teknik ve denge. Kuvvet senin için önemliyse onu dayanıklılıktan önce çalış.
+7037	Biseps ve triseps
+7038	Biseps kolu büker, triseps düzeltir. Biri dinlenirken diğeri çalışabilir.
+7039	İki baldır kası
+7040	Üstteki diz ve ayak bileğinden geçer, derindeki yalnızca ayak bileğinden. Bu yüzden baldır kaldırma otururken ayaktakinden farklı hissettirir.
+7041	Gövdeyi döndürür ve yana eğer. Altlarındaki enine karın kası bir kemer gibi tutar.
+7042	Hangi kas tersini yapar?

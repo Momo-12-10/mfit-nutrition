@@ -496,3 +496,21 @@
 7022	Valeurs moyennes : Bundeslebensmittelschlüssel 4.0, Max Rubner-Institut 2025, CC BY 4.0, adapté.
 7023	env. {} g
 7024	Note ton repas ou scanne un produit. Tu verras combien de sel il contenait et d’où il vient.
+7025	Monter, tenir, descendre
+7026	En montant, le muscle se raccourcit. En descendant, il continue de travailler tout en s’allongeant. Ne laisse donc pas tomber la charge, ramène-la lentement.
+7027	Comment les muscles grossissent
+7028	Environ 10 séries par muscle et par semaine sont un bon repère. Répartis-les sur au moins deux jours.
+7029	Comment devenir plus fort
+7030	Charge lourde, environ 80 % de ton maximum, 2 à 3 séries par exercice et de longs repos. Commence seulement quand la technique est maîtrisée.
+7031	Dois-je aller jusqu’à la limite ?
+7032	Non. Arrête-toi quand une ou deux répétitions propres sont encore possibles.
+7033	Quand ajouter du poids ?
+7034	Seulement quand la charge actuelle te semble sûre dans toutes les séries.
+7035	Par quoi commencer ?
+7036	Ce qui demande de la concentration : technique et équilibre. Si la force compte pour toi, travaille-la avant l’endurance.
+7037	Biceps et triceps
+7038	Le biceps plie le bras, le triceps le tend. Pendant que l’un se repose, l’autre peut travailler.
+7039	Deux muscles du mollet
+7040	Celui du dessus passe par le genou et la cheville, le profond seulement par la cheville. C’est pourquoi les mollets assis et debout ne donnent pas la même sensation.
+7041	Ils tournent le buste et l’inclinent sur le côté. Le muscle transverse, dessous, maintient comme une ceinture.
+7042	Quel muscle fait le mouvement inverse ?

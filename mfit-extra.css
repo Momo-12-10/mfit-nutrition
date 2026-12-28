@@ -170,3 +170,5 @@ main .recipe-title-row{display:flex!important;width:100%;align-items:flex-start;
 .f-nutri:has(>:nth-child(6))>span:nth-child(n){grid-column:span 2}.sa .fi-t>div{flex-wrap:wrap}.sa .fi-t .m2-bar>span{background:var(--c-kcal)}
 .sa h3{margin:26px 0 4px}.sa>h3:first-child{margin-top:4px}.sa .fi-t{margin-top:8px}.sa .fi-t+p{margin-top:16px}.sa p+p{margin-top:10px}
 @media(max-width:360px){.fg-g b{font-size:13px;letter-spacing:-.01em}.m2-sheet .f-gr button{padding-inline:8px;gap:6px}.f-gr span{font-size:13px}.ho-r b{font-size:15px;letter-spacing:-.01em}}
+/* short explanations */
+main .kw,.kw{border:0;border-bottom:1px solid var(--line);border-radius:0}.kw summary{min-height:50px;display:flex;align-items:center;justify-content:space-between;gap:12px;font-weight:600;font-size:16px;line-height:1.3;list-style:none;cursor:pointer}.kw summary::-webkit-details-marker{display:none}.kw summary::after{content:"";flex:0 0 9px;height:9px;margin-right:4px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg);opacity:.7}.kw[open] summary::after{transform:rotate(225deg)}.kw p{margin:0 0 14px;line-height:1.5;color:var(--muted)}.kw+.m2-block{margin-top:18px}

@@ -496,3 +496,21 @@
 7022	Valores medios: Bundeslebensmittelschlüssel 4.0, Max Rubner-Institut 2025, CC BY 4.0, adaptado.
 7023	aprox. {} g
 7024	Registra tu comida o escanea un producto. Así verás cuánta sal tenía y de dónde viene.
+7025	Subir, aguantar, bajar
+7026	Al subir, el músculo se acorta. Al bajar sigue trabajando mientras se alarga. Así que no dejes caer el peso, llévalo de vuelta despacio.
+7027	Así crecen los músculos
+7028	Unas 10 series por músculo y semana son una buena guía. Repártelas en al menos dos días.
+7029	Así ganas fuerza
+7030	Peso alto, cerca del 80 % de tu máximo, 2 a 3 series por ejercicio y descansos largos. Empieza así solo cuando domines la técnica.
+7031	¿Tengo que llegar al límite?
+7032	No. Para cuando aún te salgan una o dos repeticiones limpias.
+7033	¿Cuándo más peso?
+7034	Solo cuando el peso actual se sienta seguro en todas las series.
+7035	¿Qué va primero?
+7036	Lo que pide concentración: técnica y equilibrio. Si te importa la fuerza, entrénala antes que la resistencia.
+7037	Bíceps y tríceps
+7038	El bíceps dobla el brazo y el tríceps lo estira. Mientras uno descansa, el otro puede trabajar.
+7039	Dos músculos de la pantorrilla
+7040	El superior cruza la rodilla y el tobillo, el profundo solo el tobillo. Por eso la elevación de gemelos se siente distinta sentado que de pie.
+7041	Giran el tronco y lo inclinan hacia el lado. El músculo transverso de debajo sujeta como un cinturón.
+7042	¿Qué músculo hace lo contrario?
