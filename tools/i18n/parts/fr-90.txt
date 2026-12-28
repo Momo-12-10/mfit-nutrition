@@ -487,3 +487,7 @@
 7013	Le pain, la charcuterie, le fromage et les plats préparés contiennent souvent beaucoup de sel.
 7014	Valeur indicative de la Société allemande de nutrition (DGE). Si tu as de la tension ou une maladie du cœur ou des reins, demande à ton médecin.
 7015	Si le paquet n’indique pas les fibres ou le sel, laisse le champ vide.
+7016	Le sel en un coup d’œil
+7017	Scanne un produit pour voir combien de sel il y avait aujourd’hui et d’où il vient.
+7018	La liste de courses additionne
+7019	Les mêmes ingrédients de ton plan de la semaine sont maintenant regroupés avec un total.

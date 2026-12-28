@@ -487,3 +487,7 @@
 7013	Ekmek, sosis, peynir ve hazır yemeklerde çoğu zaman çok tuz bulunur.
 7014	Alman Beslenme Derneği’nin (DGE) kılavuz değeri. Yüksek tansiyonun veya kalp ya da böbrek hastalığın varsa doktoruna sor.
 7015	Pakette lif veya tuz değeri yoksa alanı boş bırak.
+7016	Tuz göz önünde
+7017	Bir ürün tara, bugün ne kadar tuz olduğunu ve nereden geldiğini gör.
+7018	Alışveriş listesi topluyor
+7019	Haftalık planındaki aynı malzemeler artık tek toplamla görünüyor.

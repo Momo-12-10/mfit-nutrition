@@ -6601,5 +6601,9 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.ru={
 "MFit kennt den Wert nur von Produkten mit Angabe. Salz beim Kochen und Nachsalzen fehlt. Deine echte Menge ist deshalb meist höher.":"MFit знает значение только для продуктов, где оно указано. Соль при готовке и досаливании не учтена. Поэтому на самом деле её обычно больше.",
 "Viel Salz steckt oft in Brot, Wurst, Käse und Fertiggerichten.":"Много соли часто в хлебе, колбасе, сыре и готовых блюдах.",
 "Richtwert der Deutschen Gesellschaft für Ernährung (DGE). Hast du hohen Blutdruck oder eine Herz- oder Nierenkrankheit, frag deine Ärztin oder deinen Arzt.":"Ориентир Немецкого общества питания (DGE). Если у тебя высокое давление, болезнь сердца или почек, спроси врача.",
-"Steht kein Wert für Ballaststoffe oder Salz auf der Packung, lass das Feld leer.":"Если на упаковке нет клетчатки или соли, оставь поле пустым."
+"Steht kein Wert für Ballaststoffe oder Salz auf der Packung, lass das Feld leer.":"Если на упаковке нет клетчатки или соли, оставь поле пустым.",
+"Salz im Blick":"Соль под контролем",
+"Scanne ein Produkt, dann siehst du, wie viel Salz heute drin war und woher es kommt.":"Отсканируй продукт и увидишь, сколько соли было сегодня и откуда она.",
+"Einkaufsliste zählt zusammen":"Список покупок считает сам",
+"Gleiche Zutaten aus deinem Wochenplan stehen jetzt mit einer Summe da.":"Одинаковые продукты из недельного плана теперь указаны одной суммой."
 };

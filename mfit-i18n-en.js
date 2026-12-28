@@ -6604,5 +6604,9 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.en={
 "MFit kennt den Wert nur von Produkten mit Angabe. Salz beim Kochen und Nachsalzen fehlt. Deine echte Menge ist deshalb meist höher.":"MFit only knows the value of products that state it. Salt added while cooking or at the table is missing. So your real amount is usually higher.",
 "Viel Salz steckt oft in Brot, Wurst, Käse und Fertiggerichten.":"There is often a lot of salt in bread, sausage, cheese and ready meals.",
 "Richtwert der Deutschen Gesellschaft für Ernährung (DGE). Hast du hohen Blutdruck oder eine Herz- oder Nierenkrankheit, frag deine Ärztin oder deinen Arzt.":"Guiding value of the German Nutrition Society (DGE). If you have high blood pressure or a heart or kidney disease, ask your doctor.",
-"Steht kein Wert für Ballaststoffe oder Salz auf der Packung, lass das Feld leer.":"If the pack gives no value for fibre or salt, leave the field empty."
+"Steht kein Wert für Ballaststoffe oder Salz auf der Packung, lass das Feld leer.":"If the pack gives no value for fibre or salt, leave the field empty.",
+"Salz im Blick":"Salt at a glance",
+"Scanne ein Produkt, dann siehst du, wie viel Salz heute drin war und woher es kommt.":"Scan a product to see how much salt you had today and where it comes from.",
+"Einkaufsliste zählt zusammen":"Shopping list adds up",
+"Gleiche Zutaten aus deinem Wochenplan stehen jetzt mit einer Summe da.":"The same ingredients from your weekly plan now show one total."
 };

@@ -487,3 +487,7 @@
 7013	Suele haber mucha sal en el pan, los embutidos, el queso y los platos preparados.
 7014	Valor orientativo de la Sociedad Alemana de Nutrición (DGE). Si tienes la tensión alta o una enfermedad del corazón o de los riñones, pregunta a tu médico.
 7015	Si el paquete no indica la fibra o la sal, deja el campo vacío.
+7016	La sal a la vista
+7017	Escanea un producto y verás cuánta sal hubo hoy y de dónde viene.
+7018	La lista de la compra suma
+7019	Los mismos ingredientes de tu plan semanal aparecen ahora con un total.

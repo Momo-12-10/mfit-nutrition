@@ -7012,3 +7012,7 @@
 7013	There is often a lot of salt in bread, sausage, cheese and ready meals.
 7014	Guiding value of the German Nutrition Society (DGE). If you have high blood pressure or a heart or kidney disease, ask your doctor.
 7015	If the pack gives no value for fibre or salt, leave the field empty.
+7016	Salt at a glance	Salz im Blick
+7017	Scan a product to see how much salt you had today and where it comes from.
+7018	Shopping list adds up	Einkaufsliste zählt zusammen
+7019	The same ingredients from your weekly plan now show one total.
