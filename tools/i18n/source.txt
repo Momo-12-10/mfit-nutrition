@@ -7107,3 +7107,38 @@
 7108	Fewer sets when you need to recover
 7109	Noted. MFit will cut your sets from Monday.
 7110	The easy week is cancelled
+7111	Heart rate zones	Puls-Bereiche
+7112	How hard is your training?
+7113	Work out heart rate zones	Puls-Bereiche ausrechnen
+7114	See at which heart rate your training is easy, medium or hard.
+7115	Resting heart rate	Ruhepuls
+7116	Measure it lying down in the morning: count for 30 seconds, times 2.
+7117	I know my maximum heart rate
+7118	Your own maximum heart rate
+7119	Only enter it if a doctor or a proper test measured it. Please do not try to find it yourself.
+7120	This calculator is not for everyone
+7121	Beta blockers and some other medicines lower your heart rate, so the numbers will be wrong. With heart problems, during pregnancy or if you have symptoms, ask your doctor first.
+7122	How it is worked out	So wird gerechnet
+7123	Maximum heart rate: 208 minus 0.7 times your age. The resting heart rate is taken off. MFit takes the share for the zone from what is left and adds the resting heart rate again (Karvonen formula).
+7124	None of this is saved.	Nichts davon wird gespeichert.
+7125	Enter your age and resting heart rate.
+7126	Please enter an age between 14 and 100.
+7127	Please enter a resting heart rate between 30 and 130.
+7128	Please enter a maximum heart rate between 120 and 230.
+7129	Resting and maximum heart rate do not fit together. Please check.
+7130	Unusual resting heart rate
+7131	Measure again at rest. If it stays above 100 or below 40, ask your doctor.
+7132	Your zones	Deine Bereiche
+7133	Beats per minute, roughly	Schläge pro Minute, ungefähr
+7134	Easy	Locker
+7135	Hard	Anstrengend
+7136	Almost maximal	Fast maximal
+7137	You can chat quite normally.
+7138	You can talk, but not sing.
+7139	Whole sentences no longer work.
+7140	Talking is no longer possible. Only for a very short time.
+7141	Your maximum heart rate	Dein Maximalpuls
+7142	Estimated maximum heart rate
+7143	You are still growing, so the numbers are especially rough. Go by how well you can talk instead.
+7144	The numbers are often off by 10 beats. If it feels different, trust how you feel.
+7145	If you get chest pain, dizziness or severe shortness of breath, stop at once and get help.

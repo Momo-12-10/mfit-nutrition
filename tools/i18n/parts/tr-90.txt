@@ -582,3 +582,38 @@
 7108	Toparlanman gerektiğinde daha az set
 7109	Kaydedildi. Pazartesi MFit setlerini azaltacak.
 7110	Hafif hafta iptal edildi
+7111	Nabız bölgeleri
+7112	Antrenmanın ne kadar yorucu?
+7113	Nabız bölgelerini hesapla
+7114	Hangi nabızda hafif, orta ya da yorucu antrenman yaptığını gör.
+7115	Dinlenme nabzı
+7116	Ölçmek için: sabah yatarken 30 saniye say, 2 ile çarp.
+7117	Maksimum nabzımı biliyorum
+7118	Kendi maksimum nabzın
+7119	Yalnızca bir doktor ya da test ölçtüyse yaz. Lütfen kendin denemeye kalkma.
+7120	Bu hesaplayıcı herkese uygun değil
+7121	Beta blokerler ve bazı başka ilaçlar nabzı düşürür, o zaman sayılar yanlış olur. Kalp sorunun varsa, hamileysen ya da şikâyetin varsa önce doktoruna sor.
+7122	Nasıl hesaplanıyor
+7123	Maksimum nabız: 208 eksi 0,7 çarpı yaş. Bundan dinlenme nabzı çıkarılır. MFit kalandan bölgenin payını alır ve dinlenme nabzını yeniden ekler (Karvonen formülü).
+7124	Bunların hiçbiri kaydedilmez.
+7125	Yaşını ve dinlenme nabzını yaz.
+7126	Lütfen 14 ile 100 arasında bir yaş yaz.
+7127	Lütfen 30 ile 130 arasında bir dinlenme nabzı yaz.
+7128	Lütfen 120 ile 230 arasında bir maksimum nabız yaz.
+7129	Dinlenme ve maksimum nabız birbirine uymuyor. Lütfen kontrol et.
+7130	Sıra dışı dinlenme nabzı
+7131	Dinlenirken bir kez daha ölç. 100’ün üstünde ya da 40’ın altında kalıyorsa doktoruna sor.
+7132	Bölgelerin
+7133	Dakikada atım, yaklaşık
+7134	Hafif
+7135	Yorucu
+7136	Neredeyse maksimum
+7137	Rahatça sohbet edebilirsin.
+7138	Konuşabilirsin ama şarkı söyleyemezsin.
+7139	Artık tam cümle kuramazsın.
+7140	Artık konuşamazsın. Yalnızca çok kısa süre.
+7141	Maksimum nabzın
+7142	Tahmini maksimum nabız
+7143	Hâlâ büyüyorsun, bu yüzden sayılar özellikle yaklaşık. Ne kadar rahat konuşabildiğine göre karar ver.
+7144	Sayılar sıklıkla 10 atım şaşar. Farklı hissediyorsan hissettiğin geçerlidir.
+7145	Göğüs ağrısı, baş dönmesi ya da şiddetli nefes darlığı olursa hemen dur ve yardım iste.

@@ -582,3 +582,38 @@
 7108	Moins de séries quand tu dois récupérer
 7109	C’est noté. Lundi, MFit réduira tes séries.
 7110	La semaine légère est annulée
+7111	Zones de pouls
+7112	Quelle est l’intensité de ton entraînement ?
+7113	Calculer les zones de pouls
+7114	Vois à quel pouls ton entraînement est facile, moyen ou intense.
+7115	Pouls au repos
+7116	Pour le mesurer : le matin, allongé, compte 30 secondes et multiplie par 2.
+7117	Je connais mon pouls maximal
+7118	Ton pouls maximal
+7119	À indiquer seulement s’il a été mesuré par un médecin ou lors d’un test. N’essaie pas de le trouver toi-même.
+7120	Ce calcul ne convient pas à tout le monde
+7121	Les bêtabloquants et certains autres médicaments font baisser le pouls, les chiffres sont alors faux. En cas de problème cardiaque, de grossesse ou de symptômes, demande d’abord à ton médecin.
+7122	Comment c’est calculé
+7123	Pouls maximal : 208 moins 0,7 fois l’âge. On enlève le pouls au repos. MFit prend la part de la zone sur ce reste et rajoute le pouls au repos (formule de Karvonen).
+7124	Rien de tout cela n’est enregistré.
+7125	Indique ton âge et ton pouls au repos.
+7126	Indique un âge entre 14 et 100.
+7127	Indique un pouls au repos entre 30 et 130.
+7128	Indique un pouls maximal entre 120 et 230.
+7129	Le pouls au repos et le pouls maximal ne vont pas ensemble. Vérifie-les.
+7130	Pouls au repos inhabituel
+7131	Mesure encore une fois au repos. S’il reste au-dessus de 100 ou sous 40, demande à ton médecin.
+7132	Tes zones
+7133	Battements par minute, environ
+7134	Facile
+7135	Intense
+7136	Presque maximal
+7137	Tu peux discuter normalement.
+7138	Tu peux parler, mais pas chanter.
+7139	Tu ne peux plus dire de phrases entières.
+7140	Parler n’est plus possible. Seulement très brièvement.
+7141	Ton pouls maximal
+7142	Pouls maximal estimé
+7143	Tu grandis encore, les chiffres sont donc très approximatifs. Fie-toi plutôt à ta facilité à parler.
+7144	Les chiffres se trompent souvent de 10 battements. Si tu ressens autre chose, fie-toi à tes sensations.
+7145	En cas de douleur à la poitrine, de vertige ou de fort essoufflement, arrête-toi tout de suite et demande de l’aide.

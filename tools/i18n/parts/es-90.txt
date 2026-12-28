@@ -582,3 +582,38 @@
 7108	Menos series cuando necesitas recuperarte
 7109	Anotado. El lunes MFit reducirá tus series.
 7110	La semana suave está cancelada
+7111	Zonas de pulso
+7112	¿Qué intensidad tiene tu entreno?
+7113	Calcular zonas de pulso
+7114	Mira con qué pulso entrenas suave, medio o intenso.
+7115	Pulso en reposo
+7116	Para medirlo: por la mañana, tumbado, cuenta 30 segundos y multiplica por 2.
+7117	Conozco mi pulso máximo
+7118	Tu pulso máximo
+7119	Ponlo solo si lo midió un médico o una prueba. No intentes averiguarlo por tu cuenta.
+7120	Esta calculadora no sirve para todos
+7121	Los betabloqueantes y algunos otros medicamentos bajan el pulso y entonces los números no valen. Si tienes problemas de corazón, estás embarazada o tienes molestias, pregunta antes a tu médico.
+7122	Así se calcula
+7123	Pulso máximo: 208 menos 0,7 por la edad. Se le resta el pulso en reposo. De lo que queda, MFit toma la parte de la zona y vuelve a sumar el pulso en reposo (fórmula de Karvonen).
+7124	Nada de esto se guarda.
+7125	Pon tu edad y tu pulso en reposo.
+7126	Pon una edad entre 14 y 100.
+7127	Pon un pulso en reposo entre 30 y 130.
+7128	Pon un pulso máximo entre 120 y 230.
+7129	El pulso en reposo y el máximo no encajan. Revísalos.
+7130	Pulso en reposo llamativo
+7131	Mídelo otra vez en reposo. Si sigue por encima de 100 o por debajo de 40, pregunta a tu médico.
+7132	Tus zonas
+7133	Latidos por minuto, aprox.
+7134	Suave
+7135	Intenso
+7136	Casi máximo
+7137	Puedes conversar con normalidad.
+7138	Puedes hablar, pero no cantar.
+7139	Ya no te salen frases enteras.
+7140	Ya no puedes hablar. Solo por muy poco tiempo.
+7141	Tu pulso máximo
+7142	Pulso máximo estimado
+7143	Aún estás creciendo, así que los números son muy aproximados. Guíate mejor por lo bien que puedes hablar.
+7144	Los números suelen fallar en unos 10 latidos. Si lo notas distinto, cuenta lo que sientes.
+7145	Si notas dolor en el pecho, mareo o mucha falta de aire, para de inmediato y pide ayuda.
