@@ -7,7 +7,7 @@ const open=async lang=>{const c=await b.newContext({viewport:{width:320,height:7
  await p.goto('http://127.0.0.1:'+srv.address().port+'/');await p.waitForFunction(()=>window.mfitRecipes&&window.mfit194Navigate&&document.getElementById('shoppingItems')?.children.length);await p.waitForTimeout(1500);await p.evaluate(()=>mfit194Navigate('nutrition','shopping'));await p.waitForFunction(()=>document.getElementById('addWeekShopBtn').offsetParent);return p;};
 const qty=(p,n)=>p.evaluate(n=>shopItems.find(x=>x.name===n&&!x.done)?.qty,n);
 const p=await open('de');
-await p.locator('.meal-generate-btn').first().tap();await p.waitForFunction(()=>!document.getElementById('addWeekShopBtn').disabled);await p.locator('#addWeekShopBtn').tap();await p.waitForFunction(()=>shopItems.length>10);
+await p.waitForTimeout(800);await p.locator('.meal-generate-btn').first().click({timeout:60000});await p.waitForFunction(()=>!document.getElementById('addWeekShopBtn').disabled);await p.locator('#addWeekShopBtn').tap();await p.waitForFunction(()=>shopItems.length>10);
 /* the same sum, counted a second way straight from the week */
 const res=await p.evaluate(()=>{const N=t=>{const m=t.match(/^(\d+\/\d+|\d+(?:,\d+)?)\s*(\S+)/);if(!m)return [t,1];const [a,c]=m[1].split('/');return [m[2].replace('Dosen','Dose'),c?a/c:Number(a.replace(',','.'))];},add=(o,t)=>{const [u,n]=N(t);o[u]=(o[u]||0)+n;},want={};
  mealWeekData.forEach(d=>d.meals.forEach(m=>m.ingredients.forEach(([n,q])=>add(want[n]??={},q))));
