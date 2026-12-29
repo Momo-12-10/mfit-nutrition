@@ -7340,6 +7340,8 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.tr={
 "Von Chin-ups bis Adduktoren-Maschine. Neu sind auch die Leichte Woche zum Selbststarten und deine Puls-Bereiche.":"Chin-up'tan addüktör makinesine kadar. Artık hafif haftayı kendin başlatabilir ve nabız bölgelerini görebilirsin.",
 "Übungen in Bewegung":"Hareket halinde egzersizler",
 "Bei 19 Übungen siehst du jetzt die ganze Bewegung, zum Beispiel bei Liegestützen, Dips und Beinpresse.":"Artık 19 egzersizde hareketin tamamını görüyorsun, örneğin şınav, dips ve leg press.",
+"Neue Muskelfigur":"Yeni kas figürü",
+"Die Figur mit den farbigen Muskeln sieht jetzt genauso aus wie bei den Übungen.":"Renkli kasları gösteren figür artık egzersizlerdekiyle aynı görünüyor.",
 "Heute auf einen Blick":"Bir bakışta bugün",
 "Dein heutiges Training":"Bugünkü antrenmanın",
 "Starte deine Einheit direkt von hier.":"Antrenmanını doğrudan buradan başlat.",

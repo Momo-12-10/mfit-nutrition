@@ -42,7 +42,7 @@ const mixC=k=>{const a=[255,196,77],b=[240,48,28];return 'rgb('+a.map((x,i)=>Mat
 window.mfitMusDraw=async(c,h)=>{const [base,masks]=await parts(),W=c.width=base.naturalWidth,H=c.height=base.naturalHeight,g=c.getContext('2d'),t=document.createElement('canvas'),q=t.getContext('2d'),w=masks.naturalWidth/6,z=masks.naturalHeight/3;t.width=W;t.height=H;
  g.drawImage(base,0,0);g.imageSmoothingQuality=q.imageSmoothingQuality='high';
  for(const k in h){const v=h[k],i=k-1;if(!v||!(i>=0&&i<18))continue;q.globalCompositeOperation='copy';q.drawImage(masks,i%6*w,Math.floor(i/6)*z,w,z,0,0,W,H);q.globalCompositeOperation='source-in';q.fillStyle=typeof v==='string'?v:mixC(Math.min(1,v));q.fillRect(0,0,W,H);
-  g.globalCompositeOperation='multiply';g.globalAlpha=1;g.drawImage(t,0,0);g.globalCompositeOperation='source-atop';g.globalAlpha=.5;g.drawImage(t,0,0);}
+  g.globalCompositeOperation='multiply';g.globalAlpha=1;g.drawImage(t,0,0);g.globalCompositeOperation='source-atop';g.globalAlpha=.38;g.drawImage(t,0,0);}
  g.globalCompositeOperation='source-over';g.globalAlpha=1;c.dataset.m=Object.keys(h).filter(k=>h[k]).join(' ');};
 const MAINC='#f0301c',HELPC='#ff9d2e';
 window.mfitMusBox=(label)=>'<div class="mb"><canvas width="720" height="1008" role="img" aria-label="'+esc(label)+'"></canvas><span>Vorne</span><span>Hinten</span></div>';

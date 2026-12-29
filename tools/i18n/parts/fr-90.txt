@@ -650,3 +650,5 @@
 7176	Des tractions en supination à la machine à adducteurs. Tu peux aussi lancer toi-même une semaine légère et voir tes zones de fréquence cardiaque.
 7177	Exercices en mouvement
 7178	Pour 19 exercices, tu vois maintenant tout le mouvement, par exemple pour les pompes, les dips et la presse à cuisses.
+7179	Nouvelle silhouette musculaire
+7180	La silhouette avec les muscles en couleur est maintenant la même que dans les exercices.

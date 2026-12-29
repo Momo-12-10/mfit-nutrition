@@ -7340,6 +7340,8 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.es={
 "Von Chin-ups bis Adduktoren-Maschine. Neu sind auch die Leichte Woche zum Selbststarten und deine Puls-Bereiche.":"Desde dominadas supinas hasta la máquina de aductores. Ahora también puedes empezar tú una semana ligera y ver tus zonas de pulso.",
 "Übungen in Bewegung":"Ejercicios en movimiento",
 "Bei 19 Übungen siehst du jetzt die ganze Bewegung, zum Beispiel bei Liegestützen, Dips und Beinpresse.":"En 19 ejercicios ves ahora todo el movimiento, por ejemplo en flexiones, fondos y prensa de piernas.",
+"Neue Muskelfigur":"Nueva figura muscular",
+"Die Figur mit den farbigen Muskeln sieht jetzt genauso aus wie bei den Übungen.":"La figura con los músculos de color ahora es igual que la de los ejercicios.",
 "Heute auf einen Blick":"Hoy de un vistazo",
 "Dein heutiges Training":"Tu entreno de hoy",
 "Starte deine Einheit direkt von hier.":"Empieza tu sesión directamente desde aquí.",

@@ -6768,5 +6768,7 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.en={
 "30 neue Übungen":"30 new exercises",
 "Von Chin-ups bis Adduktoren-Maschine. Neu sind auch die Leichte Woche zum Selbststarten und deine Puls-Bereiche.":"From chin-ups to the adductor machine. You can now also start an easy week yourself and see your heart rate zones.",
 "Übungen in Bewegung":"Exercises in motion",
-"Bei 19 Übungen siehst du jetzt die ganze Bewegung, zum Beispiel bei Liegestützen, Dips und Beinpresse.":"For 19 exercises you now see the whole movement, for example push-ups, dips and leg press."
+"Bei 19 Übungen siehst du jetzt die ganze Bewegung, zum Beispiel bei Liegestützen, Dips und Beinpresse.":"For 19 exercises you now see the whole movement, for example push-ups, dips and leg press.",
+"Neue Muskelfigur":"New muscle figure",
+"Die Figur mit den farbigen Muskeln sieht jetzt genauso aus wie bei den Übungen.":"The figure with the coloured muscles now looks just like the one in the exercises."
 };

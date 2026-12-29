@@ -650,3 +650,5 @@
 7176	Desde dominadas supinas hasta la máquina de aductores. Ahora también puedes empezar tú una semana ligera y ver tus zonas de pulso.
 7177	Ejercicios en movimiento
 7178	En 19 ejercicios ves ahora todo el movimiento, por ejemplo en flexiones, fondos y prensa de piernas.
+7179	Nueva figura muscular
+7180	La figura con los músculos de color ahora es igual que la de los ejercicios.

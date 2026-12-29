@@ -650,3 +650,5 @@
 7176	Chin-up'tan addüktör makinesine kadar. Artık hafif haftayı kendin başlatabilir ve nabız bölgelerini görebilirsin.
 7177	Hareket halinde egzersizler
 7178	Artık 19 egzersizde hareketin tamamını görüyorsun, örneğin şınav, dips ve leg press.
+7179	Yeni kas figürü
+7180	Renkli kasları gösteren figür artık egzersizlerdekiyle aynı görünüyor.

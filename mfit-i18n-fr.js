@@ -7340,6 +7340,8 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.fr={
 "Von Chin-ups bis Adduktoren-Maschine. Neu sind auch die Leichte Woche zum Selbststarten und deine Puls-Bereiche.":"Des tractions en supination à la machine à adducteurs. Tu peux aussi lancer toi-même une semaine légère et voir tes zones de fréquence cardiaque.",
 "Übungen in Bewegung":"Exercices en mouvement",
 "Bei 19 Übungen siehst du jetzt die ganze Bewegung, zum Beispiel bei Liegestützen, Dips und Beinpresse.":"Pour 19 exercices, tu vois maintenant tout le mouvement, par exemple pour les pompes, les dips et la presse à cuisses.",
+"Neue Muskelfigur":"Nouvelle silhouette musculaire",
+"Die Figur mit den farbigen Muskeln sieht jetzt genauso aus wie bei den Übungen.":"La silhouette avec les muscles en couleur est maintenant la même que dans les exercices.",
 "Heute auf einen Blick":"Aujourd’hui en un coup d’œil",
 "Dein heutiges Training":"Ta séance du jour",
 "Starte deine Einheit direkt von hier.":"Commence ta séance directement d’ici.",
