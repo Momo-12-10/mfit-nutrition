@@ -9,7 +9,11 @@ for s in 'fb':
     if s=='f':
         ys,xs=np.where(a[...,0]>.5);t=ys.min();cx=W/2;yy,xx=np.mgrid[:H,:W];m=np.exp(-np.maximum(0,((xx-cx)/46)**2+((yy-(t+105))/72)**2-.55)*3.2)[...,None]*a
         n=cv2.GaussianBlur(g*a,(0,0),17)[...,None]/np.maximum(cv2.GaussianBlur(a,(0,0),17)[...,None],.01);g=g*(1-m)+n*m
-    g=np.clip(g,0,255)/255;g=np.where(g>.25,.25+(g-.25)**1.08*1.0,g)
+    if s=='f':  # chest without nipples: filled from the skin around them
+        yy,xx=np.mgrid[:H,:W];hole=np.zeros((H,W),'f4')
+        for nx in (329,470):hole=np.maximum(hole,np.exp(-np.maximum(0,((xx-nx)/19)**2+((yy-379)/18)**2-1)*2.2).astype('f4'))
+        q=((1-hole)**2)[...,None]*a;f=cv2.GaussianBlur(g*q,(0,0),11)[...,None]/np.maximum(cv2.GaussianBlur(q.astype('f4'),(0,0),11)[...,None],1e-4);g=g*(1-hole[...,None])+f*hole[...,None]
+    g=np.clip(g,0,255)/255;g=np.where(g>.25,.25+np.maximum(g-.25,0)**1.08*1.0,g)
     c=np.dstack([g*.985,g*.99,g*1.0])*255;base.append(np.dstack([np.clip(c,0,255),a*255]).astype('u1')[:,x0:x1])
 B=np.hstack(base);print(B.shape,np.where(B[...,3]>100)[0].min(),np.where(B[...,3]>100)[0].max(),np.where(base[0][...,3]>100)[1].min(),np.where(base[0][...,3]>100)[1].max())
 Image.fromarray(B).resize((720,1008),Image.LANCZOS).save(out+'/muscle-base.webp',quality=86,method=6)
