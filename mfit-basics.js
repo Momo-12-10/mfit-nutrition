@@ -103,6 +103,6 @@ if(window.mfitSearch?.commands)window.mfitSearch.commands.push(['Was ist neu','u
 window.mfitBasics={short,more,simple,setSimple,news,report,ice,lightCard,lightOn,lighten,cycleCard,cycle,info,need,startLight:()=>RUN.light(),lightSheet,paintLight};
 /* after an update: once, and only when nothing else is open */
 /* an update loads the page twice, so the note stays until it was really shown */
-const old=Number(localStorage.getItem('mfit_news_from_v263'))||0;let used=false;if(old){document.addEventListener('pointerdown',()=>{used=true;},{once:true,capture:true});setTimeout(()=>{if($('m2Sheet')||document.querySelector('.m2-session.on,#mfitWelcome,#mfitTour'))return;localStorage.removeItem('mfit_news_from_v263');/* never jump in front of somebody who is already tapping */if(used)toast('MFit ist jetzt auf Version '+V,{label:'Was ist neu',run:()=>news(old)});else news(old);},2300);}
+const old=Number(localStorage.getItem('mfit_news_from_v263'))||0;let used=false;if(old){document.addEventListener('pointerdown',()=>{used=true;},{once:true,capture:true});setTimeout(()=>{if($('m2Sheet')||document.querySelector('.m2-session.on,#mfitWelcome,#mfitTour'))return;localStorage.removeItem('mfit_news_from_v263');/* never jump in front of somebody who is already tapping */if(used)toast('MFit ist jetzt auf Version '+V,NEWS.some(x=>x[0]>old)?{label:'Was ist neu',run:()=>news(old)}:undefined);else news(old);},2300);}
 U.refresh();paintLight();
 })();
