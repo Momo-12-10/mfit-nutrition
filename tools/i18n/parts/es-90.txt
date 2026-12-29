@@ -648,3 +648,83 @@
 7174	¿Qué músculo hace lo contrario?
 7175	30 ejercicios nuevos
 7176	Desde dominadas supinas hasta la máquina de aductores. Ahora también puedes empezar tú una semana ligera y ver tus zonas de pulso.
+7177	Isotretinoína
+7178	La isotretinoína está en cápsulas contra el acné grave, por ejemplo en Ciscutan. Aquí ves a qué debes prestar atención. Lo que es adecuado para ti lo decide tu médico.
+7179	Tomo isotretinoína
+7180	MFit dejará entonces de sugerirte suplementos. No se guarda qué medicamento tomas.
+7181	No tomar
+7182	Vitamina A y aceite de hígado de bacalao
+7183	La isotretinoína está emparentada con la vitamina A. Juntas aumentan el riesgo de efectos secundarios. Lee también los ingredientes de los multivitamínicos y de la proteína en polvo: retinol, acetato de retinilo y palmitato de retinilo son vitamina A.
+7184	Boosters, quemagrasas y mezclas de hierbas
+7185	A menudo no está claro qué contienen. Algunos pueden sobrecargar aún más el hígado.
+7186	Pregunta antes al médico o en la farmacia
+7187	Creatina y proteína en polvo
+7188	Dile a tu médico que lo tomas. La creatina puede alterar un valor renal en la sangre.
+7189	Vitaminas y minerales sueltos
+7190	Por ejemplo, vitamina D, magnesio o zinc. Solo sin vitamina A y no en dosis altas.
+7191	Puede frenar la absorción de los medicamentos. Pregunta cuánto tiempo dejar entre ambos y tómalo con mucha agua.
+7192	Comida y entrenamiento
+7193	Toma las cápsulas con la comida, exactamente como te las recetaron.
+7194	La fruta y la verdura no son problema. Pero evita el hígado, tiene muchísima vitamina A.
+7195	Entrena con menos intensidad. Pueden doler los músculos y las articulaciones.
+7196	Protege tu piel del sol.
+7197	Lo mejor es no beber alcohol.
+7198	Al médico de inmediato
+7199	No esperes si notas estas señales:
+7200	Dolor muscular fuerte, debilidad u orina oscura
+7201	Piel u ojos amarillos
+7202	Dolor de barriga fuerte
+7203	Dolor de cabeza fuerte con náuseas o problemas de visión
+7204	Falta de aire, hinchazón o una erupción grave
+7205	Sientes una tristeza, ansiedad o irritabilidad poco habitual
+7206	Estás embarazada o podrías estarlo. La isotretinoína daña gravemente al bebé.
+7207	Qué puedes preguntar a tu médico
+7208	¿Puedo tomar proteína en polvo y creatina?
+7209	¿Con qué intensidad puedo entrenar?
+7210	¿Están bien mis valores de hígado, grasas en sangre y músculo?
+7211	¿Puedo adelgazar ahora?
+7212	No dejes el medicamento por tu cuenta. Información general, no es consejo médico. Vale lo que diga tu médico y lo que ponga el prospecto. Fuente: prospecto de Ciscutan, Oficina Federal austriaca de Seguridad Sanitaria (BASG).
+7213	Las sugerencias están desactivadas
+7214	Dormir bien
+7215	Dormir poco suele hacer que la cara se vea hinchada.
+7216	Menos comida muy salada
+7217	Las patatas fritas, los platos preparados y la comida a domicilio retienen agua en el cuerpo. Si los comes por la noche, se nota a la mañana siguiente.
+7218	Beber suficiente
+7219	Repartido a lo largo del día, mejor agua.
+7220	Nada de alcohol
+7221	Hincha y altera el sueño.
+7222	Cara y cuerpo
+7223	No se puede adelgazar solo de la cara. Lo marcada que se ve también depende de tus genes.
+7224	Tienes una enfermedad, un embarazo, das el pecho o tomas medicamentos. Adelgaza solo si tu médico está de acuerdo.
+7225	Nada de dietas
+7226	Todavía estás creciendo y tu cara cambia sola. Come hasta saciarte. Moverte y dormir es lo que más te ayuda ahora.
+7227	Ya tienes un peso bajo
+7228	Comer menos te haría perder más bien músculo. Come suficiente y hazte más fuerte entrenando.
+7229	Faltan datos
+7230	Introduce primero tu edad, altura y peso. Así verás lo que te conviene.
+7231	Esto ayuda
+7232	Perder grasa poco a poco
+7233	Basta con un pequeño déficit diario. Tu cara se afina junto con todo el cuerpo.
+7234	Suficiente proteína y entrenamiento de fuerza
+7235	Así conservas tus músculos.
+7236	Entrenar con regularidad
+7237	El entrenamiento de fuerza tonifica tu cuerpo, también sin dieta.
+7238	Caminar mucho
+7239	Un paseo diario cuida las articulaciones y te sienta bien.
+7240	A tu definición
+7241	Ver definición
+7242	Ver la sal de hoy
+7243	Evita esto
+7244	Quemagrasas y hormonas
+7245	Pueden dañar el corazón y el hígado.
+7246	Pastillas diuréticas y tés detox
+7247	Solo pierdes agua, no grasa. Eso puede sobrecargar la circulación y el corazón.
+7248	Dietas milagro
+7249	Te hacen perder músculo y el peso suele volver.
+7250	Aparatos para ejercitar la mandíbula
+7251	No queman grasa y pueden sobrecargar la mandíbula.
+7252	¿Cuándo se nota?
+7253	A menudo un poco tras 4 a 6 semanas, más claramente tras 8 a 12 semanas. Haz una foto cada dos semanas con la misma luz.
+7254	Tomo algo contra el acné
+7255	Información general, no es consejo médico. Si se te hincha la cara de repente o mucho, ve al médico. Si la comida o tu aspecto te preocupan, habla con alguien de confianza.
+7256	Definir cara y cuerpo

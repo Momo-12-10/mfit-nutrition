@@ -648,3 +648,83 @@
 7174	Quel muscle fait le mouvement inverse ?
 7175	30 nouveaux exercices
 7176	Des tractions en supination à la machine à adducteurs. Tu peux aussi lancer toi-même une semaine légère et voir tes zones de fréquence cardiaque.
+7177	Isotrétinoïne
+7178	L’isotrétinoïne se trouve dans des gélules contre l’acné sévère, par exemple Ciscutan. Tu vois ici à quoi faire attention. C’est ton médecin qui décide ce qui te convient.
+7179	Je prends de l’isotrétinoïne
+7180	MFit ne te proposera alors plus de compléments. Le médicament que tu prends n’est pas enregistré.
+7181	À ne pas prendre
+7182	Vitamine A et huile de foie de morue
+7183	L’isotrétinoïne est proche de la vitamine A. Ensemble, le risque d’effets secondaires augmente. Lis aussi les ingrédients des multivitamines et de la protéine en poudre : rétinol, acétate de rétinyle et palmitate de rétinyle sont de la vitamine A.
+7184	Boosters, brûleurs de graisse et mélanges de plantes
+7185	On ne sait souvent pas ce qu’ils contiennent. Certains peuvent fatiguer encore plus le foie.
+7186	Demande d’abord au médecin ou au pharmacien
+7187	Créatine et protéine en poudre
+7188	Dis à ton médecin que tu en prends. La créatine peut modifier une valeur rénale dans le sang.
+7189	Vitamines et minéraux seuls
+7190	Par exemple vitamine D, magnésium ou zinc. Seulement sans vitamine A et pas à forte dose.
+7191	Il peut ralentir l’absorption des médicaments. Demande quel intervalle respecter et bois beaucoup d’eau avec.
+7192	Repas et entraînement
+7193	Prends les gélules en mangeant, exactement comme prescrit.
+7194	Les fruits et légumes ne posent pas de problème. Mais évite le foie, il contient énormément de vitamine A.
+7195	Entraîne-toi moins dur. Les muscles et les articulations peuvent faire mal.
+7196	Protège ta peau du soleil.
+7197	Le mieux est de ne pas boire d’alcool.
+7198	Chez le médecin tout de suite
+7199	N’attends pas si tu remarques ces signes :
+7200	Fortes douleurs musculaires, faiblesse ou urine foncée
+7201	Peau ou yeux jaunes
+7202	Fortes douleurs au ventre
+7203	Forts maux de tête avec nausées ou troubles de la vue
+7204	Difficulté à respirer, gonflements ou forte éruption cutanée
+7205	Tu ressens une tristesse, une anxiété ou une irritabilité inhabituelle
+7206	Tu es enceinte ou tu pourrais l’être. L’isotrétinoïne nuit gravement à l’enfant à naître.
+7207	Ce que tu peux demander à ton médecin
+7208	Puis-je prendre de la protéine en poudre et de la créatine ?
+7209	À quelle intensité puis-je m’entraîner ?
+7210	Mes valeurs du foie, des graisses sanguines et des muscles sont-elles bonnes ?
+7211	Puis-je perdre du poids en ce moment ?
+7212	N’arrête pas le médicament de toi-même. Informations générales, pas un avis médical. Ce qui compte, c’est ce que disent ton médecin et la notice. Source : notice de Ciscutan, Office fédéral autrichien pour la sécurité des soins de santé (BASG).
+7213	Les suggestions sont désactivées
+7214	Bien dormir
+7215	Le manque de sommeil fait souvent paraître le visage gonflé.
+7216	Moins d’aliments très salés
+7217	Les chips, les plats préparés et les repas livrés retiennent l’eau dans le corps. Mangés le soir, cela se voit le lendemain matin.
+7218	Boire assez
+7219	Réparti sur la journée, de l’eau de préférence.
+7220	Pas d’alcool
+7221	Il fait gonfler et perturbe le sommeil.
+7222	Visage et corps
+7223	On ne peut pas maigrir seulement du visage. Ses traits dépendent aussi de tes gènes.
+7224	Maladie, grossesse, allaitement ou médicaments : ne perds du poids que si ton médecin est d’accord.
+7225	Pas de régime
+7226	Tu grandis encore et ton visage change tout seul. Mange à ta faim. Bouger et dormir t’apportent le plus en ce moment.
+7227	Tu es déjà mince
+7228	Manger moins te ferait plutôt perdre du muscle. Mange assez et deviens plus fort à l’entraînement.
+7229	Il manque des informations
+7230	Indique d’abord ton âge, ta taille et ton poids. Tu verras ensuite ce qui te convient.
+7231	Ce qui aide
+7232	Perdre du gras lentement
+7233	Un petit déficit par jour suffit. Ton visage s’affine avec tout le corps.
+7234	Assez de protéines et de la musculation
+7235	Tu gardes ainsi tes muscles.
+7236	S’entraîner régulièrement
+7237	La musculation raffermit ton corps, même sans régime.
+7238	Marcher beaucoup
+7239	Une promenade par jour ménage les articulations et te fait du bien.
+7240	Vers ta sèche
+7241	Voir la sèche
+7242	Voir le sel du jour
+7243	À éviter
+7244	Brûleurs de graisse et hormones
+7245	Ils peuvent abîmer le cœur et le foie.
+7246	Comprimés diurétiques et thés détox
+7247	Tu ne perds que de l’eau, pas de gras. Cela peut fatiguer la circulation et le cœur.
+7248	Régimes express
+7249	Ils font perdre du muscle, et le poids revient le plus souvent.
+7250	Appareils à mâcher pour la mâchoire
+7251	Ils ne brûlent pas de gras et peuvent surmener la mâchoire.
+7252	Quand est-ce que ça se voit ?
+7253	Souvent un peu après 4 à 6 semaines, plus nettement après 8 à 12 semaines. Prends une photo toutes les deux semaines avec la même lumière.
+7254	Je prends un traitement contre l’acné
+7255	Informations générales, pas un avis médical. Si ton visage gonfle soudainement ou fortement, va chez le médecin. Si la nourriture ou ton apparence te pèse, parles-en à une personne de confiance.
+7256	Dessiner visage et corps

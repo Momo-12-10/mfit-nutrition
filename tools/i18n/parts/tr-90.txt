@@ -648,3 +648,83 @@
 7174	Hangi kas tersini yapar?
 7175	30 yeni egzersiz
 7176	Chin-up'tan addüktör makinesine kadar. Artık hafif haftayı kendin başlatabilir ve nabız bölgelerini görebilirsin.
+7177	İzotretinoin
+7178	İzotretinoin, şiddetli akneye karşı kapsüllerde bulunur, örneğin Ciscutan’da. Burada nelere dikkat etmen gerektiğini görürsün. Senin için neyin uygun olduğuna doktorun karar verir.
+7179	İzotretinoin kullanıyorum
+7180	MFit bundan sonra sana takviye önermez. Hangi ilacı kullandığın kaydedilmez.
+7181	Kullanma
+7182	A vitamini ve morina karaciğeri yağı
+7183	İzotretinoin, A vitaminiyle akrabadır. Birlikte yan etki riski artar. Multivitamin ve protein tozunun içindekileri de oku: retinol, retinil asetat ve retinil palmitat A vitaminidir.
+7184	Booster, yağ yakıcı ve bitki karışımları
+7185	İçinde ne olduğu çoğu zaman belirsizdir. Bazıları karaciğeri daha da yorabilir.
+7186	Önce doktora veya eczacıya sor
+7187	Kreatin ve protein tozu
+7188	Kullandığını doktoruna söyle. Kreatin kandaki bir böbrek değerini değiştirebilir.
+7189	Tekli vitamin ve mineraller
+7190	Örneğin D vitamini, magnezyum veya çinko. Yalnızca A vitamini içermeyen ve yüksek dozlu olmayanlar.
+7191	İlaçların emilimini yavaşlatabilir. Arada ne kadar süre olması gerektiğini sor ve yanında bol su iç.
+7192	Beslenme ve antrenman
+7193	Kapsülleri yemekle birlikte, tam olarak yazıldığı gibi al.
+7194	Meyve ve sebze sorun değil. Ama ciğer yeme, çok fazla A vitamini içerir.
+7195	Daha hafif antrenman yap. Kaslar ve eklemler ağrıyabilir.
+7196	Cildini güneşten koru.
+7197	En iyisi hiç alkol içme.
+7198	Hemen doktora git
+7199	Bu belirtilerde bekleme:
+7200	Şiddetli kas ağrısı, güçsüzlük veya koyu renkli idrar
+7201	Sarı cilt veya sarı gözler
+7202	Şiddetli karın ağrısı
+7203	Mide bulantısı veya görme bozukluğuyla birlikte şiddetli baş ağrısı
+7204	Nefes darlığı, şişlik veya ağır döküntü
+7205	Alışılmadık şekilde üzgün, kaygılı veya sinirlisin
+7206	Hamilesin veya olabilirsin. İzotretinoin doğmamış bebeğe ağır zarar verir.
+7207	Doktoruna sorabileceklerin
+7208	Protein tozu ve kreatin kullanabilir miyim?
+7209	Ne kadar sıkı antrenman yapabilirim?
+7210	Karaciğer, kan yağı ve kas değerlerim iyi mi?
+7211	Şu anda kilo verebilir miyim?
+7212	İlacı kendi başına bırakma. Genel bilgidir, tıbbi tavsiye değildir. Geçerli olan, doktorunun söylediği ve prospektüste yazandır. Kaynak: Ciscutan kullanma talimatı, Avusturya Federal Sağlık Güvenliği Dairesi (BASG).
+7213	Öneriler kapatıldı
+7214	İyi uyu
+7215	Az uyku yüzü çoğu zaman şiş gösterir.
+7216	Daha az çok tuzlu yiyecek
+7217	Cips, hazır yemek ve paket servis vücutta su tutar. Akşam yersen ertesi sabah fark edilir.
+7218	Yeterince iç
+7219	Güne yayarak, en iyisi su.
+7220	Alkol yok
+7221	Şişkinlik yapar ve uykuyu bozar.
+7222	Yüz ve vücut
+7223	Sadece yüzden kilo verilmez. Ne kadar belirgin göründüğü genlerine de bağlıdır.
+7224	Hastasın, hamilesin, emziriyorsun veya ilaç kullanıyorsun. Yalnızca doktorun onaylarsa kilo ver.
+7225	Diyet yapma
+7226	Hâlâ büyüyorsun ve yüzün kendiliğinden değişiyor. Doyana kadar ye. Şu anda sana en çok hareket ve uyku yarar.
+7227	Zaten incesin
+7228	Daha az yemek sana daha çok kas kaybettirir. Yeterince ye ve antrenmanda güçlen.
+7229	Bazı bilgiler eksik
+7230	Önce yaşını, boyunu ve kilonu gir. Sonra sana neyin uyduğunu görürsün.
+7231	Bunlar yardımcı olur
+7232	Yavaşça yağ kaybet
+7233	Günde küçük bir açık yeter. Yüzün tüm vücudunla birlikte incelir.
+7234	Yeterli protein ve kuvvet antrenmanı
+7235	Böylece kasların korunur.
+7236	Düzenli antrenman yap
+7237	Kuvvet antrenmanı diyet olmadan da vücudunu sıkılaştırır.
+7238	Bol bol yürü
+7239	Her gün yürüyüş eklemleri yormaz ve sana iyi gelir.
+7240	Definasyonuna git
+7241	Definasyona bak
+7242	Bugünkü tuza bak
+7243	Bunlardan uzak dur
+7244	Yağ yakıcılar ve hormonlar
+7245	Kalbe ve karaciğere zarar verebilirler.
+7246	Su attırıcı haplar ve detoks çayları
+7247	Yalnızca su kaybedersin, yağ değil. Bu, dolaşımı ve kalbi yorabilir.
+7248	Şok diyetler
+7249	Kas kaybettirirler ve kilo çoğunlukla geri gelir.
+7250	Çene çalıştırma aletleri
+7251	Yağ yakmazlar ve çeneyi aşırı zorlayabilirler.
+7252	Ne zaman fark görürüm?
+7253	Çoğu zaman 4 ila 6 hafta sonra biraz, 8 ila 12 hafta sonra daha belirgin. İki haftada bir aynı ışıkta fotoğraf çek.
+7254	Akneye karşı ilaç kullanıyorum
+7255	Genel bilgidir, tıbbi tavsiye değildir. Yüzün aniden veya çok şişerse doktora git. Yemek veya görünüşün seni üzüyorsa güvendiğin biriyle konuş.
+7256	Yüzü ve vücudu belirginleştir
