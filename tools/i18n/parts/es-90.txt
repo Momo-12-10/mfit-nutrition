@@ -648,3 +648,5 @@
 7174	¿Qué músculo hace lo contrario?
 7175	30 ejercicios nuevos
 7176	Desde dominadas supinas hasta la máquina de aductores. Ahora también puedes empezar tú una semana ligera y ver tus zonas de pulso.
+7177	Ejercicios en movimiento
+7178	En 49 ejercicios ves ahora todo el movimiento de forma fluida, por ejemplo en flexiones, sentadillas y press de banca.

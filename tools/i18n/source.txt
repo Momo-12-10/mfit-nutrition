@@ -7172,3 +7172,5 @@
 7174	Which muscle does the opposite?
 7175	30 new exercises	30 neue Übungen
 7176	From chin-ups to the adductor machine. You can now also start an easy week yourself and see your heart rate zones.
+7177	Exercises in motion	Übungen in Bewegung
+7178	For 49 exercises you now see the whole movement smoothly, for example push-ups, squats and bench press.

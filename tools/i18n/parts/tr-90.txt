@@ -648,3 +648,5 @@
 7174	Hangi kas tersini yapar?
 7175	30 yeni egzersiz
 7176	Chin-up'tan addüktör makinesine kadar. Artık hafif haftayı kendin başlatabilir ve nabız bölgelerini görebilirsin.
+7177	Hareket halinde egzersizler
+7178	Artık 49 egzersizde hareketin tamamını akıcı şekilde görüyorsun, örneğin şınav, squat ve bench press.

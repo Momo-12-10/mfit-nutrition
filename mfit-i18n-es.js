@@ -7338,6 +7338,8 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.es={
 "Welcher Muskel ist der Gegenspieler?":"¿Qué músculo hace lo contrario?",
 "30 neue Übungen":"30 ejercicios nuevos",
 "Von Chin-ups bis Adduktoren-Maschine. Neu sind auch die Leichte Woche zum Selbststarten und deine Puls-Bereiche.":"Desde dominadas supinas hasta la máquina de aductores. Ahora también puedes empezar tú una semana ligera y ver tus zonas de pulso.",
+"Übungen in Bewegung":"Ejercicios en movimiento",
+"Bei 49 Übungen siehst du jetzt die ganze Bewegung flüssig, zum Beispiel bei Liegestützen, Kniebeugen und Bankdrücken.":"En 49 ejercicios ves ahora todo el movimiento de forma fluida, por ejemplo en flexiones, sentadillas y press de banca.",
 "Heute auf einen Blick":"Hoy de un vistazo",
 "Dein heutiges Training":"Tu entreno de hoy",
 "Starte deine Einheit direkt von hier.":"Empieza tu sesión directamente desde aquí.",

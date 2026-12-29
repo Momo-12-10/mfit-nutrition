@@ -6763,5 +6763,7 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.ru={
 "Sie drehen den Rumpf und neigen ihn zur Seite. Der quere Bauchmuskel darunter hält wie ein Gürtel.":"Они поворачивают корпус и наклоняют его в сторону. Поперечная мышца под ними держит как пояс.",
 "Welcher Muskel ist der Gegenspieler?":"Какая мышца работает наоборот?",
 "30 neue Übungen":"30 новых упражнений",
-"Von Chin-ups bis Adduktoren-Maschine. Neu sind auch die Leichte Woche zum Selbststarten und deine Puls-Bereiche.":"От подтягиваний обратным хватом до тренажёра для приводящих мышц. Ещё можно самому начать лёгкую неделю и узнать свои зоны пульса."
+"Von Chin-ups bis Adduktoren-Maschine. Neu sind auch die Leichte Woche zum Selbststarten und deine Puls-Bereiche.":"От подтягиваний обратным хватом до тренажёра для приводящих мышц. Ещё можно самому начать лёгкую неделю и узнать свои зоны пульса.",
+"Übungen in Bewegung":"Упражнения в движении",
+"Bei 49 Übungen siehst du jetzt die ganze Bewegung flüssig, zum Beispiel bei Liegestützen, Kniebeugen und Bankdrücken.":"Для 49 упражнений теперь плавно показано всё движение, например отжимания, приседания и жим лёжа."
 };

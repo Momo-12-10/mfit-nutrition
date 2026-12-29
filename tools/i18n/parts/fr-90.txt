@@ -648,3 +648,5 @@
 7174	Quel muscle fait le mouvement inverse ?
 7175	30 nouveaux exercices
 7176	Des tractions en supination à la machine à adducteurs. Tu peux aussi lancer toi-même une semaine légère et voir tes zones de fréquence cardiaque.
+7177	Exercices en mouvement
+7178	Pour 49 exercices, tu vois maintenant tout le mouvement de façon fluide, par exemple pour les pompes, les squats et le développé couché.
