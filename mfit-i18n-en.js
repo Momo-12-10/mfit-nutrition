@@ -6766,5 +6766,7 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.en={
 "Sie drehen den Rumpf und neigen ihn zur Seite. Der quere Bauchmuskel darunter hält wie ein Gürtel.":"They turn your trunk and bend it to the side. The transverse muscle underneath holds like a belt.",
 "Welcher Muskel ist der Gegenspieler?":"Which muscle does the opposite?",
 "30 neue Übungen":"30 new exercises",
-"Von Chin-ups bis Adduktoren-Maschine. Neu sind auch die Leichte Woche zum Selbststarten und deine Puls-Bereiche.":"From chin-ups to the adductor machine. You can now also start an easy week yourself and see your heart rate zones."
+"Von Chin-ups bis Adduktoren-Maschine. Neu sind auch die Leichte Woche zum Selbststarten und deine Puls-Bereiche.":"From chin-ups to the adductor machine. You can now also start an easy week yourself and see your heart rate zones.",
+"Übungen in Bewegung":"Exercises in motion",
+"Bei 19 Übungen siehst du jetzt die ganze Bewegung, zum Beispiel bei Liegestützen, Dips und Beinpresse.":"For 19 exercises you now see the whole movement, for example push-ups, dips and leg press."
 };

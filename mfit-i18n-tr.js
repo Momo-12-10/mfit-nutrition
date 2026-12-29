@@ -7338,6 +7338,8 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.tr={
 "Welcher Muskel ist der Gegenspieler?":"Hangi kas tersini yapar?",
 "30 neue Übungen":"30 yeni egzersiz",
 "Von Chin-ups bis Adduktoren-Maschine. Neu sind auch die Leichte Woche zum Selbststarten und deine Puls-Bereiche.":"Chin-up'tan addüktör makinesine kadar. Artık hafif haftayı kendin başlatabilir ve nabız bölgelerini görebilirsin.",
+"Übungen in Bewegung":"Hareket halinde egzersizler",
+"Bei 19 Übungen siehst du jetzt die ganze Bewegung, zum Beispiel bei Liegestützen, Dips und Beinpresse.":"Artık 19 egzersizde hareketin tamamını görüyorsun, örneğin şınav, dips ve leg press.",
 "Heute auf einen Blick":"Bir bakışta bugün",
 "Dein heutiges Training":"Bugünkü antrenmanın",
 "Starte deine Einheit direkt von hier.":"Antrenmanını doğrudan buradan başlat.",
