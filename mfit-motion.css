@@ -3,7 +3,10 @@
 :root{--lift:inset 0 1px 0 rgba(255,255,255,.07),0 14px 26px -18px #000;--card:linear-gradient(170deg,color-mix(in srgb,var(--surface) 95.5%,#d8f0ff),var(--surface) 50%);--edge:color-mix(in srgb,var(--accent) 62%,#000)}
 html[data-mfit-theme="light"]{--lift:0 1px 0 #fff inset,0 1px 2px rgba(20,40,20,.05),0 16px 28px -20px rgba(20,50,20,.35);--card:linear-gradient(170deg,#fff,color-mix(in srgb,var(--surface) 95%,var(--accent)))}
 /* soft light behind the page */
-body::before{content:"";position:fixed;inset:0 0 auto;height:62vh;z-index:-1;pointer-events:none;background:radial-gradient(70% 60% at 12% 0,color-mix(in srgb,var(--accent) 17%,transparent),transparent),radial-gradient(60% 50% at 100% 18%,color-mix(in srgb,var(--c-water) 13%,transparent),transparent);}
+:root{--sky:radial-gradient(70% 60% at 12% 0,color-mix(in srgb,var(--accent) 17%,transparent),transparent),radial-gradient(60% 50% at 100% 18%,color-mix(in srgb,var(--c-water) 13%,transparent),transparent)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:62vh;z-index:-1;pointer-events:none;background:var(--sky)}
+/* the strip behind the clock keeps its plain colour for the iPhone and shows the same light, so no edge is seen */
+#mfitTop{background-image:var(--sky);background-size:100% 62vh;background-repeat:no-repeat}body.fx-scrolled #mfitTop,.mfit-saver #mfitTop{background-image:none}
 body{background:transparent}
 @keyframes fxGlow{to{transform:translate3d(4%,3%,0) scale(1.12)}}
 header.mfit-app-header,.mfit194-subnav{background:transparent}.mfit194-subnav{transition:background-color .2s}
@@ -51,9 +54,11 @@ main .m2-water button{box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 3px 0 colo
 .m2-seg i.on{background:linear-gradient(90deg,color-mix(in srgb,var(--accent) 75%,#1b8f4a),var(--accent))}
 /* windows */
 
-.m2-sheet-wrap{box-shadow:0 80px 0 rgba(0,0,0,.62)}/* iPhone: the page can end above the lower edge of the screen, the window goes on there */.m2-sheet{animation:fxSheet .42s cubic-bezier(.2,1.12,.32,1);background:linear-gradient(180deg,color-mix(in srgb,var(--surface) 93%,#fff),var(--surface) 160px);box-shadow:inset 0 1px 0 rgba(255,255,255,.1),0 80px 0 var(--surface),0 -20px 50px rgba(0,0,0,.4)}
+/* iPhone app: the page can end above the lower edge of the screen (--edge-gap, see mfit-motion.js), page and windows go on to the edge */
+body,.m2-sheet-wrap,.m2-session{bottom:calc(0px - var(--edge-gap,0px))!important}.m2-sheet{animation:fxSheet .42s cubic-bezier(.2,1.12,.32,1);background:linear-gradient(180deg,color-mix(in srgb,var(--surface) 93%,#fff),var(--surface) 160px);box-shadow:inset 0 1px 0 rgba(255,255,255,.1),0 80px 0 var(--surface),0 -20px 50px rgba(0,0,0,.4)}
 @keyframes fxSheet{from{transform:translateY(60%);opacity:.5}}
-#m2Toast{box-shadow:0 14px 30px -10px rgba(0,0,0,.55);transition:transform .42s cubic-bezier(.2,1.6,.4,1),opacity .2s}
+/* short messages: white card with the mark of the app */
+#m2Toast{min-height:56px;display:flex;align-items:center;padding:12px 20px 12px 62px;border-radius:20px;color:#14181a;font-size:16px;line-height:1.3;box-shadow:0 1px 0 rgba(255,255,255,.6) inset,0 18px 40px -12px rgba(0,0,0,.6),0 2px 8px rgba(0,0,0,.18);transition:transform .42s cubic-bezier(.2,1.6,.4,1),opacity .2s}
 /* quick add: every button its own colour */
 .m2-sheet .m2-quick button{--q:var(--accent);background:linear-gradient(165deg,color-mix(in srgb,var(--q) 24%,var(--surface2)),var(--surface2) 75%);border-radius:18px;box-shadow:inset 0 1px 0 rgba(255,255,255,.07)}
 .m2-sheet .m2-quick button svg{color:color-mix(in srgb,var(--q) 82%,var(--text));width:28px;height:28px}
@@ -221,3 +226,13 @@ main .mfit-exercise-card{min-width:0}main .exercise-detail-toggle{max-width:100%
 .m2-train.hero img,.m2-streak svg,.m2-water::before,main .m2-train:not(.done)::after,.z-run .z-fig{will-change:transform}
 /* nothing falls behind a workout, a story or the counter */
 body:has(.m2-session.on,.z-run,.r-story,.cn,.br,.vi,#mfitWelcome) .air{display:none}
+#m2Toast::before{background:linear-gradient(180deg,#fff,#f3f6f5)}
+#m2Toast::after{content:"";position:absolute;left:12px;top:50%;width:36px;height:36px;margin-top:-18px;border-radius:11px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cpath d='M52 300H118L176 150L256 356L336 150L394 300H460' transform='translate(56 56) scale(.78)' fill='none' stroke='%230b0d0e' stroke-width='54' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/100% no-repeat #a8f03a}
+#m2Toast.act{padding:6px 8px 6px 62px}#m2Toast.act button{text-decoration:none;background:#e7ecea;color:#14181a;border-radius:13px;padding:0 14px}
+/* a missed training: white card */
+main .m2-block-card.lw-miss{background:linear-gradient(180deg,#fff,#f4f7f6);color:#14181a;box-shadow:0 18px 36px -18px rgba(0,0,0,.65)}
+.lw-miss b{color:#14181a}.lw-miss small{color:#55605c}
+.lw-miss>i{display:grid;place-items:center;width:50px;height:50px;border-radius:16px;background:color-mix(in srgb,var(--accent) 26%,#fff);color:color-mix(in srgb,var(--accent) 45%,#0b1a26)}.lw-miss>i svg{color:inherit;stroke:currentColor;width:27px;height:27px}
+.lw-miss .ks-l li{background:#e9eeec;color:#14181a;align-items:baseline}.lw-miss .ks-l li:first-child{background:color-mix(in srgb,var(--accent) 24%,#fff)}
+main .m2-today .m2-block-card.lw-miss>div button[data-keep=shift]{background:#14181a!important;color:#fff!important}
+main .m2-today .m2-block-card.lw-miss>div button.secondary{background:#e3e9e7!important;color:#14181a!important}

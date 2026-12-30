@@ -6849,5 +6849,9 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.en={
 "Gesicht und Körper definieren":"Define face and body",
 "Antibiotika aus der Gruppe der Tetrazykline":"Antibiotics from the tetracycline group",
 "Zum Beispiel Doxycyclin oder Minocyclin, sie werden auch gegen Akne verschrieben. Zusammen kann der Druck im Kopf gefährlich steigen. Nimm keine alten Packungen. Hast du beides bekommen, ruf gleich deinen Arzt an.":"For example doxycycline or minocycline, they are also prescribed for acne. Together, the pressure in the head can rise dangerously. Do not use old packs. If you were given both, call your doctor right away.",
-"Was wirklich hilft und was du besser weglässt. Dazu Hinweise, wenn du Isotretinoin gegen Akne nimmst.":"What really helps and what you should rather leave out. Plus notes if you take isotretinoin for acne."
+"Was wirklich hilft und was du besser weglässt. Dazu Hinweise, wenn du Isotretinoin gegen Akne nimmst.":"What really helps and what you should rather leave out. Plus notes if you take isotretinoin for acne.",
+"Übungen in Bewegung":"Exercises in motion",
+"Bei 19 Übungen siehst du jetzt die ganze Bewegung, zum Beispiel bei Liegestützen, Dips und Beinpresse.":"For 19 exercises you now see the whole movement, for example push-ups, dips and leg press.",
+"Neue Muskelfigur":"New muscle figure",
+"Die Figur mit den farbigen Muskeln sieht jetzt genauso aus wie bei den Übungen.":"The figure with the coloured muscles now looks just like the one in the exercises."
 };

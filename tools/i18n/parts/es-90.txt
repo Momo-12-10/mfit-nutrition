@@ -731,3 +731,7 @@
 7257	Antibióticos del grupo de las tetraciclinas
 7258	Por ejemplo doxiciclina o minociclina, que también se recetan contra el acné. Juntas pueden aumentar peligrosamente la presión en la cabeza. No uses envases antiguos. Si te han dado las dos cosas, llama enseguida a tu médico.
 7259	Qué ayuda de verdad y qué es mejor evitar. Además, indicaciones si tomas isotretinoína contra el acné.
+7260	Ejercicios en movimiento
+7261	En 19 ejercicios ves ahora todo el movimiento, por ejemplo en flexiones, fondos y prensa de piernas.
+7262	Nueva figura muscular
+7263	La figura con los músculos de color ahora es igual que la de los ejercicios.

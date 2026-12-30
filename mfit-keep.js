@@ -38,7 +38,7 @@ function proposal(){
 }
 function shiftCard(){
  if(backCard()||sh().no)return '';const p=proposal();if(!p)return '';
- return '<section class="m2-block-card lw-card"><i aria-hidden="true">'+mfitSym('🔁')+'</i><span><b>'+(p.miss===1?'Ein Training ist ausgefallen':p.miss+' Trainings sind ausgefallen')+'</b><small>Kein Problem. So passt es noch in diese Woche:</small></span><ul class="ks-l">'+p.l.map(x=>'<li><b>'+(x[0]===todayKey()?'Heute':wd(x[0]))+'</b><span>'+esc(x[1])+'</span></li>').join('')+'</ul><div><button type="button" data-keep="shift">Verschieben</button><button type="button" class="secondary" data-keep="noshift">So lassen</button></div></section>';
+ return '<section class="m2-block-card lw-card lw-miss"><i aria-hidden="true">'+mfitSym('🔁')+'</i><span><b>'+(p.miss===1?'Ein Training ist ausgefallen':p.miss+' Trainings sind ausgefallen')+'</b><small>Kein Problem. So passt es noch in diese Woche:</small></span><ul class="ks-l">'+p.l.map(x=>'<li><b>'+(x[0]===todayKey()?'Heute':wd(x[0]))+'</b><span>'+esc(x[1])+'</span></li>').join('')+'</ul><div><button type="button" data-keep="shift">Verschieben</button><button type="button" class="secondary" data-keep="noshift">So lassen</button></div></section>';
 }
 /* ---------- gentle restart ---------- */
 const LEN=9,bk=()=>obj('mfit_back_v264'),backOn=()=>{const d=bk().d;return !!d&&between(d,todayKey())>=0&&between(d,todayKey())<LEN;};

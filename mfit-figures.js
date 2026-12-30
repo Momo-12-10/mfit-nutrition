@@ -18,7 +18,7 @@ const RX=[
 ];
 const BYM={'Brust':[1],'Rücken':[8,9],'oberer Rücken':[9],'unterer Rücken':[10],'Schultern':[2],'hintere Schulter':[15],'Bizeps':[3],'Trizeps':[4],'Unterarme':[5],'Bauch':[6],'Rumpf':[6,7],'Beine':[12,13],'Quadrizeps':[12],'Beinrückseite':[13],'Gesäß':[11],'Waden':[14],'Adduktoren':[16],'Schienbein':[17],'Abduktoren':[18],'Ganzkörper':[1,8,12]};
 const NAMES={1:'Brust',2:'Schultern',3:'Bizeps',4:'Trizeps',5:'Unterarme',6:'Bauch',7:'Seitliche Bauchmuskeln',8:'Breiter Rücken',9:'Oberer Rücken',10:'Unterer Rücken',11:'Gesäß',12:'Vordere Oberschenkel',13:'Hintere Oberschenkel',14:'Waden',15:'Hintere Schulter',16:'Innenschenkel',17:'Schienbein',18:'Seitliche Hüfte'};
-const V='?v=307',esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const V='?v=308',esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
 
 
@@ -29,6 +29,8 @@ const src=(id,f)=>''+mfitImg()+'ex/'+id+'-'+f+'.webp'+V;
 const MUS=Object.fromEntries('stand:|,squat:12 11|13 10 6,gobletSquat:12 11|13 10 6,backSquat:12 11|13 10 6,frontSquat:12 11|13 10 6,boxSquat:12 11|13 10 6,lunge:12 11|13 6,bulgarian:12 11|13 6,stepUp:12 11|14,pistol:12 11|6 13,legPress:12 11|13,legExtension:12|,legCurl:13|14,rdl:13 11|10 9 5,deadlift:11 13 10|12 9 5,hipThrust:11|13 6 12,gluteBridge:11|13 6,calfRaise:14|,calfRaiseFloor:14|,bench:1|4 2,inclineBench:1|2 4,chestPress:1|4 2,pushUp:1|4 2 6,inclinePush:1|4 2 6,scapPush:9 2|1 6,plankHigh:6|2 12 1,pike:2|4 9 6,pikePush:2|4 1 9,handstand:2|4 9 6,fly:1|2,pulldown:8|3 9,pullUp:8|3 9 5,scapPull:8 9|5,activeHang:8 5|9 2,kneeRaise:6|7 5 12,ausRow:8 9|3 15,ringRow:8 9|3 15,chestRow:9 8|3 15,cableRow:8 9|3 15,oneArmRow:8 9|3 15,press:2|4 9,lateral:2|9,reverseFly:15 9|8,curl:3|5,hammer:3 5|,pushdown:4|5,overheadExt:4|2,plank:6|2 11 12,sidePlank:7|6 11 2,sidePlankKnee:7|6 11 2,crunch:6|7,russianTwist:7 6|,deadBug:6|7 12,heelTap:6|7 12,march:6|7,pelvicTilt:6|11,hollow:6|7 12,birdDog:10 6|11 2,lsit:6 4|12 2,dipHold:4 2|1 9,handstandFree:2|4 5 6,handstandShrug:2 9|4,dips:1 4|2,lsitFull:6 12|4 2,lsitTuck:6|4 2 12,lsitOne:6 12|4 2,barDip:1 4|2,muscleUp:8 1|4 3 5,sprint:12 13|11 14 6,skater:11 12|7 14,armCircle:2|9 1,torsoTwist:7|9 6,legSwing:13 12|11,kneeLift:12|6 14,catCow:10|9 6,childPose:8 10|9 2,cobra:6|1,hipFlexor:12|11 6,quadStretch:12|,hamStretch:13|10 14,calfStretch:14|,butterfly:13|11,chestStretch:1|2 3,backExtension:10|11 13,farmer:5 9|6 2,farmerHold:5|9 6,walk:|12 14,cmj:12 11|14 13,broad:12 11|14 13 6,pogo:14|12,chestPass:1|4 6,rotThrow:7|6 2,nordic:13|11 6,fingers:5|,mobility:2|9 5,pseudoPush:1 2|4 6 9,closePush:4 1|2 6,declinePush:1|2 4 6,proneW:9 15|2 10,proneT:9 15|2 10,scapRow:9|15 8,calfOne:14|,revCrunch:6|7,tuckLever:8 9|6 15 5,seatedKnee:6|12 7,rdlOne:13 11|10 6,latStretch:8|2 9,crossArm:15 2|9,triStretch:4|8,threadTwist:9|7 1,wallAngel:9|2 15,wristStretch:5|2,deepSquat:11 12|13 14,sideLunge:13|11 12,figureFour:11|13,calfSit:14|,toeRaise:17|,sumoSquat:12 16 11|13 6,adductorMach:16|,abductorMach:18|11,legIn:16|11,legOut:18|11,sideLeg:18|11,calfPress:14|,smithSquat:12 11|13 10 6,splitSquat:12 11|13 6,lyingCurl:13|14,ballCurl:13|11 14 6,cableCrunch:6|7,crunchMach:6|7,cableTwist:7|6 2,wideRow:9 15|8 3,chinUp:8 3|9 5,bandPull:8|3 9 5,dbBench:1|4 2,dbFly:1|2,pecDeck:1|2,frontRaise:2|1,barCurl:3|5,preacher:3|5,closeBench:4|1 2'.split(',').map(x=>{const [k,v]=x.split(':');return [k,v.split('|').map(q=>q?q.split(' ').map(Number):[])];}));
 /* STILL: held positions, one picture. NONE: no fitting picture yet, the neutral figure is shown and said so. */
 const STILL=new Set('tuckLever lsitTuck lsitOne splitSquat activeHang butterfly calfStretch chestPass chestStretch childPose cobra crossArm deepSquat dipHold farmerHold figureFour hamStretch handstand handstandFree handstandShrug heelTap hipFlexor hollow latStretch lsit lsitFull march pelvicTilt pike plank plankHigh quadStretch scapRow sidePlank sidePlankKnee sprint stand triStretch wristStretch'.split(' ')),NONE=new Set();
+/* FLOW: a sheet with 32 pictures between start and end (img/move, 6 x 6) lets the figure really move; the others change between start and end. Only clean movements are in the list. Loaded when the exercise is opened. */
+const FLOW=new Set('barDip calfOne calfPress calfRaise calfRaiseFloor calfSit chestPress declinePush dips inclinePush legPress pikePush proneT proneW pushUp revCrunch ringRow scapPull scapPush'.split(' '));
 const moves=id=>!STILL.has(id)&&!NONE.has(id);
 /* Preview button. Two frames fade into each other so the movement is visible. */
 window.mfitFigure=(name,muscle,cls)=>{const id=find(name)||'stand';return '<button type="button" class="m3-fig'+(cls?' '+cls:'')+'" data-fig="'+esc(name)+'" data-figm="'+esc(muscle||'')+'" aria-label="'+esc(name)+' ansehen"><img src="'+src(id,0)+'" alt="" width="640" height="480" loading="lazy" decoding="async">'+(moves(id)?'<img class="b" src="'+src(id,1)+'" alt="" width="640" height="480" loading="lazy" decoding="async">':'')+'</button>';};
@@ -40,14 +42,14 @@ const mixC=k=>{const a=[255,196,77],b=[240,48,28];return 'rgb('+a.map((x,i)=>Mat
 window.mfitMusDraw=async(c,h)=>{const [base,masks]=await parts(),W=c.width=base.naturalWidth,H=c.height=base.naturalHeight,g=c.getContext('2d'),t=document.createElement('canvas'),q=t.getContext('2d'),w=masks.naturalWidth/6,z=masks.naturalHeight/3;t.width=W;t.height=H;
  g.drawImage(base,0,0);g.imageSmoothingQuality=q.imageSmoothingQuality='high';
  for(const k in h){const v=h[k],i=k-1;if(!v||!(i>=0&&i<18))continue;q.globalCompositeOperation='copy';q.drawImage(masks,i%6*w,Math.floor(i/6)*z,w,z,0,0,W,H);q.globalCompositeOperation='source-in';q.fillStyle=typeof v==='string'?v:mixC(Math.min(1,v));q.fillRect(0,0,W,H);
-  g.globalCompositeOperation='multiply';g.globalAlpha=1;g.drawImage(t,0,0);g.globalCompositeOperation='source-atop';g.globalAlpha=.5;g.drawImage(t,0,0);}
+  g.globalCompositeOperation='multiply';g.globalAlpha=1;g.drawImage(t,0,0);g.globalCompositeOperation='source-atop';g.globalAlpha=.38;g.drawImage(t,0,0);}
  g.globalCompositeOperation='source-over';g.globalAlpha=1;c.dataset.m=Object.keys(h).filter(k=>h[k]).join(' ');};
 const MAINC='#f0301c',HELPC='#ff9d2e';
 window.mfitMusBox=(label)=>'<div class="mb"><canvas width="720" height="1008" role="img" aria-label="'+esc(label)+'"></canvas><span>Vorne</span><span>Hinten</span></div>';
 /* fills the box; without the pictures it disappears */
 window.mfitMusFill=(box,h)=>{const c=box?.querySelector('.mb canvas');return c?mfitMusDraw(c,h).catch(()=>{const m=c.closest('.mb');if(m)m.hidden=true;}):Promise.resolve();};
 function note(name){const k=String(name).toLowerCase(),sk=window.mfitSkills?.note(k)||window.mfitCircuit?.note?.(k)||window.mfitFootball?.note?.(k)||window.mfitPlan4?.note(k);if(sk)return sk;const e=(window.mfitAllExercises?.()||[]).find(x=>x.name.toLowerCase()===k);if(e?.note)return e.note;for(const d of window.mfitCalisthenicsDays||[])for(const x of d.exercises)if(x[0].toLowerCase()===k)return x[2];return 'Bewege dich kontrolliert, halte die Körperposition stabil und vermeide Schwung.';}
-window.mfit3D={note,moves,MUS,find,NAMES,BYM,src};
+window.mfit3D={note,moves,flows:id=>FLOW.has(id),MUS,find,NAMES,BYM,src};
 /* more: further buttons under the main one, [[text, what it does], …] */
 window.mfitOpen3D=function(name,muscle,more=[]){
  const U=window.mfitUI,own=find(name),id=own||'stand',none=NONE.has(id)||!own,mv=moves(id)&&!none,hold=/plank|hold|hang|handstand|pike$|hoher|stützhalte|l-sit/i.test(name)&&!/schulterheben/i.test(name);
@@ -59,8 +61,15 @@ window.mfitOpen3D=function(name,muscle,more=[]){
  if(!mv)return;
  /* start and end take turns; a tap on the picture or on a name stops there */
  const st=b.querySelector('.m3-stage'),pb=b.querySelector('.m3-play'),chips=[...b.querySelectorAll('[data-pos]')];let pos=0,play=!matchMedia('(prefers-reduced-motion:reduce)').matches,t=0;
+ /* smooth movement: a canvas over the two pictures draws the one picture for every moment, never two at once (that gave the head a shadow) */
+ const flow=async()=>{if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;const im=new Image();im.src=mfitImg()+'move/'+id+'.webp'+V;try{await im.decode();}catch(e){return;}if(!st.isConnected)return;
+  const c=document.createElement('canvas'),g=c.getContext('2d'),end=[...st.querySelectorAll('img')],one=k=>k<=0||k>=33?g.drawImage(end[k<=0?0:1],0,0,640,480):g.drawImage(im,(k-1)%6*640,Math.floor((k-1)/6)*480,640,480,0,0,640,480);c.width=640;c.height=480;let x=pos,last=0,was=-1;
+  try{await Promise.all(end.map(e=>e.decode()));}catch(e){return;}if(!st.isConnected)return;
+  const step=t=>{if(!st.isConnected)return;const d=Math.min(50,t-(last||t))/1300;last=t;x=pos?Math.min(1,x+d):Math.max(0,x-d);const k=Math.round((x-Math.sin(2*Math.PI*x)/9)*33);if(k!==was){was=k;one(k);}c.dataset.x=x.toFixed(2);requestAnimationFrame(step);};
+  x=pos;st.insertBefore(c,pb);st.classList.add('flow');requestAnimationFrame(step);if(play){show(1);ctl(true);}};
  const show=p=>{pos=p;st.classList.toggle('end',!!p);chips.forEach(x=>x.setAttribute('aria-pressed',+x.dataset.pos===p));};
  const ctl=p=>{play=p;pb.setAttribute('aria-pressed',p);pb.setAttribute('aria-label',p?'Pause':'Abspielen');pb.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+(p?'M9 6v12M15 6v12':'M8 5.500v13l10.500-6.500z')+'"/></svg>';clearInterval(t);if(p)t=setInterval(()=>{if(!st.isConnected)return clearInterval(t);if(!document.hidden)show(1-pos);},1500);};
+ if(FLOW.has(id))flow();
  show(0);ctl(play);pb.onclick=e=>{e.stopPropagation();ctl(!play);};chips.forEach(x=>x.onclick=()=>{ctl(false);show(+x.dataset.pos);});st.onclick=()=>{ctl(false);show(1-pos);};
 };
 document.addEventListener('click',e=>{const b=e.target.closest('[data-fig]');if(b){e.preventDefault();e.stopPropagation();window.mfitOpen3D(b.dataset.fig,b.dataset.figm);}});

@@ -6846,5 +6846,9 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.ru={
 "Gesicht und Körper definieren":"Рельеф лица и тела",
 "Antibiotika aus der Gruppe der Tetrazykline":"Антибиотики группы тетрациклинов",
 "Zum Beispiel Doxycyclin oder Minocyclin, sie werden auch gegen Akne verschrieben. Zusammen kann der Druck im Kopf gefährlich steigen. Nimm keine alten Packungen. Hast du beides bekommen, ruf gleich deinen Arzt an.":"Например, доксициклин или миноциклин, их тоже назначают от акне. Вместе они могут опасно повысить внутричерепное давление. Не принимай старые упаковки. Если тебе назначили и то и другое, сразу позвони врачу.",
-"Was wirklich hilft und was du besser weglässt. Dazu Hinweise, wenn du Isotretinoin gegen Akne nimmst.":"Что действительно помогает и от чего лучше отказаться. А также советы, если ты принимаешь изотретиноин от акне."
+"Was wirklich hilft und was du besser weglässt. Dazu Hinweise, wenn du Isotretinoin gegen Akne nimmst.":"Что действительно помогает и от чего лучше отказаться. А также советы, если ты принимаешь изотретиноин от акне.",
+"Übungen in Bewegung":"Упражнения в движении",
+"Bei 19 Übungen siehst du jetzt die ganze Bewegung, zum Beispiel bei Liegestützen, Dips und Beinpresse.":"Для 19 упражнений теперь показано всё движение, например отжимания, отжимания на брусьях и жим ногами.",
+"Neue Muskelfigur":"Новая фигура с мышцами",
+"Die Figur mit den farbigen Muskeln sieht jetzt genauso aus wie bei den Übungen.":"Фигура с цветными мышцами теперь выглядит так же, как в упражнениях."
 };
