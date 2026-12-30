@@ -728,3 +728,6 @@
 7254	Je prends un traitement contre l’acné
 7255	Informations générales, pas un avis médical. Si ton visage gonfle soudainement ou fortement, va chez le médecin. Si la nourriture ou ton apparence te pèse, parles-en à une personne de confiance.
 7256	Dessiner visage et corps
+7257	Antibiotiques du groupe des tétracyclines
+7258	Par exemple la doxycycline ou la minocycline, elles sont aussi prescrites contre l’acné. Ensemble, la pression dans la tête peut augmenter dangereusement. N’utilise pas d’anciennes boîtes. Si tu as reçu les deux, appelle tout de suite ton médecin.
+7259	Ce qui aide vraiment et ce qu’il vaut mieux éviter. Avec des conseils si tu prends de l’isotrétinoïne contre l’acné.

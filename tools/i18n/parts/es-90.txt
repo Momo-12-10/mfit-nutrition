@@ -728,3 +728,6 @@
 7254	Tomo algo contra el acné
 7255	Información general, no es consejo médico. Si se te hincha la cara de repente o mucho, ve al médico. Si la comida o tu aspecto te preocupan, habla con alguien de confianza.
 7256	Definir cara y cuerpo
+7257	Antibióticos del grupo de las tetraciclinas
+7258	Por ejemplo doxiciclina o minociclina, que también se recetan contra el acné. Juntas pueden aumentar peligrosamente la presión en la cabeza. No uses envases antiguos. Si te han dado las dos cosas, llama enseguida a tu médico.
+7259	Qué ayuda de verdad y qué es mejor evitar. Además, indicaciones si tomas isotretinoína contra el acné.

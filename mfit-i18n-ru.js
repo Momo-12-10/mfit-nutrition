@@ -6843,5 +6843,8 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.ru={
 "Oft nach 4 bis 6 Wochen ein wenig, nach 8 bis 12 Wochen deutlicher. Mach alle zwei Wochen ein Foto bei gleichem Licht.":"Часто немного через 4–6 недель, заметнее через 8–12 недель. Делай фото раз в две недели при одинаковом свете.",
 "Ich nehme etwas gegen Akne":"Я принимаю средство от акне",
 "Allgemeine Infos, keine medizinische Beratung. Ist dein Gesicht plötzlich oder stark geschwollen, geh zum Arzt. Wenn dich Essen oder dein Aussehen belastet, sprich mit jemandem, dem du vertraust.":"Это общая информация, а не медицинская консультация. Если лицо внезапно или сильно опухло, иди к врачу. Если тебя тяготит еда или внешность, поговори с тем, кому доверяешь.",
-"Gesicht und Körper definieren":"Рельеф лица и тела"
+"Gesicht und Körper definieren":"Рельеф лица и тела",
+"Antibiotika aus der Gruppe der Tetrazykline":"Антибиотики группы тетрациклинов",
+"Zum Beispiel Doxycyclin oder Minocyclin, sie werden auch gegen Akne verschrieben. Zusammen kann der Druck im Kopf gefährlich steigen. Nimm keine alten Packungen. Hast du beides bekommen, ruf gleich deinen Arzt an.":"Например, доксициклин или миноциклин, их тоже назначают от акне. Вместе они могут опасно повысить внутричерепное давление. Не принимай старые упаковки. Если тебе назначили и то и другое, сразу позвони врачу.",
+"Was wirklich hilft und was du besser weglässt. Dazu Hinweise, wenn du Isotretinoin gegen Akne nimmst.":"Что действительно помогает и от чего лучше отказаться. А также советы, если ты принимаешь изотретиноин от акне."
 };

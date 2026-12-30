@@ -7252,3 +7252,6 @@
 7254	I take something for acne	Ich nehme etwas gegen Akne
 7255	General information, not medical advice. If your face is suddenly or badly swollen, see a doctor. If food or your looks weigh on you, talk to someone you trust.
 7256	Define face and body	Gesicht und Körper definieren
+7257	Antibiotics from the tetracycline group
+7258	For example doxycycline or minocycline, they are also prescribed for acne. Together, the pressure in the head can rise dangerously. Do not use old packs. If you were given both, call your doctor right away.
+7259	What really helps and what you should rather leave out. Plus notes if you take isotretinoin for acne.

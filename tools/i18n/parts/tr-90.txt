@@ -728,3 +728,6 @@
 7254	Akneye karşı ilaç kullanıyorum
 7255	Genel bilgidir, tıbbi tavsiye değildir. Yüzün aniden veya çok şişerse doktora git. Yemek veya görünüşün seni üzüyorsa güvendiğin biriyle konuş.
 7256	Yüzü ve vücudu belirginleştir
+7257	Tetrasiklin grubu antibiyotikler
+7258	Örneğin doksisiklin veya minosiklin, bunlar akneye karşı da yazılır. Birlikte kafa içi basıncı tehlikeli şekilde artabilir. Eski kutuları kullanma. İkisi birden verildiyse hemen doktorunu ara.
+7259	Gerçekten ne yardımcı olur, neyi bırakman daha iyi. Ayrıca akneye karşı izotretinoin kullanıyorsan dikkat etmen gerekenler.

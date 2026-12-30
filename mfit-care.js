@@ -1,7 +1,7 @@
 /* MFit: two calm guides.
    iso():  what to watch with isotretinoin (acne capsules). Source: patient leaflet (BASG). No amounts, no suggestions, the doctor decides.
            Which medicine it is is never stored; the button only sets "care" in mfit_supps_v256, which switches the supplement suggestions off.
-   look(): a leaner face and body. Eating less is only named for adults who may do a cut (mfitLean.can); never under 18, when slim or with "care".
+   look(): a leaner face and body. Eating less is only named for adults who may do a cut (mfitLean.state); never under 18, when slim or with "care".
    No storage of its own. */
 (function(){
 'use strict';
@@ -11,7 +11,7 @@ function iso(){
  const b=sheet('Isotretinoin','<div class="ln ca-iso"></div>',{tall:true}),el=b.querySelector('.ca-iso');
  const show=()=>{el.innerHTML='<p>Isotretinoin steckt in Kapseln gegen starke Akne, zum Beispiel in Ciscutan. Hier siehst du, worauf du achten solltest. Was für dich passt, entscheidet dein Arzt.</p>'
   +(care()?'':'<button type="button" class="m2-block" data-care>Ich nehme Isotretinoin</button><p class="m2-fine">MFit schlägt dir dann keine Supplements mehr vor. Welches Medikament du nimmst, wird nicht gespeichert.</p>')
-  +'<h3>Nicht nehmen</h3>'+rows([['Vitamin A und Lebertran','Isotretinoin ist mit Vitamin A verwandt. Zusammen steigt das Risiko für Nebenwirkungen. Lies auch bei Multivitamin und Proteinpulver die Zutaten: Retinol, Retinylacetat und Retinylpalmitat sind Vitamin A.'],['Booster, Fatburner und Kräuter-Mischungen','Oft ist unklar, was drin ist. Manche können die Leber zusätzlich belasten.']])
+  +'<h3>Nicht nehmen</h3>'+rows([['Vitamin A und Lebertran','Isotretinoin ist mit Vitamin A verwandt. Zusammen steigt das Risiko für Nebenwirkungen. Lies auch bei Multivitamin und Proteinpulver die Zutaten: Retinol, Retinylacetat und Retinylpalmitat sind Vitamin A.'],['Antibiotika aus der Gruppe der Tetrazykline','Zum Beispiel Doxycyclin oder Minocyclin, sie werden auch gegen Akne verschrieben. Zusammen kann der Druck im Kopf gefährlich steigen. Nimm keine alten Packungen. Hast du beides bekommen, ruf gleich deinen Arzt an.'],['Booster, Fatburner und Kräuter-Mischungen','Oft ist unklar, was drin ist. Manche können die Leber zusätzlich belasten.']])
   +'<h3>Zuerst Arzt oder Apotheke fragen</h3>'+rows([['Kreatin und Proteinpulver','Sag deinem Arzt, dass du es nimmst. Kreatin kann einen Nierenwert im Blut verändern.'],['Einzelne Vitamine und Mineralstoffe','Zum Beispiel Vitamin D, Magnesium oder Zink. Nur ohne Vitamin A und nicht hoch dosiert.'],['Flohsamenschalen','Sie können die Aufnahme von Medikamenten bremsen. Frag nach dem richtigen Abstand und trink viel Wasser dazu.']])
   +'<h3>Essen und Training</h3>'+list(['Nimm die Kapseln zum Essen, genau wie verordnet.','Obst und Gemüse sind kein Problem. Lass aber Leber weg, sie enthält sehr viel Vitamin A.','Trainiere weniger hart. Muskeln und Gelenke können schmerzen.','Schütz deine Haut vor der Sonne.','Trink am besten keinen Alkohol.'])
   +warn('Sofort zum Arzt','Bei diesen Zeichen nicht abwarten:')

@@ -6846,5 +6846,8 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.en={
 "Oft nach 4 bis 6 Wochen ein wenig, nach 8 bis 12 Wochen deutlicher. Mach alle zwei Wochen ein Foto bei gleichem Licht.":"Often a little after 4 to 6 weeks, more clearly after 8 to 12 weeks. Take a photo every two weeks in the same light.",
 "Ich nehme etwas gegen Akne":"I take something for acne",
 "Allgemeine Infos, keine medizinische Beratung. Ist dein Gesicht plötzlich oder stark geschwollen, geh zum Arzt. Wenn dich Essen oder dein Aussehen belastet, sprich mit jemandem, dem du vertraust.":"General information, not medical advice. If your face is suddenly or badly swollen, see a doctor. If food or your looks weigh on you, talk to someone you trust.",
-"Gesicht und Körper definieren":"Define face and body"
+"Gesicht und Körper definieren":"Define face and body",
+"Antibiotika aus der Gruppe der Tetrazykline":"Antibiotics from the tetracycline group",
+"Zum Beispiel Doxycyclin oder Minocyclin, sie werden auch gegen Akne verschrieben. Zusammen kann der Druck im Kopf gefährlich steigen. Nimm keine alten Packungen. Hast du beides bekommen, ruf gleich deinen Arzt an.":"For example doxycycline or minocycline, they are also prescribed for acne. Together, the pressure in the head can rise dangerously. Do not use old packs. If you were given both, call your doctor right away.",
+"Was wirklich hilft und was du besser weglässt. Dazu Hinweise, wenn du Isotretinoin gegen Akne nimmst.":"What really helps and what you should rather leave out. Plus notes if you take isotretinoin for acne."
 };
