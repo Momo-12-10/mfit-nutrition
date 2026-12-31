@@ -7263,3 +7263,6 @@
 7265	Barcode found	Barcode erkannt
 7266	New scanner	Neuer Scanner
 7267	The barcode scanner now fills the whole screen and reads by itself. Just hold the code inside the frame.
+7268	Data: Open Food Facts (ODbL), as of 2026. The package is what counts.
+7269	Many more products	Viel mehr Produkte
+7270	The product list is new and more than twice as big, with many brands from Austria.

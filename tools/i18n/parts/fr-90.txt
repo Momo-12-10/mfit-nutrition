@@ -739,3 +739,6 @@
 7265	Code-barres reconnu
 7266	Nouveau scanner
 7267	Le scanner de codes-barres occupe maintenant tout l’écran et lit tout seul. Place simplement le code dans le cadre.
+7268	Données : Open Food Facts (ODbL), 2026. L’emballage fait foi.
+7269	Beaucoup plus de produits
+7270	La liste des produits est nouvelle et plus de deux fois plus grande, avec de nombreuses marques d’Autriche.

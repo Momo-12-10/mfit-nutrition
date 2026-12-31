@@ -6859,5 +6859,8 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.en={
 "Barcode scannen":"Scan barcode",
 "Licht":"Light",
 "Neuer Scanner":"New scanner",
-"Der Barcode-Scanner füllt jetzt den ganzen Bildschirm und liest von selbst. Halte den Code einfach in den Rahmen.":"The barcode scanner now fills the whole screen and reads by itself. Just hold the code inside the frame."
+"Der Barcode-Scanner füllt jetzt den ganzen Bildschirm und liest von selbst. Halte den Code einfach in den Rahmen.":"The barcode scanner now fills the whole screen and reads by itself. Just hold the code inside the frame.",
+"Daten: Open Food Facts (ODbL), Stand 2026. Die Verpackung gilt.":"Data: Open Food Facts (ODbL), as of 2026. The package is what counts.",
+"Viel mehr Produkte":"Many more products",
+"Die Produktliste ist neu und mehr als doppelt so groß, mit vielen Marken aus Österreich.":"The product list is new and more than twice as big, with many brands from Austria."
 };

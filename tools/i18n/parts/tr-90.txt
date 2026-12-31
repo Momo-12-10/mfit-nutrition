@@ -739,3 +739,6 @@
 7265	Barkod okundu
 7266	Yeni tarayıcı
 7267	Barkod tarayıcı artık tüm ekranı kaplıyor ve kendisi okuyor. Kodu çerçevenin içine tutman yeterli.
+7268	Veriler: Open Food Facts (ODbL), 2026. Ambalajdaki bilgi geçerlidir.
+7269	Çok daha fazla ürün
+7270	Ürün listesi yeni ve iki kattan fazla büyük, Avusturya’dan pek çok marka içeriyor.

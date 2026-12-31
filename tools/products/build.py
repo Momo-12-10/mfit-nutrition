@@ -37,7 +37,9 @@ def line(row):
         return None
     cats = set((row.get('categories_tags') or '').split(','))
     group = next((g for g, tags in RULES if cats & tags), NONE)
-    liquid = group == 1 or bool(re.search(r'\d\s*(ml|cl|l)\b', row.get('quantity') or '', re.I))
+    size = row.get('quantity') or ''
+    # powders and beans are filed under drinks too: weight on the pack or many calories means grams
+    liquid = bool(re.search(r'\d\s*(ml|cl|l)\b', size, re.I)) or (group == 1 and kcal <= 120 and not re.search(r'\d\s*(g|kg)\b', size, re.I))
     serving = num(row, 'serving_quantity', 999)
     brand = clean((row.get('brands') or '').split(',')[0], 40)
     return code, '|'.join([name, brand, short(kcal), short(n[0]), short(n[1]), short(n[2]), short(n[3]), short(n[4]),

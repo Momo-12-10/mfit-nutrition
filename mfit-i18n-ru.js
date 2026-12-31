@@ -6856,5 +6856,8 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.ru={
 "Barcode scannen":"Сканировать штрихкод",
 "Licht":"Свет",
 "Neuer Scanner":"Новый сканер",
-"Der Barcode-Scanner füllt jetzt den ganzen Bildschirm und liest von selbst. Halte den Code einfach in den Rahmen.":"Сканер штрихкодов теперь занимает весь экран и читает сам. Просто помести код в рамку."
+"Der Barcode-Scanner füllt jetzt den ganzen Bildschirm und liest von selbst. Halte den Code einfach in den Rahmen.":"Сканер штрихкодов теперь занимает весь экран и читает сам. Просто помести код в рамку.",
+"Daten: Open Food Facts (ODbL), Stand 2026. Die Verpackung gilt.":"Данные: Open Food Facts (ODbL), 2026 год. Верь упаковке.",
+"Viel mehr Produkte":"Гораздо больше продуктов",
+"Die Produktliste ist neu und mehr als doppelt so groß, mit vielen Marken aus Österreich.":"Список продуктов обновлён и стал больше чем вдвое, в нём много марок из Австрии."
 };
