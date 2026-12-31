@@ -4,8 +4,11 @@
 # Every product sold in Austria with a name and plausible calories; what the old list had beyond that stays.
 import sys, csv, gzip, re, datetime
 GROUPS = ['Milch & Käse', 'Getränke', 'Snacks & Süßes', 'Saucen', 'Frühstück', 'Aufstriche', 'Würzen', 'Brot']
-RULES = [(5, 'spreads'), (0, 'dairies|cheese|yogurt|milks'), (1, 'beverages|drinks|waters|juices'), (4, 'breakfast|cereals|mueslis'),
-         (3, 'sauces|dressings'), (6, 'condiments|spices|seasonings|salts'), (7, 'breads|toasts'), (2, 'snacks|sweets|chocolates|biscuits|desserts|candies|chips')]
+# only exact category tags: "plant-based-foods-and-beverages" is not a drink
+RULES = [(5, {'en:spreads'}), (0, {'en:dairies', 'en:cheeses', 'en:yogurts', 'en:milks'}), (4, {'en:breakfasts', 'en:breakfast-cereals', 'en:mueslis'}),
+         (3, {'en:sauces', 'en:dressings'}), (7, {'en:breads'}), (2, {'en:snacks', 'en:sweet-snacks', 'en:salty-snacks', 'en:chocolates', 'en:biscuits-and-cakes', 'en:desserts', 'en:candies', 'en:crisps'}),
+         (6, {'en:condiments', 'en:spices', 'en:seasonings', 'en:salts'}), (1, {'en:beverages', 'en:waters', 'en:fruit-juices', 'en:sodas'})]
+NONE = 8  # no group: an empty field would count as the first one
 
 def clean(s, n):
     return re.sub(r'\s+', ' ', re.sub(r'[|<>#\x00-\x1f]', ' ', s or '')).strip()[:n]
@@ -32,8 +35,8 @@ def line(row):
     n = [num(row, k + '_100g', 100) for k in ('proteins', 'carbohydrates', 'fat', 'fiber', 'sugars')]
     if None in n[:3] or sum(n[:3]) > 105 or (kcal == 0 and sum(n[:3]) > 1):
         return None
-    cats = row.get('categories_tags') or ''
-    group = next((g for g, r in RULES if re.search(r, cats)), '')
+    cats = set((row.get('categories_tags') or '').split(','))
+    group = next((g for g, tags in RULES if cats & tags), NONE)
     liquid = group == 1 or bool(re.search(r'\d\s*(ml|cl|l)\b', row.get('quantity') or '', re.I))
     serving = num(row, 'serving_quantity', 999)
     brand = clean((row.get('brands') or '').split(',')[0], 40)
