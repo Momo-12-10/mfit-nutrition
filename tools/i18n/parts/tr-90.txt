@@ -735,3 +735,5 @@
 7261	Artık 19 egzersizde hareketin tamamını görüyorsun, örneğin şınav, dips ve leg press.
 7262	Yeni kas figürü
 7263	Renkli kasları gösteren figür artık egzersizlerdekiyle aynı görünüyor.
+7264	Barkodu çerçevenin içine tut
+7265	Barkod okundu

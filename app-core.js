@@ -173,35 +173,7 @@ function applyPortionMode(){
 const nutrientKeys=['kcal','protein','carbs','fat','fiber','sugar','addedSugar','freeSugar','vitc','vitd','calcium','iron','magnesium','potassium','zinc','b12'];
 function recalculateNutrition(){const amount=Number($('amount').value)||0,factor=$('unit').value==='Stück'?amount:amount/100;nutrientKeys.forEach(k=>{const el=$(k);if(el)el.value=String(Math.round((Number(nutritionBase[k]||0)*factor)*100)/100)});}
 function updateNutritionBase(key){const amount=Number($('amount').value)||0,factor=$('unit').value==='Stück'?amount:amount/100;nutritionBase[key]=factor>0?(Number($(key).value)||0)/factor:0;recalculateNutrition();}
-function setNutritionFromProduct(n){nutritionBase={kcal:Number(n['energy-kcal_100g']??(n['energy-kj_100g']?n['energy-kj_100g']/4.184:0)),protein:Number(n.proteins_100g??0),carbs:Number(n.carbohydrates_100g??0),fat:Number(n.fat_100g??0),fiber:Number(n.fiber_100g??0),sugar:Number(n.sugars_100g??0),addedSugar:Number(n['added-sugars_100g']??n.added_sugars_100g??0),freeSugar:Number(n['added-sugars_100g']??n.added_sugars_100g??0),vitc:Number(n['vitamin-c_100g']??0),vitd:Number(n['vitamin-d_100g']??0),calcium:Number(n.calcium_100g??0),iron:Number(n.iron_100g??0),magnesium:Number(n.magnesium_100g??0),potassium:Number(n.potassium_100g??0),zinc:Number(n.zinc_100g??0),b12:Number(n['vitamin-b12_100g']??0)};recalculateNutrition();}async function startBarcode(onCode,onFail,onType){
- const own=typeof onCode==='function';
- if(!navigator.mediaDevices?.getUserMedia){if(own)return onFail?.();$('barcodeStatus').textContent='Dieser Browser bietet keinen Kamerazugriff. Bitte Barcode manuell eingeben.';return}
- let overlay=null,scanner=null,started=false,finished=false,torchOn=false;
- const closeScanner=async()=>{if(finished)return;finished=true;if(scanner&&started){try{await scanner.stop()}catch(e){}}if(scanner){try{scanner.clear()}catch(e){}}if(overlay)overlay.remove();};
- try{
-  overlay=document.createElement('div');overlay.style='position:fixed;inset:0;background:#07100bf5;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:12px;overflow:hidden';
-  const title=document.createElement('p');title.textContent='Barcode vollständig in die Kamera halten';title.style='color:white;font-weight:700;text-align:center;margin:0';
-  const reader=document.createElement('div');reader.id='mfit-barcode-reader';reader.style='width:min(96vw,600px);max-height:42vh;overflow:hidden;border-radius:16px';
-  const hint=document.createElement('p');hint.textContent='Kamera langsam über den Barcode bewegen. Halte das Handy ruhig und achte auf scharfen Fokus.';hint.style='color:#c8d5cc;text-align:center;margin:0;font-size:14px';
-  const controls=document.createElement('div');controls.style='display:flex;gap:10px;flex-wrap:wrap;justify-content:center';
-  const torch=document.createElement('button');torch.textContent='Licht einschalten';torch.className='secondary';
-  const close=document.createElement('button');close.textContent='Scanner schließen';close.className='secondary';close.onclick=()=>closeScanner();
-  torch.onclick=async()=>{if(!scanner||!started)return;try{await scanner.applyVideoConstraints({advanced:[{torch:!torchOn}]});torchOn=!torchOn;torch.textContent=torchOn?'Licht ausschalten':'Licht einschalten';}catch(e){hint.textContent='Die Taschenlampe wird von dieser Kamera oder diesem Browser nicht unterstützt.'}};
-  if(own&&onType){const type=document.createElement('button');type.textContent='Nummer eintippen';type.className='secondary';type.onclick=async()=>{await closeScanner();onType();};controls.append(type);}
-  controls.append(torch,close);overlay.append(title,reader,hint,controls);document.body.append(overlay);
-  if(!window.Html5Qrcode)await new Promise((resolve,reject)=>{const script=document.createElement('script');script.src='./vendor/html5-qrcode.min.js?v=308';script.onload=resolve;script.onerror=()=>reject(new Error('Scanner-Bibliothek konnte nicht geladen werden'));document.head.append(script);});
-  if(finished)return;
-  const formats=[Html5QrcodeSupportedFormats.EAN_13,Html5QrcodeSupportedFormats.EAN_8,Html5QrcodeSupportedFormats.UPC_A,Html5QrcodeSupportedFormats.UPC_E,Html5QrcodeSupportedFormats.CODE_128].filter(x=>x!==undefined);
-  scanner=new Html5Qrcode('mfit-barcode-reader',{formatsToSupport:formats,verbose:false});
-  await scanner.start({facingMode:'environment'},{fps:20,aspectRatio:1.5,videoConstraints:{facingMode:{ideal:'environment'},width:{ideal:1920},height:{ideal:1080}}},async decodedText=>{
-   if(finished)return;const code=String(decodedText).replace(/\D/g,'');if(!/^\d{8,14}$/.test(code))return;
-   if(own){await closeScanner();onCode(code);return;}
-   $('barcode').value=code;$('barcodeStatus').textContent='Barcode erkannt: '+code+'. Produktdaten werden geladen …';await closeScanner();await lookupBarcode();showTab('track');$('portionMode').scrollIntoView({behavior:'smooth',block:'center'});
-  },()=>{});
-  started=true;
- }catch(e){await closeScanner();if(own)return onFail?.();$('barcodeStatus').textContent='Scanner konnte nicht gestartet werden: '+e.message;}
-}
-function save(){storage.set('mfit_entries',JSON.stringify(data));storage.set('mfit_water',water);render()}
+function setNutritionFromProduct(n){nutritionBase={kcal:Number(n['energy-kcal_100g']??(n['energy-kj_100g']?n['energy-kj_100g']/4.184:0)),protein:Number(n.proteins_100g??0),carbs:Number(n.carbohydrates_100g??0),fat:Number(n.fat_100g??0),fiber:Number(n.fiber_100g??0),sugar:Number(n.sugars_100g??0),addedSugar:Number(n['added-sugars_100g']??n.added_sugars_100g??0),freeSugar:Number(n['added-sugars_100g']??n.added_sugars_100g??0),vitc:Number(n['vitamin-c_100g']??0),vitd:Number(n['vitamin-d_100g']??0),calcium:Number(n.calcium_100g??0),iron:Number(n.iron_100g??0),magnesium:Number(n.magnesium_100g??0),potassium:Number(n.potassium_100g??0),zinc:Number(n.zinc_100g??0),b12:Number(n['vitamin-b12_100g']??0)};recalculateNutrition();}function save(){storage.set('mfit_entries',JSON.stringify(data));storage.set('mfit_water',water);render()}
 /* steps belong to one day, also when the app stays open */
 function mfitRollSteps(){if(!stepCount||storage.get('mfit_steps_day')===mfitDateKey())return;stepCount=0;renderSteps();}
 function persistSteps(){storage.set('mfit_steps_day',mfitDateKey());storage.set('mfit_steps',String(stepCount));renderSteps()}

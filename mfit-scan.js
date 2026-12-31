@@ -20,16 +20,19 @@ function history(code,name){try{const v=JSON.parse(localStorage.getItem('mfit_re
 async function find(code){
  const mine=byCode(code);if(mine)return {food:mine};
  let net=!!window.mfitPrivate?.on(),part=null;
+ const local=async()=>{try{await window.mfitProducts?.load();return window.mfitProducts?.byCode(code)||null;}catch(e){return null;}};
  if(!net)try{
-  const c=new AbortController(),t=setTimeout(()=>c.abort(),7000);let r,j;
-  try{r=await fetch('https://world.openfoodfacts.org/api/v2/product/'+encodeURIComponent(code)+'.json?fields=product_name,product_name_de,generic_name,brands,quantity,product_quantity,product_quantity_unit,serving_quantity,nutriments',{cache:'no-store',signal:c.signal});if(r.ok)j=await r.json();else if(r.status!==404)net=true;}finally{clearTimeout(t);}
+  const c=new AbortController();let t=setTimeout(()=>c.abort(),7000),r,j;
+  /* slow net: after 1.5 s a product from the phone list is shown at once */
+  const quick=setTimeout(async()=>{if(await local())c.abort();},1500);
+  try{r=await fetch('https://world.openfoodfacts.org/api/v2/product/'+encodeURIComponent(code)+'.json?fields=product_name,product_name_de,generic_name,brands,quantity,product_quantity,product_quantity_unit,serving_quantity,nutriments',{cache:'no-store',signal:c.signal});if(r.ok)j=await r.json();else if(r.status!==404)net=true;}finally{clearTimeout(t);clearTimeout(quick);}
   const x=j?.status===1&&j.product;
   if(x){const n=x.nutriments||{},g=k=>Number(n[k+'_100g']),name=txt(x.product_name_de||x.product_name||x.generic_name,90),pk=window.getPackAmount?.(x)||null,liq=/\d\s*(ml|cl|l)\b/i.test(x.quantity||'')||pk?.unit==='ml',e=g('energy-kcal'),kj=g('energy-kj'),kcal=Number.isFinite(e)?e:Number.isFinite(kj)?kj/4.184:NaN,sv=Number(x.serving_quantity);
    const p={code,name,brand:txt(String(x.brands||'').split(',')[0],60),unit:liq?'ml':'g',pack:val(pk?.amount,10000),...Object.fromEntries(NK.slice(1).map(k=>[k,val(g({protein:'proteins',carbs:'carbohydrates',fat:'fat',fiber:'fiber',sugar:'sugars'}[k]),100)])),kcal:Math.round(val(kcal,9999)*10)/10,...(g('fiber')>=0?{}:{fna:1}),...window.mfitFood.saltOf(n)};
    if(name&&Number.isFinite(kcal)&&kcal>=0&&kcal<=900)return {food:{...p,...(sv>0&&sv<1000?{portion:sv,label:'Portion'}:p.pack&&p.pack<=250?{portion:p.pack,label:'Packung'}:{portion:100})}};
    part={...p,kcal:kcal<=900?p.kcal:0};}
  }catch(e){net=true;}
- try{await window.mfitProducts?.load();const l=window.mfitProducts?.byCode(code);if(l)return {food:{...l}};}catch(e){}
+ const l=await local();if(l)return {food:{...l}};
  return part?{part}:net?{net:true}:{};
 }
 let run=0;
@@ -41,7 +44,7 @@ async function look(code,meal){
  const off=window.mfitPrivate?.on(),n=sheet(r.net?'Keine Verbindung':'Produkt nicht gefunden','<p>'+(off?'„Nichts senden“ ist an. Deshalb sucht MFit nur auf deinem Handy, und dort ist dieses Produkt nicht dabei.':r.net?'Auf deinem Handy ist dieses Produkt nicht dabei, und die Online-Suche antwortet gerade nicht.':'Leg es einmal an. Beim nächsten Scan ist es sofort da.')+'</p><p class="m2-fine">Barcode <span translate="no">'+esc(code)+'</span></p>'+(r.net&&!off?'<button type="button" class="m2-block" data-again>Noch einmal versuchen</button>':'')+'<button type="button" class="m2-block'+(r.net&&!off?' secondary':'')+'" data-new>Produkt anlegen</button><button type="button" class="secondary m2-block" data-scan>Anderen Barcode scannen</button>');
  n.addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;const d=t.dataset;if('again' in d)look(code,meal);else if('new' in d)create({code},meal);else if('scan' in d)start(meal);});
 }
-function start(meal){closeSheet();run++;window.startBarcode?.(c=>look(c,meal),()=>type(meal,true),()=>type(meal));}
+function start(meal){closeSheet();run++;window.mfitProducts?.load().catch(()=>{});window.startBarcode?.(c=>look(c,meal),()=>type(meal,true),()=>type(meal));}
 /* number by hand; the last digit of an EAN-13 shows typing mistakes */
 const eanOk=c=>c.length!==13||[...c].reduce((s,x,i)=>s+Number(x)*(i%2?3:1),0)%10===0;
 function type(meal,fail){

@@ -1,0 +1,24 @@
+name: MFit Produktliste
+# runs only when the branch daten/produktliste is pushed; writes the new list back into that branch
+on:
+  push:
+    branches: [daten/produktliste]
+permissions:
+  contents: write
+jobs:
+  build:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: Open Food Facts laden
+        run: curl -fL --retry 3 -A "MFit product list (https://github.com/momo-12-10/mfit-nutrition)" -o /tmp/off.csv.gz https://static.openfoodfacts.org/data/en.openfoodfacts.org.products.csv.gz
+      - name: Liste bauen
+        run: python3 tools/products/build.py /tmp/off.csv.gz data/produkte.txt
+      - name: Speichern
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git commit -am "Produktliste neu aus Open Food Facts"
+          git push

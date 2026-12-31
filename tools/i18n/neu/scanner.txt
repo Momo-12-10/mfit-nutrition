@@ -1,0 +1,4 @@
+Barcode in den Rahmen halten|Hold the barcode inside the frame|Помести штрихкод в рамку|Coloca el código dentro del marco|Place le code-barres dans le cadre|Barkodu çerçevenin içine tut
+Barcode erkannt|Barcode found|Штрихкод распознан|Código reconocido|Code-barres reconnu|Barkod okundu
+Barcode scannen|Scan barcode|Сканировать штрихкод|Escanear código de barras|Scanner un code-barres|Barkod tara
+Licht|Light|Свет|Luz|Lumière|Işık

@@ -7259,3 +7259,5 @@
 7261	For 19 exercises you now see the whole movement, for example push-ups, dips and leg press.
 7262	New muscle figure	Neue Muskelfigur
 7263	The figure with the coloured muscles now looks just like the one in the exercises.
+7264	Hold the barcode inside the frame
+7265	Barcode found	Barcode erkannt

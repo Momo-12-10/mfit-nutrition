@@ -6850,5 +6850,9 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.ru={
 "Übungen in Bewegung":"Упражнения в движении",
 "Bei 19 Übungen siehst du jetzt die ganze Bewegung, zum Beispiel bei Liegestützen, Dips und Beinpresse.":"Для 19 упражнений теперь показано всё движение, например отжимания, отжимания на брусьях и жим ногами.",
 "Neue Muskelfigur":"Новая фигура с мышцами",
-"Die Figur mit den farbigen Muskeln sieht jetzt genauso aus wie bei den Übungen.":"Фигура с цветными мышцами теперь выглядит так же, как в упражнениях."
+"Die Figur mit den farbigen Muskeln sieht jetzt genauso aus wie bei den Übungen.":"Фигура с цветными мышцами теперь выглядит так же, как в упражнениях.",
+"Barcode in den Rahmen halten":"Помести штрихкод в рамку",
+"Barcode erkannt":"Штрихкод распознан",
+"Barcode scannen":"Сканировать штрихкод",
+"Licht":"Свет"
 };

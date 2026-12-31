@@ -236,3 +236,23 @@ main .m2-block-card.lw-miss{background:linear-gradient(180deg,#fff,#f4f7f6);colo
 .lw-miss .ks-l li{background:#e9eeec;color:#14181a;align-items:baseline}.lw-miss .ks-l li:first-child{background:color-mix(in srgb,var(--accent) 24%,#fff)}
 main .m2-today .m2-block-card.lw-miss>div button[data-keep=shift]{background:#14181a!important;color:#fff!important}
 main .m2-today .m2-block-card.lw-miss>div button.secondary{background:#e3e9e7!important;color:#14181a!important}
+
+/* v309: barcode camera */
+.sn{position:fixed;inset:0;bottom:calc(0px - var(--edge-gap,0px));z-index:100002;background:#000;color:#fff;overflow:hidden}
+.sn:focus{outline:none}
+.sn video{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover}
+.sn-f{position:absolute;left:50%;top:42%;width:min(82vw,420px);height:min(48vw,240px);transform:translate(-50%,-50%);border-radius:26px;box-shadow:0 0 0 200vmax #0009}
+.sn-f b{position:absolute;width:34px;height:34px;border:4px solid #fff}
+.sn-f b:nth-child(1){left:0;top:0;border-width:4px 0 0 4px;border-radius:26px 0 0 0}.sn-f b:nth-child(2){right:0;top:0;border-width:4px 4px 0 0;border-radius:0 26px 0 0}.sn-f b:nth-child(3){left:0;bottom:0;border-width:0 0 4px 4px;border-radius:0 0 0 26px}.sn-f b:nth-child(4){right:0;bottom:0;border-width:0 4px 4px 0;border-radius:0 0 26px 0}
+.sn-f i{position:absolute;left:8%;right:8%;top:12%;height:3px;border-radius:3px;background:#3ee08a;box-shadow:0 0 14px 3px #3ee08a99;animation:sn-line 1.6s ease-in-out infinite alternate}
+@keyframes sn-line{to{top:86%}}
+.sn.ok .sn-f{box-shadow:0 0 0 200vmax #000b,0 0 0 4px #3ee08a,0 0 30px 6px #3ee08a88}.sn.ok .sn-f b{border-color:#3ee08a}.sn.ok .sn-f i{animation:none;top:50%}
+.sn p{position:absolute;left:20px;right:20px;margin:0;text-align:center;text-shadow:0 1px 8px #000}
+.sn .sn-t{top:calc(42% + min(24vw,120px) + 22px);font-size:17px;font-weight:700;color:#fff}
+.sn .sn-c{top:calc(42% + min(24vw,120px) + 54px);font-size:24px;font-weight:800;letter-spacing:2px;color:#3ee08a}
+.sn button{border:0;color:#fff;background:#0008;box-shadow:none;margin:0;width:auto}
+.sn button.sn-x{position:absolute;top:calc(14px + env(safe-area-inset-top));right:16px;width:46px;height:46px;min-height:0;padding:0;border-radius:50%;font-size:28px;line-height:1}
+.sn-b{position:absolute;left:16px;right:16px;bottom:calc(26px + env(safe-area-inset-bottom));display:flex;justify-content:center;gap:10px}
+.sn-b button{min-height:50px;padding:0 20px;border-radius:25px;font-weight:700}
+.sn-b button[aria-pressed=true]{background:#fff;color:#111}
+@media (prefers-reduced-motion:reduce){.sn-f i{animation:none;top:50%}}

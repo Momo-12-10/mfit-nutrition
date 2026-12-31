@@ -735,3 +735,5 @@
 7261	Pour 19 exercices, tu vois maintenant tout le mouvement, par exemple pour les pompes, les dips et la presse à cuisses.
 7262	Nouvelle silhouette musculaire
 7263	La silhouette avec les muscles en couleur est maintenant la même que dans les exercices.
+7264	Place le code-barres dans le cadre
+7265	Code-barres reconnu

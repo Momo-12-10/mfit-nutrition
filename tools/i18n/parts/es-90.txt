@@ -735,3 +735,5 @@
 7261	En 19 ejercicios ves ahora todo el movimiento, por ejemplo en flexiones, fondos y prensa de piernas.
 7262	Nueva figura muscular
 7263	La figura con los músculos de color ahora es igual que la de los ejercicios.
+7264	Coloca el código dentro del marco
+7265	Código reconocido

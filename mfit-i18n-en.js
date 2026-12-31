@@ -6853,5 +6853,9 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.en={
 "Übungen in Bewegung":"Exercises in motion",
 "Bei 19 Übungen siehst du jetzt die ganze Bewegung, zum Beispiel bei Liegestützen, Dips und Beinpresse.":"For 19 exercises you now see the whole movement, for example push-ups, dips and leg press.",
 "Neue Muskelfigur":"New muscle figure",
-"Die Figur mit den farbigen Muskeln sieht jetzt genauso aus wie bei den Übungen.":"The figure with the coloured muscles now looks just like the one in the exercises."
+"Die Figur mit den farbigen Muskeln sieht jetzt genauso aus wie bei den Übungen.":"The figure with the coloured muscles now looks just like the one in the exercises.",
+"Barcode in den Rahmen halten":"Hold the barcode inside the frame",
+"Barcode erkannt":"Barcode found",
+"Barcode scannen":"Scan barcode",
+"Licht":"Light"
 };
