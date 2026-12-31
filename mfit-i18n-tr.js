@@ -7428,6 +7428,8 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.tr={
 "Die Figur mit den farbigen Muskeln sieht jetzt genauso aus wie bei den Übungen.":"Renkli kasları gösteren figür artık egzersizlerdekiyle aynı görünüyor.",
 "Barcode in den Rahmen halten":"Barkodu çerçevenin içine tut",
 "Barcode erkannt":"Barkod okundu",
+"Neuer Scanner":"Yeni tarayıcı",
+"Der Barcode-Scanner füllt jetzt den ganzen Bildschirm und liest von selbst. Halte den Code einfach in den Rahmen.":"Barkod tarayıcı artık tüm ekranı kaplıyor ve kendisi okuyor. Kodu çerçevenin içine tutman yeterli.",
 "Heute auf einen Blick":"Bir bakışta bugün",
 "Dein heutiges Training":"Bugünkü antrenmanın",
 "Starte deine Einheit direkt von hier.":"Antrenmanını doğrudan buradan başlat.",

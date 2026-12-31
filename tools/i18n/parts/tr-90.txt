@@ -737,3 +737,5 @@
 7263	Renkli kasları gösteren figür artık egzersizlerdekiyle aynı görünüyor.
 7264	Barkodu çerçevenin içine tut
 7265	Barkod okundu
+7266	Yeni tarayıcı
+7267	Barkod tarayıcı artık tüm ekranı kaplıyor ve kendisi okuyor. Kodu çerçevenin içine tutman yeterli.

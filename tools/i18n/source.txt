@@ -7261,3 +7261,5 @@
 7263	The figure with the coloured muscles now looks just like the one in the exercises.
 7264	Hold the barcode inside the frame
 7265	Barcode found	Barcode erkannt
+7266	New scanner	Neuer Scanner
+7267	The barcode scanner now fills the whole screen and reads by itself. Just hold the code inside the frame.

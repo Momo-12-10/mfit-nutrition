@@ -6857,5 +6857,7 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.en={
 "Barcode in den Rahmen halten":"Hold the barcode inside the frame",
 "Barcode erkannt":"Barcode found",
 "Barcode scannen":"Scan barcode",
-"Licht":"Light"
+"Licht":"Light",
+"Neuer Scanner":"New scanner",
+"Der Barcode-Scanner füllt jetzt den ganzen Bildschirm und liest von selbst. Halte den Code einfach in den Rahmen.":"The barcode scanner now fills the whole screen and reads by itself. Just hold the code inside the frame."
 };

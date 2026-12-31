@@ -6854,5 +6854,7 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.ru={
 "Barcode in den Rahmen halten":"Помести штрихкод в рамку",
 "Barcode erkannt":"Штрихкод распознан",
 "Barcode scannen":"Сканировать штрихкод",
-"Licht":"Свет"
+"Licht":"Свет",
+"Neuer Scanner":"Новый сканер",
+"Der Barcode-Scanner füllt jetzt den ganzen Bildschirm und liest von selbst. Halte den Code einfach in den Rahmen.":"Сканер штрихкодов теперь занимает весь экран и читает сам. Просто помести код в рамку."
 };

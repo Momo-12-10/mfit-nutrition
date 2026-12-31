@@ -737,3 +737,5 @@
 7263	La silhouette avec les muscles en couleur est maintenant la même que dans les exercices.
 7264	Place le code-barres dans le cadre
 7265	Code-barres reconnu
+7266	Nouveau scanner
+7267	Le scanner de codes-barres occupe maintenant tout l’écran et lit tout seul. Place simplement le code dans le cadre.

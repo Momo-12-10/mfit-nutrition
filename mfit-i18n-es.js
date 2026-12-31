@@ -7428,6 +7428,8 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.es={
 "Die Figur mit den farbigen Muskeln sieht jetzt genauso aus wie bei den Übungen.":"La figura con los músculos de color ahora es igual que la de los ejercicios.",
 "Barcode in den Rahmen halten":"Coloca el código dentro del marco",
 "Barcode erkannt":"Código reconocido",
+"Neuer Scanner":"Nuevo escáner",
+"Der Barcode-Scanner füllt jetzt den ganzen Bildschirm und liest von selbst. Halte den Code einfach in den Rahmen.":"El escáner de códigos ahora ocupa toda la pantalla y lee solo. Solo coloca el código dentro del marco.",
 "Heute auf einen Blick":"Hoy de un vistazo",
 "Dein heutiges Training":"Tu entreno de hoy",
 "Starte deine Einheit direkt von hier.":"Empieza tu sesión directamente desde aquí.",

@@ -7428,6 +7428,8 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.fr={
 "Die Figur mit den farbigen Muskeln sieht jetzt genauso aus wie bei den Übungen.":"La silhouette avec les muscles en couleur est maintenant la même que dans les exercices.",
 "Barcode in den Rahmen halten":"Place le code-barres dans le cadre",
 "Barcode erkannt":"Code-barres reconnu",
+"Neuer Scanner":"Nouveau scanner",
+"Der Barcode-Scanner füllt jetzt den ganzen Bildschirm und liest von selbst. Halte den Code einfach in den Rahmen.":"Le scanner de codes-barres occupe maintenant tout l’écran et lit tout seul. Place simplement le code dans le cadre.",
 "Heute auf einen Blick":"Aujourd’hui en un coup d’œil",
 "Dein heutiges Training":"Ta séance du jour",
 "Starte deine Einheit direkt von hier.":"Commence ta séance directement d’ici.",

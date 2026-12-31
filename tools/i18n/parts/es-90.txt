@@ -737,3 +737,5 @@
 7263	La figura con los músculos de color ahora es igual que la de los ejercicios.
 7264	Coloca el código dentro del marco
 7265	Código reconocido
+7266	Nuevo escáner
+7267	El escáner de códigos ahora ocupa toda la pantalla y lee solo. Solo coloca el código dentro del marco.

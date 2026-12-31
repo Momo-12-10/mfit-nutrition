@@ -27,7 +27,7 @@ async function make(label,S,end){
  const c=w.querySelector('canvas'),g=c.getContext('2d'),bar=w.querySelector('.m2-bar span'),say=t=>w.querySelector('p').textContent=t;let stop=false,rec=null,url='';
  const close=()=>{stop=true;busy=false;try{if(rec?.state!=='inactive')rec?.stop();}catch(e){}w.remove();if(url)URL.revokeObjectURL(url);document.removeEventListener('keydown',key);},key=e=>{if(e.key==='Escape')close();};document.addEventListener('keydown',key);w.querySelector('[data-x]').onclick=close;
  try{await Promise.all([document.fonts.load('700 100px "Sofia Sans Condensed"'),document.fonts.load('500 40px "Sofia Sans"'),document.fonts.load('600 40px "Sofia Sans"')]);}catch(e){}
- const o={acc:getComputedStyle(document.documentElement).getPropertyValue('--accent').trim()||'#a8f03a',fig:null};try{const im=new Image();im.src=mfitImg()+'hero/stand.webp?v=308';await im.decode();o.fig=im;}catch(e){}
+ const o={acc:getComputedStyle(document.documentElement).getPropertyValue('--accent').trim()||'#a8f03a',fig:null};try{const im=new Image();im.src=mfitImg()+'hero/stand.webp?v=309';await im.decode();o.fig=im;}catch(e){}
  if(stop)return;frame(g,L,0,o);
  try{
   const stream=c.captureStream(30),parts=[];rec=new MediaRecorder(stream,{mimeType:mime,videoBitsPerSecond:4e6});rec.ondataavailable=e=>{if(e.data.size)parts.push(e.data);};
