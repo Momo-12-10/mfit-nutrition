@@ -6859,5 +6859,22 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.ru={
 "Der Barcode-Scanner füllt jetzt den ganzen Bildschirm und liest von selbst. Halte den Code einfach in den Rahmen.":"Сканер штрихкодов теперь занимает весь экран и читает сам. Просто помести код в рамку.",
 "Daten: Open Food Facts (ODbL), Stand 2026. Die Verpackung gilt.":"Данные: Open Food Facts (ODbL), 2026 год. Верь упаковке.",
 "Viel mehr Produkte":"Гораздо больше продуктов",
-"Die Produktliste ist neu und mehr als doppelt so groß, mit vielen Marken aus Österreich.":"Список продуктов обновлён и стал больше чем вдвое, в нём много марок из Австрии."
+"Die Produktliste ist neu und mehr als doppelt so groß, mit vielen Marken aus Österreich.":"Список продуктов обновлён и стал больше чем вдвое, в нём много марок из Австрии.",
+"Anderes Training":"Другая тренировка",
+"Such dir aus, worauf du heute Lust hast.":"Выбери, чего хочется сегодня.",
+"Ich bin krank":"Я болею",
+"Krank?":"Заболел?",
+"Dann ist heute kein Training dran. Deine Serie bleibt erhalten, und dein Plan wartet auf dich.":"Тогда сегодня без тренировки. Твоя серия сохранится, а план подождёт.",
+"Ja, ich bin krank":"Да, я болею",
+"Bei Fieber nicht trainieren. Wird es schlimmer oder dauert es länger, geh zum Arzt.":"При температуре не тренируйся. Если станет хуже или затянется, обратись к врачу.",
+"Wieder gesund?":"Уже здоров?",
+"Schön! Starte lieber leichter: neun Tage mit weniger Sätzen und Gewicht.":"Отлично! Лучше начни полегче: девять дней с меньшим числом подходов и весом.",
+"Nach Fieber warte, bis du ein paar Tage gesund bist.":"После температуры подожди, пока несколько дней не будешь здоров.",
+"Gute Besserung!":"Выздоравливай!",
+"Gute Besserung":"Выздоравливай",
+"Willkommen zurück!":"С возвращением!",
+"Ruh dich aus und trink genug. Deine Serie bleibt erhalten.":"Отдыхай и пей достаточно. Серия сохранится.",
+"Ich bin wieder gesund":"Я снова здоров",
+"Krank-Modus und neue Leisten":"Режим болезни и новые панели",
+"Bist du krank, pausiert dein Plan und deine Serie bleibt. Du kannst auch jeden Tag ein anderes Training wählen.":"Если ты болеешь, план ставится на паузу, а серия сохраняется. И в любой день можно выбрать другую тренировку."
 };

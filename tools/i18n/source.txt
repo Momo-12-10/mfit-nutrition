@@ -7266,3 +7266,20 @@
 7268	Data: Open Food Facts (ODbL), as of 2026. The package is what counts.
 7269	Many more products	Viel mehr Produkte
 7270	The product list is new and more than twice as big, with many brands from Austria.
+7271	Another workout	Anderes Training
+7272	Pick what you feel like today.
+7273	I'm ill	Ich bin krank
+7274	Ill?	Krank?
+7275	Then there's no training today. Your streak stays, and your plan waits for you.
+7276	Yes, I'm ill	Ja, ich bin krank
+7277	Don't train with a fever. If it gets worse or lasts longer, see a doctor.
+7278	Feeling better?	Wieder gesund?
+7279	Great! Better start lighter: nine days with fewer sets and less weight.
+7280	After a fever, wait until you've been well for a few days.
+7281	Get well soon!	Gute Besserung!
+7282	Get well soon	Gute Besserung
+7283	Welcome back!	Willkommen zurück!
+7284	Rest and drink enough. Your streak stays.
+7285	I'm well again	Ich bin wieder gesund
+7286	Sick mode and new bars	Krank-Modus und neue Leisten
+7287	If you're ill, your plan pauses and your streak stays. You can also pick a different workout any day.

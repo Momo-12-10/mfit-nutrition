@@ -742,3 +742,20 @@
 7268	Veriler: Open Food Facts (ODbL), 2026. Ambalajdaki bilgi geçerlidir.
 7269	Çok daha fazla ürün
 7270	Ürün listesi yeni ve iki kattan fazla büyük, Avusturya’dan pek çok marka içeriyor.
+7271	Başka antrenman
+7272	Bugün canın ne istiyorsa onu seç.
+7273	Hastayım
+7274	Hasta mısın?
+7275	O zaman bugün antrenman yok. Serin korunur, planın seni bekler.
+7276	Evet, hastayım
+7277	Ateşin varsa antrenman yapma. Kötüleşirse ya da uzarsa doktora git.
+7278	İyileştin mi?
+7279	Harika! Daha hafif başla: dokuz gün daha az set ve ağırlıkla.
+7280	Ateşten sonra birkaç gün sağlıklı olana kadar bekle.
+7281	Geçmiş olsun!
+7282	Geçmiş olsun
+7283	Tekrar hoş geldin!
+7284	Dinlen ve yeterince su iç. Serin korunur.
+7285	İyileştim
+7286	Hastalık modu ve yeni çubuklar
+7287	Hastaysan planın durur, serin korunur. Ayrıca her gün başka bir antrenman seçebilirsin.

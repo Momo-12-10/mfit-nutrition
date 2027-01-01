@@ -742,3 +742,20 @@
 7268	Données : Open Food Facts (ODbL), 2026. L’emballage fait foi.
 7269	Beaucoup plus de produits
 7270	La liste des produits est nouvelle et plus de deux fois plus grande, avec de nombreuses marques d’Autriche.
+7271	Une autre séance
+7272	Choisis ce qui te tente aujourd’hui.
+7273	Je suis malade
+7274	Malade ?
+7275	Alors pas de sport aujourd’hui. Ta série est conservée et ton programme t’attend.
+7276	Oui, je suis malade
+7277	Pas de sport avec de la fièvre. Si ça empire ou dure, consulte un médecin.
+7278	Guéri ?
+7279	Super ! Reprends plutôt en douceur : neuf jours avec moins de séries et de charge.
+7280	Après de la fièvre, attends d’aller bien pendant quelques jours.
+7281	Bon rétablissement !
+7282	Bon rétablissement
+7283	Bon retour !
+7284	Repose-toi et bois assez. Ta série est conservée.
+7285	Je suis guéri
+7286	Mode malade et nouvelles barres
+7287	Si tu es malade, ton programme se met en pause et ta série reste. Tu peux aussi choisir une autre séance n’importe quel jour.

@@ -56,8 +56,8 @@ const total=(rows,f)=>rows.reduce((s,e)=>s+(Number(e[f])||0),0);
 const weekStart=k=>shift(k,-((parse(k).getDay()+6)%7));
 const volume=rows=>rows.reduce((s,x)=>s+(Number(x.sets)||0)*(Number(x.reps)||0)*(Number(x.weight)||0),0);
 const weekGoal=()=>clamp(Number(localStorage.getItem('mfit_weekly_training_goal_v192'))||3,1,7);
-function streak(full){let n=0,k=todayKey(),hit=false,used='',wk0=weekStart(k);const days=new Set([...data.map(e=>e.date||k),...workoutLogs.map(x=>x.date),...enduranceLogs().map(x=>x.date)]),on=d=>days.has(d);if(!on(k))k=shift(k,-1);/* joker: one missed day per week is bridged, never two in a row */
- while(n<999){if(on(k)){n++;k=shift(k,-1);continue;}const w=weekStart(k);if(!n&&k!==shift(todayKey(),-1)||w===used||!on(shift(k,-1)))break;used=w;if(w===wk0)hit=true;k=shift(k,-1);}return full?{n,week:hit}:n;}
+function streak(full){let n=0,k=todayKey(),hit=false,used='',wk0=weekStart(k);const ill=d=>!!window.mfitKeep?.sickDay(d),days=new Set([...data.map(e=>e.date||k),...workoutLogs.map(x=>x.date),...enduranceLogs().map(x=>x.date)]),on=d=>days.has(d);if(!on(k))k=shift(k,-1);/* joker: one missed day per week is bridged, never two in a row */
+ while(n<999){if(on(k)){n++;k=shift(k,-1);continue;}if(ill(k)){k=shift(k,-1);continue;}const w=weekStart(k);if(!n&&k!==shift(todayKey(),-1)||w===used||!on(shift(k,-1)))break;used=w;if(w===wk0)hit=true;k=shift(k,-1);}return full?{n,week:hit}:n;}
 function readiness(k){
  const r=recoveryLogs.find(x=>x.date===k);if(!r)return null;
  const s=Math.round(clamp(r.sleep/8,0,1)*40+clamp(r.energy/10,0,1)*35+clamp((10-r.soreness)/9,0,1)*25);
@@ -83,6 +83,7 @@ function activePlan(){
 /* one day of the active plan by its number, no matter what is moved */
 const planBase=i=>planFor(todayKey(),i);
 function planFor(k,force){
+ if(force===undefined&&window.mfitKeep?.sickDay(k))return {rest:true,title:'Ruhetag',focus:'Gute Besserung'};
  const fx=force===undefined?window.mfitFlex?.at(k):null;if(typeof fx==='string')return {rest:true,title:'Ruhetag',focus:fx};if(Number.isInteger(fx))force=fx;
  const which=activePlan(),mv=force??window.mfitKeep?.moved(k),i=Number.isInteger(mv)&&mv>=0?mv:(parse(k).getDay()+6)%7;if(mv===-1&&which)return {rest:true,title:'Ruhetag',focus:'Dein Training ist diese Woche verschoben.'};
  if(which==='start')return window.mfitTidy.day(i,force!==undefined);
@@ -117,9 +118,10 @@ function trainingCard(k){
  if(logs.length){const ex=new Set(logs.map(x=>x.exercise)).size,sets=total(logs,'sets'),v=volume(logs);
   return '<section class="m2-train done"><small>'+(k===todayKey()?'Heute trainiert':'Trainiert')+'</small><h2>'+esc([...new Set(logs.map(x=>x.muscle))].slice(0,3).join(', '))+'</h2><p>'+ex+' '+(ex===1?'Übung':'Übungen')+' · '+sets+' '+(sets===1?'Satz':'Sätze')+(v?' · '+num(v)+' kg bewegt':'')+'</p>'+(k===todayKey()?'<button type="button" class="secondary" id="mfit197StartWorkout" data-act="empty">'+ico('plus')+'Weitere Einheit</button>':'')+'</section>';}
  if(k!==todayKey())return '';
+ if(window.mfitKeep?.sickNow())return window.mfitKeep.sickCard();
  const p=planFor(k);
  if(!p||p.rest)return '<section class="m2-train done"><small>Heutiges Training</small><h2>'+(p?'Ruhetag':'Noch kein Plan')+'</h2><p>'+esc(p?p.focus:'Starte ein freies Training oder lege einen Wochenplan an.')+'</p><button type="button" class="secondary" id="mfit197StartWorkout" data-act="empty">'+ico('play')+'Freies Training starten</button>'+(p&&window.mfitFlex?.foot(k,true)||'')+'</section>';
- return '<section class="m2-train hero"><div><small>Heutiges Training'+(p.optional?' (optional)':'')+'</small><h2>'+esc(p.title)+'</h2><p>'+p.ex.length+' Übungen · ca. '+(window.mfitTrain?.minutes(p.ex)||planMinutes(p))+' Min.</p></div><img src="'+mfitImg()+'hero/'+(heroOf(p))+'.webp?v=310" alt="" decoding="async" onerror="this.remove()"><button type="button" id="mfit197StartWorkout" data-act="plan">'+ico('play')+'Training starten</button>'+(window.mfitFlex?.foot(k)||'')+'</section>';
+ return '<section class="m2-train hero"><div><small>Heutiges Training'+(p.optional?' (optional)':'')+'</small><h2>'+esc(p.title)+'</h2><p>'+p.ex.length+' Übungen · ca. '+(window.mfitTrain?.minutes(p.ex)||planMinutes(p))+' Min.</p></div><img src="'+mfitImg()+'hero/'+(heroOf(p))+'.webp?v=311" alt="" decoding="async" onerror="this.remove()"><button type="button" id="mfit197StartWorkout" data-act="plan">'+ico('play')+'Training starten</button>'+(window.mfitFlex?.foot(k)||'')+'</section>';
 }
 const blocks=m=>window.mfitHome?window.mfitHome.build(m):['coach','main','prog','sleep','friends','pet','boss','ny','meals','week','mission','habits','supps','fun'].map(x=>m[x]||'').join('');
 function renderToday(){
@@ -129,14 +131,14 @@ function renderToday(){
  const vol=volume(workoutLogs.filter(x=>x.date>=ws&&x.date<=shift(ws,6))),prev=volume(workoutLogs.filter(x=>x.date>=shift(ws,-7)&&x.date<ws));
  const wt=weightHistory.slice().sort((a,b)=>a.date.localeCompare(b.date)),wl=wt.at(-1),wp=wt.at(-2);
  const greet=h>=23||h<4?'Noch wach?':h<11?'Guten Morgen':h<18?(planFor(k)?.rest||trainedOn(k)?'Hallo':'Los geht’s'):'Guten Abend',tp=planFor(k),lastT=[...workoutLogs,...enduranceLogs()].reduce((m,x)=>x.date>m?x.date:m,'');
- const wg=isT&&window.mfitWinter?.greet(),wl0=isT&&h>=6&&h<22&&!trainedOn(k)&&window.mfitWinter?.line(k),say=wl0||(isT&&window.mfitWords?mfitWords.line({day:k,hour:h,match:window.mfitTrain?.match()?.n===0,done:trainedOn(k),goal:done>=goal,rest:!!tp?.rest,never:!lastT,gap:lastT?Math.round((parse(k)-parse(lastT))/864e5):0}):'');
+ const wg=isT&&window.mfitWinter?.greet(),wl0=isT&&h>=6&&h<22&&!trainedOn(k)&&window.mfitWinter?.line(k),ill=isT&&!!window.mfitKeep?.sickNow(),say=ill?'':wl0||(isT&&window.mfitWords?mfitWords.line({day:k,hour:h,match:window.mfitTrain?.match()?.n===0,done:trainedOn(k),goal:done>=goal,rest:!!tp?.rest,never:!lastT,gap:lastT?Math.round((parse(k)-parse(lastT))/864e5):0}):'');
  const tip=($('tip')?.textContent||'').trim()||'Plane heute eine Einheit, die zu deiner Energie und Erholung passt.';
  const B=window.mfitBasics,sh=isT&&!!B?.short();
  const html=(window.mfitWinter?.lights()||'')+'<div class="m2-hello"><div><small>'+parse(k).toLocaleDateString('de-AT',{weekday:'long',day:'numeric',month:'long'})+'</small><h1>'+(isT?wg?wg[0]:greet:'Rückblick')+(isT?'<span class="fx-hi" aria-hidden="true">'+(wg?wg[1]:h>=20||h<5?'🌙':h<11?'☀️':trainedOn(k)?'💪':'👋')+'</span>':'')+'</h1>'+(say?'<p class="m2-say">'+esc(say)+'</p>':'')+'</div>'+'<div class="cal-h"><span class="ho-t">'+(isT&&window.mfitHome?.button()||'')+'<button type="button" class="m2-icon" data-cal="'+k+'" aria-label="Kalender öffnen"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="3"/><path d="M4 10h16M8.500 3v4M15.500 3v4"/></svg></button></span>'+(st>1?'<button type="button" class="m2-streak" data-keep="joker" title="Tage in Folge erfasst">'+ico('flame')+'<b>'+st+'</b> Tage in Folge</button>':'')+'</div></div>'
- +installCard()+weekStrip(k)+(window.mfitCalendar?.todayCard(k)||'')+/* one hint at a time, the most important first */(isT&&(window.mfitKeep?.backCard()||window.mfitKeep?.shiftCard()||B?.lightCard())||!sh&&window.mfitMore?.todayExtra(k,true)||!sh&&isT&&!window.mfitTidy?.starter()&&window.mfitPlan4?.hint()||'')+(isT&&B?.cycleCard()||'')
- +blocks({coach:!sh&&isT&&window.mfitCoach?.card()||'',
+ +installCard()+weekStrip(k)+(window.mfitCalendar?.todayCard(k)||'')+/* one hint at a time, the most important first */(isT&&(window.mfitKeep?.backCard()||window.mfitKeep?.shiftCard()||!ill&&B?.lightCard())||!sh&&window.mfitMore?.todayExtra(k,true)||!sh&&isT&&!window.mfitTidy?.starter()&&window.mfitPlan4?.hint()||'')+(isT&&B?.cycleCard()||'')
+ +blocks({coach:!sh&&!ill&&isT&&window.mfitCoach?.card()||'',
  main:'<div class="m2-cols"><section class="m2-energy"><div class="m2-gaugewrap">'+gauge(kc/goals.kcal)+'<div><b>'+num(Math.abs(left))+'</b><small>'+(left>=0?'kcal übrig':'kcal über dem Ziel')+'</small></div></div><div class="m2-energy-row"><span><b id="mfit197TodayKcal">'+num(kc)+'</b> gegessen</span><span><b>'+num(goals.kcal)+'</b> Tagesziel</span></div>'+(isT&&window.mfitLean?.badge()||'')+macros(rows).replace('data-id="','id="')+(isT?'<button type="button" class="secondary m2-block" data-act="ideas">Was passt noch?</button>':'')+'</section>'
- +'<div class="m2-side">'+trainingCard(k)+(window.mfitKeep?.tenButton(k)||'')
+ +'<div class="m2-side">'+trainingCard(k)+(window.mfitKeep?.tenButton(k)||'')+(window.mfitKeep?.row(k)||'')
  +'<div class="m2-duo"><button type="button" class="m2-tile" data-act="checkin"'+(isT?'':' disabled')+'><small>Bereitschaft</small>'+(rd?'<span class="m2-ringwrap">'+ring(rd.score/100)+'<b>'+rd.score+'</b></span><span class="m2-tile-note">'+rd.label+'</span>':'<span class="m2-ringwrap">'+ring(0)+'<b>–</b></span><span class="m2-tile-note">'+(isT?'Kurz einchecken':'Kein Check-in')+'</span>')+'</button>'
  +'<div class="m2-tile m2-water" style="--fill:'+clamp(w/WATER_GOAL*100,0,100)+'%"><small>Wasser</small><b class="m2-big" id="mfit197TodayWater">'+num(w/1000,2)+' l</b><span class="m2-tile-note">von '+num(WATER_GOAL/1000,1)+' l</span>'+(isT?'<button type="button" data-act="water" aria-label="250 ml Wasser hinzufügen">'+ico('plus')+'250 ml</button>':'')+'</div></div></div></div>',
  prog:isT&&(window.mfitTrainer?.asks()||'')+(window.mfitGames?.programCard()||'')||'',sleep:isT&&window.mfitHome?.sleepCard()||'',friends:!sh&&isT&&window.mfitCircle?.row()||'',pet:!sh&&isT&&window.mfitPet?.row()||'',boss:!sh&&isT&&window.mfitPlay?.row()||'',ny:!sh&&isT&&window.mfitStart30?.card(k)||'',
@@ -393,7 +395,7 @@ function refresh(){if(queued)return;queued=true;requestAnimationFrame(()=>{queue
  const m=drawn?main:'all',on=x=>m==='all'||m===x;drawn=!!window.mfitSearch;renderToday();if(on('nutrition')){renderDiary();window.mfitRecipes?.planCard();}if(on('training'))renderTraining();if(on('progress')){renderProgress();window.mfitMore?.render();window.mfitDuel?.page();}window.mfitTidy?.fold();if(on('profile'))renderProfile();accordions();});}
 window.mfitRenderToday=renderToday;
 /* bar colour around the app follows the design */
-const barColor=()=>{const c=getComputedStyle(document.documentElement).getPropertyValue('--bg').trim(),m=document.querySelector('meta[name=theme-color]');if(c&&m&&m.content!==c)m.content=c;};new MutationObserver(barColor).observe(document.documentElement,{attributes:true,attributeFilter:['data-mfit-theme','data-winter','data-season']});barColor();
+const barColor=()=>{const c=getComputedStyle(document.documentElement).getPropertyValue('--surface').trim(),m=document.querySelector('meta[name=theme-color]');if(c&&m&&m.content!==c)m.content=c;};new MutationObserver(barColor).observe(document.documentElement,{attributes:true,attributeFilter:['data-mfit-theme','data-winter','data-season']});barColor();
 /* the older form for the weight does the same */
 window.saveWeightLog=function(){const v=Number($('weightLogInput').value);if(!(v>=25&&v<=300))return toast('Bitte ein Gewicht zwischen 25 und 300 kg eintragen.');$('weightLogInput').value='';weightSaved(setWeight(v));};
 window.mfitUI={weekStart,weekGoal,streak,readiness,setWeight,weightSaved,lineChart,planFor,planBase,setDay,act:n=>acts[n]?.(),parseDose,openManual,sheet,closeSheet,toast,ico,esc,num,mapMuscle,refresh,todayKey};

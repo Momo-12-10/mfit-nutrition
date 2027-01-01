@@ -6862,5 +6862,22 @@ window.mfitI18n=window.mfitI18n||{};window.mfitI18n.en={
 "Der Barcode-Scanner füllt jetzt den ganzen Bildschirm und liest von selbst. Halte den Code einfach in den Rahmen.":"The barcode scanner now fills the whole screen and reads by itself. Just hold the code inside the frame.",
 "Daten: Open Food Facts (ODbL), Stand 2026. Die Verpackung gilt.":"Data: Open Food Facts (ODbL), as of 2026. The package is what counts.",
 "Viel mehr Produkte":"Many more products",
-"Die Produktliste ist neu und mehr als doppelt so groß, mit vielen Marken aus Österreich.":"The product list is new and more than twice as big, with many brands from Austria."
+"Die Produktliste ist neu und mehr als doppelt so groß, mit vielen Marken aus Österreich.":"The product list is new and more than twice as big, with many brands from Austria.",
+"Anderes Training":"Another workout",
+"Such dir aus, worauf du heute Lust hast.":"Pick what you feel like today.",
+"Ich bin krank":"I'm ill",
+"Krank?":"Ill?",
+"Dann ist heute kein Training dran. Deine Serie bleibt erhalten, und dein Plan wartet auf dich.":"Then there's no training today. Your streak stays, and your plan waits for you.",
+"Ja, ich bin krank":"Yes, I'm ill",
+"Bei Fieber nicht trainieren. Wird es schlimmer oder dauert es länger, geh zum Arzt.":"Don't train with a fever. If it gets worse or lasts longer, see a doctor.",
+"Wieder gesund?":"Feeling better?",
+"Schön! Starte lieber leichter: neun Tage mit weniger Sätzen und Gewicht.":"Great! Better start lighter: nine days with fewer sets and less weight.",
+"Nach Fieber warte, bis du ein paar Tage gesund bist.":"After a fever, wait until you've been well for a few days.",
+"Gute Besserung!":"Get well soon!",
+"Gute Besserung":"Get well soon",
+"Willkommen zurück!":"Welcome back!",
+"Ruh dich aus und trink genug. Deine Serie bleibt erhalten.":"Rest and drink enough. Your streak stays.",
+"Ich bin wieder gesund":"I'm well again",
+"Krank-Modus und neue Leisten":"Sick mode and new bars",
+"Bist du krank, pausiert dein Plan und deine Serie bleibt. Du kannst auch jeden Tag ein anderes Training wählen.":"If you're ill, your plan pauses and your streak stays. You can also pick a different workout any day."
 };

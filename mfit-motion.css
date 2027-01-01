@@ -54,8 +54,8 @@ main .m2-water button{box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 3px 0 colo
 .m2-seg i.on{background:linear-gradient(90deg,color-mix(in srgb,var(--accent) 75%,#1b8f4a),var(--accent))}
 /* windows */
 
-/* iPhone app: the page can end above the lower edge of the screen (--edge-gap, see mfit-motion.js), page and windows go on to the edge */
-body,.m2-sheet-wrap,.m2-session{bottom:calc(0px - var(--edge-gap,0px))!important}.m2-sheet{animation:fxSheet .42s cubic-bezier(.2,1.12,.32,1);background:linear-gradient(180deg,color-mix(in srgb,var(--surface) 93%,#fff),var(--surface) 160px);box-shadow:inset 0 1px 0 rgba(255,255,255,.1),0 80px 0 var(--surface),0 -20px 50px rgba(0,0,0,.4)}
+/* iPhone app: where the page ends above the lower edge of the screen (--edge-gap, see mfit-motion.js), the strip below takes the colour of the bar, so the bar reaches the edge and nothing is cut off */
+.m2-sheet{animation:fxSheet .42s cubic-bezier(.2,1.12,.32,1);background:linear-gradient(180deg,color-mix(in srgb,var(--surface) 93%,#fff),var(--surface) 160px);box-shadow:inset 0 1px 0 rgba(255,255,255,.1),0 80px 0 var(--surface),0 -20px 50px rgba(0,0,0,.4)}
 @keyframes fxSheet{from{transform:translateY(60%);opacity:.5}}
 /* short messages: white card with the mark of the app */
 #m2Toast{min-height:56px;display:flex;align-items:center;padding:12px 20px 12px 62px;border-radius:20px;color:#14181a;font-size:16px;line-height:1.3;box-shadow:0 1px 0 rgba(255,255,255,.6) inset,0 18px 40px -12px rgba(0,0,0,.6),0 2px 8px rgba(0,0,0,.18);transition:transform .42s cubic-bezier(.2,1.6,.4,1),opacity .2s}
@@ -238,7 +238,7 @@ main .m2-today .m2-block-card.lw-miss>div button[data-keep=shift]{background:#14
 main .m2-today .m2-block-card.lw-miss>div button.secondary{background:#e3e9e7!important;color:#14181a!important}
 
 /* v309: barcode camera */
-.sn{position:fixed;inset:0;bottom:calc(0px - var(--edge-gap,0px));z-index:100002;background:#000;color:#fff;overflow:hidden}
+.sn{position:fixed;inset:0;z-index:100002;background:#000;color:#fff;overflow:hidden}
 .sn:focus{outline:none}
 .sn video{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover}
 .sn-f{position:absolute;left:50%;top:42%;width:min(82vw,420px);height:min(48vw,240px);transform:translate(-50%,-50%);border-radius:26px;box-shadow:0 0 0 200vmax #0009}
@@ -256,3 +256,11 @@ main .m2-today .m2-block-card.lw-miss>div button.secondary{background:#e3e9e7!im
 .sn-b button{min-height:50px;padding:0 20px;border-radius:25px;font-weight:700}
 .sn-b button[aria-pressed=true]{background:#fff;color:#111}
 @media (prefers-reduced-motion:reduce){.sn-f i{animation:none;top:50%}}
+/* two bars of the same kind, above and below */
+header.mfit-app-header,body.fx-scrolled header.mfit-app-header{background:var(--surface);border-radius:0 0 22px 22px;box-shadow:0 14px 30px -18px rgba(0,0,0,.55)}
+#mfitTop,body.fx-scrolled #mfitTop{background:var(--surface)}
+html.edge-short{background:var(--surface)}
+html.edge-short body{background:var(--bg)}
+html.edge-short .mfit194-nav{padding-bottom:max(8px,calc(env(safe-area-inset-bottom) - var(--edge-gap,0px)))}
+.kk-row{display:flex;gap:10px;flex-wrap:wrap}.kk-row>button{flex:1 1 140px;min-height:48px;margin:0}
+.kk-list{display:grid;gap:10px}.m2-sheet .kk-list button{display:flex;flex-direction:column;align-items:flex-start;gap:3px;width:100%;min-height:64px;margin:0;padding:12px 16px;text-align:left}.kk-list small{color:var(--muted);font-weight:500}

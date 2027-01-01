@@ -23,7 +23,7 @@ let memo='',map=null;
 function plan(){
  const s=get(),S=seq(),t=todayKey(),key=JSON.stringify([s,S,t,workoutLogs.length,workoutLogs.at(-1)?.id]);if(key===memo)return map;memo=key;map={days:{},open:[],week:0,S,s};
  const D=done(S,s.from),w0=weekStart(t);let open=round(S,D);map.open=open.slice();const hit=new Set(workoutLogs.map(x=>x.date));map.week=D.filter(x=>x.d>=w0).length;
- for(let w=0;w<5;w++){const a=shift(w0,w*7),days=Array.from({length:7},(_,i)=>shift(a,i)),n=D.filter(x=>x.d>=a&&x.d<=days[6]),free=days.filter(k=>k>=t&&!'rw'.includes(s.mk[k]||'-')&&!n.some(x=>x.d===k)),must=free.filter(k=>s.mk[k]==='t'),r=Math.max(must.length,s.n-n.length),set=pick(days,free,must,r,hit);
+ for(let w=0;w<5;w++){const a=shift(w0,w*7),days=Array.from({length:7},(_,i)=>shift(a,i)),n=D.filter(x=>x.d>=a&&x.d<=days[6]),free=days.filter(k=>k>=t&&!window.mfitKeep?.sickDay(k)&&!'rw'.includes(s.mk[k]||'-')&&!n.some(x=>x.d===k)),must=free.filter(k=>s.mk[k]==='t'),r=Math.max(must.length,s.n-n.length),set=pick(days,free,must,r,hit);
   days.forEach(k=>{if(k<t)return;if(set.has(k)){if(!open.length)open=S.map(x=>x.i);map.days[k]={i:open.shift()};hit.add(k);}else map.days[k]={r:s.mk[k]==='w'?'w':s.mk[k]==='r'?'r':n.length>=s.n?'g':'a'};});}
  return map;
 }

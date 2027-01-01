@@ -49,5 +49,5 @@ addEventListener('load',()=>setTimeout(enter,120));
 window.mfitMotion={burst,party,enter,count};
 })();
 /* iPhone app: the page is sometimes as much shorter than the screen as the clock bar is high, and a dark strip stays below. --edge-gap is the missing part. */
-(()=>{if(!navigator.standalone||!/iPhone/.test(navigator.userAgent))return;const r=document.documentElement,set=()=>{if(/INPUT|TEXTAREA|SELECT/.test(document.activeElement?.tagName||''))return;const up=innerHeight>innerWidth,g=up?Math.max(screen.width,screen.height)-r.clientHeight:0;r.style.setProperty('--edge-gap',(g>=15&&g<=70?g:0)+'px');};
+(()=>{if(!navigator.standalone||!/iPhone/.test(navigator.userAgent))return;const r=document.documentElement,set=()=>{if(/INPUT|TEXTAREA|SELECT/.test(document.activeElement?.tagName||''))return;const up=innerHeight>innerWidth,g=up?Math.max(screen.width,screen.height)-r.clientHeight:0;const short=g>=15&&g<=70;r.style.setProperty('--edge-gap',(short?g:0)+'px');r.classList.toggle('edge-short',short);};
  set();addEventListener('resize',set);addEventListener('orientationchange',()=>setTimeout(set,400));addEventListener('pageshow',set);})();

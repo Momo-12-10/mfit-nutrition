@@ -742,3 +742,20 @@
 7268	Datos: Open Food Facts (ODbL), 2026. Lo que vale es el envase.
 7269	Muchos más productos
 7270	La lista de productos es nueva y más del doble de grande, con muchas marcas de Austria.
+7271	Otro entreno
+7272	Elige lo que te apetezca hoy.
+7273	Estoy enfermo
+7274	¿Enfermo?
+7275	Entonces hoy no toca entrenar. Tu racha se mantiene y tu plan te espera.
+7276	Sí, estoy enfermo
+7277	Con fiebre no entrenes. Si empeora o dura más, ve al médico.
+7278	¿Ya estás bien?
+7279	¡Genial! Mejor empieza suave: nueve días con menos series y peso.
+7280	Después de fiebre, espera a estar bien unos días.
+7281	¡Que te mejores!
+7282	Que te mejores
+7283	¡Bienvenido de nuevo!
+7284	Descansa y bebe suficiente. Tu racha se mantiene.
+7285	Ya estoy bien
+7286	Modo enfermo y barras nuevas
+7287	Si estás enfermo, tu plan se pausa y tu racha se mantiene. Además, cada día puedes elegir otro entreno.
