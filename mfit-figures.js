@@ -18,7 +18,7 @@ const RX=[
 ];
 const BYM={'Brust':[1],'Rücken':[8,9],'oberer Rücken':[9],'unterer Rücken':[10],'Schultern':[2],'hintere Schulter':[15],'Bizeps':[3],'Trizeps':[4],'Unterarme':[5],'Bauch':[6],'Rumpf':[6,7],'Beine':[12,13],'Quadrizeps':[12],'Beinrückseite':[13],'Gesäß':[11],'Waden':[14],'Adduktoren':[16],'Schienbein':[17],'Abduktoren':[18],'Ganzkörper':[1,8,12]};
 const NAMES={1:'Brust',2:'Schultern',3:'Bizeps',4:'Trizeps',5:'Unterarme',6:'Bauch',7:'Seitliche Bauchmuskeln',8:'Breiter Rücken',9:'Oberer Rücken',10:'Unterer Rücken',11:'Gesäß',12:'Vordere Oberschenkel',13:'Hintere Oberschenkel',14:'Waden',15:'Hintere Schulter',16:'Innenschenkel',17:'Schienbein',18:'Seitliche Hüfte'};
-const V='?v=311',esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const V='?v=312',esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
 
 

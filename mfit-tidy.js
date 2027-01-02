@@ -6,7 +6,7 @@
 const U=window.mfitUI,{ico}=U,$=id=>document.getElementById(id),always=()=>localStorage.getItem('mfit_fold_v268')==='open',open=new Set();
 /* ---------- one button for the older cards of a page. [page, label, cards that stay in view] ---------- */
 const PG=[['mfit197-progress-strength','Weitere Auswertungen',['workoutHistoryCard']],['mfit197-progress-body','Weitere Auswertungen',['bodyMeasurements']],['mfit197-progress-recovery','Weitere Auswertungen',['Check-in']],['mfit197-progress-goals','Weitere Ziele',[]],['mfit197-progress-reports','Weitere Berichte',[]],['mfit197-training-workout','Weitere Eingaben',[]]];
-const title=s=>s.querySelector(':scope > h3')?.textContent.trim()||'';
+const title=s=>{const h=s.querySelector(':scope > h3');return (h?.querySelector('.rw-t>span')||h)?.textContent.trim()||'';};
 function button(id,label){return '<span>'+label+'</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9.500 6 6 6-6"/></svg>';}
 function put(id,label,host,list){
  let b=host.querySelector(':scope > .td-b');if(!list.length){b?.remove();return;}const on=always()||open.has(id);if(!b){b=document.createElement('button');b.type='button';b.className='td-b';b.dataset.fold=id;b.innerHTML=button(id,label);}
@@ -40,4 +40,58 @@ const planCard=()=>'<section class="m2-block-card"><h2>Dein Start-Plan</h2><p>Mo
 window.mfitTidy={fold,lists,training,starter,day,planCard,always,open,setTab:t=>{tab=t;show();}};
 ['renderRecipes','renderShopCatalog'].forEach(n=>{const f=window[n];if(typeof f==='function')window[n]=function(){const r=f.apply(this,arguments);lists();return r;};});
 setTimeout(fold,900);setTimeout(fold,3200);U.refresh();
+})();
+
+/* v312: the side sections look like the main cards: coloured symbol, title, one line that says what is inside */
+(function(){
+'use strict';
+const T=`Lebensmittel & Mahlzeiten-Favoriten|🍽|g|Gespeichertes schnell eintragen
+Zucker am Tag|🍎|o|Gesamt, zugesetzt und frei
+Mikronährstoffe am Tag|🌿|g|Vitamine und Mineralstoffe
+Trinken|💧|b|Wasser für heute
+Alles schnell finden|🧭|v|Direkt zur richtigen Stelle
+Einfache Satz-Eingabe|📝|b|Sätze ohne Plan notieren
+Training nachtragen|🗓|o|Ein Training von früher eintragen
+Trainingsvorlagen|📋|v|Eigene Abläufe speichern
+Kalender & Trainingsplanung|🗓|b|Trainings auf Tage legen
+Übungsbibliothek|💪|b|Übungen suchen und ansehen
+Intervalltimer|⏱|r|Arbeit und Pause im Takt
+Warm-up|🔥|o|Aufwärmen vor dem Training
+Mobility-Timer|🫁|g|Beweglichkeit nach Zeit
+Scheibenrechner|🔢|v|Welche Scheiben auf die Stange
+Fortschrittsübersicht|📈|b|Alles Wichtige auf einen Blick
+7-Tage-Report|📊|v|Deine letzte Woche in Zahlen
+Ernährungsanalyse|🥗|g|Was du wirklich isst
+Wochenbericht|📋|o|Die Woche zum Nachlesen
+Ernährungswoche|🍽|g|Sieben Tage Essen im Vergleich
+Monatsbericht|🗓|b|Der ganze Monat
+Coach-Bericht|💬|v|Hinweise zu deinen Daten
+Trainingshistorie|🗓|b|Alle bisherigen Einheiten
+Kraftverlauf & Bestleistungen|🏆|o|Deine Rekorde und Kurven
+Trainingsanalyse|📊|v|Umfang und Häufigkeit
+Muskelbalance|🎯|g|Welche Muskeln zu kurz kommen
+Trainingssteuerung|🧭|b|Wie viel gerade passt
+Wochenbelastung|⚡|r|Wie hart die Woche war
+Fortschritt teilen|🚀|o|Als Bild weitergeben
+Körpermaße|📈|g|Umfänge messen und vergleichen
+Körperanalyse|🎯|v|Werte aus deinen Angaben
+Gewichtstrend|📊|b|Wohin dein Gewicht geht
+Körpergewicht|📝|o|Alle Einträge
+Wochenziele|🎯|g|Was du diese Woche schaffen willst
+4-Wochen-Challenge|🏆|o|Vier Wochen dranbleiben
+Check-in|✅|g|Schlaf, Energie und Muskelkater
+Schlafprotokoll|🌙|v|Deine Nächte
+Schlafziel|🛡|b|Wie lange du schlafen willst
+Erholungstrend|📈|g|Wie erholt du zuletzt warst
+GPX-Datei importieren|📥|b|Strecken von Uhr oder Handy`.split('\n').map(l=>l.split('|'));
+const SEL='.m2-sechead,.mfit193-merged-toggle,.mfit-card-collapse-title h2';
+function dress(){document.querySelectorAll(SEL).forEach(el=>{
+ if(el.querySelector(':scope > .rw-i'))return;
+ const now=el.textContent.replace(/[⌄˅]/g,'').trim(),row=T.find(r=>r[0]===now||window.mfitTr?.(r[0])===now);if(!row)return;
+ const box=document.createElement('span'),b=document.createElement('span'),s=document.createElement('small'),i=document.createElement('i');
+ box.className='rw-t';const src=el.matches('.mfit193-merged-toggle')&&el.querySelector(':scope > span:not(.mfit193-chevron)')||el;[...src.childNodes].forEach(n=>{if(n.nodeType===3&&!/^[\s⌄˅]*$/.test(n.nodeValue))b.appendChild(n);});if(src!==el)src.remove();else [...el.children].forEach(n=>{if(!n.matches('.mfit193-chevron'))n.remove();});
+ s.textContent=row[3];box.append(b,s);i.className='rw-i '+row[1+1];i.setAttribute('aria-hidden','true');i.innerHTML=mfitSym(row[1]);el.prepend(i,box);
+});}
+let due=0;const later=()=>{if(!due)due=requestAnimationFrame(()=>{due=0;dress();});};
+new MutationObserver(later).observe(document.body,{childList:true,subtree:true});later();
 })();

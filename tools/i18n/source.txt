@@ -7283,3 +7283,43 @@
 7285	I'm well again	Ich bin wieder gesund
 7286	Sick mode and new bars	Krank-Modus und neue Leisten
 7287	If you're ill, your plan pauses and your streak stays. You can also pick a different workout any day.
+7288	Log saved items quickly	Gespeichertes schnell eintragen
+7289	Total, added and free	Gesamt, zugesetzt und frei
+7290	Water for today	Wasser für heute
+7291	Straight to the right place
+7292	Note sets without a plan	Sätze ohne Plan notieren
+7293	Add an earlier workout	Ein Training von früher eintragen
+7294	Save your own routines	Eigene Abläufe speichern
+7295	Put workouts on days	Trainings auf Tage legen
+7296	Find and watch exercises	Übungen suchen und ansehen
+7297	Work and rest in rhythm	Arbeit und Pause im Takt
+7298	Get warm before training	Aufwärmen vor dem Training
+7299	Mobility by the clock	Beweglichkeit nach Zeit
+7300	Which plates go on the bar
+7301	The key facts at a glance	Alles Wichtige auf einen Blick
+7302	Your last week in numbers	Deine letzte Woche in Zahlen
+7303	What you really eat	Was du wirklich isst
+7304	The week to read back	Die Woche zum Nachlesen
+7305	Seven days of food compared
+7306	The whole month	Der ganze Monat
+7307	Tips on your data	Hinweise zu deinen Daten
+7308	All past sessions	Alle bisherigen Einheiten
+7309	Your records and curves	Deine Rekorde und Kurven
+7310	Volume and frequency	Umfang und Häufigkeit
+7311	Which muscles miss out	Welche Muskeln zu kurz kommen
+7312	How much fits right now	Wie viel gerade passt
+7313	How hard the week was	Wie hart die Woche war
+7314	Pass it on as a picture	Als Bild weitergeben
+7315	Measure and compare sizes	Umfänge messen und vergleichen
+7316	Values from your details	Werte aus deinen Angaben
+7317	Where your weight is heading
+7318	All entries	Alle Einträge
+7319	What you want to do this week
+7320	Four weeks of sticking with it
+7321	Sleep, energy and soreness
+7322	Your nights	Deine Nächte
+7323	How long you want to sleep
+7324	How rested you've been	Wie erholt du zuletzt warst
+7325	Routes from watch or phone
+7326	Nicer bars and sections	Leisten und Nebenbereiche schöner
+7327	Every side section now has a symbol and a short explanation, and the shadow at the top is gone.

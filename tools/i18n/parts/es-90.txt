@@ -759,3 +759,43 @@
 7285	Ya estoy bien
 7286	Modo enfermo y barras nuevas
 7287	Si estás enfermo, tu plan se pausa y tu racha se mantiene. Además, cada día puedes elegir otro entreno.
+7288	Anota rápido lo guardado
+7289	Total, añadido y libre
+7290	Agua para hoy
+7291	Directo al sitio correcto
+7292	Anota series sin plan
+7293	Añade un entreno anterior
+7294	Guarda tus propias rutinas
+7295	Coloca entrenos en días
+7296	Busca y mira ejercicios
+7297	Trabajo y pausa a ritmo
+7298	Calienta antes de entrenar
+7299	Movilidad con tiempo
+7300	Qué discos van en la barra
+7301	Lo importante de un vistazo
+7302	Tu última semana en cifras
+7303	Lo que comes de verdad
+7304	La semana para repasar
+7305	Siete días de comida comparados
+7306	El mes entero
+7307	Consejos sobre tus datos
+7308	Todas las sesiones anteriores
+7309	Tus récords y curvas
+7310	Volumen y frecuencia
+7311	Qué músculos se quedan cortos
+7312	Cuánto conviene ahora
+7313	Lo dura que fue la semana
+7314	Compártelo como imagen
+7315	Mide y compara contornos
+7316	Valores según tus datos
+7317	Hacia dónde va tu peso
+7318	Todos los registros
+7319	Lo que quieres lograr esta semana
+7320	Cuatro semanas de constancia
+7321	Sueño, energía y agujetas
+7322	Tus noches
+7323	Cuánto quieres dormir
+7324	Lo descansado que has estado
+7325	Rutas del reloj o del móvil
+7326	Barras y secciones más bonitas
+7327	Cada sección tiene ahora un símbolo y una breve explicación, y ya no hay sombra arriba.

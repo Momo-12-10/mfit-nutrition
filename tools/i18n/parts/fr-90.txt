@@ -759,3 +759,43 @@
 7285	Je suis guéri
 7286	Mode malade et nouvelles barres
 7287	Si tu es malade, ton programme se met en pause et ta série reste. Tu peux aussi choisir une autre séance n’importe quel jour.
+7288	Ajoute vite tes favoris
+7289	Total, ajouté et libre
+7290	L’eau du jour
+7291	Direct au bon endroit
+7292	Note des séries sans programme
+7293	Ajoute une ancienne séance
+7294	Enregistre tes routines
+7295	Place tes séances sur des jours
+7296	Cherche et regarde les exercices
+7297	Effort et repos en rythme
+7298	Échauffe-toi avant la séance
+7299	Mobilité au chrono
+7300	Quels disques sur la barre
+7301	L’essentiel d’un coup d’œil
+7302	Ta dernière semaine en chiffres
+7303	Ce que tu manges vraiment
+7304	La semaine à relire
+7305	Sept jours de repas comparés
+7306	Tout le mois
+7307	Conseils sur tes données
+7308	Toutes les séances passées
+7309	Tes records et courbes
+7310	Volume et fréquence
+7311	Les muscles un peu oubliés
+7312	La bonne dose du moment
+7313	L’intensité de la semaine
+7314	Partage-le en image
+7315	Mesure et compare tes tours
+7316	Des valeurs selon tes infos
+7317	La tendance de ton poids
+7318	Toutes les entrées
+7319	Ton objectif de la semaine
+7320	Quatre semaines de régularité
+7321	Sommeil, énergie et courbatures
+7322	Tes nuits
+7323	Ta durée de sommeil visée
+7324	Ta récupération récente
+7325	Parcours de la montre ou du téléphone
+7326	Barres et sections plus belles
+7327	Chaque section a maintenant une icône et une courte explication, et l’ombre en haut a disparu.

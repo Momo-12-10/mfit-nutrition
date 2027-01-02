@@ -34,21 +34,21 @@ function checkCssSyntax(source, name) {
 }
 for (const [name, source] of [['mfit-base.css', css], ['mfit-design.css', design]]) checkCssSyntax(source, name);
 const html = read('index.html');
-assert.match(html, /meta name="mfit-version" content="311"/);
-assert.match(html, /mfit-base\.css\?v=311/);
-assert.match(html, /mfit-design\.css\?v=311/);
-assert.match(html, /mfit-design\.css\?v=311/);
-assert.ok(html.indexOf('mfit-design.css?v=311') > html.indexOf('mfit-base.css?v=311'), 'design system must load after the base layer');
+assert.match(html, /meta name="mfit-version" content="312"/);
+assert.match(html, /mfit-base\.css\?v=312/);
+assert.match(html, /mfit-design\.css\?v=312/);
+assert.match(html, /mfit-design\.css\?v=312/);
+assert.ok(html.indexOf('mfit-design.css?v=312') > html.indexOf('mfit-base.css?v=312'), 'design system must load after the base layer');
 assert.ok(design.includes('@media(max-width:350px)'), 'small-screen layout rules must exist');
 const js = read('mfit-v195.js');
 assert.match(js, /el\.type==='hidden'\|\|!el\.isConnected/, 'ensureLabel must ignore disconnected elements');
 const sw = read('sw.js');
-assert.match(sw, /mfit-performance-v311/, 'Service-worker cache must be bumped');
+assert.match(sw, /mfit-performance-v312/, 'Service-worker cache must be bumped');
 const app = read('app.js');
-assert.equal(app.split("serviceWorker.register('./sw.js?v=311'").length-1,2,'Both service-worker registration paths must use v200');
+assert.equal(app.split("serviceWorker.register('./sw.js?v=312'").length-1,2,'Both service-worker registration paths must use v200');
 for(const page of ['privacy.html','impressum.html','nutzungsbedingungen.html']){
  const legal=read(page);
- assert.match(legal,/meta name="mfit-version" content="311"/,page+' version must match app');
- assert.ok(legal.includes('mfit-design.css?v=311'),page+' must use the current design layer');
+ assert.match(legal,/meta name="mfit-version" content="312"/,page+' version must match app');
+ assert.ok(legal.includes('mfit-design.css?v=312'),page+' must use the current design layer');
 }
 console.log('PASS: v210 CSS syntax, layer order, disconnected-node guard, version and cache checks.');

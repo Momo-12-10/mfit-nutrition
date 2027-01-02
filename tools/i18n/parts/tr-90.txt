@@ -759,3 +759,43 @@
 7285	İyileştim
 7286	Hastalık modu ve yeni çubuklar
 7287	Hastaysan planın durur, serin korunur. Ayrıca her gün başka bir antrenman seçebilirsin.
+7288	Kayıtlıları hızlıca ekle
+7289	Toplam, eklenen ve serbest
+7290	Bugünkü su
+7291	Doğru yere hemen git
+7292	Plansız setleri not et
+7293	Eski bir antrenman ekle
+7294	Kendi rutinlerini kaydet
+7295	Antrenmanları günlere yerleştir
+7296	Egzersiz ara ve izle
+7297	Ritimle çalış ve dinlen
+7298	Antrenmandan önce ısın
+7299	Süreyle hareketlilik
+7300	Bara hangi plakalar takılır
+7301	Önemli her şey bir bakışta
+7302	Geçen haftan rakamlarla
+7303	Gerçekte ne yiyorsun
+7304	Haftanın özeti
+7305	Yedi günlük beslenme karşılaştırması
+7306	Ayın tamamı
+7307	Verilerine göre ipuçları
+7308	Tüm geçmiş antrenmanlar
+7309	Rekorların ve grafiklerin
+7310	Hacim ve sıklık
+7311	Hangi kaslar eksik kalıyor
+7312	Şu an ne kadarı uygun
+7313	Hafta ne kadar zordu
+7314	Resim olarak paylaş
+7315	Ölç ve karşılaştır
+7316	Bilgilerinden değerler
+7317	Kilon nereye gidiyor
+7318	Tüm kayıtlar
+7319	Bu hafta neyi başarmak istiyorsun
+7320	Dört hafta devam et
+7321	Uyku, enerji ve kas ağrısı
+7322	Gecelerin
+7323	Ne kadar uyumak istiyorsun
+7324	Son zamanlarda ne kadar dinlendin
+7325	Saatten veya telefondan rotalar
+7326	Daha güzel çubuklar ve bölümler
+7327	Artık her bölümün bir simgesi ve kısa açıklaması var, üstteki gölge de kalktı.
